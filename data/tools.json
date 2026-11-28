@@ -52,5 +52,20 @@
       "coverage"
     ],
     "desc": "Find out how much dwelling and liability coverage you actually need."
+  },
+  {
+    "label": "Claim Checklist",
+    "url": "/home-insurance-claim-checklist/",
+    "icon": "📋",
+    "match": [
+      "claim",
+      "adjuster",
+      "water damage",
+      "theft",
+      "fire",
+      "storm",
+      "settlement"
+    ],
+    "desc": "Every step from the day of the damage to the settlement check, with a free PDF."
   }
 ]
