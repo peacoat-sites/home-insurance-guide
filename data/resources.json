@@ -1,0 +1,152 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "Find your state insurance department (NAIC)",
+   "url": "https://content.naic.org/state-insurance-departments",
+   "note": "File a complaint or check that a company is licensed in your state.",
+   "match": [
+    "denied",
+    "complaint",
+    "dispute",
+    "state",
+    "regulat",
+    "nonrenew",
+    "cancel",
+    "bad faith",
+    "company",
+    "insurer"
+   ],
+   "default": true
+  },
+  {
+   "name": "How to file a homeowners claim (Triple-I)",
+   "url": "https://www.iii.org/article/how-to-file-a-homeowners-claim",
+   "note": "Step-by-step guide to reporting damage and working with an adjuster.",
+   "match": [
+    "claim",
+    "adjuster",
+    "damage",
+    "after a",
+    "file"
+   ],
+   "default": true
+  },
+  {
+   "name": "United Policyholders",
+   "url": "https://uphelp.org/",
+   "note": "Nonprofit claim help, sample letters and disaster recovery guides.",
+   "match": [
+    "underinsured",
+    "replacement cost",
+    "denied",
+    "wildfire",
+    "disaster",
+    "total loss",
+    "settlement",
+    "claim"
+   ],
+   "default": true
+  },
+  {
+   "name": "FEMA Flood Map Service Center",
+   "url": "https://msc.fema.gov/portal/home",
+   "note": "Look up the official flood zone for your address.",
+   "match": [
+    "flood",
+    "zone",
+    "water damage",
+    "hurricane",
+    "storm surge"
+   ]
+  },
+  {
+   "name": "FloodSmart (National Flood Insurance Program)",
+   "url": "https://www.floodsmart.gov/",
+   "note": "Learn what flood insurance covers and find an NFIP agent.",
+   "match": [
+    "flood",
+    "hurricane",
+    "nfip",
+    "water"
+   ]
+  },
+  {
+   "name": "DisasterAssistance.gov",
+   "url": "https://www.disasterassistance.gov/",
+   "note": "Apply for federal help after a declared disaster.",
+   "match": [
+    "disaster",
+    "hurricane",
+    "wildfire",
+    "tornado",
+    "earthquake",
+    "fema"
+   ]
+  },
+  {
+   "name": "Ready.gov: protect your home",
+   "url": "https://www.ready.gov/",
+   "note": "Official checklists for preparing a home for storms, fire and floods.",
+   "match": [
+    "wildfire",
+    "hurricane",
+    "storm",
+    "tornado",
+    "hail",
+    "winter",
+    "prepar",
+    "protect"
+   ]
+  },
+  {
+   "name": "California FAIR Plan",
+   "url": "https://www.cfpnet.com/",
+   "note": "Last-resort fire coverage for California homes other insurers decline.",
+   "match": [
+    "california",
+    "fair plan",
+    "wildfire",
+    "high risk"
+   ]
+  },
+  {
+   "name": "California Earthquake Authority",
+   "url": "https://www.earthquakeauthority.com/",
+   "note": "Earthquake policies and premium estimates for California homeowners.",
+   "match": [
+    "earthquake"
+   ]
+  },
+  {
+   "name": "Triple-I home inventory guide",
+   "url": "https://www.iii.org/article/how-to-create-a-home-inventory",
+   "note": "Build an inventory of your belongings before you need to file a claim.",
+   "match": [
+    "personal property",
+    "belongings",
+    "inventory",
+    "contents",
+    "valuables",
+    "jewelry"
+   ]
+  },
+  {
+   "name": "Check your CLUE report (LexisNexis)",
+   "url": "https://consumer.risk.lexisnexis.com/request",
+   "note": "Request the free claims-history report insurers use to price your policy.",
+   "match": [
+    "premium",
+    "rate",
+    "price",
+    "cost",
+    "shopping",
+    "quote",
+    "discount",
+    "raise",
+    "increase"
+   ]
+  }
+ ]
+}
