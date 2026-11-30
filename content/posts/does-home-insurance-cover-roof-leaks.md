@@ -2,7 +2,7 @@
 title: "When Your Roof Leaks: What Home Insurance Covers"
 date: 2026-06-01T15:37:42.612271+00:00
 draft: false
-description: "Find out if home insurance covers roof leaks, what conditions apply, and when claims may be denied. Learn how to protect your home and maximize your coverage."
+description: "Does home insurance cover roof damage? It depends on the cause. See the maintenance gap, interior damage, what to do after a leak and ACV vs. replacement cost."
 image: "/img/heroes/37701875.jpg"
 categories: ["Coverage Basics"]
 tags: ["does", "home", "insurance", "cover", "roof"]

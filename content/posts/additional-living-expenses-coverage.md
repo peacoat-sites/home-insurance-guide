@@ -1,5 +1,5 @@
 ---
-title: "Additional Living Expenses Coverage: What 30% Actually Covers"
+title: "Additional Living Expenses Coverage: What ALE Pays For"
 date: 2026-08-11T10:38:49.096421+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false

@@ -2,7 +2,7 @@
 title: "How Is Homeowners Insurance Calculated and Priced"
 date: 2026-05-27T21:29:04.426709+00:00
 draft: false
-description: "Learn what affects your homeowners insurance premium, how rates are calculated, and practical tips to lower your costs without sacrificing coverage."
+description: "How is homeowners insurance calculated? Premiums reflect the rating factors insurers use, hidden price drivers and a checklist of ways to lower yours."
 image: "/img/heroes/3760067.jpg"
 categories: ["Coverage Basics"]
 tags: ["homeowners", "insurance", "premium", "explained"]

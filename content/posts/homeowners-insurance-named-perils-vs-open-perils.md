@@ -1,5 +1,5 @@
 ---
-title: "Named Perils vs Open Perils: Which Homeowners Policy Covers More"
+title: "Special vs Named Perils: Which Homeowners Policy Covers More"
 date: 2026-07-23T11:45:57.060140+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false

@@ -1,8 +1,8 @@
 ---
-title: "Find Affordable Homeowners Insurance Without Sacrificing Coverage"
+title: "Cheap Homeowners Insurance Without Sacrificing Coverage"
 date: 2026-05-25T08:38:16.784270+00:00
 draft: false
-description: "Get the cheapest homeowners insurance rates without sacrificing coverage. Compare top providers, discover money-saving tips, and find the best policy for your b"
+description: "Cheap homeowners insurance can leave gaps. See what cheap means in a policy, how to lower your premium, and what you get at different price points."
 image: "/img/heroes/5661019.jpg"
 categories: ["Shopping Tips"]
 tags: ["cheap", "homeowners", "insurance"]

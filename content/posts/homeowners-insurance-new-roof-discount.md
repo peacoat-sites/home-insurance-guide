@@ -3,7 +3,7 @@ title: "New Roof Insurance Discount: What It Includes and Saves"
 date: 2026-07-17T11:14:24.368296+00:00
 lastmod: 2026-11-26
 draft: false
-description: "A new roof can lower homeowners insurance premiums, but only if you report it. See what the discount typically includes, how much it may save, and how to claim it."
+description: "A new roof discount usually applies to the dwelling part of your premium, and you must report it. See the real numbers, ACV vs. RCV and what to ask."
 image: "/img/heroes/37677476.jpg"
 categories: ["Cost Factors"]
 tags: ["homeowners", "insurance", "roof", "discount"]

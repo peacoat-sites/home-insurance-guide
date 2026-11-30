@@ -6,7 +6,7 @@ slug: "best-home-insurance-companies"
 author: "Diana Foster"
 author_slug: "diana-foster"
 categories: ["Insurance Carriers"]
-description: "Compare the top home insurance companies by J.D. Power rating, AM Best financial strength, average premium, and key features to find the right fit."
+description: "The best home insurance companies compared by J.D. Power rating, AM Best financial strength, and average premium, plus tips for getting the best rate."
 image: "https://images.pexels.com/photos/19744812/pexels-photo-19744812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
 ---
 

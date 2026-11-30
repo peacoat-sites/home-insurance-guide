@@ -34,7 +34,7 @@ Let me explain what I mean.
 
 ## What a Loyalty Discount Actually Is
 
-Insurers typically offer a discount, somewhere between 5% and 15% depending on the company, if you've been a policyholder with them for a set number of years. Some start the clock at one year, some at three, some bundle it with multi-policy discounts in ways that make it genuinely hard to isolate. The discount is applied to your premium. You stay, you pay less than you would as a new customer.
+Insurers typically offer a discount, somewhere between 5% and 15% depending on the company, if you've been a policyholder with them for a set number of years. Some start the clock at one year, some at three, some bundle it with [multi-policy discounts](/multi-policy-discount-insurance/) in ways that make it genuinely hard to isolate. The discount is applied to your premium. You stay, you pay less than you would as a new customer.
 
 That framing already contains the problem, by the way. Less than you would as a new customer. Not less than you'd pay elsewhere.
 

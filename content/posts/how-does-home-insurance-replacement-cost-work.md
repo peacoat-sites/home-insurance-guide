@@ -1,5 +1,5 @@
 ---
-title: "Why Your Home's Replacement Cost Matters More Than You Think"
+title: "Replacement Cost Coverage Insurance: How It Pays Out"
 date: 2026-06-12T12:48:17.329478+00:00
 draft: false
 description: "Learn how home insurance replacement cost coverage works, what it pays out after a loss, and why it differs from actual cash value to protect your home fully."

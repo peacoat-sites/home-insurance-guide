@@ -2,7 +2,7 @@
 title: "When Your Home Becomes Unlivable: What Loss of Use Covers"
 date: 2026-05-20T22:18:26.716991+00:00
 draft: false
-description: "Learn how loss of use coverage in home insurance pays for temporary living expenses if your home becomes uninhabitable after a covered disaster or damage."
+description: "Loss of use in home insurance pays hotel, meals and laundry when a covered event makes your home unlivable. See what qualifies, payout limits and how to file."
 image: "/img/heroes/4246104.jpg"
 categories: ["Coverage Basics"]
 tags: ["loss", "coverage", "home", "insurance"]

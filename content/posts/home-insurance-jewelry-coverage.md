@@ -1,5 +1,5 @@
 ---
-title: "Your Jewelry Is Underinsured: What Home Insurance Really Covers"
+title: "Does Home Insurance Cover Jewelry? What Is Really Covered"
 date: 2026-06-13T11:44:53.286643+00:00
 draft: false
 description: "Protect your valuable jewelry with home insurance coverage. Learn what's covered, policy limits, and when to add a rider for extra protection of your precious i"

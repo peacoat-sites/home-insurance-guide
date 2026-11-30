@@ -2,7 +2,7 @@
 title: "Best Homeowners Insurance for Military: Coverage & Discounts"
 date: 2026-11-24T20:26:17.624922+00:00
 draft: false
-description: "Compare top homeowners insurance options for active duty, veterans, and military families. Find plans with military discounts and specialized coverage."
+description: "Homeowners insurance for veterans and military families: USAA and AAFMF, what military discounts mean, the SCRA question and renting out your home during PCS."
 image: "/img/heroes/11018246.jpg"
 categories: ["Shopping Tips"]
 tags: ["best", "homeowners", "insurance", "military"]

@@ -2,7 +2,7 @@
 title: "Does Your HOA Master Policy Cover Condo Claims?"
 date: 2026-06-11T13:46:59.811268+00:00
 draft: false
-description: "Learn how HOA master policies and condo insurance work together, what each covers, and how to close coverage gaps to fully protect your unit and belongings."
+description: "An HOA master insurance policy rarely covers everything inside your unit. See where coverage falls apart, which documents to read, and what HO-6 should cover."
 image: "/img/heroes/36578404.jpg"
 categories: ["Property Types"]
 tags: ["master", "policy", "condo", "coverage"]

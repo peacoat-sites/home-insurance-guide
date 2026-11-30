@@ -1,8 +1,8 @@
 ---
-title: "Home Insurance for First-Time Buyers: How to Shop Smart"
+title: "How to Shop for Homeowners Insurance: First-Time Buyers"
 date: 2026-05-18T12:47:17.847300+00:00
 draft: false
-description: "Buying your first home? Discover everything you need to know about home insurance for first time buyers, including costs, coverage types and how to find the bes"
+description: "How to shop for homeowners insurance as a first-time buyer: what it covers, gaps that catch buyers off guard, picking coverage amounts, and comparing policies."
 image: "/img/heroes/36729675.jpg"
 categories: ["Shopping Tips"]
 tags: ["home", "insurance", "first", "time", "buyers"]

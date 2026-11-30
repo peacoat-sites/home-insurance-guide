@@ -3,7 +3,7 @@ title: "Home Insurance Cancellation: Your Rights and Options"
 date: 2026-07-19T11:03:25.461230+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
-description: "Learn why insurers cancel policies, how to prevent cancellation, and what options you have if your home insurance gets dropped."
+description: "Your home insurance cancellation rights depend on whether it is cancellation or nonrenewal. See what triggers cancellation and what to do in order if dropped."
 image: "/img/heroes/7734569.jpg"
 categories: ["Coverage Basics"]
 tags: ["home", "insurance", "cancellation", "policy"]

@@ -2,7 +2,7 @@
 title: "Insurance Surcharges on Homeowners Policies Explained"
 date: 2026-05-27T05:55:47.278148+00:00
 draft: false
-description: "A homeowners insurance surcharge is an added charge tied to your specific risk, like a claim, dog breed, or roof age. See what triggers one and how to reduce it."
+description: "An insurance surcharge is an extra charge for a risk specific to you, like a claim, dog breed or older roof. See common triggers, how long they last and fixes."
 image: "/img/heroes/7688374.jpg"
 categories: ["Cost Factors"]
 tags: ["homeowners", "insurance", "surcharges"]

@@ -70,7 +70,7 @@ The [National Association of Insurance Commissioners (NAIC)](https://www.naic.or
 
 ## Pricing and Discounts
 
-State Farm's premiums vary enormously by state, home age, construction type, and local risk factors. There's no honest way to quote a "typical" premium here, and anyone who gives you a precise number without knowing your specific situation is guessing. What's real: bundling home and auto policies with State Farm is one of the more reliable multi-policy discounts available, and it can be substantial. But bundling only makes sense if the combined premium beats what you'd pay splitting the policies between two companies. Run both scenarios before you decide.
+State Farm's premiums vary enormously by state, home age, construction type, and local risk factors. There's no honest way to quote a "typical" premium here, and anyone who gives you a precise number without knowing your specific situation is guessing. What's real: bundling home and auto policies with State Farm is one of the more reliable [multi-policy discounts](/multi-policy-discount-insurance/) available, and it can be substantial. But bundling only makes sense if the combined premium beats what you'd pay splitting the policies between two companies. Run both scenarios before you decide.
 
 Other discounts State Farm advertises include: impact-resistant roofing material (meaningful in hail-prone areas), home alert protection for connected smoke and burglar alarms, claims-free discount, and new-home discount. Some of these stack; some don't. Ask your agent explicitly which discounts you qualify for and to show you the premium with and without each one applied.
 

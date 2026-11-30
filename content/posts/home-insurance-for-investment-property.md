@@ -1,5 +1,5 @@
 ---
-title: "Investment Property Insurance: What You Must Know"
+title: "Rental Property Home Insurance: Coverage You Need"
 date: 2026-05-27T06:05:01.431863+00:00
 draft: false
 description: "Home insurance for investment property protects your rental or vacation property from damage and liability. Compare coverage options and rates today."
