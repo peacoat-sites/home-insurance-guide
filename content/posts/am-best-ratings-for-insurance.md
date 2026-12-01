@@ -95,10 +95,9 @@ A practical home inventory, stored somewhere fireproof, also matters a lot when 
 
 ## Sources
 
-- **AM Best Company**: Official FSR methodology and consumer rating lookup at ambest.com
-- **National Association of Insurance Commissioners (NAIC)**: Consumer Insurance Search tool and state department directory at naic.org
-- **Your state's Department of Insurance**: Admitted carrier lists, complaint ratios, and regulatory actions (accessible via the NAIC state map)
-- **Insurance Information Institute (III)**: General guidance on reading insurer financial ratings at iii.org
+- [National Association of Insurance Commissioners (NAIC)](https://content.naic.org): insurance regulator association with consumer resources and state department information.
+- [NAIC: State Insurance Departments](https://content.naic.org/state-insurance-departments): map linking to each state department of insurance for contacts and complaints.
+- [Insurance Information Institute (Triple-I)](https://www.iii.org/): insurance industry information and consumer guidance.
 
 ---
 

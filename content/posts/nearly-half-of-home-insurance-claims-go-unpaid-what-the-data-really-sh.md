@@ -74,7 +74,7 @@ The data from May 2026 is genuinely alarming, but the response to it shouldn't b
 
 ## Sources
 
-- [The 5 Biggest Home Insurers Didn't Pay 44% of Claims Last Year](https://www.usnews.com/insurance/homeowners/unpaid-homeowner-insurance-claims-2026) (May 2026)
+- [The 5 Biggest Home Insurers Didn't Pay 44% of Claims Last Year, U.S. News](https://www.usnews.com/insurance/homeowners/unpaid-homeowner-insurance-claims-2026): Article on unpaid homeowner insurance claims.
 - [Florida Has the Highest Home Insurance Nonpayment Rate](https://www.liveinsurancenews.com/florida-homeinsurance-nonpayment/8572777/) (May-June 2026)
 - [Big Five Home Insurers Didn't Pay Out on Nearly Half of Claims](https://finance.yahoo.com/sectors/healthcare/articles/big-five-home-insurers-didnt-pay-out-on-nearly-half-of-claims-last-year-analysis-says-224514190.html) (May 31, 2026)
 - [71% of U.S. Homeowners Say Their Home Insurance Costs Have Gone Up](https://www.pewresearch.org/short-reads/2026/05/06/71-of-u-s-homeowners-say-their-home-insurance-costs-have-gone-up/) (May 6, 2026)

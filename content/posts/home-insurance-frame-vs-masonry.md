@@ -86,11 +86,11 @@ Keeping a solid home inventory helps you document contents separately from the d
 
 ## Sources
 
-- [Insurance Services Office (ISO)]: Publisher of the construction classification system (classes 1–6) used by most U.S. homeowner insurers for rating purposes.
+- [Verisk (Insurance Services Office)](https://www.verisk.com/): Parent company of ISO, a source of insurance risk information and rating-related data
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer resources, state insurance department directory, and homeowner insurance guides.
 - [Your state's insurance department](https://www.naic.org/state_web_map.htm): State-specific rate filings, construction class definitions, and wind mitigation program details.
-- [Insurance Institute for Business and Home Safety (IBHS)]: Research on construction performance in wind, fire, and hail events, including comparisons by wall and roof type.
-- [Federal Emergency Management Agency (FEMA), Hazus Program]: Loss modeling data on residential construction types and their performance in natural disaster scenarios.
+- [Insurance Institute for Business and Home Safety (IBHS)](https://ibhs.org/): Research on how buildings perform in wind, fire, and hail events
+- [FEMA Hazus Program](https://www.fema.gov/flood-maps/products-tools/hazus): FEMA loss estimation tool and data for natural disaster scenarios
 
 ---
 

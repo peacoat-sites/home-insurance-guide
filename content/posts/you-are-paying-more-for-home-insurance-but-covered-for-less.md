@@ -71,7 +71,7 @@ The bitter irony is that homeowners are paying more, worrying more, and still en
 - [Home Insurance Rates Increased Nearly 47% Nationwide Between 2020 and 2025, ProgramBusiness / LendingTree](https://programbusiness.com/news/home-insurance-rates-increased-nearly-47-nationwide-between-2020-and-2025/) (June 15, 2026)
 - [Natural Disasters Are Rewriting Home-Insurance Costs, Medium / Newsbusinesses](https://medium.com/newsbusinesses/natural-disasters-are-rewriting-home-insurance-costs-see-how-it-impacts-you-f7e761170732) (April 29, 2026)
 - [Tariffs Could Raise Home Insurance Costs up to 38% Faster, Insurify](https://insurify.com/homeowners-insurance/insights/tariff-projections/) (January 23, 2026)
-- [Inflation, Replacement Costs, and Climate Losses Shape Homeowners' Insurance Options, Triple-I / Insurance Information Institute](https://insuranceindustryblog.iii.org/triple-i-issue-brief-inflation-elevated-replacement-costs-and-persistent-climate-related-losses-continue-to-shape-premiums-and-policyholder-options-for-homeowners-insurance/) (December 17, 2025)
+- [Triple-I: Inflation, replacement costs, climate losses shape homeowners insurance options](https://www.iii.org/blog/inflation-replacement-costs-climate-losses-shape-homeowners-insurance-options): Triple-I issues brief, December 2025
 
 ---
 

@@ -90,7 +90,7 @@ Once a year works for most people. Tie it to something you already do: your poli
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Home Inventory Checklist resource and consumer insurance education
 - [Insurance Information Institute (III)](https://www.iii.org/): Coverage explanations for ACV vs. RCV, personal property sublimits, and claims documentation
 - [Federal Emergency Management Agency (FEMA)](https://www.fema.gov/): Guidance on documenting losses for disaster recovery and insurance claims
-- [your state's Department of Insurance]: Each state regulates homeowner policy minimums and handles complaints; find yours through the NAIC's state regulator directory
+- [NAIC: State Insurance Departments](https://content.naic.org/state-insurance-departments): Directory to find your state's insurance regulator for policy rules and complaints
 
 ---
 

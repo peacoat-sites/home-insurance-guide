@@ -114,8 +114,7 @@ A few scenarios genuinely surprise policyholders:
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Regulatory guidance on standard HO-3 policy structure and Coverage C provisions.
 - [Insurance Institute for Business and Home Safety (IBHS)](https://ibhs.org/): Documentation and home inventory recommendations for theft claims.
-- [ISO HO-3 Policy Form (2022 edition)]: Industry standard policy language governing personal property theft coverage, exclusions, and sub-limits.
-- Insurance Services Office (ISO) Claims Data, 2025: Industry loss data on claim denial and reduction rates for personal property theft.
+- [ISO Homeowners 3 Special Form (HO 00 03 03 22)](https://www.insurancexdate.com/insurance-forms/HO/HO-00-03/): HO-3 form covering theft and Coverage C special limits (third-party form directory).
 - [Consumer Federation of America, "Claim Filing Guide" (2024)](https://consumerfed.org/): Analysis of documentation's impact on claim settlement speed and outcomes.
 
 ---

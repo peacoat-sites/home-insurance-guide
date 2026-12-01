@@ -103,9 +103,9 @@ Real scenario: a homeowner in Wisconsin added $800 in blown-in attic insulation 
 
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry data on homeowner insurance coverage, ice dam statistics, and claim outcomes.
 - [National Association of Insurance Commissioners (NAIC) State Directory](https://www.naic.org/state_web_map.htm): State-by-state insurance department contacts for consumer complaints and policy questions.
-- [U.S. Department of Energy: Insulation](https://www.energy.gov/energysaver/insulation): Recommended R-values by climate zone for attic insulation.
+- [U.S. Department of Energy: Guide to Home Insulation](https://www.energy.gov/sites/prod/files/guide_to_home_insulation.pdf): Recommended R-values by zone, including attics
 - [Federal Emergency Management Agency (FEMA) / NFIP](https://www.fema.gov/flood-insurance): National Flood Insurance Program scope and limitations (confirms ice dam damage is not a flood peril).
-- ISO HO-3 Policy Form (current as of July 2026): The standard homeowner policy form used by most major U.S. insurers; specific provisions referenced in this article apply to this form.
+- [ISO HO 00 03 03 22 Homeowners 3 Special Form](https://assets.alm.com/ea/96/e2eb4cdc48bab110a6e257249cea/ho-00-03-03-22-homeowners-3-special-form-1.pdf): The ISO HO-3 standard homeowners policy form, 03 22 edition
 
 ---
 

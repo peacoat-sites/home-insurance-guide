@@ -109,7 +109,7 @@ If you keep paper copies of policy documents, a [document safe](https://www.amaz
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer complaint data, policy comparison tools, and state-specific insurance regulation resources.
 - [Federal Trade Commission (FTC), Consumer Sentinel Network](https://www.ftc.gov/): Identity theft incident data, including average per-incident costs used in identity theft rider analysis.
 - [FEMA National Flood Insurance Program](https://www.fema.gov/flood-insurance): Flood exclusion documentation and NFIP standalone policy information for homeowners seeking flood coverage.
-- III "Know Your Stuff" Home Inventory Tool: Free resource for documenting personal property prior to scheduled property endorsements.
+- [Insurance Information Institute: Know Your Stuff Home Inventory app](https://www.prnewswire.com/news-releases/celebrate-the-holidays-with-the-know-your-stuff-home-inventory-app-to-keep-track-of-your-gifts-and-other-belongings-300382564.html): Free tool for documenting belongings
 
 ---
 

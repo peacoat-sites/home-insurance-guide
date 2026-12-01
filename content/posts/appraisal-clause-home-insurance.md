@@ -116,10 +116,10 @@ Keeping a detailed [home inventory](https://www.amazon.com/s?k=home+inventory+ap
 ## Sources
 
 - [NAIC (National Association of Insurance Commissioners)](https://www.naic.org): Regulatory body coordinating state insurance oversight; the state directory is the definitive resource for finding your state's insurance department.
-- ISO HO-3 Standard Policy Form: The baseline residential homeowner policy form used across most U.S. insurers; the appraisal clause language analyzed here derives from this document.
+- [ISO HO 00 03 Homeowners 3 - Special Form (03 22 edition)](https://assets.alm.com/ea/96/e2eb4cdc48bab110a6e257249cea/ho-00-03-03-22-homeowners-3-special-form-1.pdf): standard homeowners policy form including the Appraisal condition (third-party copy).
 - [Insurance Research Council (IRC)](https://www.insurance-research.org): Publishes periodic studies on claims disputes, settlement patterns, and policyholder behavior.
 - [IBHS (Insurance Institute for Business and Home Safety)](https://ibhs.org/): Produces technical research on building resilience and repair standards relevant to loss valuation.
-- United Policyholders: Nonprofit providing state-specific guidance on homeowner claims disputes and appraisal processes.
+- [United Policyholders](https://uphelp.org/): nonprofit policyholder advocacy and guidance on insurance claims.
 
 ---
 

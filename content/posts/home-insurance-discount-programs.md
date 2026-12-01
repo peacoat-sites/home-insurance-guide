@@ -88,8 +88,6 @@ Renewal time is your best moment to do this. Not mid-term, usually. Most carrier
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry research on homeowner discount types, bundling, and premium factors.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer resources on price optimization practices and policyholder rights.
 - [NAIC Homeowners Insurance Report](https://www.naic.org/): Annual data on average premiums and coverage trends by state.
-- III Home Insurance Buyers Guide: Practical breakdown of discount categories and documentation requirements.
-- NAIC Consumer Alert on Price Optimization: Summary of concerns about renewal pricing practices affecting long-term policyholders.
 
 ---
 

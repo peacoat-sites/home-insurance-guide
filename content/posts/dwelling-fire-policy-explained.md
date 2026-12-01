@@ -98,7 +98,6 @@ If you've got multiple rentals, it's worth maintaining a home inventory with doc
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): State insurance department directory and consumer insurance guides
 - [ISO (Insurance Services Office) Dwelling Program Forms DP-1, DP-2, DP-3](https://www.verisk.com/insurance/brands/iso/): Standard policy language and peril definitions used by most U.S. carriers
 - [National Fire Protection Association (NFPA), Structure Fire Data Reports](https://www.nfpa.org/): Annual residential fire loss statistics
-- III / ISO Joint Loss Data (2025): Average claim payouts by peril type for residential dwelling policies
 
 ---
 

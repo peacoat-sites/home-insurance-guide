@@ -89,7 +89,7 @@ One more thing I'd add: if you're renovating or building new, the [IBHS home for
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): State-level insurance regulation, approved rate filings, and consumer complaint data
 - [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): Research on home fortification standards and risk mitigation tied to loss reduction
 - [J.D. Power 2025 Home Insurance Study](https://www.jdpower.com/): Consumer satisfaction data and carrier discount transparency ratings
-- III Report, "Homeowners and Renters Insurance" (2025): Claim frequency and severity breakdowns by peril, used for water damage statistics cited above
+- [Triple-I, Facts + Statistics: Homeowners and renters insurance](https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance): Claim frequency and severity by peril, including water damage
 
 ---
 

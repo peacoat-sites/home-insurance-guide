@@ -83,7 +83,7 @@ Also worth asking your insurer: does your marital status change your rating? In 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer guidance on life changes and insurance policy updates, including coverage gap risks during major transitions.
 - [Insurance Information Institute (III)](https://www.iii.org/): Recommendations on named insured reviews, personal property documentation, and homeowner policy fundamentals.
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/): Guidance on mortgage lender insurance requirements and forced-place insurance risks.
-- III Home Inventory Resources: Free tools and guidance for documenting personal property before or after a life transition.
+- [Triple-I: How to create a home inventory](https://www.iii.org/article/how-to-create-a-home-inventory): guidance on documenting your belongings.
 
 ---
 

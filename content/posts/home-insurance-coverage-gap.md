@@ -88,10 +88,7 @@ One practical move: do a home inventory before something happens. A detailed vid
 ## Sources
 
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry data on homeowner policy types, underinsurance rates, and coverage statistics
-- FEMA NFIP 2025 Annual Report: National Flood Insurance Program claim payouts by flood type and region
 - [NAIC State Insurance Department Directory](https://www.naic.org/state_web_map.htm): Consumer resources and state-level insurer complaint data
-- Insurance Information Institute (2023 Homeowner Survey): Data on claim experience and coverage expectation gaps
-- CoreLogic 2025 Hazard Risk Report: Residential reconstruction cost trends and underinsurance analysis
 
 ---
 

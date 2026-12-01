@@ -96,7 +96,6 @@ One more thing: if you're in a high-risk area and your current carrier has a los
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry-wide homeowner insurance loss and combined ratio data, updated annually.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Carrier-level financial filings, complaint ratios, and state-by-state market data.
 - [AM Best](https://www.ambest.com/): Insurer financial strength ratings and underwriting performance analysis.
-- S&P Global Market Intelligence (2025): Annual U.S. Property & Casualty Insurance Underwriting Performance Report.
 - [Your state's insurance department](https://www.naic.org/state_web_map.htm): Rate filing history and approved increases by carrier.
 
 ---

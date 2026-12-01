@@ -114,8 +114,7 @@ For example, consider a renovation project that runs four months over schedule. 
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry data on homeowner policy exclusions and vacant property risk factors
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/state_web_map.htm): State-level complaint data, consumer tools, and insurer complaint ratios by state
 - [National Fire Protection Association (NFPA)](https://www.nfpa.org/): Data on structure fire loss rates in unoccupied vs. occupied properties
-- Insurance Services Office (ISO): Standard policy form language for HO-3 and vacancy clause definitions (industry reference, available through licensed agents)
-- State insurance department bulletins: Most states publish guidance on specialty coverage requirements; search "[your state] department of insurance vacant property"
+- [Verisk (Insurance Services Office)](https://www.verisk.com/): Insurance risk information provider that publishes ISO standard policy forms
 
 ---
 

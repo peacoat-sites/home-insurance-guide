@@ -92,9 +92,8 @@ Worked example: A homeowner in coastal North Carolina carried $280,000 in dwelli
 
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry data on homeowners coverage types, depreciation, and premium ranges
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Regulatory standards for claim handling and consumer rights by state
-- [III "Know Your Stuff" Home Inventory Tool](https://www.iii.org/knowyourstuff): Free documentation resource for homeowners
-- Marshall & Swift/CoreLogic Residential Cost Handbook: Industry-standard depreciation and replacement cost tables used by adjusters
-- NAIC 2025 Homeowners Insurance Report: Aggregate data on coverage gaps, ACV vs. RCV policy distribution
+- [Insurance Information Institute: Know Your Stuff Home Inventory app](https://www.prnewswire.com/news-releases/celebrate-the-holidays-with-the-know-your-stuff-home-inventory-app-to-keep-track-of-your-gifts-and-other-belongings-300382564.html): press release on the III home inventory app.
+- [Marshall & Swift Residential Cost Handbook (CoreLogic/Cotality)](https://content.cotality.com/marshall-swift/residential-cost-handbook/): residential valuation cost handbook.
 
 ---
 

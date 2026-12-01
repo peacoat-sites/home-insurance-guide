@@ -90,8 +90,8 @@ One practical move I'd recommend for any household, regardless of policy type: b
 
 - [NAIC (National Association of Insurance Commissioners)](https://www.naic.org): Homeowners Insurance Policy Forms overview and state regulatory map.
 - [IBHS (Insurance Institute for Business & Home Safety)](https://ibhs.org/): Research on home fortification standards and their relationship to claim outcomes.
-- [ISO (Insurance Services Office) HO Policy Forms](https://www.verisk.com/insurance/products/iso-homeowners-program/): Standard HO-1 through HO-6 policy form definitions; the source for the named-peril lists used industry-wide.
-- [NAIC 2026 Homeowners Insurance Report](https://www.naic.org/documents/topic_insurance_home.htm): Current data on policy form prevalence and average premiums by state.
+- [Verisk ISO Homeowners Policy Forms](https://www.verisk.com/4a2314/siteassets/media/downloads/iso/isos-policy-forms.pdf): Verisk document on ISO standard homeowners policy forms
+- [NAIC Homeowners Insurance](https://content.naic.org/cipr_topics/topic_homeowners_insurance.htm): NAIC topic page on homeowners insurance, including the Homeowners Insurance Report.
 
 ---
 

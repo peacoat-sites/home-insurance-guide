@@ -102,9 +102,9 @@ As of August 2026, the short-term rental insurance market has matured enough tha
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Regulatory guidance on short-term rental coverage gaps and homeowner policy exclusions
 - [Insurance Information Institute (III)](https://www.iii.org/): Annual data on homeowner insurance claim trends and liability exposure
-- [Proper Insurance](https://www.proper.insur/): STR-specific policy structure and coverage documentation reviewed for this article
+- [Proper Insurance](https://www.proper.insure/): Short-term rental insurance for Airbnb hosts and STR owners, with policy and coverage information.
 - [IBHS (Insurance Institute for Business & Home Safety)](https://ibhs.org/): Home fortification and loss-prevention guidance applicable to rental properties
-- Airbnb AirCover Terms and Conditions (current as of August 2026): Host guarantee program scope, exclusions, and claim process
+- [Airbnb AirCover for Hosts](https://www.airbnb.com/help/article/3142): Airbnb Help Center page on the host protection program, its scope and coverage
 
 ---
 

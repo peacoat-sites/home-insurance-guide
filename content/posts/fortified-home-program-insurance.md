@@ -92,7 +92,7 @@ Your state insurance department may have local data on claim frequency and sever
 - [IBHS FORTIFIED Home Program](https://disastersafety.org/fortified/): Official technical standards, contractor/evaluator directory, and state-by-state incentive information.
 - [Insurance Information Institute (III)](https://www.iii.org/): State adoption tracking and premium discount data for FORTIFIED-participating markets.
 - [Alabama Department of Insurance / Strengthen Alabama Homes](https://www.aldoi.gov/): Grant program details and documented premium impact statistics for Alabama policyholders.
-- [IBHS Hurricane Sally Performance Data (2020)]: Field study comparing FORTIFIED and non-FORTIFIED roof performance during a major landfalling hurricane.
+- [Performance of IBHS FORTIFIED Home Construction in Hurricane Sally](https://aldoi.gov/PDF/News/PerformanceIBHSFortifiedHomeConstructionHurricaneSally.pdf): Alabama DOI and Univ. of Alabama study of FORTIFIED vs. standard roofs in Hurricane Sally (2020).
 - [Louisiana Department of Insurance](https://www.ldi.la.gov/): Insurer participation requirements and FORTIFIED incentive mandates as updated through 2026.
 
 ---

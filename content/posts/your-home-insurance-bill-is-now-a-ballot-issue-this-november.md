@@ -61,7 +61,7 @@ The research here is mixed on how much any single commissioner can actually move
 ## Sources
 
 - [Why home insurance prices are quietly becoming a 2026 midterm flashpoint](https://www.insurancebusinessmag.com/us/news/property/why-home-insurance-prices-are-quietly-becoming-a-2026-midterm-flashpoint-584704.aspx) (August 3, 2026)
-- [Home Insurance Is the Stealth Election Issue of 2026 Midterms](https://www.bloomberg.com/opinion/articles/2026-07-31/home-insurance-is-the-stealth-election-issue-of-2026-midterms) (July 31, 2026)
+- [Home Insurance Is the Stealth Election Issue of 2026 Midterms, Bloomberg Opinion](https://www.bloomberg.com/opinion/articles/2026-07-31/home-insurance-is-the-stealth-election-issue-of-2026-midterms): Opinion piece on home insurance and the midterms.
 - [How the 2026 Midterms Could Reshape Home Insurance Affordability](https://insurify.com/homeowners-insurance/insights/midterm-elections-affordability/) (July 1, 2026)
 - [Home insurance is the stealth political issue of 2026](https://insurancenewsnet.com/oarticle/home-insurance-is-the-stealth-political-issue-of-2026) (August 3, 2026)
 - [Property Insurance Could Become THE Issue of the 2026 Midterm](https://propmodo.com/property-insurance-could-become-the-issue-of-the-2026-midterm/) (August 4, 2026)

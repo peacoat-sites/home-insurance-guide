@@ -100,9 +100,8 @@ A water leak sensor near your main shutoff is a different kind of protection ent
 
 - [Insurance Information Institute (III)](https://www.iii.org/): State-by-state guidance on total loss thresholds and claim procedures
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer guides on underinsurance and home inventory resources
-- CoreLogic Hazard Risk Report (current as of 2026): Annual data on reconstruction cost trends and insured-vs-replacement-value gaps by region
-- United Policyholders (uphelp.org): Nonprofit resource documenting real claim outcomes and consumer advocacy guidance on total loss settlements
-- Marshall & Swift/CoreLogic Residential Cost Handbook: Industry-standard reference for replacement cost calculations used by adjusters
+- [United Policyholders](https://uphelp.org/): Nonprofit organization offering insurance consumer resources and advocacy
+- [Marshall & Swift Residential Cost Handbook](https://content.cotality.com/marshall-swift/residential-cost-handbook/): Residential valuation cost manual used for replacement cost calculations
 
 ---
 

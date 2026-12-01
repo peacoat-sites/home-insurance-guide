@@ -115,8 +115,7 @@ Bad faith claims are more common than many people assume, and an insurer's behav
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Regulatory standards for claim handling, denial notice requirements, and consumer complaint resources by state.
 - [Insurance Information Institute (III)](https://www.iii.org/): Policyholder guides on the appraisal process, dispute resolution, and understanding homeowner policy structure.
 - [United Policyholders](https://uphelp.org/): Nonprofit advocacy organization with state-specific claim help guides and public adjuster directories.
-- National Weather Service (weather.gov): Free historical weather data archives, useful for documenting storm events in claim disputes.
-- Your state's Department of Insurance: Searchable online complaint portals and licensed adjuster lookup tools available in all 50 states.
+- [National Weather Service](https://www.weather.gov/): Official U.S. weather forecasts, warnings, and historical weather information useful for documenting storm events
 
 ---
 

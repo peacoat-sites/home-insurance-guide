@@ -107,7 +107,7 @@ Call your insurer before something happens and ask them directly what your pipe 
 
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry data on homeowner insurance claim types, water damage coverage definitions, and consumer guidance.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer resources on policy rights, complaint data, and state-level coverage regulations.
-- [Xactimate Pricing Tool, Verisk Analytics](https://www.verisk.com/insurance/brands/xactimate/): Industry-standard estimating software used by adjusters; useful context for understanding how claim estimates are built.
+- [Xactimate, Verisk](https://www.verisk.com/products/xactimate/): property claims estimating software; useful context for how claim estimates are built.
 - [IRC (Insurance Research Council)](https://www.insurance-research.org/): Research on claim settlement patterns and consumer outcomes in property insurance.
 
 ---

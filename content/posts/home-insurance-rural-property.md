@@ -91,7 +91,7 @@ If you're shopping rather than renewing, check [average home insurance costs by 
 - [Insurance Information Institute (III)](https://www.iii.org/): Coverage guides including service line endorsements and farm/ranch insurance overviews
 - [ISO (Verisk)](https://www.verisk.com/insurance/): Public Protection Classification (PPC) methodology documentation
 - [USDA Risk Management Agency](https://www.rma.usda.gov/): Federal crop insurance programs and farm risk management resources
-- [Your state's Department of Insurance]: State-specific coverage requirements and consumer complaint data, accessible via NAIC's state regulator directory
+- [NAIC: State Insurance Departments](https://content.naic.org/state-insurance-departments): Directory to find your state's insurance regulator and consumer resources
 
 ---
 

@@ -101,9 +101,8 @@ One practical move while you're at it: create a home inventory. Seriously. Docum
 
 ## Sources
 
-- CoreLogic Residential Construction Cost Report (2025): Annual tracking of residential construction cost changes by region across the U.S.
-- Insurance Information Institute (III): Industry data on underinsurance rates and homeowners coverage trends, current figures as of 2025 reporting.
-- National Association of Home Builders (NAHB): Data on lumber and materials price volatility during 2020-2023 construction surge.
+- [Insurance Information Institute (Triple-I)](https://www.iii.org/): Insurance industry organization providing data and information on insurance topics
+- [National Association of Home Builders (NAHB)](https://www.nahb.org/): Homepage of the NAHB, a home building trade association
 - [NAIC State Insurance Regulator Directory](https://www.naic.org/state_web_map.htm): Official directory for locating your state's insurance department and consumer protections.
 - [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): Regional construction cost guidance and home fortification research.
 

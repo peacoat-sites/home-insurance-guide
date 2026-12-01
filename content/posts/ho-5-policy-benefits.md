@@ -100,7 +100,7 @@ A practical step I always recommend: before renewing, run a home inventory. Seri
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry data on homeowner policy forms, premium averages, and claims statistics.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): State-by-state insurance department contacts and consumer resources, including standardized policy form guidance.
 - [ISO HO-5 Policy Form (Insurance Services Office)](https://www.verisk.com/insurance/): The standardized form language underlying most HO-5 policies; the source of the open perils versus named perils framework used in this article.
-- III Homeowners Insurance Report (current edition): Annual data on average premiums by state and policy type.
+- [Triple-I Facts + Statistics: Homeowners and renters insurance](https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance): data including average premiums by state.
 
 ---
 

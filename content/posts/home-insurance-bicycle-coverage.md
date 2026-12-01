@@ -109,9 +109,9 @@ This matters more than people expect. Proving ownership is a real hurdle in bike
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer complaint data and insurance regulatory guidance by state
 - [Insurance Information Institute (Triple-I)](https://www.iii.org/): Industry data on personal property coverage and homeowner's policy structure
-- Velosurance Bicycle Insurance Policy Documentation (current as of 2026): Standalone bicycle policy terms and coverage categories
+- [Velosurance](https://velosurance.com/): official site for standalone bicycle insurance.
 - [Your state's insurance department](https://www.naic.org/state_web_map.htm): State-specific policy dispute resolution and consumer protection resources
-- Markel Specialty Bicycle Insurance: Policy comparisons for competitive and recreational cyclists
+- [Markel Bicycle Insurance](https://www.markel.com/us/personal-insurance/bicycle): Markel's bicycle insurance page.
 
 ---
 

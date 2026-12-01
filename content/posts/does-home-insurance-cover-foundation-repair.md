@@ -101,7 +101,6 @@ For example, if a homeowner installs a leak sensor near the main supply line and
 
 - [Insurance Information Institute (III)](https://www.iii.org/): Homeowners insurance coverage explanations, exclusions, and HO-3 policy structure
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer complaint data by coverage category and state regulatory guidance
-- [Foundation Repair Association](https://foundationrepairassociation.org/): Industry cost data and repair methodology standards, 2026 survey
 - [Federal Emergency Management Agency / NFIP](https://www.fema.gov/flood-insurance): National Flood Insurance Program coverage limits and building damage definitions
 - [California Earthquake Authority (CEA)](https://www.earthquakeauthority.com/): Earthquake policy structure, deductible ranges, and dwelling coverage limits
 

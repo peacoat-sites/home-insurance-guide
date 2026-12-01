@@ -99,8 +99,7 @@ One small operational note: when you call to ask these questions, the customer s
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry data on homeowner coverage types, replacement cost definitions, and underinsurance statistics.
 - [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): Regional construction cost benchmarks and home fortification guides.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Regulatory guidance on policy language standards and consumer complaint data by coverage type.
-- CoreLogic Hazard & Risk Management Report (2025): Annual tracking of insured value versus reconstruction cost by region.
-- Marshall & Swift/CoreLogic Residential Cost Handbook: Industry-standard residential replacement cost estimation methodology used by insurers and independent appraisers.
+- [Marshall & Swift Residential Cost Handbook](https://content.cotality.com/marshall-swift/residential-cost-handbook/): Residential valuation cost manual for replacement cost estimation
 
 ---
 

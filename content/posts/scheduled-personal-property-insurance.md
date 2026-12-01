@@ -112,7 +112,7 @@ That is the outcome scheduled coverage is designed to produce. The alternative, 
 - [Insurance Information Institute (Triple-I)](https://www.iii.org/): Industry data on homeowners policy structures and personal property coverage options
 - [American Society of Appraisers](https://www.appraisers.org/): Standards for personal property appraisals used in insurance scheduling
 - [GIA (Gemological Institute of America)](https://www.gia.edu/): Gemstone grading reports used in jewelry valuation for insurance purposes
-- [NAIC Consumer's Guide to Homeowners Insurance](https://content.naic.org/sites/default/files/publication-hoi-lp-homeowners-insurance-guide.pdf): Plain-language guide to policy types, sublimits, and endorsements (current as of 2026 guidance cycle)
+- [NAIC A Consumer's Guide to Home Insurance](https://content.naic.org/sites/default/files/publication-hoi-pp-consumer-homeowners.pdf): NAIC plain-language consumer guide to home insurance.
 
 ---
 

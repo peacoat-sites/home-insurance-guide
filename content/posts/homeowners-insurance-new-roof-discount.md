@@ -109,9 +109,9 @@ If you want an extra layer of protection against water intrusion from a failing 
 
 - [Insurance Information Institute (III)](https://www.iii.org/): State-by-state homeowners insurance data, discount structures, and roof coverage guidance
 - [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): Fortification standards, material performance ratings, and roof installation quality research
-- Colorado Division of Insurance: Consumer information on homeowners insurance and hail-related roofing discounts (check the division's website for current rules)
-- UL 2218 Standard: Testing and classification methodology for impact-resistant roofing materials
-- National Association of Insurance Commissioners (NAIC): Consumer guidance on ACV vs. RCV roof coverage provisions
+- [Colorado Division of Insurance](https://doi.colorado.gov/): State insurance regulator with consumer information on homeowners insurance
+- [UL 2218: Standard for Impact Resistance of Prepared Roof Covering Materials](https://standardscatalog.ul.com/standards/en/standard_2218): Testing and classification standard for impact-resistant roofing
+- [National Association of Insurance Commissioners (NAIC)](https://content.naic.org): NAIC website for insurance regulators, with consumer information
 
 ---
 

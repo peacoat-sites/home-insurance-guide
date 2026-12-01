@@ -86,9 +86,6 @@ The civil authority clause is one most people overlook entirely. If you're order
 
 - [Insurance Information Institute (III)](https://www.iii.org/): Homeowner insurance coverage standards, policy structure data, and ALE statistics
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer guides on homeowner claims, documentation requirements, and policyholder rights
-- III 2025 Homeowners Insurance Report: Policy tier analysis and ALE limit benchmarks by coverage type
-- NAIC 2024 Consumer Insurance Survey: Policyholder awareness data on living expense coverage
-- CoreLogic 2025 Hazard & Risk Report: Rebuild timeline data for catastrophic loss events by region
 
 ---
 

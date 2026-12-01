@@ -83,11 +83,9 @@ If an agent can't or won't get you those numbers, that's information too.
 
 ## Sources
 
-- **NAIC Consumer Information Source**: Free insurer complaint ratio database at naic.org, searchable by company and line of business
-- **NAIC Annual Complaint Trend Reports**: Year-over-year national complaint data by insurance line, published annually
-- **Your state insurance department**: Complaint data filtered to your state; find your department's link at naic.org/state_web_map.htm
-- **AM Best**: Financial strength ratings for insurers, available at ambest.com; a measure of claims-paying ability distinct from complaint history
-- **Insurance Information Institute (iii.org)**: Plain-language explanations of homeowners coverage types and what dispute resolution options exist
+- [NAIC Consumer](https://content.naic.org/consumer): NAIC consumer information resources.
+- [NAIC: State Insurance Departments](https://content.naic.org/state-insurance-departments): find your state department of insurance for contacts and complaints.
+- [Insurance Information Institute (Triple-I)](https://www.iii.org/): Plain-language explanations of homeowners coverage types and insurance topics
 
 ---
 

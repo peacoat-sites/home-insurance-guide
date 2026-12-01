@@ -93,7 +93,7 @@ Business liability is a harder problem. If a client visits your home and slips o
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/state_web_map.htm): State insurance department contacts and consumer resources
 - [Federal Emergency Management Agency (FEMA) / NFIP](https://www.floodsmart.gov/): National flood insurance enrollment rates and policy details
 - [California Earthquake Authority](https://www.earthquakeauthority.com/): Earthquake insurance data and pricing for California residents
-- III "Homeowners Insurance Basics" (current as of 2026): Breakdown of HO-3 form coverage and standard exclusion categories
+- [Triple-I: What is covered by standard homeowners insurance?](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance): Explanation of standard homeowners coverage and common exclusions
 
 ---
 

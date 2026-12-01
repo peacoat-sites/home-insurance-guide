@@ -97,7 +97,7 @@ Patricia in Mississippi accepts HO-1 for one year while working on claim history
 - [Insurance Information Institute (III)](https://www.iii.org/): Policy form definitions, peril comparisons, and U.S. homeowner policy type distribution data.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Market share data on homeowner policy forms in force across U.S. states.
 - [NAIC Homeowners Insurance Report](https://www.naic.org/): Annual data on claim frequency and policy type trends (most recent available: 2025 report).
-- [III "Homeowners Insurance Basics"](https://www.iii.org/article/homeowners-insurance-basics): Overview of covered perils across HO policy forms.
+- [Triple-I: What is covered by standard homeowners insurance?](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance): overview of what homeowners policies cover.
 
 ---
 

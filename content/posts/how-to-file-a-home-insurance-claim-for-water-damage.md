@@ -111,7 +111,7 @@ One more. A reader named Theresa from Atlanta filed a water damage claim after a
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): State-by-state regulatory guidance, licensed adjuster directories, and consumer complaint data
 - [IBHS (Insurance Institute for Business & Home Safety)](https://ibhs.org/): Structural vulnerability research, including water intrusion and depreciation modeling
 - [FEMA / National Flood Insurance Program](https://www.floodsmart.gov/): NFIP policy structure, average premiums, and flood zone mapping
-- Verisk Analytics / ISO: Industry actuarial data on loss types and average claim severity, cited through III reports
+- [Verisk](https://www.verisk.com/): Data analytics provider covering insurance risk information
 
 ---
 

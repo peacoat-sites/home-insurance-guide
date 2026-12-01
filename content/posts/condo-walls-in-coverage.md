@@ -106,8 +106,6 @@ Worked example three: A high-rise unit in Miami, bare-walls HOA policy, 750 squa
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org): State insurance department contacts and consumer guidance on HO-6 policies.
 - [Insurance Institute for Business and Home Safety (IBHS)](https://ibhs.org): Research on building-level loss events and how losses are distributed to individual unit owners.
 - [III (Insurance Information Institute)](https://www.iii.org): Industry data on condo insurance coverage structures, loss assessment trends, and ACV vs. replacement cost analysis.
-- National Association of Home Builders (NAHB) 2025 Cost Data: Per-square-foot interior construction and finishing cost benchmarks by region.
-- Your state's insurance department consumer guide: Most state departments publish condo-specific guides explaining master policy types; find yours through the NAIC state map.
 
 ---
 

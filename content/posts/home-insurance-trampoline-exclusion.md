@@ -93,8 +93,8 @@ I don't have good data on the exact percentage of umbrella policies that maintai
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer resources on homeowner policy structure, endorsements, and reading declarations pages
 - [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): Research on residential hazard mitigation and safety equipment effectiveness
-- American Academy of Pediatrics (AAP): Published guidance on trampoline injury rates and risk factors in home settings
-- ISO HO-3 Homeowners Policy Form: Standard policy language used by many U.S. residential insurers; exclusions section governs most trampoline treatment
+- [American Academy of Pediatrics (AAP)](https://www.aap.org/): Homepage of the AAP, a pediatric professional organization
+- [Insurance Services Office, HO 00 03 03 22 Homeowners 3 Special Form](https://assets.alm.com/ea/96/e2eb4cdc48bab110a6e257249cea/ho-00-03-03-22-homeowners-3-special-form-1.pdf): ISO standard homeowners special form policy
 - [Consumer Federation of America](https://consumerfed.org/): Annual homeowner insurance market analyses and consumer complaint data
 
 ---

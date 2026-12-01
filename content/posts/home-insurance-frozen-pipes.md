@@ -108,7 +108,7 @@ A home inventory app, like the [National Association of Insurance Commissioners'
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer guidance on homeowner policy terms and claims processes
 - [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): Research-backed prevention standards for cold-weather residential risk
 - [American Red Cross](https://www.redcross.org/): Winter home safety protocols including pipe freezing prevention
-- U.S. Census Bureau American Housing Survey: Data on housing stock age and cold-climate exposure across U.S. regions
+- [U.S. Census Bureau American Housing Survey](https://www.census.gov/programs-surveys/ahs.html): Data on U.S. housing stock and housing characteristics
 
 ---
 

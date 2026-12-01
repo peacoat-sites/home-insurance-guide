@@ -104,8 +104,6 @@ For documentation storage, a [fireproof document safe](https://www.amazon.com/s?
 - [U.S. Green Building Council (USGBC)](https://www.usgbc.org/): LEED certification criteria, point thresholds, and LEED Online project documentation portal.
 - [Insurance Information Institute (III)](https://www.iii.org/): Consumer data on green home insurance trends and carrier program tracking.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Green reconstruction cost gap analysis and emerging coverage issues in residential policies.
-- USGBC/GRESB Green Building Adoption Report (2025): Claims frequency and severity data comparing LEED-certified residential properties to conventional construction.
-- Rocky Mountain Institute, "Insuring the Green Home" (2024): Analysis of premium discount structures at major U.S. carriers for certified green residential properties.
 
 ---
 

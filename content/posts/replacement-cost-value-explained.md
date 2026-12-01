@@ -104,9 +104,7 @@ A couple in Phoenix suffered a kitchen fire that spread to two rooms. Total pers
 
 - [Insurance Information Institute (III)](https://www.iii.org/): Consumer data on underinsurance rates and replacement cost policy explanations.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer guidance on dwelling coverage and annual limit review recommendations.
-- National Association of Home Builders (NAHB): Published data on material cost volatility and per-home cost increases through the current period.
-- CoreLogic / Marshall & Swift: Industry-standard residential replacement cost modeling data, regional estimates current as of 2026.
-- Federal Reserve Bank regional surveys: Labor cost and construction market tightness data used to contextualize regional rebuild cost variation.
+- [National Association of Home Builders (NAHB)](https://www.nahb.org/): Trade association for home builders, with industry data and resources on housing and construction costs
 
 ---
 

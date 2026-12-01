@@ -101,11 +101,11 @@ Know that you can contact [your state's insurance department](https://www.naic.o
 
 ## Sources
 
-- Insurance Information Institute (2026): Industry data on homeowner premium trends, construction cost inflation, and catastrophe loss modeling.
-- LexisNexis Consumer Disclosure Center: Free annual CLUE report access for consumers; loss history data used by underwriters.
-- National Association of Insurance Commissioners (NAIC): State insurance department directory and consumer complaint resources.
-- Insurance Services Office (ISO): Methodology for Public Protection Classification (fire district ratings) and their effect on premiums.
-- IBHS (Insurance Institute for Business & Home Safety): Research on home fortification measures and their relationship to insurable risk.
+- [Triple-I (Insurance Information Institute)](https://www.iii.org/): Industry data and research on homeowners insurance, premium trends, and catastrophe losses
+- [LexisNexis Risk Solutions Consumer Disclosure Center](https://consumer.risk.lexisnexis.com/): Consumer access to LexisNexis reports, including CLUE loss history reports
+- [National Association of Insurance Commissioners (NAIC)](https://content.naic.org): Insurance regulator association with state insurance department information and consumer resources
+- [Verisk (Insurance Services Office)](https://www.verisk.com/): Insurance risk information provider; ISO administers Public Protection Classification fire ratings
+- [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): Research on home fortification and reducing property damage from severe weather
 
 ---
 

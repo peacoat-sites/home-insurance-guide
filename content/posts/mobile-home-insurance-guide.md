@@ -111,9 +111,9 @@ And get your personal property documented. A [water leak sensor](https://www.ama
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Annual data on homeowner and manufactured home insurance premiums by state
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry research on mobile and manufactured home coverage gaps, wind exclusions, and residual markets
-- [HUD Manufactured Housing Program](https://www.hud.gov/program_offices/housing/rmra/mhs/mhshome): Federal standards for HUD-code manufactured homes, including the June 15, 1976 regulatory cutoff
+- [HUD Manufactured Housing Program](https://www.hud.gov/hud-partners/manufactured-home): Federal standards for HUD-code manufactured homes, including the June 15, 1976 cutoff
 - [NFIP (National Flood Insurance Program)](https://www.floodsmart.gov/): Federal flood insurance options for manufactured and mobile homes
-- III Issue Brief on Windstorm Insurance in Coastal States (current as of 2026): Documents the carve-out of wind/hail coverage in high-risk states
+- [Triple-I, Background on: Hurricane and windstorm deductibles](https://www.iii.org/article/background-on-hurricane-and-windstorm-deductibles): Covers wind/hail coverage and wind pools by state
 
 ---
 
