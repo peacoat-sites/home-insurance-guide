@@ -9,12 +9,6 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate icon" href="/favicon.svg">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="{{ .Title }}">
-  <meta property="og:description" content="{{ if .Description }}{{ .Description }}{{ else }}{{ .Site.Params.description }}{{ end }}">
-  <meta property="og:url" content="{{ .Permalink }}">
-  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
-  {{ if .Params.image }}<meta property="og:image" content="{{ .Params.image }}">{{ end }}
 
   <!-- Sitemap / RSS -->
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
