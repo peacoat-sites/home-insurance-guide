@@ -63,5 +63,17 @@
       "settlement"
     ],
     "desc": "Every step from the day of the damage to the settlement check, with a free PDF."
+  },
+  {
+    "label": "Flood Insurance by State",
+    "url": "/flood-insurance-by-state/",
+    "icon": "📊",
+    "match": [
+      "flood",
+      "hurricane",
+      "storm surge",
+      "water damage"
+    ],
+    "desc": "How many homes in your state have flood insurance and what NFIP claims pay."
   }
 ]
