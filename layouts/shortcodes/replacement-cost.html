@@ -102,3 +102,8 @@ function rcCalc(){
 }
 rcCalc();
 </script>
+<style>/* dark-mode: light widget boxes re-tinted from the dark surface */
+@media (prefers-color-scheme: dark) {
+  :root body .rc-callout { background: color-mix(in srgb,var(--accent,#c2410c) 10%, var(--surface)) !important; border-color: var(--border); }
+}
+</style>
