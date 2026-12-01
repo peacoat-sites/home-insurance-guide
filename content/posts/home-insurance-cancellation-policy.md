@@ -56,7 +56,7 @@ Check your state's insurance department website for exact figures. The National 
 
 ## What They Can't Tell You
 
-Here's something that surprised me the [first time](/home-insurance-for-first-time-buyers/) I saw it from the inside: the stated reason for cancellation isn't always the whole story.
+Here's something many homeowners [first time](/home-insurance-for-first-time-buyers/) find out only after a notice arrives: the stated reason for cancellation isn't always the whole story.
 
 A carrier might cite "underwriting guidelines" as the nonrenewal reason when the real driver is a portfolio-level decision to reduce exposure in a coastal county or wildfire zone. That's legal. It's also frustrating, because "underwriting guidelines" is a phrase that gives you almost nothing to push back against.
 

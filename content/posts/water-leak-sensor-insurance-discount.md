@@ -25,9 +25,9 @@ author_title: "Policy Comparison"
 author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most homeowners have no idea their insurer might cut their premium just for plugging in a $20 sensor. I didn't either, until a claim I reviewed back in 2011 changed how I thought about water damage entirely.
+Most homeowners have no idea their insurer might cut their premium just for plugging in a $20 sensor. Water damage is expensive enough that some insurers now treat early leak detection as worth rewarding, and it can change how you think about the risk entirely.
 
-The claim was for a finished basement in suburban Ohio. Burst washing machine supply line, slow leak, undetected for about 11 days. Final payout was just under $34,000 once you factored in drywall, flooring, mold remediation, and temporary housing. The homeowner was devastated. And here's what stuck with me: a $15 sensor behind the machine would have caught that leak within hours. That's a $34,000 loss for want of a device you can buy at a hardware store. That experience is part of why I eventually left claims work to do this instead.
+Picture a hypothetical claim on a finished basement. A washing machine supply line bursts, leaks slowly, and goes undetected for about 11 days. The payout, just under $34,000 in this example, covers drywall, flooring, mold remediation, and temporary housing. A $15 sensor behind the machine would likely have caught that leak within hours. That is a $34,000 loss for want of a device you can buy at a hardware store. If you have a washer, check the supply hoses and put a sensor behind it today.
 
 So let's talk about what's actually going on with water leak sensors, insurance discounts, and whether the math makes sense for you.
 
@@ -37,7 +37,7 @@ Water damage is the second most common homeowner claim in the United States, beh
 
 The logic from an insurer's side is straightforward: earlier detection means smaller claims. A sensor that triggers an alert when water hits the floor around your water heater might catch a slow drip before it turns into a subfloor replacement. Smaller claims equal less money out the door. If they can shift some of that risk reduction onto you with a modest premium discount, everyone theoretically wins.
 
-What surprised me was how inconsistent the discounts are across insurers. Some offer 5% to 10% off your water-related coverage (not your whole premium, so recalibrate expectations). Some apply a flat discount to the dwelling coverage portion. A handful offer nothing formal but will note the installation favorably during underwriting. And some just flat-out have no discount program at all and will tell you so if you call and ask directly.
+The discounts are inconsistent across insurers. Some offer 5% to 10% off your water-related coverage (not your whole premium, so recalibrate expectations). Some apply a flat discount to the dwelling coverage portion. A handful offer nothing formal but will note the installation favorably during underwriting. And some have no discount program at all and will tell you so if you call and ask directly.
 
 ## What "Smart Home Discount" Usually Means in Practice
 
@@ -51,7 +51,7 @@ Here's where marketing language starts doing real damage to your expectations.
 
 Many insurers bundle water leak sensors into a broader "smart home discount" category that might also include smart smoke detectors, [security systems](/home-insurance-security-system-discount/), and smart thermostats. On paper this sounds great. In practice it can mean the individual contribution of your water sensor is minimal, or that you need to install a whole suite of devices to qualify at all.
 
-I've talked to dozens of homeowners who bought a $200 whole-home water monitoring system specifically chasing a discount, and when they called their insurer, they either didn't qualify or saved $14 a year. That doesn't mean sensors are a bad idea. It means the insurance savings pitch shouldn't be your primary motivation for buying one.
+Say you buy a $200 whole-home water monitoring system specifically to chase a discount. When you call your insurer, you may find you don't qualify, or that the discount is something like $14 a year (an example figure). That doesn't mean sensors are a bad idea. It means the insurance savings pitch shouldn't be your primary motivation for buying one. Ask your insurer what qualifies before you spend the money.
 
 The devices themselves range from dead simple to genuinely sophisticated. At the low end, you've got passive sensors like the [Govee or Govee WiFi Water Sensor](https://www.amazon.com/s?k=govee+water+leak+sensor&tag=contentportfo-20) that sit on the floor and send an app alert when water is detected. (Disclosure: this site may earn a commission from Amazon purchases.) Around $20 to $30 each, no subscription, no installation. At the high end, systems like Flo by Moen or Phyn actually monitor your main water line for flow anomalies and can automatically shut off your water supply if something looks wrong. Those run $300 to $600 for the device, plus installation.
 

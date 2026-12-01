@@ -18,7 +18,7 @@ faqs:
  - q: "Is flood insurance required if I'm not in a high-risk flood zone?"
    a: "Lenders only require flood insurance for federally backed mortgages on properties in high-risk Special Flood Hazard Areas. If you're in a lower-risk zone or you own your home outright, it's optional. That doesn't mean you don't need it. Given that a substantial percentage of flood claims come from outside mapped high-risk zones, voluntarily carrying coverage is worth the cost for many homeowners."
  - q: "What's the single biggest mistake homeowners make with flood coverage?"
-   a: "Waiting too long to buy it. I've seen this more times than I can count. People who live in flood-prone areas know they should have it, keep meaning to get around to it, and then a weather event arrives. With a standard 30-day waiting period on NFIP policies, 'I'll get it this week' in response to a forecast storm often means you're already too late. Buy it on a day when nothing threatening is on the horizon and you won't be scrambling."
+   a: "Waiting too long to buy it is a common mistake. People who live in flood-prone areas often know they should have coverage, keep meaning to get around to it, and then a weather event arrives. With a standard 30-day waiting period on NFIP policies, deciding to buy this week in response to a forecast storm often means you're already too late. Buy it on a day when nothing threatening is on the horizon and you won't be scrambling."
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

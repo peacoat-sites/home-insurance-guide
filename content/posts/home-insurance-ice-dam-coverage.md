@@ -28,7 +28,7 @@ faqs:
 
 Most homeowners assume a [burst pipe](/does-home-insurance-cover-a-burst-pipe/) is the worst winter can do to their house. They're wrong. Ice dams quietly rack up more than **$1 billion in property damage across the U.S. every winter**, according to the Insurance Information Institute (III), and the coverage question is genuinely more complicated than most people realize until they're standing in a bedroom with a wet ceiling.
 
-Here's the part that used to make my job interesting, and not in a good way: ice dam damage sits in a coverage gray zone that insurers don't go out of their way to explain. Your policy might cover the interior [water damage](/does-homeowners-insurance-cover-water-damage/) but deny the roof repair. Or cover the emergency roof work but deny the insulation replacement. I've reviewed claims where the homeowner got a check for the drywall and nothing for the damaged attic, because those two items fell under different policy provisions with different exclusions. Two claims. One storm. One house.
+Here's the part that makes this topic tricky: ice dam damage sits in a coverage gray zone that insurers don't go out of their way to explain. Your policy might cover the interior [water damage](/does-homeowners-insurance-cover-water-damage/) but deny the roof repair. Or cover the emergency roof work but deny the insulation replacement. It's common for a homeowner to get a check for the drywall and nothing for the damaged attic, because those two items can fall under different policy provisions with different exclusions. Two claims. One storm. One house. Ask your adjuster to list which provision applies to each damaged item, so you can see where the gaps are.
 
 Before I get into the mechanics of what's covered and what isn't, let's be direct about the core issue: ice dam coverage hinges almost entirely on how your insurer classifies the damage, which category it falls into, and what your specific policy says about "gradual damage" versus "sudden and accidental" loss. The difference can be thousands of dollars.
 
@@ -40,7 +40,7 @@ An ice dam forms when heat escapes through your roof, melts the bottom layer of 
 
 Why does the timeline matter? Because most standard homeowner policies exclude "continuous or repeated seepage" of water over time. If an adjuster can argue that water infiltrated gradually over several days, they have grounds to invoke that exclusion. If the damage is sudden, say, a single night of ice backup that soaked the ceiling, you're in much better shape.
 
-This is not hypothetical. I personally reviewed dozens of ice dam claims where the outcome depended almost entirely on the weather records for that week, what the homeowner said in the initial phone interview, and whether a contractor's estimate mentioned "long-term moisture damage" in the notes. One offhand phrase from a roofer can sink a claim.
+This is not hypothetical. Ice dam claim outcomes often depend on the weather records for that week, what the homeowner said in the initial phone interview, and whether a contractor's estimate mentions "long-term moisture damage" in the notes. One offhand phrase from a roofer can sink a claim. Before a contractor writes anything up, ask them to describe only what they can see and measure, and to avoid guessing about how long the moisture has been there.
 
 ## The Coverage Map: What's In, What's Out
 
@@ -58,7 +58,7 @@ These percentages are rough industry estimates based on claim outcome data and a
 
 ## The "Sudden vs. Gradual" Fight You Need to Be Ready For
 
-Let me tell you what I got wrong for the first two or three years reviewing claims: I assumed the homeowner's account of events was the primary driver of whether damage was classified as sudden or gradual. It isn't. The physical evidence inside the house is.
+Many homeowners assume their own account of events is the primary driver of whether damage is classified as sudden or gradual. It usually isn't. The physical evidence inside the house is.
 
 Adjusters look for tide marks, staining patterns, and mold growth. If mold is present, that's a red flag for gradual damage, and most policies exclude mold remediation unless it directly results from a covered sudden loss. A policy might pay for water-damaged drywall but deny the mold treatment on the same wall if the mold indicates moisture sat there for two or more weeks. The gap between the storm and the claim filing matters enormously here.
 

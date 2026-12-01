@@ -58,7 +58,7 @@ Pull out your policy's declarations page right now. Find the section on "special
 
 I'll wait.
 
-Most standard policies cap electronics at limits that made sense in 1995. I've seen policies that cap computers at $1,500. If you own a $3,200 MacBook Pro, a $700 iPad, and two phones sitting on your desk, you've already exceeded the limit before counting anything else in the house. Some policies have separate, even lower caps for "electronic data processing equipment" or anything "used for business purposes." Work from home on a personal machine? An adjuster could argue partial business use and slash your payout.
+Most standard policies cap electronics at limits that made sense in 1995. Some policies cap computers at $1,500, so check yours for a figure like that. For example, say you own a $3,200 MacBook Pro, a $700 iPad, and two phones sitting on your desk. You've already exceeded a $1,500 limit before counting anything else in the house. Some policies have separate, even lower caps for "electronic data processing equipment" or anything "used for business purposes." Work from home on a personal machine? An adjuster could argue partial business use and slash your payout. Ask your insurer in writing what the cap is for computers and whether home-office use changes it.
 
 This isn't the insurer being deliberately cruel. The policy says exactly what it says. The problem is nobody reads the full document. You get a nice summary that sounds comprehensive, and you assume you're fine.
 

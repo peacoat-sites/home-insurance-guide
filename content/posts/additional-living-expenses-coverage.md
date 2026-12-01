@@ -28,7 +28,7 @@ faqs:
 
 Forty-three percent of homeowners who file a major claim have no idea what additional living expenses (ALE) coverage actually pays for until they need it. Without understanding these limits, they can face unexpected out-of-pocket costs when living away from home during repairs.
 
-ALE is the part of your homeowner's policy that pays for your temporary housing, meals, laundry, pet boarding, and a handful of other costs when a covered disaster forces you out of your home. Sounds straightforward. It's not. The gaps, the limits, and the conditions buried in the fine print are where I spent most of my career, and where most policyholders get hurt.
+ALE is the part of your homeowner's policy that pays for your temporary housing, meals, laundry, pet boarding, and a handful of other costs when a covered disaster forces you out of your home. Sounds straightforward. It's not. The gaps, the limits, and the conditions buried in the fine print are where most policyholders get hurt.
 
 The Insurance Information Institute notes that ALE is a standard component of most HO-3 policies, but "standard" doesn't mean "unlimited" or even "generous." Your specific sub-limit, the documentation requirements, and what your insurer considers "necessary" are things you need to know before you file, not after.
 
@@ -36,13 +36,13 @@ The Insurance Information Institute notes that ALE is a standard component of mo
 
 ## What ALE Actually Covers (and What It Doesn't)
 
-Here's the part nobody explains clearly: ALE doesn't pay for your temporary housing costs. It pays for the *difference* between what you normally spend and what you're forced to spend because you can't live at home. That distinction wrecked more claims than I can count.
+Here's the part nobody explains clearly: ALE doesn't pay for your temporary housing costs. It pays for the *difference* between what you normally spend and what you're forced to spend because you can't live at home. Misunderstanding that distinction is a common reason claims come in far lower than policyholders expect, so ask your insurer how it calculates your normal expenses before you start spending.
 
 Say your mortgage is $1,800/month and you find a comparable rental for $2,400/month. ALE typically covers that $600 gap, not the full $2,400. The logic is that you'd be paying *something* to live somewhere regardless. Reasonable in theory. Infuriating when you're the one holding the calculator.
 
 What most ALE policies will cover, assuming proper documentation: hotel or rental costs above your normal housing expense, restaurant meals above your normal grocery budget (not your entire food bill, the overage), laundry if your washer is inaccessible, storage for your belongings, and sometimes pet boarding if your temporary housing won't allow animals. A few policies will cover mileage if you're forced much farther from work or school.
 
-What they typically won't cover: anything you can't document, costs your insurer deems "excessive" (I once saw a claim denied because the adjuster flagged daily DoorDash orders as unreasonable), or expenses that would have existed even without the displacement.
+What they typically won't cover: anything you can't document, costs your insurer deems "excessive" (for example, an adjuster might question daily restaurant delivery orders when a rental with a kitchen was available), or expenses that would have existed even without the displacement.
 
 ## The Limits That Will Surprise You
 

@@ -20,7 +20,7 @@ Colorado's HB 25-1182, signed into law May 28, 2025, is the first mandate of its
 
 ## What Insurers Have Been Doing Quietly
 
-Here's what I tell people who feel blindsided by a non-renewal notice: your insurer almost certainly didn't make that call by looking at your house. They ran your address through a third-party risk model built from satellite imagery, vegetation density, topography, and fire behavior science. That model spat out a number. That number influenced whether you were priced out, non-renewed, or denied outright. And until these new laws, you had no right to see it.
+If you feel blindsided by a non-renewal notice, start here: your insurer almost certainly didn't make that call by looking at your house. They ran your address through a third-party risk model built from satellite imagery, vegetation density, topography, and fire behavior science. That model spat out a number. That number influenced whether you were priced out, non-renewed, or denied outright. And until these new laws, you had no right to see it.
 
 This isn't a conspiracy. It's just how modern underwriting works, and it moved faster than the regulatory framework around it. The problem is what happens when an opaque number controls something as important as whether you can get coverage at all. In Washington state, the number of homeowners non-renewed or canceled by their insurer has doubled since 2021, rising from 11,763 to 24,106, with wildfire risk scores cited as a key driver, according to the state's Office of the Insurance Commissioner. Families losing coverage, often with no meaningful explanation of why, and no way to push back.
 
@@ -35,7 +35,7 @@ That's the gap these laws are designed to close.
 
 Knowing your score matters, but it's what comes with the score that really changes things. Colorado's law requires insurers to explain the factors behind your score and to provide you a path to earn credit for mitigation work. That's significant. Clearing defensible space, upgrading to ember-resistant vents, replacing wood shake roofing, these things can genuinely reduce your property's risk profile, but only if your insurer is required to acknowledge them.
 
-Washington's law goes a step further in plain-language requirements. Insurers must provide clear, readable steps for how you could improve your score. Not legalese. Not a boilerplate disclaimer. Actual guidance. As someone who spent years reviewing claims, I can tell you that homeowners who understood their risk and acted on it before a fire tended to fare better on coverage disputes afterward too. Documentation is everything.
+Washington's law goes a step further in plain-language requirements. Insurers must provide clear, readable steps for how you could improve your score. Not legalese. Not a boilerplate disclaimer. Actual guidance. Understanding your risk and acting on it before a fire also puts you in a stronger position if a coverage dispute comes up later, because you can show what condition your property was in and what you did about it. Documentation is everything.
 
 You might be wondering whether this means your premium will automatically drop if you do mitigation work. It doesn't work that way automatically. The law gives you the right to request credit and to appeal. You'll still need to push, document your improvements with photos and receipts, and follow up with your insurer in writing. But at least now you have a legal lever.
 
@@ -51,7 +51,7 @@ The answer, for most people in high-risk zones, is no. Replacement costs have cl
 
 If you're in Colorado, July 1 is the effective date. If you're in Washington, the legislative machinery is moving, and your Insurance Commissioner's office is already pushing consumer alerts for wildfire season. If you're in another state, watch for similar bills, because the legislative pressure is real and spreading fast.
 
-Here's what I tell people who want to get ahead of this rather than react to it. Contact your insurer before renewal and ask, directly and in writing, whether they use a wildfire risk model and what your current score is. In Colorado you now have a legal right to that answer. In other states, ask anyway. Some insurers will share it voluntarily. Get the score, get the factors, and then ask what specific improvements would change it.
+If you want to get ahead of this rather than react to it, start with your insurer. Contact them before renewal and ask, directly and in writing, whether they use a wildfire risk model and what your current score is. In Colorado you now have a legal right to that answer. In other states, ask anyway. Some insurers will share it voluntarily. Get the score, get the factors, and then ask what specific improvements would change it.
 
 Then turn to your policy itself. Pull out your declarations page and look at your dwelling coverage limit. Ask your insurer or a public adjuster whether that figure reflects current local reconstruction costs, not 2022 costs, not 2019 costs. If you've made improvements to your home, make sure they're reflected in your coverage. An extended replacement cost endorsement is worth asking about specifically.
 

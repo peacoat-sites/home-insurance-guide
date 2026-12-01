@@ -26,7 +26,7 @@ faqs:
     a: "For most homeowners with significant personal property, newer electronics, or home-based business equipment? Honestly, yes. The gap between HO-3 and HO-5 premiums is usually modest, and the coverage difference on personal property claims is substantial. It's one of the few insurance upgrades I'd call genuinely worth the ask, not just an upsell."
 ---
 
-Most homeowners don't find out what their policy actually covers until they're standing in a soaked living room at 11pm, phone in hand, trying to remember where they put their [declarations page](/insurance-policy-declarations-page/). I've been on the other end of that call. Fourteen years of reviewing claims taught me that the single biggest predictor of a denied claim isn't fraud or negligence. It's a misunderstanding baked in at the time of purchase, when the agent said "you're covered" and nobody asked, "covered for what, exactly?"
+Most homeowners don't find out what their policy actually covers until they're standing in a soaked living room at 11pm, phone in hand, trying to remember where they put their [declarations page](/insurance-policy-declarations-page/). That is the worst time to learn the rules. A denied claim is often not about fraud or negligence. It usually traces back to a misunderstanding baked in at the time of purchase, when the agent said "you're covered" and nobody asked, "covered for what, exactly?" Ask that question before you need to, and write down the answer.
 
 The named perils vs. open perils question is ground zero for that misunderstanding. It sounds like insurance jargon, so most people tune out when it comes up. Don't. This one distinction can be the difference between a five-figure check and a politely worded denial letter.
 
@@ -44,7 +44,7 @@ The burden of proof in a named perils situation sits entirely with you, the home
 
 Open perils (sometimes called "all-risk," though that term oversells it) works the other way around. Your insurer has to prove your damage falls into an exclusion in order to deny the claim. Common exclusions in open-perils policies include flood, earthquake, normal wear and tear, intentional damage, government action, and power failure. The list exists, but the presumption of coverage is yours.
 
-This is why I always tell people: if you have a standard HO-3 policy, your house itself is protected under open perils. Damage to the structure, unless it falls into a specific exclusion, is covered. But here's what most people don't realize, and it genuinely surprises them when I explain it: in an HO-3, your personal belongings are still covered under named perils. Your furniture, clothes, electronics, the $2,400 camera you bought last fall. Named. Perils. Only.
+This is why the form on your declarations page matters: if you have a standard HO-3 policy, your house itself is protected under open perils. Damage to the structure, unless it falls into a specific exclusion, is covered. But here's what many people don't realize: in an HO-3, your personal belongings are still covered under named perils. Your furniture, clothes, electronics, and a $2,400 camera bought last fall (a hypothetical example) all fall under that list. Named. Perils. Only. To check your own policy, find the personal property section and see whether it lists specific causes of loss or says it covers risks of direct physical loss.
 
 So your roof gets the good coverage. Your stuff gets the old coverage. That asymmetry is a deliberate product design, not an accident, and it's caught a lot of people off guard.
 

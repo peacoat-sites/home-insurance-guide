@@ -37,7 +37,7 @@ The standard demand is a policy with dwelling coverage equal to at least the loa
 
 What they don't require: coverage for your personal belongings, liability protection if someone gets hurt on your property, or anything close to the replacement cost of a house that's appreciated significantly since the loan was written. A lender who financed $280,000 on a home that would cost $420,000 to rebuild today doesn't have an opinion about that gap. You're the one who'd be living in the shortfall.
 
-I saw claims go sideways constantly over this exact issue. A policy bought in a closing-week rush to satisfy minimum lender requirements is often underinsured by design. Take the dwelling coverage number seriously. If you're not sure what your home would cost to fully rebuild per square foot in your market (labor and materials, not market value), ask the insurer for their replacement cost estimate methodology. Most will walk you through it.
+Claims often go sideways over this exact issue. A policy bought in a closing-week rush to satisfy minimum lender requirements is often underinsured by design, because the dwelling number was set to match the loan, not the cost of rebuilding. Take the dwelling coverage number seriously. If you're not sure what your home would cost to fully rebuild per square foot in your market (labor and materials, not market value), ask the insurer for their replacement cost estimate methodology. Most will walk you through it. Then compare their estimate against the loan amount and ask whether the policy adjusts the limit for inflation.
 
 ## The Timeline That Actually Works
 
@@ -72,7 +72,7 @@ When you're buying insurance under deadline pressure, you're comparing prices. T
 
 **Replacement cost vs. actual cash value.** This matters enormously. Actual cash value pays you what your belongings (or sometimes the structure itself) were worth at the time of the loss, after depreciation. A roof that's 15 years old might get you a fraction of replacement cost under an ACV policy. Replacement cost coverage pays what it actually costs to replace or rebuild at today's prices. Always confirm which one you're buying.
 
-**Sewer and water backup.** Not covered under a standard HO-3 policy. This is almost always an add-on, and it's one of the most common claims I reviewed. A backed-up drain can do $20,000 or more in damage. The rider typically costs $50-150 a year.
+**Sewer and water backup.** Not covered under a standard HO-3 policy. This is almost always an add-on, and it's a common type of claim. A backed-up drain can do $20,000 or more in damage. The rider typically costs $50-150 a year. When you get quotes, ask what the rider's coverage limit is, since some default to a low amount that a major backup would exceed.
 
 **Service line coverage.** The water and sewer lines running from the street to your house are your responsibility once they cross your property line, not the utility company's. Most people don't know this until the line fails.
 

@@ -27,7 +27,7 @@ lastmod: 2026-07-08
 ---
 Most homeowners who just refinanced their mortgage have no idea they may have accidentally broken their insurance policy.
 
-I didn't fully understand how often this happened until I saw it from the claims side. A homeowner would refinance, sometimes score a lower rate, feel great about the whole thing, and then file a claim six months later only to discover their insurer had mailed an important notice they'd never opened. Or worse: their coverage limits no longer matched their loan requirements. In a handful of cases, the loan servicer had obtained "force-placed" insurance on the property, quietly, at triple the normal premium, because they couldn't verify the homeowner's existing policy was still valid.
+The problems tend to show up the same way. A homeowner refinances, maybe lands a lower rate, and feels good about the whole thing. Then a claim comes up six months later, and they find out their insurer had mailed an important notice they never opened. Or their coverage limits no longer matched their loan requirements. Or the loan servicer had obtained "force-placed" insurance on the property, quietly, at triple the normal premium, because it couldn't verify the existing policy was still valid. Each of these is avoidable if you open every insurer and lender notice after closing and confirm your coverage with the new servicer.
 
 Refinancing touches your home insurance in ways nobody explains at the closing table.
 
@@ -46,7 +46,7 @@ Here's the most common and most avoidable problem: when you refinance, your old 
 
 This matters more than it sounds. The mortgagee clause ties your insurer to your lender. If your house burns down, the insurance company is legally obligated to include the old lender on the claim check. That's a real mess. It delays your payout significantly while everyone figures out who's actually owed what.
 
-What you need to do, within a few days of closing: call your insurance agent and update the mortgagee information. You'll need your new lender's name, their address, and their loan number. Some servicers go by a slightly different legal name than the brand you recognize, so use exactly what's on your loan documents. I've seen claims delayed because someone listed "Wells Fargo Home Mortgage" when the policy needed "Wells Fargo Bank, N.A." as the mortgagee. Picky? Yes. That's insurance.
+What you need to do, within a few days of closing: call your insurance agent and update the mortgagee information. You'll need your new lender's name, their address, and their loan number. Some servicers go by a slightly different legal name than the brand you recognize, so use exactly what's on your loan documents. For example, a policy that lists "Wells Fargo Home Mortgage" when the loan documents say "Wells Fargo Bank, N.A." can cause a mismatch that delays a claim payment while the names are sorted out. Picky? Yes. That's insurance.
 
 Your agent should process this same-day and send a new declarations page to your new lender. Don't wait for someone to remind you.
 
@@ -58,7 +58,7 @@ Construction costs have shifted dramatically in recent years. Lumber prices spik
 
 The Insurance Information Institute points out that underinsurance is one of the most common problems homeowners discover only after a catastrophic event. It's not a pleasant discovery to make while you're standing next to a pile of rubble.
 
-What surprised me during my adjuster years was how rarely people questioned their coverage limit at renewal, let alone at refinancing. They'd just let it auto-renew. Some policies include an "inflation guard" endorsement that automatically adjusts the dwelling limit each year, but those adjustments are often modest, maybe 2-4%, and may not have kept pace with actual local construction costs.
+Most people rarely question their coverage limit at renewal, let alone at refinancing. The policy just auto-renews, and the limit drifts out of date. Some policies include an "inflation guard" endorsement that automatically adjusts the dwelling limit each year, but those adjustments are often modest, maybe 2-4%, and may not have kept pace with actual local construction costs. Ask your agent whether your policy has one, what percentage it applies, and how that compares with a current replacement cost estimate.
 
 While you're updating your mortgagee clause anyway, ask your agent to run a current replacement cost estimate on your home. Most insurers use a calculator based on your home's square footage, construction type, and local labor costs. It takes about ten minutes and might reveal a gap that needs addressing.
 

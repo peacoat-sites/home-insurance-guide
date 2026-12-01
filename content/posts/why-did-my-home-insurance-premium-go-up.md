@@ -97,7 +97,7 @@ Check your CLUE report for errors. Incorrect claim data in underwriting files is
 
 Ask about mitigation discounts you may not have applied for. Newer roof? Water leak sensors? (They're inexpensive. [Something like this](https://www.amazon.com/s?k=water+leak+sensor+home&tag=contentportfo-20) can qualify for a discount from some carriers. The site may earn a commission from that link.) Smart smoke detectors, deadbolt documentation, or a wind mitigation inspection (common in Florida, increasingly available elsewhere) can unlock discounts that your insurer offers but doesn't loudly advertise.
 
-One thing I regret not telling homeowners sooner during my adjuster years: contact [your state's insurance department](https://www.naic.org/state_web_map.htm) if you believe your increase is unreasonable or improperly applied. They're understaffed but they do investigate. A formal complaint sometimes moves things that a customer service call doesn't.
+Know that you can contact [your state's insurance department](https://www.naic.org/state_web_map.htm) if you believe your increase is unreasonable or improperly applied. They're understaffed but they do investigate. A formal complaint sometimes moves things that a customer service call doesn't. Before you file, gather your renewal notice, last year's declarations page, and any written answers from your insurer, so the department can see exactly what changed and what you were told.
 
 ## Sources
 

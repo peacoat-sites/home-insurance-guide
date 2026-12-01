@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Claims for fine art get denied regularly. Not because the art was damaged. Because the owner never actually disclosed it to the insurer. Or disclosed it wrong. And after all that, you'd think I'd have a simple answer for people: get separate coverage. But it's messier than that, and this guide will show you exactly where the gaps are and how to avoid them.
+Claims for fine art get denied regularly. Not because the art was damaged. Because the owner never actually disclosed it to the insurer. Or disclosed it wrong. You might expect the fix to be simple: get separate coverage. But it's messier than that, and this guide will show you exactly where the gaps are and how to avoid them.
 
 Standard homeowner's policies often don't adequately cover valuable art, even if the language suggests broad coverage. The dollar limits are low. The exclusions hide in plain language. And if your $30,000 painting gets damaged, your insurer will spend more time arguing about whether it's "collectible property" or "artwork" than it takes to total it.
 

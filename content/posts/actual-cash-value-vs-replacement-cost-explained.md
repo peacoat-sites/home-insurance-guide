@@ -70,7 +70,7 @@ The premium difference for upgrading from ACV to RCV is typically in the range o
 
 ## The Part Nobody Tells You About Your Personal Property
 
-Here's a misunderstanding that catches many policyholders off guard. I assumed that if a homeowner had replacement cost on their dwelling, they had it on everything. That's wrong, and it trips up more policyholders than almost any other misunderstanding in the claims process.
+Here's a misunderstanding that catches many policyholders off guard. It's easy to assume that if you have replacement cost on your dwelling, you have it on everything. That's wrong, and it trips up policyholders more than almost any other misunderstanding in the claims process. Coverage type is set separately for the structure and for personal property, so confirm each one on its own line of your policy.
 
 Many standard policies cover the dwelling structure under RCV but default personal property (your furniture, clothes, electronics, appliances) to ACV unless you specifically add or upgrade that coverage. You can have a $400,000 RCV policy on your house and a very disappointing payout on the $60,000 worth of stuff inside it.
 

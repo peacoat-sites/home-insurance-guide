@@ -78,7 +78,7 @@ The Insurance Information Institute has solid guidance on documenting claims gen
 
 One concrete thing that helps enormously: a home inventory. Knowing exactly what was in a damaged space, and being able to prove it, changes the claim conversation. The [Insurance Information Institute](https://www.iii.org/) recommends keeping a detailed home inventory updated regularly. There are apps specifically built for this, like Encircle or the NAIC's free home inventory tool, that let you walk through your home on your phone and document everything.
 
-## My genuinely contrarian take on mold endorsements
+## A Genuinely Contrarian Take on Mold Endorsements
 
 For most homeowners, a dedicated mold endorsement added to your policy is worth the cost. A common objection is "my house is well-maintained, I don't need it." But maintenance has nothing to do with sudden appliance failures, and remediation costs have climbed sharply due to labor and material prices. Even a contained mold situation in one room can run $3,000 to $8,000. A more extensive case involving HVAC contamination can exceed $30,000 easily.
 

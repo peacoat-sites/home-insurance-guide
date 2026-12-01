@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Your basement floods after a pipe bursts overnight. Furniture ruined. Television gone. Kids' gaming equipment destroyed. You call your insurer confident you're covered, and the adjuster hits you with the number: $4,200. Your losses? You're looking at $12,000, maybe more. How'd this happen? You had actual cash value coverage, not replacement cost. Your five-year-old couch wasn't worth what a new one costs today.
 
-I saw this play out in claims more times than I wanted to. And it was always a surprise to the person on the other end of the phone.
+This gap catches many policyholders off guard, because most people never check whether their policy pays actual cash value or replacement cost until a claim is already open. Look at your declarations page today and confirm which one applies to your belongings.
 
 Personal property coverage is one of the most misunderstood parts of a [homeowners insurance policy](/ho-3-policy-explained/). People assume it works like a shopping reimbursement. It doesn't. The difference between understanding how it actually functions and getting blindsided by a payout comes down to knowing where the limits live and what questions to ask before you file a claim.
 
@@ -46,7 +46,7 @@ Coverage C is typically set at 50% to 70% of your dwelling coverage. So if your 
 | Actual Cash Value (ACV) | Yes | Full amount upfront | Baseline |
 | Replacement Cost Value (RCV) | No | ACV first, then recoverable depreciation after proof of replacement | 10-15% more per year |
 
-This is the single biggest coverage decision most people never consciously make. It's where I watched people come up short, over and over.
+This is the single biggest coverage decision most people never consciously make, and it is where claim payouts most often fall short of expectations. Check your declarations page or ask your insurer which basis applies to your personal property.
 
 Actual cash value (ACV) applies depreciation. Your insurer calculates what your item was worth at the time of the loss, not what it costs to replace today. A laptop you bought four years ago for $1,200 might have an ACV of $300. A living room set you've owned for eight years might depreciate down to almost nothing. The math rarely feels fair when you're receiving the check.
 

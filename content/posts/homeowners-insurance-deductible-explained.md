@@ -25,7 +25,7 @@ author_title: "Claims"
 author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-A neighbor of mine filed a roof claim after a hailstorm a few years back. She had a standard $1,000 deductible, the damage came in at $4,200, and she walked away expecting a check for $3,200. What she actually got was a letter explaining that her policy had a separate wind and hail deductible equal to 2% of her dwelling coverage, which was insured for $380,000. Her out-of-pocket cost wasn't $1,000. It was $7,600, and the insurer legally owed her nothing at all. She had never heard of a percentage deductible. Nobody explained it when she bought the policy.
+Picture a homeowner who files a roof claim after a hailstorm. Say she has a standard $1,000 deductible, the damage comes in at $4,200, and she expects a check for $3,200. Then a letter arrives explaining that her policy has a separate wind and hail deductible equal to 2% of her dwelling coverage, which is $380,000. That deductible is $7,600, more than the damage, so the insurer owes her nothing. Her out-of-pocket cost isn't $1,000. It's the full $4,200 repair bill. Many buyers have never heard of a percentage deductible because nobody explains it at purchase. Check your own policy for one before a storm does it for you.
 
 That's the deductible conversation most agents skip.
 
@@ -43,7 +43,7 @@ Most policies offer at least two flavors of deductible, and confusing them is on
 
 **Flat deductibles** are straightforward: a fixed dollar amount. $500, $1,000, $2,500. That's your share of the loss. Easy to budget for.
 
-**Percentage deductibles** are calculated as a percentage of your home's insured replacement value, not the damage amount. This is what blindsided my neighbor. A 2% deductible sounds harmless. But on a $400,000 home, that's $8,000 out of pocket before your insurer writes a single check.
+**Percentage deductibles** are calculated as a percentage of your home's insured replacement value, not the damage amount. This is the part that blindsides people. A 2% deductible sounds harmless. But on a $400,000 home, that's $8,000 out of pocket before your insurer writes a single check.
 
 These became common after Hurricane Andrew in 1992 devastated Florida and sent several insurers into insolvency. Insurers in hurricane, tornado, and hail-prone states introduced separate percentage deductibles for specific perils as a way to share catastrophic risk with policyholders. It's not inherently unfair. But it changes your financial exposure dramatically, and most buyers don't realize it until they file a claim.
 
@@ -56,7 +56,7 @@ Common percentage deductible ranges run from 1% to 5% of dwelling coverage. On a
 | 3% | $10,500 |
 | 5% | $17,500 |
 
-These aren't hypothetical numbers. I've reviewed claims where the percentage deductible exceeded the total loss amount, leaving the homeowner with nothing from a covered event and a claim on their record anyway.
+These numbers show a real risk. If a percentage deductible is larger than the total loss, you collect nothing from a covered event. Depending on the insurer, the claim may still show up in your claim history. Before you file, get a repair estimate and compare it to your deductible in actual dollars.
 
 ## The Peril-Specific Deductible Trap
 
@@ -73,7 +73,7 @@ Standard "all-other-perils" deductible: applies to most covered losses like fire
 
 Hurricane deductible: a separate percentage deductible, often 2% to 5%, triggered only when a named storm causes damage. In coastal states, this is nearly universal.
 
-Wind and hail deductible: common in the Midwest and South, this applies to losses from windstorms or hail events, whether or not a hurricane's involved. This caught my neighbor.
+Wind and hail deductible: common in the Midwest and South, this applies to losses from windstorms or hail events, whether or not a hurricane's involved. It's the one most likely to surprise homeowners who assume their standard deductible covers roof damage.
 
 Earthquake deductible: earthquake coverage is typically a separate policy or endorsement with deductibles of 10% to 15% of dwelling value. On a $500,000 California home, that's $50,000 to $75,000 before coverage starts.
 

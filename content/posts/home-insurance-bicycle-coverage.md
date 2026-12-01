@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most cyclists I've talked to assume their bike is covered under their homeowner's policy, full stop. They're not entirely wrong. But they're not entirely right either, and the gap between those two things can cost you a $3,000 bike and a very frustrating phone call with a claims rep.
+Many cyclists assume their bike is covered under their homeowner's policy, full stop. They're not entirely wrong. But they're not entirely right either, and the gap between those two things can cost you a $3,000 bike and a very frustrating phone call with a claims rep.
 
 Bicycle losses often come with surprises. A policyholder assumes coverage exists. The policy language looks like it covers bikes. But the actual payout turns out to be much smaller than expected, or zero. Often, the policyholder doesn't understand why.
 
@@ -44,7 +44,7 @@ Here's where people get blindsided. Most standard policies impose a sublimit on 
 
 Rider reports a stolen bike worth $2,600 → Files a homeowner's claim → Has a $1,000 deductible and a $1,500 bike sublimit → Net payout: $500. And that's assuming no depreciation is applied, which it often is on actual cash value policies.
 
-I saw this scenario play out so many times I lost count. The policyholder would say "but I have $100,000 in personal property coverage." Yes. But the bike sublimit is a cap within that coverage, not subject to the full limit. Two completely different things.
+This is a common point of confusion. A policyholder says, "but I have $100,000 in personal property coverage." Yes. But the bike sublimit is a cap within that coverage, not subject to the full limit. Two completely different things. Check your policy for a special limits section, and ask your insurer what the sublimit is for bicycles.
 
 What's also frequently missing: coverage for bike accidents. If you get hit by a car and your bike is destroyed, your homeowner's policy isn't going to cover that. Neither is your car insurance. That's a coverage gap that surprises a lot of people.
 
@@ -56,7 +56,7 @@ This is the part that makes me genuinely frustrated on behalf of consumers. Most
 
 But that same deductible applies to your bike claim. Which means unless your bike is worth significantly more than your deductible, filing a claim isn't just unhelpful, it could actively hurt you. Insurers track claims frequency, and even a small paid claim can bump your premium or flag you as a higher-risk policyholder at renewal.
 
-What surprised me when I dug into the data more recently is how many people file small bicycle theft claims without understanding this. The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) publishes consumer complaint data that shows personal property claims as one of the most disputed categories, often over exactly these kinds of coverage expectation mismatches.
+Many people file small bicycle theft claims without understanding this. The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) publishes consumer complaint data, and it is worth reviewing for how often property claims end in disputes over coverage expectations. Before you file, read your sublimit and deductible so the payout does not surprise you.
 
 ---
 
@@ -71,7 +71,7 @@ What surprised me when I dug into the data more recently is how many people file
 
 There are three practical routes here, and which one makes sense depends on what your bike is worth and how you use it.
 
-**Option 1: Schedule your bike as a separate item.** Most home insurers will let you "schedule" a high-value item, meaning add it to your policy with its own stated value and often its own lower (or zero) deductible. This is called a floater or inland marine coverage. When I reviewed a renewal a few years back for a client who had a $3,200 road bike, scheduling it added about $40-60 per year to their premium and gave them agreed-value coverage with no deductible. That math is easy. A small annual cost versus potential for full replacement value.
+**Option 1: Schedule your bike as a separate item.** Most home insurers will let you "schedule" a high-value item, meaning add it to your policy with its own stated value and often its own lower (or zero) deductible. This is called a floater or inland marine coverage. For example, say you own a $3,200 road bike. Scheduling it might add roughly $40-60 per year to your premium and give you agreed-value coverage with no deductible. That math is easy. A small annual cost versus potential for full replacement value.
 
 The caveat: scheduling requires an appraisal or purchase receipt, and the insurer will cover the stated value, not necessarily what replacement costs today if prices have gone up.
 

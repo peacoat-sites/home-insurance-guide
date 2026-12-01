@@ -48,7 +48,7 @@ The National Association of Insurance Commissioners (NAIC) has published consume
 
 Let me be direct about a few things that catch people badly.
 
-Flood insurance is never, ever included in a standard homeowner's policy. Not even a little. Spring snowmelt flooding, a rainstorm that overwhelms your gutters, a backed-up storm drain that sends water into your basement: none of it is covered without a separate flood policy through the National Flood Insurance Program or a private insurer. I tell people to think of it this way: if the water came from outside the house and traveled along the ground to get in, a standard policy almost certainly won't cover it.
+Flood insurance is never, ever included in a standard homeowner's policy. Not even a little. Spring snowmelt flooding, a rainstorm that overwhelms your gutters, a backed-up storm drain that sends water into your basement: none of it is covered without a separate flood policy through the National Flood Insurance Program or a private insurer. Here is a simple test: if the water came from outside the house and traveled along the ground to get in, a standard policy almost certainly won't cover it.
 
 Sump pump failure is a related trap. You can often add a water backup endorsement to your existing policy for somewhere in the range of $50 to $150 per year depending on your insurer and location. That endorsement covers you if your sump pump fails during a heavy rain and your basement floods. Without it, you're paying for that cleanup yourself. It's one of the cheapest valuable coverages available, and it's wildly underused.
 

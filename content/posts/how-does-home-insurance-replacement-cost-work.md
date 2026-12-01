@@ -35,7 +35,7 @@ Let me save you from learning this the hard way.
 
 Replacement cost value (RCV) means your insurer agrees to pay what it would actually cost to rebuild or replace your damaged property with materials of similar kind and quality, at today's prices. No depreciation deducted.
 
-The alternative, actual cash value (ACV), pays replacement cost minus depreciation. On a 12-year-old roof, that depreciation figure can be enormous. I've reviewed claims where homeowners with ACV policies received less than 40% of what a new roof cost them. They'd been paying premiums for years assuming they were covered, and technically they were, just not in the way they pictured.
+The alternative, actual cash value (ACV), pays replacement cost minus depreciation. On a 12-year-old roof, that depreciation figure can be enormous. Say a new roof costs $20,000 (an example figure) and the insurer decides your roof has lost 60% of its value to age and wear. An ACV policy would pay $8,000 before your deductible, which is 40% of the cost. You may have paid premiums for years assuming you were covered, and technically you were, just not in the way you pictured.
 
 Here's what catches most people off guard: replacement cost isn't a fixed number your insurer locks in when you sign the policy. It's a calculation that has to be done again, accurately, every few years. The cost to rebuild a 1,800-square-foot colonial in Ohio in 2019 is not the same as in 2024. Lumber prices, labor costs, local contractor rates, supply chain realities, all of it moves. If your dwelling coverage limit is based on a valuation your insurer did in 2017, you may be dramatically underinsured today, even with a replacement cost policy.
 
@@ -74,13 +74,13 @@ Ask your insurer, or your agent, to show you the replacement cost estimator they
 
 You can also hire a residential appraiser who specializes in insurance valuations. Not a standard market-value appraisal, which reflects what someone would pay for the home, but specifically an insurance replacement cost appraisal. Market value and rebuild cost are often very different numbers. A 100-year-old craftsman bungalow in Portland might sell for $650,000 but cost $900,000 to rebuild because of the custom millwork, plaster walls, and old-growth framing that modern code requires replacing in kind.
 
-Do a home inventory too. I processed claims where the homeowner had no documentation of what they owned, and what they couldn't prove, they often couldn't recover. A free app like Encircle or the III's free home inventory app makes this straightforward. Take photos, note purchase dates, keep receipts digitally. Store a copy somewhere off-site or in a fireproof document safe. A water leak sensor like the Govee WiFi Water Detector won't help your insurance math, but catching a slow leak before it becomes a six-figure claim is the best insurance there is.
+Do a home inventory too. If you have no documentation of what you owned, whatever you can't prove you owned, you may struggle to recover. A free app like Encircle or the III's free home inventory app makes this straightforward. Take photos, note purchase dates, keep receipts digitally. Store a copy somewhere off-site or in a fireproof document safe. A water leak sensor like the Govee WiFi Water Detector won't help your insurance math, but catching a slow leak before it becomes a six-figure claim is the best insurance there is.
 
 ## Personal Property: The Part People Forget
 
 Your structure might be covered at replacement cost, but check your personal property coverage separately. Many standard policies default personal property to actual cash value. That means your three-year-old MacBook, your sofa, your clothing, all of it gets depreciated before they cut you a check.
 
-Adding replacement cost coverage for personal property is usually not expensive, often $20 to $40 more per year, and the difference in a significant claim is stark. I've seen people receive $8,000 on a $22,000 personal property claim because nobody explained this to them at purchase.
+Adding replacement cost coverage for personal property is usually not expensive, often $20 to $40 more per year, and the difference in a significant claim is stark. For example, on a $22,000 personal property loss (an example figure), heavy depreciation under an ACV policy could leave you with something like $8,000, while replacement cost coverage would pay far closer to the full amount, minus your deductible. Ask your agent at purchase which basis your personal property uses.
 
 Your policy is a contract, and like any contract, the details matter more than the general impression it gives. The time to read it carefully, ask about replacement cost valuations, and push back if something doesn't make sense is before anything goes wrong. Not after.
 

@@ -25,7 +25,7 @@ author_title: "Risk and Pricing"
 author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You find a homeowners policy for $67 a month and feel like you just beat the system. Then a pipe bursts inside your wall, soaks three rooms, and you file a claim, only to learn that "sudden and accidental" discharge is covered but the slow leak that caused the real damage isn't. Your $67 policy pays out almost nothing. I watched this exact scenario play out dozens of times in my claims career, and it still happens every day. The price on the declarations page is not the story. The story is what the policy actually does when something goes wrong.
+You find a homeowners policy for $67 a month and feel like you just beat the system. Then a pipe bursts inside your wall, soaks three rooms, and you file a claim, only to learn that "sudden and accidental" discharge is covered but the slow leak that caused the real damage isn't. Your $67 policy pays out almost nothing. Scenarios like this are common, because many policies exclude long-term seepage and leaks. The price on the declarations page is not the story. The story is what the policy actually does when something goes wrong. Before you buy, read the water damage exclusions and ask the agent how the policy treats a leak that went undetected for weeks.
 
 ## What "Cheap" Actually Means in a Homeowners Policy
 As of June 2026, 
@@ -78,7 +78,7 @@ This is where it gets practical. There's a real difference between lowering your
 
 ## A Comparison: What You Get at Different Price Points
 
-This table won't apply to every carrier or region, but it illustrates the pattern I saw repeatedly in the claims I reviewed. Treat it as a framework, not a guarantee.
+This table won't apply to every carrier or region, but it illustrates a common pattern: the lower the price, the more protection tends to be trimmed. Treat it as a framework, not a guarantee, and check each row against the actual policy you are quoted.
 
 | Feature | Budget Policy | Mid-Range Policy | Comprehensive Policy |
 |---|---|---|---|

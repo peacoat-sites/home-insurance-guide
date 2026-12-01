@@ -18,7 +18,7 @@ faqs:
  - q: "What's the difference between a named perils and open perils policy?"
    a: "Open perils covers any loss that isn't specifically excluded. Named perils only covers events explicitly listed in the policy. Open perils provides broader protection and is generally worth paying for. The HO-3 form covers your dwelling on open perils but your personal property on named perils. An HO-5 policy extends open perils to your contents as well. Ask whether an HO-5 or equivalent endorsement is available if you have significant personal property."
  - q: "How often should I review my homeowners insurance policy?"
-   a: "At minimum, once a year at renewal. But also review it after any major renovation or addition to your home, after a large purchase (jewelry, electronics, art), after your mortgage is paid off, and after major changes in local construction costs. I've seen people pay premiums for years on a policy that hadn't been updated since they bought the house, only to discover they were underinsured by $150,000 or more."
+   a: "At minimum, once a year at renewal. But also review it after any major renovation or addition to your home, after a large purchase (jewelry, electronics, art), after your mortgage is paid off, and after major changes in local construction costs. A policy that hasn't been updated since you bought the house can quietly fall behind. For example, if rebuilding your home would cost $450,000 today but your dwelling limit is still $300,000, you are underinsured by $150,000, and a total loss would leave you to cover that gap yourself."
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

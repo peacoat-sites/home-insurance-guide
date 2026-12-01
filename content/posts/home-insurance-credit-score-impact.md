@@ -44,7 +44,7 @@ This is where the confusion starts. Insurers don't pull your FICO score. They us
 
 Payment history. Amounts owed relative to available credit. Length of credit history. Types of credit. Recent inquiries. Sound familiar? You've heard all this before. Except insurers don't all weight it the same way. LexisNexis and TransUnion run the major scoring models in the market, and they produce different numbers based on different weightings.
 
-Here's what bothered me when I dug into this: you can't see your own insurance score. Go to AnnualCreditReport.com and you get your credit report free. But your insurance score? Not there. You can ask your insurer what tier you fall into, and the Fair Credit Reporting Act requires them to disclose it if that score hurt you, but the actual number usually stays hidden.
+Here's the frustrating part: you can't see your own insurance score. Go to AnnualCreditReport.com and you get your credit report free. But your insurance score? Not there. You can ask your insurer what tier you fall into, and the Fair Credit Reporting Act requires them to disclose it if that score hurt you, but the actual number usually stays hidden. If your rate went up at renewal or you were quoted a higher price, ask the insurer in writing whether credit information played a part and which factors weighed against you.
 
 The practical reality is simpler: your credit score and your insurance score move together. Boost one, you'll almost certainly boost the other. They're not the same thing, though, and understanding that difference matters when you're trying to decode your premium.
 
@@ -82,7 +82,7 @@ Industry data consistently show the gap between lowest and highest credit tiers 
 
 A single at-fault accident bumps premiums by 20-40%. Credit can move that needle as much as multiple claims would. Most people don't know this.
 
-What struck me was that insurers don't itemize it. There's no line on your declarations page saying "credit surcharge: $400." You just see a number. You'd have to specifically ask your agent what tier you're in and what that costs relative to a better tier.
+Insurers don't itemize it. There's no line on your declarations page saying "credit surcharge: $400." You just see a number. To find out what credit is costing you, ask your agent what tier you're in and what the premium would be in a better tier. Say your premium is $1,740 and the next tier up would be $1,450 (an example, not a quote). That $290 gap is the price of the credit tier, and knowing it tells you whether improving your credit or shopping around is worth the effort.
 
 ---
 

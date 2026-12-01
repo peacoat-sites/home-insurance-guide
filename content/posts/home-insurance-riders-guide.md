@@ -44,11 +44,11 @@ The [Insurance Information Institute (III)](https://www.iii.org/) has a clear br
 
 ## The Riders That Actually Matter
 
-I'm going to walk through the ones I saw generate the most claim disputes in my adjuster years, which is a decent proxy for "things people desperately wish they'd added."
+Here are the riders that most often turn into claim disputes, which makes them a decent proxy for "things people desperately wish they'd added."
 
 **Scheduled personal property.** Your base policy probably has a sublimit for jewelry somewhere around $1,500 and for firearms around $2,500. If your engagement ring cost $8,000, you're underinsured the moment you walk out of the jeweler. A scheduled personal property rider lets you list specific high-value items with their appraised value. Premiums typically run 1%–2% of the item's value annually, so covering a $10,000 ring costs roughly $100–$200 per year.
 
-One thing only someone who's actually filed these claims would tell you: you need a written appraisal dated before the loss. I reviewed claims where people swore they had a $15,000 ring and had nothing in writing. Without documentation, adjusters default to low estimates and you fight from there.
+One thing people learn only after filing: you need a written appraisal dated before the loss. Say you believe you own a $15,000 ring but have nothing in writing. Without documentation, adjusters default to low estimates and you end up fighting from there. Get a written appraisal from a qualified jeweler, keep a copy somewhere other than your home, and update it every few years as values change.
 
 **Sewer and water backup.** This coverage is cheap, yet the losses are often messy. A backed-up sewer line can dump $20,000–$40,000 worth of damage into a finished basement. The rider runs $50–$150/year at most carriers. The [NAIC](https://www.naic.org/) tracks complaint data and water-related claims consistently rank among the highest-volume disputes, partly because homeowners didn't realize their base policy excluded backups.
 
@@ -73,7 +73,7 @@ As of July 2026, here's a realistic range of what common riders cost annually. T
 | Identity theft restoration | $25–$60 | Legal fees, lost wages, fraud resolution services | Out-of-pocket costs averaging $1,343 per incident (FTC data) |
 | Service line coverage | $30–$75 | Underground utility lines (water, sewer, electric) | $5,000–$15,000 excavation and repair costs |
 
-## The Ones I'd Actually Buy
+## The Ones Worth Buying
 
 Blunt opinion from someone who reviewed thousands of claims: sewer backup and inflation guard are non-negotiable for almost every homeowner. The cost-to-exposure ratio is absurd in your favor. If you have any jewelry, instruments, or collectibles worth more than a few thousand dollars, schedule them specifically. Don't rely on the blanket sublimit.
 
@@ -99,7 +99,7 @@ Ask your agent these specific questions:
 
 That last one is sneaky. Standard liability coverage usually excludes business activities. If you have clients visit your home office, some carriers won't pay a slip-and-fall claim.
 
-If you keep paper copies of policy documents, a [document safe](https://www.amazon.com/s?k=fireproof+document+safe&tag=contentportfo-20) rated for fire and water is worth the $60–$120. (Full disclosure: the site may earn a commission on that link.) Separately, I'd strongly suggest running a home inventory before adding scheduled property riders. Apps like Encircle or the III's free Know Your Stuff tool make the process significantly less painful, and having dated photos with serial numbers is the single biggest claim-processing accelerator I saw in my adjuster years.
+If you keep paper copies of policy documents, a [document safe](https://www.amazon.com/s?k=fireproof+document+safe&tag=contentportfo-20) rated for fire and water is worth the $60–$120. (Full disclosure: the site may earn a commission on that link.) Separately, run a home inventory before adding scheduled property riders. Apps like Encircle or the III's free Know Your Stuff tool make the process significantly less painful, and dated photos with serial numbers are one of the best ways to speed up claim processing and back up your valuations.
 
 [Water leak sensors](https://www.amazon.com/s?k=smart+water+leak+sensor&tag=contentportfo-20) near your water heater, washing machine, and basement floor are a $30–$60 investment that can stop a sewer-related or appliance failure before it becomes a five-figure claim. Worth mentioning alongside the insurance side of things. (Commission disclosure applies here too.)
 

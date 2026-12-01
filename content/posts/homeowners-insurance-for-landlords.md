@@ -30,7 +30,7 @@ If you've recently bought a rental property, or you're thinking about converting
 
 Your standard homeowners policy was designed around an owner-occupied home. The moment you hand keys to a tenant, you've changed the risk profile in ways insurers take seriously, and the policy language usually reflects that, buried in exclusions most people never read until they're filing a claim.
 
-I reviewed claims for 14 years. The saddest ones weren't from disasters. They were from landlords who thought they were covered.
+The costliest landlord claims often aren't from disasters. They come from landlords who assumed their policy still applied after a tenant moved in, then learned about the exclusion only when the claim was denied. Before you hand over keys, call your insurer, tell them the home will be rented, and ask in writing what changes.
 
 ## What Your Homeowners Policy Actually Does (And Doesn't Do) Once You Rent
 
@@ -67,7 +67,7 @@ Short-term rental platforms add another layer of complexity. Renting through Air
 
 ## Liability: The Number That Should Keep You Up at Night
 
-Here's an opinion I'll stand behind: most landlords dramatically underestimate their liability exposure. A tenant slips on an icy walkway. A balcony railing gives way. A child is injured by something on the property you knew needed to be fixed. These aren't fringe scenarios. These are the claims I reviewed regularly.
+Most landlords underestimate their liability exposure. A tenant slips on an icy walkway. A balcony railing gives way. A child is injured by something on the property you knew needed to be fixed. These aren't fringe scenarios. They are the kinds of claims landlord liability coverage exists to handle, and the last one is the hardest to defend, because a known and unfixed hazard looks like negligence.
 
 A standard landlord policy might carry $100,000 or $300,000 in liability coverage. In many parts of the country, a serious injury claim can exceed that easily. A personal umbrella policy layered on top of your landlord policy is one of the better values in insurance, often a few hundred dollars a year for $1 million or more in additional coverage.
 

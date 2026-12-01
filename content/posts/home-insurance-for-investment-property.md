@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 You buy a rental property, feel good about the investment, and assume your regular homeowners insurance policy has you covered. Then a tenant leaves the water running, walks out the door, and causes $40,000 in water damage. You file a claim. The insurer denies it. Why? Because you were using a homeowners policy on a property you don't occupy, and the insurer considers that a material misrepresentation. The claim is void. The loss is yours.
 
-This happens more often than most landlords expect. I've reviewed enough denied claims to know that the coverage gap between a standard homeowners policy and what a rental property actually needs is substantial. Let's fix that before it costs you.
+This happens more often than most landlords expect. The coverage gap between a standard homeowners policy and what a rental property actually needs is substantial, and insurers can deny a claim when the policy was written for an owner-occupied home but a tenant lives there. Let's fix that before it costs you.
 
 ## Why Standard Homeowners Insurance Doesn't Cover Rental Properties
 
@@ -120,7 +120,7 @@ Getting properly insured on a rental property isn't complicated once you know wh
 
 10. **Document property condition.** Before every tenancy, photograph and video every room. Store it in a cloud-based home inventory app. A well-organized record has direct value if you ever face a disputed claim or a tenant damage situation.
 
-For water leak detection specifically, placing [smart water sensors](https://www.amazon.com/s?k=smart+water+leak+sensor&tag=contentportfo-20) near appliances, water heaters, and under sinks can catch leaks before they become five-figure claims. The site may earn a commission on purchases through that link. A $30 sensor has prevented thousands of dollars in losses for landlords I've spoken with.
+For water leak detection specifically, placing [smart water sensors](https://www.amazon.com/s?k=smart+water+leak+sensor&tag=contentportfo-20) near appliances, water heaters, and under sinks can catch leaks before they become five-figure claims. The site may earn a commission on purchases through that link. Say a sensor costing about $30 (an example price) alerts you to a slow water heater leak early. Catching it then can mean a small repair instead of a large water damage claim. Sensors that send alerts to your phone work best for rentals, since you are not on site to notice a problem.
 
 Owning rental property is one of the more effective ways to build long-term wealth. The insurance piece isn't where you want to cut corners or make assumptions. A denied claim on a $60,000 loss because you had the wrong policy type is exactly the kind of outcome that's 100% preventable with a single conversation with your insurer before anything goes wrong. Get the right policy, document everything, and review your coverage limits every year. The investment is worth protecting properly.
 

@@ -26,7 +26,7 @@ faqs:
     a: "Not necessarily, but it's complicated. Agents have what's called a 'duty to advise' in some states, and there have been successful E&O (errors and omissions) claims against agents who recommended clearly inadequate coverage. It's rare to win, honestly, but it's not impossible. Document everything your agent tells you, in writing, whenever you can."
 ---
 
-Most people assume the person selling them home insurance is working for them. That assumption has cost more homeowners than I can count.
+Most people assume the person selling them home insurance is working for them. That assumption can be costly, because the legal duty of the person across the desk often runs to the insurer, not to you.
 
 The confusion around agent roles plays out constantly in claims disputes. Someone might call in frustrated after a denial, convinced their agent had promised them coverage. Nine times out of ten, the problem started long before the claim, at the moment they bought the policy and didn't understand who, exactly, they were talking to.
 
@@ -48,13 +48,13 @@ A broker doesn't hold an appointment with a specific carrier the way an agent do
 
 In practice, this means a broker will put together a coverage analysis, identify gaps, and compare actual policy language across carriers, not just price. A broker might catch things like ACV ([actual cash value](/actual-cash-value-vs-replacement-cost-explained/)) vs. replacement cost on roof coverage that policyholders may not realize they're carrying. That one distinction alone can mean a difference of tens of thousands of dollars on a claim.
 
-There's a tradeoff, though. Brokers often charge a broker fee. As of 2026, I see these ranging from about $25 on the low end to $150 or more for complex properties. That fee is usually disclosed upfront, but not always prominently. Ask about it before you assume the quote you're getting is all-in.
+There's a tradeoff, though. Brokers often charge a broker fee. As of 2026, these range from about $25 on the low end to $150 or more for complex properties. That fee is usually disclosed upfront, but not always prominently. Ask about it before you assume the quote you're getting is all-in.
 
 Also worth knowing: brokers sometimes have access to surplus lines carriers that standard agents don't. If you have a home with a wood-burning stove, a trampoline, an older roof, or any feature that standard carriers are nervous about, a broker may be your best shot at finding coverage that doesn't exclude everything that matters.
 
 ## Side by Side
 
-Here's a simple comparison. These aren't guarantees, and your experience will vary by state, but these reflect what I observed over 14 years and what's generally accurate as of August 2026:
+Here's a simple comparison. These aren't guarantees, and details will vary by state, but this is generally accurate as of August 2026:
 
 | Feature | Captive Agent | Independent Agent | Broker |
 |---|---|---|---|
@@ -73,7 +73,7 @@ That last row matters more than people think. A broker places business with a ca
 
 **Scenario 2:** Homeowner with a newer construction, no unusual features, good credit score. Called an independent agent, got quotes from four carriers in 20 minutes, saved $340/year vs. the first quote. → For a standard risk, an independent agent was perfectly adequate and faster than going through a broker.
 
-**Scenario 3:** Reader emailed me last year after a broker found her a policy through a surplus lines carrier when five standard agents had either declined her home (due to a prior mold claim on record) or quoted her $4,800/year. The broker placed coverage at $2,970. The broker fee was $75. → Sometimes the "extra step" of working with a broker pays for itself many times over.
+**Scenario 3:** Say a homeowner has a prior mold claim on record. Five standard agents either decline the home or quote $4,800/year. A broker places coverage through a surplus lines carrier at $2,970, with a $75 broker fee. (These figures are a hypothetical example.) That works out to $4,800 - $2,970 - $75 = $1,755 saved in the first year. → Sometimes the "extra step" of working with a broker pays for itself many times over.
 
 ## The Question Nobody Asks at the Counter
 
@@ -83,7 +83,7 @@ They're not. The ones who know what they're doing will answer clearly and confid
 
 The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) maintains a licensing lookup tool where you can verify whether someone in your state holds an agent or broker license. Use it. Takes two minutes. The [Insurance Information Institute (III)](https://www.iii.org/) also has plain-language breakdowns of these distinctions if you want to dig further before your next conversation.
 
-One more thing: a good home inventory protects you regardless of who sells you the policy. A document safe (like the ones [available on Amazon](https://www.amazon.com/s?k=fireproof+document+safe) with fire ratings, the site may earn a small commission) and a home inventory app are things I wish more of my claimants had used. The type of coverage you buy matters less if you can't prove what you owned.
+One more thing: a good home inventory protects you regardless of who sells you the policy. A document safe (like the ones [available on Amazon](https://www.amazon.com/s?k=fireproof+document+safe) with fire ratings, the site may earn a small commission) and a home inventory app make it much easier to document your belongings. Store a copy of the inventory off-site or in the cloud, so it survives a fire. The type of coverage you buy matters less if you can't prove what you owned.
 
 ## Sources
 

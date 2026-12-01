@@ -10,7 +10,7 @@ slug: "how-to-lower-homeowners-insurance-cost"
 affiliate_disclosure: true
 faqs:
  - q: "How much can I realistically save by shopping my homeowners insurance?"
-   a: "It varies, and anyone who gives you a specific number without knowing your home, location, and current policy is guessing. That said, I've seen people find legitimate apples-to-apples savings of 15 to 35 percent by switching carriers or negotiating with their current insurer using a competing quote as leverage. The variation depends heavily on your state's market, your risk profile, and how long it's been since you last shopped. Start by getting at least three quotes from different carriers."
+   a: "It varies, and anyone who gives you a specific number without knowing your home, location, and current policy is guessing. Some homeowners do find real apples-to-apples savings by switching carriers or by negotiating with their current insurer using a competing quote as leverage, but the amount depends heavily on your state's market, your risk profile, and how long it's been since you last shopped. Start by getting at least three quotes from different carriers, and make sure each one uses the same dwelling limit, deductible, and liability coverage so the comparison is fair."
  - q: "Should I lower my dwelling coverage to reduce my premium?"
    a: "Be very careful here. Dwelling coverage should reflect what it would actually cost to rebuild your home from the ground up at current labor and materials costs, not what you paid for it and not what it would sell for today. Many homeowners are underinsured without realizing it. Cutting dwelling coverage below actual rebuild cost is a risk that could leave you financially devastated after a major loss. Ask your insurer how they calculated your replacement cost estimate, and consider requesting an updated appraisal if the number seems off."
  - q: "Does my credit score really affect my home insurance premium?"
@@ -63,7 +63,7 @@ The standard advice is "raise your deductible and save money." True enough. But 
 
 **Step 4:** Only raise the deductible to an amount you could genuinely write a check for without financial stress. This is a real number, not an aspiration.
 
-I saw this repeatedly in my claims career: homeowners raised their deductibles to save money, then filed small claims because they forgot how high their deductible was. They paid out of pocket anyway and got a claim on their record, which raised their future premiums. Don't be that homeowner.
+A common mistake is raising the deductible to save money and then filing a small claim anyway, forgetting how high the deductible now is. Say you raise your deductible to $2,500 and later file a $3,000 claim. You collect only $500, yet the claim still lands on your record and can raise your future premiums. Before you file, check your current deductible and compare it to the repair estimate. If the payout would be small, paying out of pocket is usually the better move.
 
 ## Discounts That Exist But Nobody Tells You About
 
@@ -77,7 +77,7 @@ Insurers offer a remarkable number of discounts. They just don't advertise them 
 
 **Protective device discounts.** Monitored alarm systems, deadbolt locks, fire extinguishers, and smoke detectors all have potential discount values. A [home fire extinguisher](https://www.amazon.com/s?k=home+fire+extinguisher) on every floor is smart safety practice and, if your insurer documents it, potentially a small premium offset (the site may earn a commission on qualifying purchases).
 
-**Water leak sensors.** This one surprises people. Water damage is one of the most common and expensive claim types I handled. Some insurers will apply a discount for whole-home leak detection systems. A [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor+home) installed near appliances and under sinks is cheap protection and potentially discount-eligible (the site may earn a commission).
+**Water leak sensors.** This one surprises people. Water damage is one of the most common and expensive claim types for homeowners. Some insurers will apply a discount for whole-home leak detection systems, so ask yours what qualifies. A [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor+home) installed near appliances and under sinks is cheap protection and potentially discount-eligible (the site may earn a commission).
 
 **Retiree/senior discount.** Some insurers offer this because statistically, retired homeowners are home more often, which correlates with lower claim rates for certain loss types.
 

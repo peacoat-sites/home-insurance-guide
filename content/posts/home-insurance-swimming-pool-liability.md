@@ -43,7 +43,7 @@ Your homeowner's policy includes two relevant pieces: personal liability coverag
 
 Here's what most people don't realize: the liability limit printed on your declarations page is almost certainly too low for a serious pool injury. The default on many policies is $100,000. A single drowning or near-drowning incident involving a child can generate lawsuits well above $500,000. If your limit is $100,000 and a judgment comes in at $350,000, you're paying the difference out of pocket. That's your savings account. Your retirement. Your home equity. Everything.
 
-The Insurance Information Institute consistently recommends that homeowners with pools carry at least $300,000 to $500,000 in personal liability coverage, and many insurance professionals I know push higher than that. Bumping your limit from $100,000 to $300,000 often costs less than $30 extra per year. It's the cheapest upgrade most pool owners never make.
+The Insurance Information Institute consistently recommends that homeowners with pools carry at least $300,000 to $500,000 in personal liability coverage, and anyone with significant assets should consider going higher. Bumping your limit from $100,000 to $300,000 often costs less than $30 extra per year. It's the cheapest upgrade most pool owners never make.
 
 What standard policies typically will not cover: intentional acts, business use of the pool (think swim lessons for pay), and, in some cases, injuries to household members. That last one surprises people. If your own child is injured, your homeowner's policy generally won't help. That falls under health insurance.
 
@@ -83,7 +83,7 @@ Above-ground pools, inflatable pools above a certain size (often anything over 2
 
 ---
 
-The paperwork and phone calls feel like a hassle right now. I get it. But I've sat across from enough families who were completely blindsided to know that ten minutes with your insurance agent, before anything happens, is worth more than any coverage conversation you'll have afterward.
+The paperwork and phone calls feel like a hassle right now. That's understandable. But families who learn about a coverage gap only after a claim has no way to fix it. Ten minutes with your insurance agent, before anything happens, is worth more than any coverage conversation you'll have afterward.
 
 ## Sources & References
 

@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Every year, millions of American homeowners file a claim expecting the process to be straightforward, and millions of them are surprised. I've sat across the desk from enough policyholders to tell you: the surprise is almost never good.
+Every year, millions of American homeowners file a claim expecting the process to be straightforward, and millions of them are surprised. The surprise is rarely a pleasant one, usually because of a coverage limit, exclusion, or deductible they never read.
 
 So let's talk about what the numbers actually say, what they mean for your wallet, and where most people leave money on the table or get blindsided.
 
@@ -48,11 +48,11 @@ Fire and lightning claims are the most expensive per incident, even though they 
 
 ## The Gap Between What People Expect and What They Receive
 
-Here's the part that bothered me most in fourteen years of reviewing claims. People assume their settlement will reflect what it costs to replace their stuff today. A lot of them are wrong.
+Here's the gap that trips up the most people. They assume their settlement will reflect what it costs to replace their stuff today. A lot of them are wrong.
 
 If your policy pays actual cash value (ACV) instead of replacement cost value (RCV), the insurer applies depreciation. Your ten-year-old roof is not worth what a new roof costs. Your seven-year-old refrigerator is not worth $1,400. The depreciation schedule can be brutal, and it's buried in a section of the policy that almost nobody reads before filing a claim.
 
-Replacement cost coverage costs more in premium, but the gap in payout during a serious loss is often enormous. I'd say the difference is almost always worth it. That's not hedging. That's the opinion of someone who watched people get ACV checks that didn't come close to covering their repairs.
+Replacement cost coverage costs more in premium, but the gap in payout during a serious loss is often enormous. For most homeowners, the difference is worth paying. Say, as a hypothetical example, a covered loss has $30,000 in repairs and the insurer applies $12,000 in depreciation under an ACV policy. You receive $18,000 and cover the rest yourself, while a replacement cost policy would pay the full repair cost, less your deductible. Check your declarations page to see which one you have.
 
 Extended or guaranteed replacement cost coverage goes even further, covering rebuilds that exceed the policy limit because of contractor shortages or material cost spikes. Given how construction costs have moved over the past few years, this is worth asking your agent about specifically. Don't assume it's included.
 
@@ -62,7 +62,7 @@ Denial rates get less press than they deserve. Maintenance-related damage is the
 
 Gradual water damage, mold that developed slowly, foundation settling, pest damage, these are standard exclusions in almost every policy. The claim that gets denied isn't usually the dramatic one; it's the slow problem that got ignored.
 
-I've also seen claims denied because of documentation issues. The homeowner couldn't prove what they owned, what it was worth, or when the damage occurred. A home inventory takes a few hours and is genuinely one of the better uses of your time as a homeowner. Apps like [Encircle](https://www.amazon.com/s?k=home+inventory+app&tag=contentportfo-20) (note: this site may earn a commission on purchases made through links here) or even a simple walk-through video saved to cloud storage will serve you far better than trying to reconstruct a list of possessions from memory after a fire.
+Claims also get denied or shortchanged because of documentation problems. The homeowner can't prove what they owned, what it was worth, or when the damage occurred. A home inventory takes a few hours and is genuinely one of the better uses of your time as a homeowner. Apps like [Encircle](https://www.amazon.com/s?k=home+inventory+app&tag=contentportfo-20) (note: this site may earn a commission on purchases made through links here) or even a simple walk-through video saved to cloud storage will serve you far better than trying to reconstruct a list of possessions from memory after a fire. Open every closet, drawer, and cabinet on camera, and keep receipts for big purchases.
 
 ## How Deductibles Are Quietly Eating Into Your Claims
 

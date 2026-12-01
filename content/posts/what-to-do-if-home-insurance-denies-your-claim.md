@@ -26,9 +26,9 @@ faqs:
     a: "Filing claims can affect your rates, but contesting a denial is not the same as filing a new claim. If you're disputing an existing claim, you're not triggering a new incident on your record. That said, once a claim is on your loss history, it's there regardless of how it resolves, which is a genuinely unfair reality of how loss reporting works."
 ---
 
-Every year, I talked to policyholders who called our claims line genuinely shocked that we'd denied them. Not angry yet, just confused. They'd paid their premiums for a decade, something terrible had happened to their home, and now we were telling them no. I watched that confusion curdle into panic, and sometimes into a resignation that cost them thousands of dollars they were actually owed.
+Many policyholders are genuinely shocked when a claim is denied. The first reaction is usually confusion, not anger. You paid premiums for years, something terrible happened to your home, and now the insurer is saying no. That confusion can turn into panic, and sometimes into a resignation that costs people thousands of dollars they were actually owed.
 
-Here's what I wish I could have told every single one of them: a denial is not the end. It's frequently the beginning of a negotiation that the insurer is counting on you not to know how to have.
+Here is the most important thing to know: a denial is not the end. It is frequently the beginning of a negotiation that the insurer is counting on you not to know how to have.
 
 ## What the Denial Letter Is Actually Telling You
 
@@ -38,7 +38,7 @@ Insurers are required by state law to give you a written reason for every denial
 
 Common denial reasons fall into a few categories. Policy exclusions (flood, earthquake, and wear-and-tear are the big three). Claims where the insurer argues the damage predated your policy, or that you waited too long to file. Disputes over the cause of loss, where an adjuster says your roof failed due to age when you're saying it failed due to hail. And sometimes: outright clerical or investigative errors that, bluntly, shouldn't have happened.
 
-The cause-of-loss disputes are the ones I saw most often, and the ones where policyholders had the most legitimate grounds to push back. An adjuster spending forty-five minutes on your roof does not have the same expertise as a licensed roofing contractor. Remember that.
+Cause-of-loss disputes are among the most common denial fights, and they are where policyholders often have the most legitimate grounds to push back. An adjuster spending forty-five minutes on your roof does not have the same expertise as a licensed roofing contractor. Remember that.
 
 ## The First 48 Hours After You Get That Letter
 
@@ -76,7 +76,7 @@ Every insurer has an internal appeals process, and you should use it before goin
 
 Timelines vary by state, but most require the insurer to respond to an appeal within 30 to 45 days. If you don't get a substantive response, that itself becomes evidence of bad faith in a later proceeding.
 
-Here's a rough comparison of what escalation looks like at each stage, because people always ask me "how long is this going to take?":
+The question most people ask is how long all of this will take. Here is a rough comparison of what escalation looks like at each stage:
 
 | Stage | Typical Timeline | Cost to You | Likely Outcome |
 |---|---|---|---|

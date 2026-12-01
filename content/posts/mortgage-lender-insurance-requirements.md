@@ -29,7 +29,7 @@ Your mortgage approval came through, and now there's a five-page insurance requi
 
 You probably don't. But let's make sure.
 
-Here's what I tell people new to this: lenders don't require insurance to protect you. They require it to protect their investment in your property. That distinction matters, because it explains why their requirements are written the way they are, and why meeting the minimum doesn't always mean you're adequately covered yourself.
+Here's the key point if this is new to you: lenders don't require insurance to protect you. They require it to protect their investment in your property. That distinction matters, because it explains why their requirements are written the way they are, and why meeting the minimum doesn't always mean you're adequately covered yourself.
 
 ## What Lenders Actually Require
 
@@ -59,7 +59,7 @@ The big ones:
 
 ## The Replacement Cost Calculation Is Where Things Get Sticky
 
-I want to spend a minute here, because this is where I watched homeowners get surprised after a total loss more times than I'd like to count.
+This is the part worth slowing down for, because it's where homeowners most often get surprised after a total loss: a policy that satisfies the lender can still fall short of what it actually costs to rebuild.
 
 Replacement cost isn't a number you pick. Or rather, you shouldn't pick it arbitrarily. It's a calculation based on your home's square footage, construction type, local labor costs, finishes, and current material prices. When you buy a policy, the insurer typically runs this calculation using a tool like CoreLogic or Verisk's 360Value system. The number they arrive at might feel high. It might feel like they're inflating it to charge you more premium. Sometimes that skepticism is warranted.
 

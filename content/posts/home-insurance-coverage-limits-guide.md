@@ -70,7 +70,7 @@ Most people glance at the premium and sign. They never actually verify whether C
 
 ## The Replacement Cost Problem That's Quietly Wrecking Claims
 
-During my years reviewing claims, I watched this mistake happen constantly: people confusing market value with replacement cost. They're completely different, and conflating them is expensive.
+One of the most common and costly mistakes in setting coverage is confusing market value with replacement cost. They're completely different, and conflating them is expensive.
 
 Market value is what a buyer would pay for your home on the market. Land, neighborhood, schools, real estate trends. Replacement cost is what a contractor would charge to rebuild your physical house from scratch at today's labor and material prices.
 
@@ -102,7 +102,7 @@ Standard policies typically cap these categories:
 - Electronics
 - Fine art and collectibles
 
-I know someone whose engagement ring and inherited jewelry got stolen. Her Coverage C was $120,000. She expected full reimbursement. Her insurer paid $1,500, the policy's jewelry sub-limit. She had no idea it existed.
+Here's how a jewelry sub-limit plays out. Say a burglar steals an engagement ring and inherited jewelry, and the policy has $120,000 in Coverage C (this is an example). It's easy to expect full reimbursement. But if the policy's jewelry theft sub-limit is $1,500, that's the most the insurer pays, no matter how large the overall limit is or how much the pieces are worth. Many people never learn the sub-limit exists until they file the claim.
 
 The fix: a scheduled personal property endorsement (floater). You list high-value items individually, get them appraised, and insure them with no sub-limit and usually broader coverage, including mysterious disappearance. It's inexpensive protection for what you actually care about.
 

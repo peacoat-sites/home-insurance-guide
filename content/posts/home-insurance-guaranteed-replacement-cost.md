@@ -26,7 +26,7 @@ faqs:
     a: "Request an independent replacement cost appraisal from a certified appraiser, or ask your insurer for a detailed breakdown of how they calculated your current limit. If your policy was written before 2022 and hasn't been substantially updated, there's a reasonable chance the limit is stale."
 ---
 
-Most homeowners assume their insurance will rebuild their house after a total loss. That assumption is wrong often enough that I spent a decade watching it shatter people at the worst possible moment. The policy in the drawer says "[replacement cost](/how-does-home-insurance-replacement-cost-work/)." The check that arrives covers maybe 70 cents on the dollar. The gap between those two things has a name, and understanding it could save you six figures.
+Most homeowners assume their insurance will rebuild their house after a total loss. That assumption is wrong often enough that it catches people off guard at the worst possible moment. The policy in the drawer says "[replacement cost](/how-does-home-insurance-replacement-cost-work/)." The check that arrives covers maybe 70 cents on the dollar. The gap between those two things has a name, and understanding it could save you six figures.
 
 Standard replacement cost coverage rebuilds your home up to the dwelling limit you chose when you bought the policy. That limit is a number you probably picked years ago, maybe with help from an agent using a per-square-foot calculator that hasn't been updated since lumber was cheap. Guaranteed replacement cost (GRC) is different: it promises to rebuild your home fully, period, regardless of what that costs, even if reconstruction blows past your stated limit. Some insurers call it "[extended replacement cost](/home-insurance-extended-replacement-cost/)" or "unlimited replacement cost," and the distinctions between those matter more than most agents will tell you.
 
@@ -34,7 +34,7 @@ Standard replacement cost coverage rebuilds your home up to the dwelling limit y
 
 ## What "Guaranteed" Actually Means (and What It Doesn't)
 
-Here's where I'd get it wrong at first, and I say that as someone who reviewed claims professionally: I assumed "guaranteed" was mostly marketing language. It's not, but it comes with conditions most agents skim past.
+It's easy to assume "guaranteed" is mostly marketing language. It's not, but it comes with conditions most agents skim past.
 
 To qualify for GRC coverage and actually collect on it, you typically have to meet three requirements your insurer will hold you to:
 

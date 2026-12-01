@@ -33,7 +33,7 @@ Homeowner's insurance policies don't cover *damage types*. They cover *causes*. 
 
 Standard homeowner's policies (the HO-3 form is the most common in the U.S.) cover your home against sudden and accidental losses from named or open perils, depending on the form. A tree branch punching through your roof during a storm? Covered. Water that slowly seeped in for two years because a flashing seal deteriorated? Almost certainly not covered.
 
-The [Insurance Information Institute](https://www.iii.org/) makes this distinction clearly: insurance is designed to protect against unexpected events, not gradual deterioration. Insurers lean hard on this language when reviewing claims. From years of sitting on that side of the desk, I can tell you they document it thoroughly.
+The [Insurance Information Institute](https://www.iii.org/) makes this distinction clearly: insurance is designed to protect against unexpected events, not gradual deterioration. Insurers lean hard on this language when reviewing claims, and adjusters are trained to document the age and condition of a roof thoroughly. Expect photos, notes on staining and rot, and questions about when you first noticed the problem, so keep your own dated records ready.
 
 So before you file, the real question is: *why* is your roof leaking?
 
@@ -58,7 +58,7 @@ The word "sudden" does a lot of heavy lifting in insurance policy language. If a
 
 Maintenance exclusions often appear broad. A common point of confusion: many people believe they're covered for something that would reasonably seem like a surprise.
 
-Here's what I tell people: insurers aren't trying to trick you, but they're also not in the business of covering deferred maintenance. If your roof is 22 years old, your shingles are curling, and you've had a slow drip above your closet for a year that you patched with roof cement from the hardware store, an adjuster will see all of that. They look at the age of the damage, the condition of surrounding materials, and whether you took reasonable steps to prevent loss.
+Insurers aren't trying to trick you, but they're also not in the business of covering deferred maintenance. Say your roof is 22 years old, your shingles are curling, and you've had a slow drip above your closet for a year that you patched with roof cement from the hardware store. An adjuster will see all of that. They look at the age of the damage, the condition of surrounding materials, and whether you took reasonable steps to prevent loss. If you've patched something yourself, keep photos and receipts, and have a licensed roofer look at it so the repair is on record.
 
 The practical takeaway: if you notice any roofing issue, no matter how small, document it immediately and address it promptly. A quick repair receipt from a licensed roofer is genuinely useful evidence that you've been maintaining the property. It also protects you in another way: if a covered storm later causes major damage, the adjuster can't claim the whole loss was pre-existing neglect.
 

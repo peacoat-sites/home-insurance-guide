@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Every February, I'd open a new stack of claims and know, without even looking at the first page, that frozen pipes would dominate the pile. It was that predictable. Homeowners calling in furious, confused, sometimes in tears because they'd come home to inches of standing water in their kitchen or a ceiling that had buckled overnight. And the question that came up in almost every single call: "This is covered, right?"
+Every winter, frozen pipes are one of the most common sources of homeowners claims, and the calls that follow tend to sound alike. Homeowners come home to inches of standing water in the kitchen or a ceiling that buckled overnight, and they ask one question: "This is covered, right?"
 
 Sometimes yes. Sometimes no. And the difference usually came down to something buried in their policy that nobody had ever explained to them.
 
@@ -46,7 +46,7 @@ Most standard homeowners policies cover sudden and accidental [water damage from
 
 That word "sudden" is doing a lot of work in that sentence.
 
-What most people don't realize is that insurers aren't paying for damage that developed slowly or that you could have prevented. This is where I saw the vast majority of denied claims, and it's not always obvious where the line falls. An adjuster reviewing your claim will look for evidence of whether the damage was truly sudden or whether conditions existed that you should have addressed.
+What most people don't realize is that insurers aren't paying for damage that developed slowly or that you could have prevented. This is where many denied claims land, and it's not always obvious where the line falls. An adjuster reviewing your claim will look for evidence of whether the damage was truly sudden or whether conditions existed that you should have addressed. Before winter, ask yourself whether an adjuster could find a slow leak, a cold unheated space, or a thermostat left too low and call it a condition you should have fixed.
 
 The specific exclusion language varies by carrier, but most policies include something like: coverage does not apply if the home was left unoccupied without adequate heat, or if the homeowner failed to take reasonable steps to prevent freezing. That's intentionally vague, which gives adjusters room to maneuver. Claims may be denied if a thermostat is set too low during vacancy (50°F may not prevent freezing in exterior walls with poor insulation), but approved if the homeowner arranges regular check-ins, such as a neighbor visiting every two days.
 
@@ -60,7 +60,7 @@ Most policies define "vacancy" as 30 to 60 consecutive days without an occupant.
 
 Vacancy thresholds in exclusion language are strict: a home vacant for just one day over the stated limit can result in a denied claim, even if the homeowner was unaware of the exclusion.
 
-That situation stuck with me. $40,000. One day.
+The cost of missing that line can be steep. Say your policy's vacancy limit is 60 days and you return on day 61 to a burst pipe and $40,000 in damage (a hypothetical figure). That one extra day could be the difference between a paid claim and a denial. Check your policy's exact vacancy wording and count the days carefully before any long trip.
 
 If you have a winter home, a rental property that sits empty between tenants, or you're planning any trip longer than a month, call your insurer before you leave and ask explicitly: "Is my frozen pipe coverage affected by how long the home is unoccupied?" Get the answer in writing if you can.
 
@@ -84,7 +84,7 @@ Compare that to a similar situation where the homeowner called a restoration com
 
 As of July 2026, the average deductible on homeowner policies has crept upward as insurers respond to rising claim costs, particularly in cold-weather states. Many policies now carry $1,000 to $2,500 deductibles as standard, and some carriers in high-risk areas have pushed homeowners toward higher deductibles to keep premiums manageable.
 
-What this means in practice: a lot of frozen pipe claims fall uncomfortably close to the deductible threshold. I've reviewed claims where the total damage came to $2,200 and the homeowner had a $2,000 deductible. Technically covered, practically not worth filing because of the potential premium impact going forward.
+What this means in practice: a lot of frozen pipe claims fall uncomfortably close to the deductible threshold. For example, say the total damage comes to $2,200 and you have a $2,000 deductible. The claim is technically covered, but you would receive only $200, which is practically not worth filing given the potential premium impact going forward.
 
 My honest take: don't file a claim for damage that's only modestly above your deductible. Pay it out of pocket if you can. The long-term cost of a claim on your record can exceed the short-term payout. This is especially true if you've had a claim in the last few years already.
 

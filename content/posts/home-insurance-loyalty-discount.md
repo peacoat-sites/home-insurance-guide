@@ -46,9 +46,9 @@ This is so common in the industry that actuaries have a name for it: price optim
 
 Here's the mechanic that bites people who don't pay attention. Your dwelling coverage is likely tied to a replacement cost estimator that increases annually. Your insurer applies an inflation guard or similar endorsement. The base from which your premium is calculated goes up, and so does the premium. A loyalty discount applied to a steadily inflating base number doesn't stop that number from growing. It just slows the growth slightly.
 
-What surprised me, once I started tracking this for clients, was how many homeowners had simply set up autopay and looked away. Completely understandable. Life is busy. But that autopay convenience was costing some of them hundreds of dollars a year.
+Many homeowners set up autopay and stop looking at their renewal. That's completely understandable, because life is busy. But autopay convenience can cost hundreds of dollars a year when the premium creeps up unnoticed. When each renewal notice arrives, compare the new premium to last year's and ask your insurer what changed: the dwelling limit, the rate, or the discounts applied. A jump of more than a few percent with no change in your coverage is a good reason to get competing quotes.
 
-One homeowner I worked with had been with her insurer for eleven years. She had a 10% loyalty discount prominently listed on her declarations page. She was also paying $2,340 per year for coverage on a home where three competing insurers quoted her between $1,580 and $1,720 for comparable coverage. The loyalty discount was real. It was also beside the point.
+Here is what this can look like in practice. Say a homeowner has been with the same insurer for eleven years and has a 10% loyalty discount listed prominently on her declarations page. She is also paying $2,340 per year, while three competing insurers quote her between $1,580 and $1,720 for comparable coverage (these figures are an example). That gap is $620 to $760 a year. The loyalty discount is real, but it is beside the point. The number to judge is the total premium, not the size of the discount.
 
 ## When Loyalty Discounts Actually Make Sense
 

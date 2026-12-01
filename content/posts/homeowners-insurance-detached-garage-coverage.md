@@ -45,7 +45,7 @@ The structure is one thing. Everything inside it is another.
 
 Your personal property coverage (Coverage C on a standard policy) covers your belongings, including items stored in your detached garage. But there are limits within limits here. Many policies cap certain categories of property whether they're in your house or your garage. Tools are often subject to a sublimit. Power equipment sometimes is too. Collectibles, electronics, sports gear, check your policy's "special limits of liability" section, which is usually a chart buried a few pages in.
 
-If you have a serious woodworking setup, an auto restoration project, or a home gym in that garage, your standard personal property coverage almost certainly doesn't fully cover what's in there. I've reviewed claims where a homeowner had $35,000 in tools and equipment in a detached garage and collected less than $12,000 because of sublimits they'd never read.
+If you have a serious woodworking setup, an auto restoration project, or a home gym in that garage, your standard personal property coverage almost certainly doesn't fully cover what's in there. For example, say you keep $35,000 in tools and equipment in a detached garage, and your policy caps tools at $10,000 (a hypothetical sublimit). After a fire, the most you could collect for those tools is $10,000, no matter what they cost to replace. Find the sublimits in your policy, compare them to your garage inventory, and ask your agent about raising them or scheduling the expensive items.
 
 There's also a real distinction between tools you use for personal projects and tools you use for business. If you're running any kind of side business out of that garage, standard homeowners coverage likely excludes business property and business liability. That's a different policy conversation entirely.
 
@@ -81,7 +81,7 @@ Then look at your personal property coverage and special limits. If you have hig
 
 Add a water leak sensor near any plumbing in the garage. Small investment, potentially catches a slow leak before it becomes a major claim.
 
-Don't wait for your renewal to look at this. Call your agent this week, ask specifically what your Coverage B limit is, and ask what it would cost to increase it. That conversation takes ten minutes and could save you from the phone call I described at the top of this article.
+Don't wait for your renewal to look at this. Call your agent this week, ask specifically what your Coverage B limit is, and ask what it would cost to increase it. That conversation takes ten minutes and could keep you from learning about the gap after a fire, when the $15,000 cap is already your problem.
 
 ---
 

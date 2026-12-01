@@ -21,7 +21,7 @@ The timing is almost cruel in its irony. A law designed to give homeowners more 
 
 ## What HB 1182 Actually Does for You
 
-I spent years watching homeowners get blindsided by premium increases that came with zero explanation. The insurer had a risk model. The homeowner had no idea what was in it. HB 1182 breaks that wall down, at least on paper.
+For years, homeowners have been blindsided by premium increases that came with zero explanation. The insurer had a risk model. The homeowner had no idea what was in it. HB 1182 breaks that wall down, at least on paper.
 
 Starting July 1, 2026, your insurer must give you a written wildfire risk score, explain the model behind it, account for any property-specific mitigation you've done (think Class A roofing, ember-resistant vents, defensible space), and give you a formal appeals process if you think the score is wrong. According to Premier Mountain Insurance's breakdown of the law, this is the first time Colorado homeowners have had a legal mechanism to challenge the black-box calculations that have been quietly driving premiums for years.
 

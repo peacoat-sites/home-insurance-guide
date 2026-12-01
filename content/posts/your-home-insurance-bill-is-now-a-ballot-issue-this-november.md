@@ -14,7 +14,7 @@ slug: "your-home-insurance-bill-is-now-a-ballot-issue-this-november"
 affiliate_disclosure: true
 ---
 
-Most homeowners think of insurance as a private transaction: you pick a policy, you pay your bill, end of story. What surprised me when I left claims adjusting and started watching this from the outside is how completely that mental model misses the actual mechanics. Your premium isn't just a number some actuary invented. It's shaped, sometimes dramatically, by a single elected or appointed official in your state capitol whose name you probably can't remember. And this November, that's about to matter in a way it rarely has before.
+Most homeowners think of insurance as a private transaction: you pick a policy, you pay your bill, end of story. That mental model misses how the system actually works. Your premium isn't just a number some actuary invented. It's shaped, sometimes dramatically, by a single elected or appointed official in your state capitol whose name you probably can't remember. And this November, that's about to matter in a way it rarely has before.
 
 [Home insurance](/home-insurance-mandatory-vs-optional-coverage/) premiums have climbed 46% nationally since 2021, roughly three times the rate of general inflation, according to Insurify's March 2026 analysis. The average annual premium hit $2,948 in 2025 and is projected to reach $3,057 by end of 2026. That's not a rounding error. For a lot of households, that's a car payment they didn't budget for. And voters are noticing: a July 2026 Insurify poll of 1,500 Americans found that 58% say rising insurance costs will make them more likely to turn out in the midterms. That's an extraordinary number for a policy issue most people couldn't have named two years ago.
 
@@ -32,7 +32,7 @@ Oklahoma's 24% single-year jump is the kind of number that gets people to the po
 
 The four elected-commissioner states get the attention, but here's where it gets more complicated. In 39 states, the insurance commissioner isn't elected. The governor appoints them. Which means the 36 governor's races happening this November are, indirectly, also insurance races. A governor who prioritizes consumer protection over carrier profitability will appoint a commissioner who leans hard on rate increase requests. A governor who worries about market exits, and some legitimately should, will appoint someone more permissive.
 
-This isn't a partisan point. Both sides of that tradeoff have real consequences. I spent years watching what happens when carriers decide a market isn't worth the regulatory friction: they leave, coverage becomes scarce, and homeowners end up in state-run insurers of last resort that nobody actually wants to use. The politics are messy. The outcomes are real.
+This isn't a partisan point. Both sides of that tradeoff have real consequences. When carriers decide a market isn't worth the regulatory friction, they can leave, coverage becomes scarce, and homeowners end up in state-run insurers of last resort that nobody actually wants to use. The politics are messy. The outcomes are real.
 
 ## The Knowledge Gap That's Driving Everything
 

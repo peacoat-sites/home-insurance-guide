@@ -28,7 +28,7 @@ If you're a California homeowner currently insured through the FAIR Plan, you mi
 
 The California Department of Insurance approved a 29.8% average statewide rate increase for the FAIR Plan, effective October 15, 2026. That number is meaningful, but "average" is doing a lot of work in that sentence.
 
-Here's what I tell people when they call me about averages: your individual situation could be very different. According to data from the FAIR Plan itself, roughly 50% of policyholders will see increases between 30% and 50%. Some high-risk ZIP codes, particularly those in or near the fire corridors affected by the January 2025 LA wildfires, could face spikes of 50% to 200%. On the other end, about 25% of policyholders will actually see decreases of up to 80%, because the new rate structure is trying to align pricing more precisely with actual risk rather than averaging it across the pool.
+Treat the average with caution, because your individual situation could be very different. According to data from the FAIR Plan itself, roughly 50% of policyholders will see increases between 30% and 50%. Some high-risk ZIP codes, particularly those in or near the fire corridors affected by the January 2025 LA wildfires, could face spikes of 50% to 200%. On the other end, about 25% of policyholders will actually see decreases of up to 80%, because the new rate structure is trying to align pricing more precisely with actual risk rather than averaging it across the pool. When your renewal notice arrives, compare your own new premium to your current one instead of relying on the 29.8% figure.
 
 So if your current FAIR Plan premium is $3,000 a year, a 30% increase brings you to $3,900. A 50% increase takes you to $4,500. In some ZIP codes, we're talking about much steeper jumps. The original request was for a 36% average increase, but Commissioner Ricardo Lara negotiated that down. That context matters, but it doesn't change the pressure on households that are already stretched.
 
@@ -46,7 +46,7 @@ There's also a faint signal of stabilization worth mentioning. In the first quar
 
 ## The Coverage Gap Problem Nobody Warns You About
 
-Here's where my claims adjuster background makes me a little blunt. The FAIR Plan has always been bare-bones coverage, and most people don't realize how bare-bones until something goes wrong. The standard FAIR Plan policy covers fire, lightning, and a narrow list of additional perils. It doesn't automatically cover theft, water damage, liability, or personal property at the level most homeowners assume they have.
+Here's where it pays to be blunt about coverage. The FAIR Plan has always been bare-bones coverage, and most people don't realize how bare-bones until something goes wrong. The standard FAIR Plan policy covers fire, lightning, and a narrow list of additional perils. It doesn't automatically cover theft, water damage, liability, or personal property at the level most homeowners assume they have. Check your policy's list of covered perils now, so a claim isn't the first time you find the gaps.
 
 Many FAIR Plan policyholders are supposed to buy a separate "Difference in Conditions" (DIC) policy from a private insurer to fill those gaps. In practice, a lot of people either don't know this or can't afford to layer two policies. If AB 1680 passes, it would require the FAIR Plan to offer more comprehensive coverage, which would be a genuine improvement. But that legislation isn't law yet, and October 15 is coming regardless.
 

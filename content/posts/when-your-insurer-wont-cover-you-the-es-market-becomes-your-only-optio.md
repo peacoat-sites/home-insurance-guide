@@ -64,7 +64,7 @@ Getting pushed into the E&S market isn't automatically a disaster. It's a differ
 
 First, verify the carrier's financial rating. AM Best ratings are publicly searchable. An A-rated E&S carrier is a fundamentally different proposition than a B or unrated one. Given the absence of guaranty fund protection, financial strength isn't optional due diligence.
 
-Second, read the exclusions list before the [declarations page](/insurance-policy-declarations-page/). In a standard policy, you read what's covered. In a manuscripted E&S policy, what's excluded matters more. Look specifically for how the policy treats water damage, roof age, and ordinance-or-law coverage. These three are where I saw the most claim disputes.
+Second, read the exclusions list before the [declarations page](/insurance-policy-declarations-page/). In a standard policy, you read what's covered. In a manuscripted E&S policy, what's excluded matters more. Look specifically for how the policy treats water damage, roof age, and ordinance-or-law coverage. These three are common sources of claim disputes because the insurer writes its own wording. Check whether water damage is limited to sudden and accidental events, whether older roofs are paid at depreciated value or excluded, and whether the policy pays extra to rebuild to current building codes. Ask your agent to point to the exact clause for each.
 
 Third, ask your agent explicitly: is this carrier admitted in my state or not? Agents are required to disclose this, but they don't always volunteer it. If they can't answer cleanly, that's a problem.
 

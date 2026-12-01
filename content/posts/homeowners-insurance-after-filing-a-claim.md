@@ -46,7 +46,7 @@ What happens next falls into three categories: your premium goes up, your policy
 | Non-Renewal | Insurer declines to renew at policy expiration | 30-60 days notice before expiration | Shop for new insurer before coverage lapses |
 | Mid-Term Cancellation | Insurer terminates during active policy | Immediate (with notice) | Only legal for non-payment, fraud, or material misrepresentation; contact state insurance department if improper |
 
-There's no universal formula here. I want to be straight with you about that. Premium increases after a claim vary significantly based on your insurer, your state's regulations, the type and size of the claim, and your prior claims history. What I can tell you from years of working with these systems is that the increase is almost never zero.
+There's no universal formula here, so be wary of anyone who quotes a flat percentage. Premium increases after a claim vary significantly based on your insurer, your state's regulations, the type and size of the claim, and your prior claims history. Expect some increase in most cases, and ask your insurer directly how much of any renewal change is tied to the claim and how long it will stay on your account.
 
 The type of claim matters enormously. Weather-related claims, like wind damage from a named storm, are often treated differently from what insurers call "attritional" losses: plumbing failures or accidental fires. A hurricane isn't your fault, but a pipe that burst because it wasn't insulated might indicate a maintenance issue.
 

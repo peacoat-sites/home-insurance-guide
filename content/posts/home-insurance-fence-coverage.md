@@ -52,7 +52,7 @@ Standard homeowner policies (HO-3 is the most common form in the U.S.) cover fen
 
 Sounds fine, right? That $35,000 isn't just for your fence. It has to cover your detached garage, your shed, your pool enclosure, any retaining walls, your pergola, and anything else on your property that isn't the main house. If a tornado decides to remodel your backyard all at once, $35,000 can disappear fast.
 
-Here's the part nobody mentions: some policies layer sublimits on top of that. I've reviewed policies that cap fence coverage specifically at $500 or $1,000, regardless of what your Coverage B total says. These sublimits are legal, they're common in budget-tier policies, and they're almost never mentioned during the sales process. Pull out your declarations page right now and look for a line that says something like "fence" or "outdoor structures" with a separate dollar cap next to it. If you see one, that's the number that matters, not the big Coverage B figure.
+Here's the part nobody mentions: some policies layer sublimits on top of that. Some policies cap fence coverage specifically at $500 or $1,000, regardless of what your Coverage B total says. These sublimits are legal, they're common in budget-tier policies, and they're almost never mentioned during the sales process. Pull out your declarations page right now and look for a line that says something like "fence" or "outdoor structures" with a separate dollar cap next to it. If you see one, that's the number that matters, not the big Coverage B figure.
 
 ## What Causes of Damage Are Actually Covered
 
@@ -68,7 +68,7 @@ One more thing: neighbor situations. If your neighbor's tree falls on your fence
 
 Let me be direct: the coverage gaps around fences are worse than most people expect, and the insurance industry has no incentive to advertise them.
 
-**The deductible problem.** If your fence takes $1,800 in wind damage and you have a $2,000 deductible, you're paying out of pocket regardless of your coverage limits. Fences are one of those claims where the math often doesn't justify filing, because even if you're covered, the claim can affect your rates for years. A lot of adjusters I worked with privately advised homeowners to think hard before filing anything under about $3,000 to $4,000 in damage. That range shifts depending on your state and insurer, but the principle holds.
+**The deductible problem.** If your fence takes $1,800 in wind damage and you have a $2,000 deductible, you're paying out of pocket regardless of your coverage limits. Fences are one of those claims where the math often doesn't justify filing, because even if you're covered, the claim can affect your rates for years. A reasonable rule of thumb is to think hard before filing anything under about $3,000 to $4,000 in damage. That range shifts depending on your state and insurer, but the principle holds. Before you decide, get a repair estimate and ask your agent how a claim could affect your renewal.
 
 **Replacement cost vs. actual cash value.** If your policy settles other structures at actual cash value rather than replacement cost, you'll get a depreciation haircut on your fence payout. A 10-year-old wood privacy fence that costs $8,000 to replace might get valued at $3,500 after depreciation. Check your policy language for "ACV" versus "RCV" on Coverage B specifically. Some policies offer replacement cost on the dwelling but ACV on other structures.
 
@@ -80,7 +80,7 @@ The [NAIC's consumer resources](https://www.naic.org/) have a useful breakdown o
 
 ## How to Actually Protect Yourself
 
-Keep a home inventory that includes your fence: photos, measurements, the year it was installed, and what you paid (or an estimate of replacement cost today). I keep mine in a fire-rated document safe and also backed up digitally. If you need to file a claim, this documentation is the difference between a smooth settlement and a three-week back-and-forth with an adjuster who's skeptical of your $9,000 replacement estimate.
+Keep a home inventory that includes your fence: photos, measurements, the year it was installed, and what you paid (or an estimate of replacement cost today). Store it in a fire-rated document safe and back it up digitally, such as in cloud storage. If you need to file a claim, this documentation is the difference between a smooth settlement and a three-week back-and-forth with an adjuster who's skeptical of your $9,000 replacement estimate.
 
 If you have an expensive fence, a long perimeter, or a specialty fence like wrought iron or vinyl plank, ask your agent specifically about your Coverage B sublimits and whether you can buy an endorsement to increase them. The cost is usually modest, maybe $15 to $40 a year, and it's worth it. Don't wait until after the storm.
 

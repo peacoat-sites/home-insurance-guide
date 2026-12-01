@@ -36,7 +36,7 @@ Smart home discounts are genuinely available from most major carriers today, but
 
 ## Where the money actually hides
 
-Here's what I tell people when they ask where to start: water. Not security cameras, not smart locks. Water.
+If you're wondering where to start, start with water. Not security cameras, not smart locks. Water.
 
 [Water damage](/does-homeowners-insurance-cover-water-damage/) is the single largest driver of homeowner claims by volume. According to the Insurance Information Institute, water damage and freezing account for nearly 24% of all homeowner claims, and the average payout per water claim has climbed past $12,000 in recent loss years. Insurers know this. Their actuaries have run the numbers on how much a $35 leak sensor changes their expected loss on a given property. The answer is: enough to give you a discount for installing one.
 

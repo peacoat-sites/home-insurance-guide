@@ -20,7 +20,7 @@ faqs:
  - q: "What's the difference between an HO-3 and an HO-5?"
    a: "The HO-5 covers personal property on an open perils basis, the same way the HO-3 covers your dwelling. So your belongings get broader protection. HO-5 policies are typically more expensive and aren't available in every market, but they're worth asking about if you have a lot of high-value contents."
  - q: "My insurer offered me a much lower dwelling coverage limit. Should I take it?"
-   a: "Be cautious. Insurers sometimes suggest limits that satisfy mortgage requirements without actually covering a full rebuild. Get an independent replacement cost estimate or ask your agent to run a replacement cost calculator. Being underinsured on Coverage A is one of the most painful things I watched happen to people after major losses."
+   a: "Be cautious. Insurers sometimes suggest limits that satisfy mortgage requirements without actually covering a full rebuild. Get an independent replacement cost estimate or ask your agent to run a replacement cost calculator. Being underinsured on Coverage A is one of the most painful gaps after a major loss, because you pay the difference between the policy limit and the actual rebuild cost out of pocket. Recheck the limit at every renewal, and ask whether your policy includes extended replacement cost or guaranteed replacement cost, which can add a cushion if construction prices rise."
  - q: "Does the HO-3 cover my home-based business?"
    a: "Generally, no. Business equipment has a very low sub-limit under standard policies, and business liability isn't covered at all. If you run any kind of business from home, even part-time, ask specifically about a home business endorsement or a separate business owner's policy."
 lastmod: 2026-07-08

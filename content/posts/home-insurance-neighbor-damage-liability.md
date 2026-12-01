@@ -37,7 +37,7 @@ Most people assume that if your property damages your neighbor's, you automatica
 
 Here's the standard position: each party's own insurance covers their own property. Your neighbor's tree falls on your fence? Your homeowner's policy pays for your fence repair (minus your deductible). Their policy isn't involved unless they were clearly negligent, which means they knew the tree was dead or diseased and did nothing about it.
 
-I tell people this is the hardest part to swallow, because it feels unfair. You did nothing wrong. A tree from next door destroyed your shed. Now you're eating a $1,000 deductible? Yes. That's how the system is designed.
+This is the hardest part to swallow, because it feels unfair. You did nothing wrong. A tree from next door destroyed your shed. Now you're eating a $1,000 deductible? Yes. That's how the system is designed. Before you file, compare your repair estimate to your deductible, since a small loss may not be worth a claim at all.
 
 The negligence piece matters enormously. If you sent your neighbor a certified letter six months ago warning them about that rotting oak and they ignored it, you may have a legitimate liability claim against them. Keep documentation. Always. I'd genuinely recommend picking up a fireproof document safe like the [AmazonBasics Fireproof Document Bag](https://www.amazon.com/s?k=fireproof+document+bag) (the site may earn a commission on that link) to store certified mail receipts, photos, written warnings, anything that establishes a timeline.
 
@@ -51,7 +51,7 @@ Your retaining wall collapses and crushes your neighbor's car. An engineer deter
 
 What liability coverage won't do: it won't cover intentional acts. It also won't cover damage to your own property. And it won't substitute for a neighborly conversation. Small claims can spiral into litigation when communication breaks down and legal costs mount.
 
-One thing I see people get confused about: your liability coverage follows you personally, not just your home. If you're doing yardwork and accidentally throw a rock through their window with your mower, that's a liability situation too, not just a property damage claim against your own dwelling coverage.
+People often get confused on one point: your liability coverage follows you personally, not just your home. If you're doing yardwork and accidentally throw a rock through their window with your mower, that's a liability situation too, not just a property damage claim against your own dwelling coverage.
 
 ## The Negligence Test: Where Every Disputed Claim Lives
 
@@ -75,7 +75,7 @@ If you have a large tree near the property line, get it inspected by a certified
 
 If you're worried about a neighbor's tree, send a polite written notice. Not aggressive, just documented. Email works, but certified mail is better. If something does happen later, you'll want proof you raised it.
 
-[Water leak sensors](https://www.amazon.com/s?k=water+leak+sensor) are worth mentioning here too, even if they're not strictly a neighbor-damage issue. Slow leaks that migrate into a shared wall or basement are one of the messier liability situations I saw regularly. (The site may earn a commission.) Catch your own leak before it becomes your neighbor's water damage claim.
+[Water leak sensors](https://www.amazon.com/s?k=water+leak+sensor) are worth mentioning here too, even if they're not strictly a neighbor-damage issue. Slow leaks that migrate into a shared wall or basement are one of the messier liability situations a homeowner can face. (The site may earn a commission.) Catch your own leak before it becomes your neighbor's water damage claim.
 
 Most people don't spend five minutes thinking about neighbor damage liability until they're already in the middle of a claim. But a $25 conversation with your insurance agent at renewal, asking specifically about your liability limits and how your policy handles tree and fence disputes, is genuinely worth your time. Ask them to walk you through a scenario. See if they can answer it clearly. If they can't, that tells you something too.
 

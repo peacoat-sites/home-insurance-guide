@@ -25,7 +25,7 @@ author_title: "Claims"
 author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-A woman I spoke with a few years ago had a basement full of vintage baseball cards, including a 1952 Topps Mickey Mantle she'd inherited from her father. Worth somewhere in the neighborhood of $50,000 to $80,000, depending on grading. She had homeowner's insurance. She assumed she was covered. After a burst pipe soaked the basement, she found out her policy had a $2,500 sublimit on collectibles.
+Say a collector has a basement full of vintage baseball cards, including a 1952 Topps Mickey Mantle inherited from a parent. Depending on grading, a card like that could be worth somewhere in the neighborhood of $50,000 to $80,000. The collector has homeowner's insurance and assumes the cards are covered. Then a burst pipe soaks the basement, and the claim reveals a $2,500 sublimit on collectibles. This is a hypothetical, but the gap it shows is real, and you can check for it today by finding the sublimits section of your policy and comparing it to what your collection is worth.
 
 That's not unusual. That's actually standard.
 
@@ -46,7 +46,7 @@ Here's the blunt version: standard homeowner's policies are bad at covering coll
 
 The first problem is sublimits. Most policies cap coverage for specific categories of property well below what you might assume. According to the Insurance Information Institute, many standard policies cap [jewelry coverage](/home-insurance-jewelry-coverage/) at $1,500 and don't cover collectibles as a defined category at all. Coins and currency often get their own even lower sublimit. What falls under "collectibles" varies by insurer, and some policies don't define it at all, which creates its own set of problems at claim time.
 
-Actual cash value versus replacement cost is the second problem. Even if your collectibles aren't hitting a sublimit, your policy might pay actual cash value instead of replacement cost. For a 1965 Fender Stratocaster or a graded CGC 9.8 comic, "actual cash value" after depreciation can be a fraction of what you'd pay to replace it today. I reviewed claims for over a decade, and I watched people get paid out on guitars and vintage cameras at prices that hadn't existed in the market for twenty years.
+Actual cash value versus replacement cost is the second problem. Even if your collectibles aren't hitting a sublimit, your policy might pay actual cash value instead of replacement cost. For a 1965 Fender Stratocaster or a graded CGC 9.8 comic, "actual cash value" after depreciation can be a fraction of what you'd pay to replace it today. Payouts can also lag the market for vintage guitars and cameras, since the insurer may rely on dated pricing or a depreciation formula. Ask your insurer how it values collectibles, and whether it will pay current market value, before you need to file a claim.
 
 Then there's the theft exclusion gap. Mysterious disappearance, meaning you can't prove something was stolen, is frequently excluded. You noticed the card is gone. You're not sure when. No forced entry. That's often not covered.
 

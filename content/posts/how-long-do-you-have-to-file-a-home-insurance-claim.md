@@ -28,7 +28,7 @@ faqs:
 
 Most people don't think about the claims deadline until they're already past it. You've just dealt with a [burst pipe](/does-home-insurance-cover-a-burst-pipe/), a tree through your roof, or a break-in, and filing paperwork is the last thing on your mind. Then, weeks later, you finally sit down to call your insurer and someone mentions "the filing window" in a tone that makes your stomach drop. You might be wondering: did I wait too long? How long did I actually have?
 
-Here's what I tell people: the answer is more complicated than insurers tend to let on, and the industry does not exactly advertise where the traps are.
+Here's the key point: the answer is more complicated than insurers tend to let on, and the industry does not exactly advertise where the traps are.
 
 The short version is that most homeowner policies require you to file "promptly" or "within a reasonable time." In practice, that typically means somewhere between 30 days and two years, depending on your state, your insurer, and the specific language in your policy. But that range is almost useless on its own, because the real deadline risk isn't usually at the outer edge. It's in the middle, where damage is documented poorly, evidence disappears, and your insurer gains leverage.
 
@@ -59,15 +59,15 @@ One critical distinction that trips people up: the deadline to *file your claim*
 
 ## What "Failure to Mitigate" Actually Means for Your Claim
 
-This is the mechanism insurers use most often when a delayed claim comes in, and I wish someone had explained it to me plainly before I started reviewing claims instead of learning it from the inside.
+This is the mechanism insurers use most often when a delayed claim comes in, and it helps to understand it plainly before you ever need to file.
 
 Every homeowner policy requires you to take reasonable steps to prevent further damage after a loss. This is called the duty to mitigate. If your roof takes a hit in a storm and you don't cover it with a tarp, and then interior [water damage](/does-homeowners-insurance-cover-water-damage/) gets worse over the next three weeks while you're deciding whether to file, your insurer can argue that a portion of the damage is your fault, not the storm's. They're often right, legally.
 
-Scenario: A reader in suburban Atlanta contacted me after her adjuster reduced a $34,000 water claim to $19,000. She'd had a pipe burst in January, cleaned up what she could, then waited six weeks to file because she thought the damage "wasn't that bad." By the time an adjuster saw the subfloor, mold had established itself in three rooms. The insurer classified the mold remediation as a separate, partially excluded loss caused by her delayed action. She fought it, got back another $6,000, but never recovered the full amount. → The lesson: filing fast protects the full value of your claim, not just your eligibility.
+Example: Say a homeowner in suburban Atlanta has a pipe burst in January, cleans up what she can, then waits six weeks to file because the damage "wasn't that bad." By the time an adjuster sees the subfloor, mold has taken hold in three rooms. The insurer treats the mold remediation as a separate, partially excluded loss caused by the delay, and a $34,000 water claim gets reduced to $19,000. She disputes it and wins back another $6,000, but never recovers the full amount. The lesson: filing fast protects the full value of your claim, not just your eligibility. (The figures in this example are hypothetical.)
 
-Even if your policy technically allows 60 or 90 days to file, waiting that long is almost never in your interest. Document the damage the same day it happens. Take timestamped photos. Put your emergency tarp purchase on a credit card so you have a receipt. These details sound tedious, and they absolutely saved claims I reviewed.
+Even if your policy technically allows 60 or 90 days to file, waiting that long is almost never in your interest. Document the damage the same day it happens. Take timestamped photos. Put your emergency tarp purchase on a credit card so you have a receipt. These details sound tedious, but they give an adjuster proof of when the damage happened and that you acted quickly to limit it, which is exactly what a delayed claim is judged on.
 
-(A decent [waterproof document safe](https://www.amazon.com/s?k=waterproof+document+safe) to store your policy, inventory, and receipts in one place is about $50-80 on Amazon. The site may earn a commission on purchases. It's one of the few home preparedness purchases I'd actually call worth it.)
+(A decent [waterproof document safe](https://www.amazon.com/s?k=waterproof+document+safe) to store your policy, inventory, and receipts in one place is about $50-80 on Amazon. The site may earn a commission on purchases. Keeping those papers together and protected is one of the cheaper ways to be ready before a loss.)
 
 ## When Deadlines Get Extended
 

@@ -26,7 +26,7 @@ faqs:
     a: "Sometimes, but not always. Lenders typically require coverage at least equal to the replacement cost of the structure, and some specify that certain perils must be included. An HO-1's exclusion of water damage from plumbing may specifically conflict with lender requirements. Check your loan agreement and ask the lender directly before assuming an HO-1 qualifies."
 ---
 
-Most homeowners I talked to during my adjuster years had never heard of an HO-1 policy. That's not an accident. By the time I was processing claims in the mid-2000s, HO-1 policies had already been discontinued by most major insurers across the country, quietly shelved because even the companies selling them knew the coverage was too thin to be practical. And yet people still ask about them, still sometimes find them offered in hard-to-insure markets, and still make the mistake of thinking "basic" means "good enough."
+Most homeowners have never heard of an HO-1 policy. That's not an accident. HO-1 policies have been discontinued by most major insurers across the country, quietly shelved because even the companies selling them knew the coverage was too thin to be practical. And yet people still ask about them, still sometimes find them offered in hard-to-insure markets, and still make the mistake of thinking "basic" means "good enough." If a policy is described as basic, ask for the list of covered perils in writing before you compare prices.
 
 An HO-1 policy typically covers only 11 [named perils](/homeowners-insurance-named-perils-vs-open-perils/), compared to the 16 covered by the standard HO-3 that most Americans carry today. That gap doesn't sound dramatic until you realize the missing five perils include things like falling objects, weight of ice and snow, and accidental discharge of water from plumbing. Translation: if a pipe bursts in January and floods your kitchen, an HO-1 says that's your problem.
 
@@ -40,7 +40,7 @@ The HO-1 is what the industry calls a "named perils" policy, which means coverag
 
 What surprises most people is what's not there. No coverage for falling objects, so the tree limb that punches through your roof during a storm but doesn't cause a fire? Probably excluded. No weight of ice or snow coverage. No accidental water discharge from appliances or plumbing. No freezing of pipes. No sudden collapse of a building structure.
 
-I processed a claim once where a family had an HO-2 (one step up) and their dishwasher supply line failed while they were on vacation. The resulting [water damage](/does-homeowners-insurance-cover-water-damage/) ran to just over $14,000 in repairs. Covered under HO-2 because "accidental discharge" was listed. Under an HO-1, that family would have written a check themselves. That specific scenario is why the gap between these policy forms is not theoretical.
+Say a family has an HO-2 (one step up) and their dishwasher supply line fails while they are on vacation. The resulting [water damage](/does-homeowners-insurance-cover-water-damage/) runs to $14,000 in repairs in this example. It would be covered under HO-2 because "accidental discharge" is listed. Under an HO-1, that family would write the check themselves. That scenario is why the gap between these policy forms is not theoretical.
 
 ## The Peril Comparison You Actually Need
 
@@ -74,17 +74,17 @@ HO-3 is the form that covers your house's structure on an "open perils" basis, m
 
 This is where it gets interesting. The HO-1 wasn't killed off because it stopped working legally. It persists because there are situations where it's the only product a carrier is willing to issue. Think vacant homes awaiting sale, deeply distressed properties in high-risk zip codes, or owners who've had multiple claims and can't qualify for standard underwriting. In those situations, an HO-1 from a surplus lines carrier (or a regional company still writing them) is often the only thing standing between a homeowner and zero coverage.
 
-What surprised me in my research was how often this comes up in coastal and inland flood-prone markets. A homeowner who's had two claims in three years might find their standard carrier drops them at renewal. Surplus lines markets step in, but the product they offer sometimes resembles an HO-1 in scope even if it carries a different name. Patricia's situation in Mississippi was exactly this: two wind-related claims in four years, and the only renewal offer she got was a bare-bones named-perils form from a carrier she'd never heard of, at a premium only $200 less per year than she'd been paying for her HO-3.
+This situation comes up often in coastal and inland flood-prone markets. A homeowner who's had two claims in three years might find their standard carrier drops them at renewal. Surplus lines markets step in, but the product they offer sometimes resembles an HO-1 in scope even if it carries a different name. Picture a hypothetical homeowner in Mississippi with two wind-related claims in four years. The only renewal offer is a bare-bones named-perils form from an unfamiliar carrier, at a premium only $200 less per year than the HO-3 she had been paying for. Before accepting any offer like that, ask whether it is named perils or open perils on the structure, and compare the price difference to what a single excluded claim could cost.
 
 That's the part that should make you skeptical. An HO-1 that costs only 15-20% less than an HO-3 is a bad deal almost by definition.
 
 ## The Real Cost Calculation
 
-Premiums for HO-1 policies vary widely and I don't have good apples-to-apples numbers across states, so I can't give you a confident average. What I can tell you from experience: the discount relative to an HO-3 is rarely as large as people expect, often somewhere between $150 and $400 annually depending on the home's value and location. Meanwhile, the [coverage gap](/home-insurance-coverage-gap/) on a single mid-size water damage or falling object claim can run $8,000 to $25,000 out of pocket.
+Premiums for HO-1 policies vary widely and there are no reliable apples-to-apples numbers across states, so a confident average isn't possible. What can be said is that the discount relative to an HO-3 is often smaller than people expect. As a rough example, it might fall between $150 and $400 annually depending on the home's value and location. Meanwhile, the [coverage gap](/home-insurance-coverage-gap/) on a single mid-size water damage or falling object claim can run $8,000 to $25,000 out of pocket.
 
 Run that math. Three years of $300 savings is $900. One excluded claim costs you multiples of that.
 
-Worked examples, based on industry claim data and my own file experience:
+Here are three hypothetical worked examples. The figures are illustrations, not averages:
 
 Homeowner with HO-1 in Ohio, ice storm causes roof collapse from snow load → Peril not covered → $18,200 repair bill paid out of pocket.
 

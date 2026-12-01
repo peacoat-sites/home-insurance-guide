@@ -78,7 +78,7 @@ Three of the most common and expensive causes of home damage aren't in your stan
 
 **Earthquake insurance** is a separate policy or endorsement. California treats it so seriously the California Earthquake Authority exists as a public option. But earthquakes happen in places people don't expect, including the New Madrid Seismic Zone running through the central US, and most homeowners there have no earthquake coverage.
 
-**Sewer or water backup** caused enormous claims during my time handling them. A backed-up sewer line or failed sump pump pushes sewage up through drains and into your finished basement. Your standard policy doesn't cover it. A water backup endorsement typically costs $50-100 per year and covers $10,000-$25,000 in damage depending on the policy. It's cheap insurance against something genuinely disgusting and expensive. Pair it with a [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor) near your water heater and washing machine, and you've cut your risk meaningfully.
+**Sewer or water backup** is a common source of large, surprising claims. A backed-up sewer line or failed sump pump pushes sewage up through drains and into your finished basement. Your standard policy doesn't cover it. A water backup endorsement typically costs $50-100 per year and covers $10,000-$25,000 in damage depending on the policy. It's cheap insurance against something genuinely disgusting and expensive. If you have a finished basement, ask your agent what the endorsement limit is and whether it also covers a sump pump that fails. Pair it with a [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor) near your water heater and washing machine, and you've cut your risk meaningfully.
 
 ---
 

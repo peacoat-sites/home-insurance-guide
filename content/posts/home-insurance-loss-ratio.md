@@ -26,7 +26,7 @@ faqs:
     a: "It means the company paid out more in claims than it collected in premiums for that period. Insurers can survive this if their investment portfolio and reserves are strong, but sustained combined ratios above 100% usually lead to significant rate filings, coverage changes, or in serious cases, withdrawal from certain markets."
 ---
 
-Most policyholders never hear the phrase "loss ratio" until they're sitting across from me, confused about why their premium jumped 23% after they filed a single claim. Or sometimes not even after a claim. That's when the questions start.
+Most policyholders never hear the phrase "loss ratio" until they open a renewal notice and wonder why their premium jumped 23% after a single claim. Or sometimes not even after a claim. That's when the questions start.
 
 You might be wondering what any of this has to do with your bill. The honest answer: more than your insurer will ever volunteer. Loss ratio is one of the numbers that drives pricing decisions, underwriting appetite, and in some cases, whether a company keeps offering coverage in your state at all. Understanding it won't make you an actuary, but it might save you from some expensive surprises.
 
@@ -44,7 +44,7 @@ What does a high loss ratio mean for you specifically? When a carrier's book of 
 
 ## The Range That Should Make You Ask Questions
 
-Here's what I tell people who ask me to decode their insurer's financial health: the loss ratio alone isn't enough. You need context.
+If you want to judge an insurer's financial health, the loss ratio alone isn't enough. You need context, such as complaint ratios, multi-year trends, and the carrier's recent rate filings.
 
 | Loss Ratio Range | What It Often Signals | What to Watch For |
 |---|---|---|
@@ -59,7 +59,7 @@ A loss ratio below 40% can warrant closer scrutiny. It could mean excellent risk
 
 ## How It Affects Your Premium (Even When You Did Nothing Wrong)
 
-This is the part that frustrates people most, and honestly, it frustrated me too even when I understood the mechanics.
+This is the part that frustrates people most, even once they understand the mechanics: you can do everything right and still pay more.
 
 Your individual risk is only part of what determines your rate. Insurers pool risk by geography, property type, and coverage tier. If your carrier is getting crushed by wildfire claims in one region or hail claims in another, they may spread that cost across the entire portfolio. You can be a 15-year customer with zero claims and still see a 19% rate increase because your carrier's statewide homeowner loss ratio crossed 80%.
 

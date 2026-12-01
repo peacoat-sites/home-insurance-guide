@@ -42,7 +42,7 @@ You might be wondering what exactly the declarations page even is, since insurer
 | Standard Deductible | Most claim types | Varies | Compare across policies; don't focus only on premium |
 | Wind/Hurricane Deductible | Hurricane or wind damage | % of dwelling coverage (e.g., 2%) | Percentage-based; calculate actual dollar amount for your home value |
 
-The top section seems obvious but contains a few traps. Your name and address should exactly match your mortgage documents. An error there, like a misspelling or an old address, can create headaches during a claim. Same goes for the policy period: check the start and end dates every single renewal. I reviewed claims where people assumed their policy had renewed automatically when it hadn't. They were uninsured.
+The top section seems obvious but contains a few traps. Your name and address should exactly match your mortgage documents. An error there, like a misspelling or an old address, can create headaches during a claim. Same goes for the policy period: check the start and end dates every single renewal. Don't assume a policy renewed automatically. If a renewal payment is missed or a renewal notice goes to the wrong address, coverage can lapse, and a loss after the end date means you are uninsured. Confirm the new dates in writing or in your insurer's online account each term.
 
 Below the basics, you'll find the coverage amounts broken out by category. This is where most people's eyes glaze over, and that's a problem, because these numbers set the ceiling on what you'll ever collect.
 
@@ -58,7 +58,7 @@ Below the basics, you'll find the coverage amounts broken out by category. This 
 
 ## The Deductible Section Deserves More Attention Than It Gets
 
-Here's what I tell people who are comparing policies: don't just look at the premium. Look at every deductible listed on the declarations page, because there's often more than one.
+When you compare policies, don't just look at the premium. Look at every deductible listed on the declarations page, because there's often more than one.
 
 Your standard deductible applies to most claims. But in many states, especially along the Gulf Coast, Atlantic seaboard, and in tornado-prone areas, there's a separate wind or hurricane deductible. It's usually expressed as a percentage of your dwelling coverage, not a flat dollar amount. A 2% hurricane deductible on a $400,000 home means you're paying the first $8,000 of any hurricane claim out of pocket. That number should be on your declarations page, and if you live in a high-risk area, it absolutely warrants a conversation with your agent before you sign.
 
@@ -78,7 +78,7 @@ These exclusions won't jump out at you on the declarations page because the decl
 
 The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) publishes consumer guides that are genuinely useful for understanding what standard homeowner policies do and don't cover. Worth bookmarking.
 
-I've also seen homeowners assume their declarations page covered jewelry, art, or firearms at full replacement value. It usually doesn't, not without a separate rider or endorsement called a "scheduled personal property" addition. High-value items need to be listed and appraised separately.
+Many homeowners assume their declarations page covers jewelry, art, or firearms at full replacement value. It usually doesn't, not without a separate rider or endorsement called a "scheduled personal property" addition. High-value items need to be listed and appraised separately. Check your policy for sublimits on these categories, and ask your agent what a scheduled item would cost to add.
 
 One practical move: build a home inventory before you need it. Apps like Encircle or the NAIC's free home inventory app let you document your belongings with photos and receipts. A [fireproof document safe](https://www.amazon.com/s?k=fireproof+document+safe&tag=contentportfo-20) is also worth having for storing physical copies of your declarations page alongside your other important documents. *(As an Amazon Associate this site earns from qualifying purchases.)*
 

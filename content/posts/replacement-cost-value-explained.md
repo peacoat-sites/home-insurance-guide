@@ -15,7 +15,7 @@ slug: "replacement-cost-value-explained"
 affiliate_disclosure: true
 faqs:
   - q: "Is replacement cost value the same as my home's market value?"
-    a: "No, and this is probably the single most common misconception I encountered in 14 years of claims work. Market value includes land, location, school districts, and comparable sales. Replacement cost only reflects what it costs to rebuild the physical structure. In expensive real estate markets, your rebuild cost may be far lower than market value. In rural areas or places with high labor costs, it can sometimes exceed the sale price."
+    a: "No, and this is one of the most common misconceptions about dwelling coverage. Market value includes land, location, school districts, and comparable sales. Replacement cost only reflects what it costs to rebuild the physical structure. In expensive real estate markets, your rebuild cost may be far lower than market value. In rural areas or places with high labor costs, it can sometimes exceed the sale price."
   - q: "How do I know if my current dwelling limit is high enough?"
     a: "The quickest check is to take your home's square footage and multiply by the current local construction cost per square foot (your insurer or a local builder can give you a rough figure). If your limit is lower than that product, you're underinsured. A more thorough approach is requesting a formal replacement cost estimator from your insurer or hiring an independent appraiser. Do this especially if you haven't reviewed your limits since before 2022."
   - q: "Will my insurer automatically update my coverage limit?"
@@ -38,7 +38,7 @@ Here's what I want you to actually understand by the time you finish reading thi
 
 Let me show you the split plainly, because most agents gloss over it at the sale.
 
-**Actual Cash Value (ACV)** pays you what the destroyed item was worth at the moment it was destroyed, after depreciation. Your 18-year-old roof had a useful life of maybe 25 years. Insurers will typically calculate it as having lost 72% of its value. If a new roof costs $22,000, an ACV policy might write you a check for around $6,160. The other $15,840 comes out of your pocket. (These percentages vary by insurer and state, but that math is close to what I saw routinely.)
+**Actual Cash Value (ACV)** pays you what the destroyed item was worth at the moment it was destroyed, after depreciation. Say your 18-year-old roof had a useful life of maybe 25 years. Insurers will typically calculate it as having lost 72% of its value. If a new roof costs $22,000, an ACV policy might write you a check for around $6,160. The other $15,840 comes out of your pocket. (These percentages vary by insurer and state, so treat this as an example and ask your insurer how it calculates roof depreciation.)
 
 **Replacement Cost Value (RCV)** pays to replace the roof at today's cost, no depreciation deduction. Same $22,000 loss, you get $22,000, minus your deductible.
 
@@ -88,7 +88,7 @@ The math usually favors extended coverage if you're in a market with supply-cons
 
 ## What Most People Don't Know to Ask
 
-A few things I never saw adequately disclosed at the point of sale:
+A few things are often not explained clearly at the point of sale:
 
 **Inflation guard endorsements** automatically increase your coverage limit each year by a percentage (often 4-8%) to track construction cost inflation. Many policies offer this. Very few agents proactively explain it. Ask if yours has one, and if not, whether you can add it. Without it, you're responsible for manually updating your limit every year, and almost no one does.
 

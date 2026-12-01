@@ -46,7 +46,7 @@ Unlike auto insurance, where certain discounts follow fairly consistent patterns
 
 Some insurers offer a flat percentage off your premium, typically 5% to 15%. Others waive or reduce your deductible for claims filed while a servicemember's deployed. A few hold your rate steady even if your home sits empty during deployment, which actually matters because unoccupied homes are underwriting risk. Some policies will exclude coverage or spike rates if you're gone longer than 30 to 60 days.
 
-I watched the deployed-home situation trip people up constantly. A family files a claim after a pipe bursts while the servicemember's overseas and the spouse is staying with family for a stretch. The insurer points to a vacancy clause. That clause won't be in the marketing brochure. It's on page 14 of your actual policy document.
+The deployed-home situation trips up many military families. Say a pipe bursts while the servicemember is overseas and the spouse is staying with family for a stretch. The family files a claim, and the insurer points to a vacancy clause. That clause won't be in the marketing brochure. It's on page 14 of your actual policy document. Before a deployment, find the vacancy or unoccupancy language in your policy, note how many days it allows, and ask your insurer in writing whether a spouse staying elsewhere counts as vacancy.
 
 A few insurers have partnered with military-specific organizations for bundled coverage deals. Some USAA members get access to home policies with features the general public can't touch. I'm not endorsing any particular company, but if you're eligible for a credit union or military association-based insurer, get a quote. Not necessarily because the discount will be huge, but because the coverage terms often actually fit military family life better.
 
@@ -72,7 +72,7 @@ Ask these exact questions, either on the phone or in an email so you have a reco
 4. How do you handle coverage continuity during a PCS move?
 5. What's your policy on personal property stored off-premises?
 
-Getting answers in writing matters. What a phone agent tells you doesn't bind the insurer the same way a policy endorsement does. I saw this lead to denied claims more times than I care to remember.
+Getting answers in writing matters. What a phone agent tells you doesn't bind the insurer the same way a policy endorsement does. If a claim is denied, a verbal promise is hard to prove, while a written endorsement is part of your contract. Ask for any agreed coverage change to be added as an endorsement, and keep the email or confirmation with your policy documents.
 
 If you're comparing quotes, check the [IBHS home fortification guides](https://ibhs.org/) before you renew. Homes meeting certain wind or hail resistance standards sometimes qualify for additional premium reductions stacked on top of any military discount. It's not glamorous, but neither is paying $400 more per year than you need to.
 

@@ -27,7 +27,7 @@ faqs:
 
 Most landlords buying a dwelling fire policy have no idea that the "fire" in the name is largely a historical accident. Today these policies cover far more than fire, and in some cases far less than a standard homeowner policy in ways that will absolutely blindside you at claim time.
 
-I'll be honest: I didn't fully appreciate this distinction until my third year adjusting claims, when I had to explain to a landlord in central Ohio why his rental's burst pipe wasn't covered under his DP-1 policy. He was furious. He'd paid premiums for six years, never filed a claim, and assumed he had something resembling comprehensive coverage. He didn't. He had the cheapest dwelling fire form available, and it covered exactly what the insurer needed to list on the declarations page to satisfy the mortgage lender. Nothing more.
+The distinction is easy to miss, and it often surfaces at claim time. Picture a landlord with a rental in central Ohio who has paid premiums on a DP-1 policy for six years without filing a claim. A pipe bursts, and the claim is denied, because DP-1 is a named-peril form and sudden water discharge is not on its short list. He assumed he had something close to comprehensive coverage. He had the cheapest dwelling fire form available, which covers little beyond what a mortgage lender requires to see on the declarations page. This is a hypothetical example, but the pattern is common. Before you renew, read the list of covered perils on your form and check whether water damage is on it.
 
 That's the conversation I want to have here.
 
@@ -43,11 +43,11 @@ The "fire" name comes from the 1943 New York Standard Fire Policy, which was the
 
 Here's where I want to slow down, because this is where people get hurt.
 
-**DP-1** is a named-peril policy covering a short list of causes: fire, lightning, and internal explosion. Some carriers add windstorm, hail, smoke, vandalism, and a few others as endorsements, but the base form is brutally narrow. It almost always pays on an actual cash value (ACV) basis, meaning depreciation gets subtracted from your claim payment. A 15-year-old roof that burns? You might get 40 cents on the dollar. I've seen this play out dozens of times. The landlord expected a check for $28,000 and got $11,400.
+**DP-1** is a named-peril policy covering a short list of causes: fire, lightning, and internal explosion. Some carriers add windstorm, hail, smoke, vandalism, and a few others as endorsements, but the base form is brutally narrow. It almost always pays on an actual cash value (ACV) basis, meaning depreciation gets subtracted from your claim payment. A 15-year-old roof that burns? You might get 40 cents on the dollar. For example, a landlord who expects a check for $28,000 could receive $11,400 once depreciation is applied. Ask your carrier how depreciation is calculated before you buy.
 
 **DP-2** is still named-peril but covers 18 specific perils including those water-related losses that catch people off guard (sudden and accidental discharge, but not flood). Most DP-2 policies pay replacement cost value (RCV) on the dwelling, which is a significant upgrade. This is where a lot of landlords land, and for many it's a reasonable balance.
 
-**DP-3** is the broadest form: open-peril on the dwelling structure (covered unless specifically excluded), named-peril on contents. This is essentially the landlord equivalent of an HO-3. It costs more, but what surprised me when I dug into loss data is how much the claim experience differs between DP-1 and DP-3 customers. A lot.
+**DP-3** is the broadest form: open-peril on the dwelling structure (covered unless specifically excluded), named-peril on contents. This is essentially the landlord equivalent of an HO-3. It costs more, but the difference in what gets paid at claim time can be large. A DP-1 limits you to a short list of perils and usually pays ACV, while a DP-3 covers anything not excluded and typically pays replacement cost. Compare the extra premium against the depreciation you would absorb on a single claim.
 
 | Policy Form | Covered Perils (Dwelling) | Loss Settlement | Typical Annual Cost* | Fair Rental Value Loss? |
 |-------------|--------------------------|-----------------|----------------------|------------------------|
@@ -60,15 +60,15 @@ Here's where I want to slow down, because this is where people get hurt.
 
 ## The Coverage Gaps Nobody Warns You About
 
-I'll be honest about something the marketing materials absolutely will not tell you: dwelling fire policies don't automatically include liability coverage. With a standard HO-3, you get $100,000 or more in personal liability almost without thinking about it. With a DP policy, many landlords assume liability is in there somewhere. Sometimes it is. Often it's an endorsement you have to request. I once reviewed a claim where a tenant's guest slipped on an icy exterior staircase, broke a wrist, and sued the landlord for $74,000. The DP-1 policy had no liability coverage. The landlord paid out of pocket.
+Here is something the marketing materials will not tell you: dwelling fire policies don't automatically include liability coverage. With a standard HO-3, you get $100,000 or more in personal liability almost without thinking about it. With a DP policy, many landlords assume liability is in there somewhere. Sometimes it is. Often it's an endorsement you have to request. Say a tenant's guest slips on an icy exterior staircase, breaks a wrist, and sues the landlord for $74,000 (a hypothetical figure). If the DP-1 policy has no liability coverage, the landlord pays out of pocket. Check your declarations page for a liability limit, and if there isn't one, ask your agent about adding it or buying a separate landlord liability policy.
 
 A few other gaps worth calling out:
 
 The **fair rental value** provision, when it is included, typically covers lost rent only if the dwelling is uninhabitable due to a covered loss. If your tenant stops paying and you have to evict them, that's not a covered loss. That's a landlord-tenant dispute, and no DP policy on the market will touch it.
 
-**Tenant belongings** are not covered under any standard DP policy. The tenant needs their own renter's insurance. This sounds obvious but I fielded this question on roughly one in four rental property claims I handled.
+**Tenant belongings** are not covered under any standard DP policy. The tenant needs their own renter's insurance. This sounds obvious, but many landlords and tenants assume the landlord's policy protects the tenant's property. Consider requiring renter's insurance in your lease so a tenant's fire or theft loss doesn't turn into a dispute with you.
 
-**Vacancy clauses** are aggressively enforced. Most DP policies have language that suspends or eliminates certain coverages if the property is vacant for 30 to 60 consecutive days. What surprised me was how broadly carriers interpret "vacant." One claim I reviewed: the landlord left furniture in the property but had no active tenant. Adjuster determined it was vacant. Vandalism claim denied.
+**Vacancy clauses** are aggressively enforced. Most DP policies have language that suspends or eliminates certain coverages if the property is vacant for 30 to 60 consecutive days. Carriers can interpret "vacant" broadly. For example, a landlord leaves furniture in the property but has no active tenant. The adjuster may still classify it as vacant, and a vandalism claim could be denied. Read the policy's definition of vacant, and ask about a vacancy endorsement whenever a unit may sit without a tenant.
 
 ## What the Data Says About Rental Property Losses
 

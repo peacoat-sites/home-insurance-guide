@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most homeowners file fewer than one claim per decade. That means for years at a stretch, your policy is just a document sitting in a drawer. You're probably not thinking about it until something goes wrong. And that's exactly when you discover that the standard policy you bought didn't actually cover the thing that just happened.
 
-I saw this play out hundreds of times from my chair on the claims side. Someone's sewer line backs up into their finished basement. Or a contractor steals $15,000 worth of tools from a job site. Or jewelry goes missing during a move. And the homeowner, completely blindsided, says some version of: "Wait, that's not covered?" Almost always, the answer involved an endorsement they didn't have and, in many cases, had never been offered.
+The same pattern shows up in many denied or short-paid claims. Someone's sewer line backs up into their finished basement. Or a contractor steals $15,000 worth of tools from a job site. Or jewelry goes missing during a move. The homeowner, completely blindsided, says some version of: "Wait, that's not covered?" Often the gap comes down to an endorsement the policy never included. To avoid that surprise, ask your agent a direct question about each of these scenarios: is sewer backup covered, is business equipment covered away from home, and what is the jewelry sublimit? Then get the answers in writing.
 
 That's what this article is about. Not the fluffy version you get from a policy brochure, but the actual mechanics: what endorsements are, which ones matter, which ones are oversold, and how to figure out what you're missing before you need to file a claim.
 
@@ -36,7 +36,7 @@ That's what this article is about. Not the fluffy version you get from a policy 
 
 Your base homeowner policy, almost always an [HO-3 form](/ho-3-policy-explained/) or its rough equivalents, covers a fairly specific set of perils for your dwelling and provides broader "open peril" coverage for personal property. It's a framework. Endorsements, sometimes called riders or floaters depending on the insurer, are additions to that framework. They modify, expand, or occasionally restrict your base coverage.
 
-Here's what I tell people who are confused about the terminology: an endorsement isn't a separate policy. It attaches to your existing policy, shares the same policy number, and renews when your policy renews. Some endorsements add a flat coverage amount. Some reduce your deductible for a specific type of loss. Some change the way losses are valued. They're surgical adjustments to a document that was written to cover the average household, not yours.
+Here's the simplest way to think about the terminology: an endorsement isn't a separate policy. It attaches to your existing policy, shares the same policy number, and renews when your policy renews. Some endorsements add a flat coverage amount. Some reduce your deductible for a specific type of loss. Some change the way losses are valued. They're surgical adjustments to a document that was written to cover the average household, not yours. If you're unsure what is already attached to your policy, check the declarations page, which lists each endorsement by form number.
 
 The Insurance Information Institute ([III](https://www.iii.org/)) breaks down endorsement categories pretty clearly in their consumer resources, and if you want to read the official language before you call your agent, their site is a reasonable starting point.
 

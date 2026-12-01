@@ -20,7 +20,7 @@ You might be wondering: is this as bad as it sounds? The honest answer is compli
 
 ## What "Unpaid" Actually Means Here
 
-Here's what I tell people when they see a number like 44% and assume it means insurers are simply rejecting valid claims: most of those zero-dollar resolutions weren't formal denials. According to the WSJ analysis, the majority of these claims closed without payment because the damage didn't exceed the deductible. The insurer technically reviewed the claim, found it legitimate, and then paid nothing because the loss fell below the threshold at which coverage actually kicks in.
+When people see a number like 44% and assume it means insurers are simply rejecting valid claims, they are usually misreading it. Most of those zero-dollar resolutions weren't formal denials. According to the WSJ analysis, the majority of these claims closed without payment because the damage didn't exceed the deductible. The insurer technically reviewed the claim, found it legitimate, and then paid nothing because the loss fell below the threshold at which coverage actually kicks in.
 
 That's a genuinely important distinction, but it doesn't let anyone off the hook. What it reveals is a fundamental reshaping of what homeowners insurance actually is in 2026 compared to what it was ten or fifteen years ago. The product has changed. The marketing hasn't.
 
@@ -30,7 +30,7 @@ Percentage-based deductibles tied to home value have become far more common, esp
 
 Florida deserves its own discussion because the numbers there are striking even against the national backdrop. A Weiss Ratings analysis from April 2026 found three Florida property insurers closed more than 50% of homeowner claims with no payment in 2025, giving Florida the highest nonpayment rate in the country. A significant driver: flood damage is excluded from standard homeowners policies. Full stop, no exceptions. When a hurricane pushes a storm surge through a neighborhood, the wind damage may be covered, but the water damage, often the catastrophic part, requires a separate NFIP or private flood policy that millions of homeowners simply don't carry.
 
-I watched this exact scenario play out hundreds of times during my years reviewing claims. A family files after a named storm, and there's genuine damage everywhere. But the adjuster separates wind damage from water intrusion, and suddenly coverage applies to a fraction of the loss. The homeowner assumed "hurricane" meant their policy covered a hurricane. It's one of the most painful conversations in this industry.
+This scenario is common after named storms. A family files a claim, and there's genuine damage everywhere. But the adjuster separates wind damage from water intrusion, and suddenly coverage applies to a fraction of the loss. The homeowner assumed "hurricane" meant their policy covered a hurricane. It's one of the most painful gaps between expectation and coverage. To avoid it, ask your agent in advance which parts of a hurricane loss your policy treats as wind, which it treats as flood, and what separate coverage you would need for the rest.
 
 If you're in a coastal state, Florida, Texas, Louisiana, the Carolinas, and you haven't pulled out your declarations page to find your hurricane or wind deductible specifically, please do that today. It's listed separately from your standard deductible. They are not the same number.
 
@@ -54,7 +54,7 @@ Insurers argue, not without some basis, that the cost of catastrophic losses has
 
 One finding in the WSJ analysis that didn't get enough coverage: Erie Insurance, a regional carrier operating in 11 states, actually paid out on a relatively higher share of claims in 2025 than it did a decade earlier. That's the opposite direction from the Big Five.
 
-Here's what I tell people about that: regional insurers sometimes maintain tighter underwriting and pricing discipline because they can't dilute risk across the entire country. Erie's underwriting culture is genuinely different from the national carriers, and this data suggests that difference shows up when customers file claims.
+One possible explanation is that regional insurers sometimes maintain tighter underwriting and pricing discipline because they can't dilute risk across the entire country. Erie's underwriting approach may differ from the national carriers, and this data suggests that difference could show up when customers file claims. The WSJ figures show the result, not the cause, so treat the reason as a plausible theory rather than a proven one.
 
 This isn't an endorsement of Erie or any specific carrier. What it is, though, is evidence that the 44% figure isn't an inevitable industry-wide ceiling. It reflects specific choices made by specific companies. When you're shopping for coverage or renewing, the insurer's claims payment history, not just the premium, is worth researching. Your state insurance commissioner's website often publishes complaint ratios and claim settlement data by company. Use it.
 

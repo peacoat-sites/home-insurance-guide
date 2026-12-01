@@ -30,7 +30,7 @@ Most people don't think about their garage door and their insurance policy at th
 
 You're not alone in being confused about this. Garage door claims are frequently contested because coverage depends on *how* the damage happened, not just *what* got damaged. That distinction trips people up constantly, and insurers do very little to explain it clearly upfront.
 
-Here's what I tell people who are sorting this out: start with the cause, not the object.
+Here's the best way to sort this out: start with the cause, not the object. Ask what actually happened to the door (a storm, a collision, a break-in, or years of wear) before you ask whether the door is covered.
 
 ## What Your Policy Actually Covers (and Why the Cause Is Everything)
 

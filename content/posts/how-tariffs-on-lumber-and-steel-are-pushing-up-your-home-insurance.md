@@ -23,7 +23,7 @@ Here's the short version: when it costs more to rebuild a house, it costs your i
 
 ## Why Building Material Costs Feed Directly Into Your Premium
 
-You might be wondering how a tariff on Canadian softwood lumber ends up on your insurance renewal. Here's what I tell people: your homeowner's policy is essentially a promise to restore your home to its pre-loss condition. That promise is priced based on what restoration actually costs, and those costs are pegged to construction material markets right now, not when you bought the house.
+You might be wondering how a tariff on Canadian softwood lumber ends up on your insurance renewal. The link is your policy's core promise: it is essentially a commitment to restore your home to its pre-loss condition. That promise is priced based on what restoration actually costs, and those costs are pegged to construction material markets right now, not when you bought the house.
 
 The U.S. imported $14 billion worth of residential construction materials in 2024, including Canadian lumber and Mexican gypsum wallboard, all of which are now subject to ongoing 10% global tariffs following a Supreme Court decision in February 2026 that struck down the original emergency tariff structure. Framing lumber prices were already 4.3% higher month-over-month and 2.0% higher year-over-year as of May 2026, according to NAHB data. The National Association of Home Builders estimated that tariffs add $10,900 in costs per new home. That number matters to you even if you're not building. Repair and reconstruction pricing in the insurance world tracks new construction costs closely.
 
@@ -31,11 +31,11 @@ A BCG analysis found that higher construction material costs from tariffs could 
 
 ## The Gap Between What Your Home Would Cost to Rebuild and What You're Insured For
 
-This is the part that keeps me up at night, honestly. Most homeowners are insured for what their home was worth a few years ago, not what it would cost to rebuild it today. That gap has been widening since 2021, and tariffs are making it wider faster.
+This is the part that deserves the most attention. Many homeowners are insured for what their home was worth a few years ago, not what it would cost to rebuild it today. That gap has been widening since 2021, and tariffs are making it wider faster. To see where you stand, compare your dwelling limit to a current rebuild estimate, not to your home's market value.
 
 Your policy's dwelling coverage limit is the ceiling on what your insurer will pay to reconstruct your home after a total loss. If that number hasn't been updated recently, and your home would now cost significantly more to rebuild because lumber and steel costs have risen sharply, you could find yourself underinsured at exactly the worst moment. Some policies include "extended replacement cost" coverage that adds a buffer, typically 20% to 50% above your stated limit. Others don't. Check yours. This is not a minor fine-print issue.
 
-Here's what I tell people to do before they just pay the renewal: call your insurer and ask them to run an updated replacement cost estimate on your home. Ask specifically whether your policy includes extended replacement cost or guaranteed replacement cost coverage. The difference between those two options is significant.
+Before you pay the renewal, call your insurer and ask them to run an updated replacement cost estimate on your home. Ask specifically whether your policy includes extended replacement cost or guaranteed replacement cost coverage. The difference between those two options is significant.
 
 | Coverage Type | What It Pays | Tariff Exposure |
 |---|---|---|

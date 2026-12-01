@@ -60,9 +60,9 @@ Starting 10 days earlier would have cost nothing. Starting too late cost $650 an
 
 Binders expire. Thirty, 60, or 90 days is standard, and the limit varies by carrier. If your policy isn't issued before the binder lapses, you could technically have a coverage gap, though most carriers will issue a renewal binder rather than let it lapse entirely. The problem is that "most carriers" isn't all carriers, and people forget to track the expiration.
 
-I'd treat this the same way I treat smoke detector batteries: put a reminder on your calendar for two weeks before the binder's expiration date. Confirm with your agent that the policy has been issued. This takes two minutes and closes a real risk.
+Treat the expiration date like a smoke detector battery: put a reminder on your calendar for two weeks before the binder expires. Confirm with your agent that the policy has been issued and ask for a copy of the declarations page. This takes two minutes and closes a real risk.
 
-One scenario that burned a client I spoke with years ago: they purchased a vacation cabin, got a 30-day binder, closed fine, then got buried in post-closing paperwork. The insurer mailed the formal policy to the old address. Nobody confirmed receipt. The binder expired. A small fire occurred on day 37. The claim ended up in a coverage dispute that took months to resolve. The insurer ultimately paid, but it required documentation, back-and-forth, and legal fees that nobody planned for.
+Here is a hypothetical example of how this goes wrong. Say a buyer purchases a vacation cabin and gets a 30-day binder. The closing goes fine, then the buyer gets buried in post-closing paperwork. The insurer mails the formal policy to the old address, and nobody confirms receipt. The binder expires. A small fire occurs on day 37, and the claim turns into a coverage dispute. The insurer may eventually pay, but it can take months and require documentation, back-and-forth, and legal fees nobody planned for. The fix is simple: before closing, give your agent your new mailing address in writing, and confirm the policy has been issued well before the binder's end date.
 
 ## What Lenders Are Actually Checking
 

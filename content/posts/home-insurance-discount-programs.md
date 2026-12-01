@@ -26,7 +26,7 @@ faqs:
     a: "Increasingly, yes. As of this year, several major carriers have formal discount programs for professionally monitored leak detection systems and connected smoke and CO detectors. The discount ranges from 2-8% typically. You'll need to provide documentation of the device and, in some cases, proof of professional monitoring. Check with your specific carrier, as eligibility varies considerably."
 ---
 
-Most homeowners I talk to think of insurance discounts the same way they think about loyalty rewards at a grocery store: a nice little bonus that trims a few dollars off the bill. That framing is costing real money. The discount architecture built into most homeowner policies can legitimately cut your annual premium by 20% to 40% if you know what to ask for, and most people never ask.
+Many homeowners think of insurance discounts the way they think about loyalty rewards at a grocery store: a nice little bonus that trims a few dollars off the bill. That framing is costing real money. The discount structure built into most homeowner policies can legitimately cut your annual premium by 20% to 40% if you know what to ask for, and most people never ask.
 
 A common gap: discounts often go unclaimed. People leave hundreds of dollars on the table every single renewal cycle, and insurers don't send reminders about discounts you might qualify for.
 

@@ -33,7 +33,7 @@ Here's what actually happens.
 
 ## What Your Policy Says vs. What It Pays
 As of June 2026, 
-Hail damage is covered under the dwelling portion of a standard HO-3 policy. That's true and mostly consistent across carriers. But there's a line buried in most policies, sometimes just a sentence or two, about "cosmetic damage exclusions." Insurers started adding these around 2012-2014 in response to high claim volume in hail-prone states like Texas, Colorado, and Oklahoma. What surprised me, even after years of reviewing claims, was how broadly some carriers define "cosmetic."
+Hail damage is covered under the dwelling portion of a standard HO-3 policy. That's true and mostly consistent across carriers. But there's a line buried in most policies, sometimes just a sentence or two, about "cosmetic damage exclusions." Insurers started adding these around 2012-2014 in response to high claim volume in hail-prone states like Texas, Colorado, and Oklahoma. The wording matters, because some carriers define "cosmetic" very broadly, so read the exact definition in your own policy rather than assuming it matches the common meaning.
 
 A dented metal roof that's lost its protective coating? Cosmetic, per some adjusters. A fiberglass shingle that's bruised and cracked below the surface granules? Could go either way. Gutters with impact marks but no functional loss? Almost always cosmetic. The thing is, cosmetic damage left untreated becomes functional damage in three to five years when moisture gets in. The policy won't care about that future claim's origin story.
 
@@ -65,7 +65,7 @@ The adjuster assigned to your claim may be a staff adjuster (employed by your in
 
 What they're doing on your roof is looking for functional damage: evidence that the hail impact has compromised the waterproofing ability of the material. For asphalt shingles, that means fractured mats, not just surface granule loss. For metal roofing, it means dents that break the coating. The Insurance Information Institute has solid plain-language breakdowns of [how claim assessments work](https://www.iii.org/) if you want to understand the framework adjusters are actually using.
 
-Here's what I'll be honest about: the first adjuster assessment isn't always wrong, but it isn't always right either. I reviewed plenty of initial assessments during my time that missed secondary damage, particularly on older roofs where hail impact interacts with pre-existing wear in complicated ways. If your claim comes back as cosmetic-only or partially denied and the damage is significant, get a second opinion from a licensed public adjuster or a roofing contractor who does insurance work (not the same as a storm chaser, more on that below).
+Here's the honest limit of a first assessment: it isn't always wrong, but it isn't always right either. Initial assessments can miss secondary damage, particularly on older roofs where hail impact interacts with pre-existing wear in complicated ways. If your claim comes back as cosmetic-only or partially denied and the damage is significant, get a second opinion from a licensed public adjuster or a roofing contractor who does insurance work (not the same as a storm chaser, more on that below).
 
 Ask the adjuster directly: "Is any of this being classified as cosmetic rather than functional?" Make them say it out loud. Document their answer.
 

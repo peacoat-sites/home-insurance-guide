@@ -64,7 +64,7 @@ Her claim settled fine. But her ex-husband's belongings, still physically in the
 
 The fix is simple but nobody does it: document everything. Before one person moves out, do a room-by-room video walkthrough of all personal property. Note who owns what. Use a home inventory app (something like Encircle or the III's free home inventory tool) to timestamp and document items before the separation. If you need to buy a fireproof document safe to store copies of these records, [it's a worthwhile $50-$80 investment](https://www.amazon.com/s?k=fireproof+document+safe&tag=contentportfo-20) *(affiliate link, the site may earn a small commission)*.
 
-A worked example from my claims experience: Couple separates, husband stays in house, wife takes her belongings in a moving truck. No inventory done beforehand. Three months later, a water leak damages the basement where a disputed piece of furniture was stored. Husband files a claim. Wife claims the furniture was hers and she's owed part of the settlement. Insurer pays the husband because his name is on the policy. Wife has no documentation and no recourse under the policy. Dispute spills into divorce proceedings and adds legal fees.
+Here is a hypothetical example of how this plays out. Say a couple separates, the husband stays in the house, and the wife takes her belongings in a moving truck. No inventory is done beforehand. Three months later, a water leak damages the basement where a disputed piece of furniture was stored. The husband files a claim. The wife says the furniture was hers and she's owed part of the settlement. The insurer pays the husband because his name is on the policy. The wife has no documentation and no recourse under the policy. The dispute spills into the divorce proceedings and adds legal fees.
 
 Compare that to: Same scenario, but both parties do a video walkthrough before she moves out, tag items as "hers," "his," or "disputed," and the wife takes photos of the furniture in question with a timestamp. When the claim comes in, the documentation exists. The dispute is shorter. Both parties get closer to what they're actually owed.
 
@@ -72,7 +72,7 @@ The difference in that second scenario is maybe two hours of work.
 
 ## When One Spouse Buys Out the Other
 
-Buyouts are where I see coverage lapse happen most often. The process of refinancing, transferring the deed, and finalizing the divorce decree creates a gap in everyone's attention. The mortgage closes, the ex-spouse is off the deed, the new homeowner moves forward, and three months later they realize nobody ever actually updated the policy to reflect sole ownership.
+Buyouts are a common point for coverage to lapse. The process of refinancing, transferring the deed, and finalizing the divorce decree creates a gap in everyone's attention. The mortgage closes, the ex-spouse is off the deed, the new homeowner moves forward, and months later nobody has actually updated the policy to reflect sole ownership. To avoid this, ask your insurer to confirm in writing that the policy lists you as the sole named insured and that the mortgagee information matches the new loan.
 
 Run the policy review in parallel with the closing. Same week. Don't wait.
 

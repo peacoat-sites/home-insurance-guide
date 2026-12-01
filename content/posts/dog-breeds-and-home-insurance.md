@@ -38,7 +38,7 @@ The breed question in homeowner's insurance is genuinely complicated. The indust
 
 Dog bite claims account for roughly a third of all homeowner's liability payouts in a given year. The Insurance Information Institute puts the average cost per dog bite claim at over $58,000 as of recent data, up significantly from prior years as medical costs and legal settlements have climbed. That's not a rounding error. That's a number that makes underwriters sit up straight.
 
-What surprised me, even after years in claims, was how unevenly the financial risk distributes. A small number of incidents drive enormous payouts. A single severe bite on a child can result in reconstructive surgery, years of psychological treatment, and a lawsuit that settles well above six figures. Insurers aren't being irrational when they restrict certain breeds. They're reading actuarial tables.
+The financial risk is distributed very unevenly. A small number of incidents drive enormous payouts. A single severe bite on a child can result in reconstructive surgery, years of psychological treatment, and a lawsuit that settles well above six figures. Insurers aren't being irrational when they restrict certain breeds. They're reading actuarial tables. If you own a dog, the takeaway is that one serious claim can exceed your liability limit, so check how much liability coverage you carry and ask whether an umbrella policy makes sense.
 
 That said, the execution is often sloppy and sometimes genuinely unfair to responsible owners.
 

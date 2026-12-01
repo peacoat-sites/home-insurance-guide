@@ -47,7 +47,7 @@ The reason this is flying under the radar is that insurers don't have to announc
 | Premium increases in high plains states (2021-present) | 30-50% | Article analysis |
 | Hail deductibles now common in high-risk areas | $2,500-$5,000 | Article reporting |
 
-I contacted several claims data firms while researching this. The numbers they're seeing are almost identical: hail damage now rivals a Category 4 hurricane at the 50-year return period, modeled at $71 billion in losses with $58 billion from hail alone. That's not theoretical. That's the expected loss once every 50 years, and it's almost entirely from hail.
+Claims data firms modeling these losses reach similar conclusions: hail damage now rivals a Category 4 hurricane at the 50-year return period, modeled at $71 billion in losses with $58 billion from hail alone. That's not theoretical. That's the expected loss once every 50 years, and it's almost entirely from hail. For you, the takeaway is that insurers price hail as a major peril, so ask your agent how your hail deductible and roof coverage are set.
 
 The insurance industry is responding rationally to genuine exposure. According to April 2026 reporting from Business Insurance, 87 percent of insurance executives report significant or moderate concern about future severe convective storm losses as a primary peril. They're not panicking. They're rebalancing.
 
@@ -67,7 +67,7 @@ Third, understand your insurer's claims history in your area. This is harder to 
 
 ## The longer view
 
-What surprised me most while researching this was how much acceptance I found among industry professionals. They're not fighting this reality. They're pricing it. They're excluding it. They're walking away from it. That's how you know the exposure is real. There's no marketing campaign trying to convince people hail isn't dangerous. There's just silent action taken in the fine print.
+The clearest sign that the exposure is real is how insurers are behaving. They're not fighting this reality. They're pricing it. They're excluding it. They're walking away from it. There's no marketing campaign trying to convince people hail isn't dangerous. There's just silent action taken in the fine print. That is why the fine print is where you should look first: check your deductible, search for hail exclusions, and ask whether your carrier is pulling back in your area.
 
 The research here is mixed on whether this trend will stabilize or accelerate. Climate data suggests more instability in atmospheric conditions and higher energy available for storm formation, but predicting where and when remains imprecise. What's clear is that 2026 is already on track to be another significant year for convective storm losses. Hail season isn't over yet.
 

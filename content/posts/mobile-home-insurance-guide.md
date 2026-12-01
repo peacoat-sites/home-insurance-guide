@@ -36,7 +36,7 @@ Here's what insurers don't advertise and what you should pin down before you ren
 
 ## What You're Actually Buying
 
-Here's what I tell people first: the biggest misunderstanding is thinking mobile home insurance is just regular homeowner's coverage with a different label. It's not. A standard HO-3 policy form, the most common homeowner's policy in the country, explicitly excludes manufactured and mobile homes. If you somehow got an HO-3 written on a mobile home, that's worth a call to your agent, because that policy may not pay out the way you expect.
+The biggest misunderstanding is thinking mobile home insurance is just regular homeowner's coverage with a different label. It's not. A standard HO-3 policy form, the most common homeowner's policy in the country, explicitly excludes manufactured and mobile homes. If you somehow got an HO-3 written on a mobile home, that's worth a call to your agent, because that policy may not pay out the way you expect. Check the form name on your declarations page. It should say MH or HO-7, not HO-3.
 
 Mobile and manufactured homes (HUD-code homes built after June 15, 1976, if we're being precise) are insured under what's called an MH or HO-7 policy form. The structure of coverage is similar on the surface: dwelling protection, [personal property](/homeowners-insurance-personal-property-coverage/), liability, additional living expenses if you're displaced. But the devil is in how losses get calculated.
 
@@ -75,7 +75,7 @@ These are ranges drawn from industry experience, not guarantees. Your actual quo
 
 ## Three Real Claim Scenarios
 
-These are composites of situations I reviewed or heard about directly during my years in claims. The numbers are realistic, not cherry-picked.
+The three scenarios below are illustrative composites, not individual case files. The numbers are realistic examples meant to show how coverage choices change a payout.
 
 **A Texas windstorm claim** → Homeowner had a standard MH policy, assumed wind was covered, didn't purchase the separate Texas Windstorm Insurance Association policy → Total loss from a tornado resulted in $0 from the primary carrier on the dwelling; the homeowner received only $4,200 for personal property. They'd owned the home outright and had nothing to rebuild with.
 
@@ -103,7 +103,7 @@ Ask whether your state has a residual market for wind or flood and whether you n
 
 Consider a [UL-listed fire extinguisher](https://www.amazon.com/s?k=home+fire+extinguisher) mounted in the kitchen. It's a $30 to $50 investment, and some MH carriers offer a small discount for it. More importantly, manufactured homes can have faster fire spread rates than site-built homes due to lightweight framing, so it's not just about the discount.
 
-If you don't have a [document safe](https://www.amazon.com/s?k=fireproof+document+safe) or a cloud backup of your policy documents, deed, and home title, do that today. When I worked claims, the number of people who couldn't locate their policy number in the immediate aftermath of a loss was significant. It delays everything.
+If you don't have a [document safe](https://www.amazon.com/s?k=fireproof+document+safe) or a cloud backup of your policy documents, deed, and home title, set one up today. After a loss, you will need your policy number and carrier contact details right away, and not being able to find them delays everything. Keep a copy of your declarations page and your agent's phone number somewhere you can reach from your phone, even if the home is not accessible.
 
 And get your personal property documented. A [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor) near your water heater and under sinks costs $15 to $25 and gives you an early warning on one of the most common MH claims. Small thing, real payoff.
 

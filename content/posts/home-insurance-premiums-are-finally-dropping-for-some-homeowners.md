@@ -60,7 +60,7 @@ A few things worth knowing before your next renewal:
 
 **Replacement cost inflation has leveled off.** A big driver of the 2022-2024 spike was the surge in construction costs, which inflated the dwelling coverage amounts carriers required. That pressure has moderated, and some insurers are recalculating insured values downward. Ask specifically whether your dwelling coverage amount has been recalculated and on what basis.
 
-**Coverage quality still varies.** This is where my former adjuster brain kicks in. When carriers come back to market and compete on price, they sometimes do it by narrowing coverage, not just cutting premiums. Read what you're buying. Water backup coverage, equipment breakdown, and ordinance-or-law provisions are frequently stripped from competitive quotes and rarely advertised as missing. A cheaper policy that leaves you exposed on a claim isn't a win.
+**Coverage quality still varies.** When carriers come back to market and compete on price, they sometimes do it by narrowing coverage, not just cutting premiums. Read what you're buying. Water backup coverage, equipment breakdown, and ordinance-or-law provisions are frequently stripped from competitive quotes and rarely advertised as missing. Before you switch, line up the declarations pages and endorsements from your current policy and the new quote side by side, and ask each carrier directly whether those three coverages are included and at what limits. A cheaper policy that leaves you exposed on a claim isn't a win.
 
 ## The Part No One Is Advertising
 
