@@ -113,7 +113,7 @@ The IBHS fortification program for roofs is worth knowing: homes that meet their
 - [Insurance Institute for Business & Home Safety (IBHS)]: Research on wind-resistant construction and the FORTIFIED program at ibhs.org
 - [National Flood Insurance Program (NFIP) / FEMA]: Policy forms, coverage limits, and claims information for flood coverage at floodsmart.gov
 - [National Association of Insurance Commissioners (NAIC)]: Consumer guides on homeowners insurance and state department of insurance directories at naic.org
-- [Your state's Department of Insurance]: Licensing verification for contractors, insurer complaint filing, and state-specific deductible rules (find yours through naic.org)
+- Your state's Department of Insurance: Licensing verification for contractors, insurer complaint filing, and state-specific deductible rules (find yours through naic.org)
 
 ---
 
