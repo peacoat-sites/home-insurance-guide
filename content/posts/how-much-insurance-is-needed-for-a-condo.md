@@ -111,7 +111,6 @@ Mortgage lenders often require a minimum HO-6 amount, but that minimum protects 
 - [Insurance Information Institute (III)](https://www.iii.org/): consumer explanations of condo (HO-6) coverage and loss assessment.
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): directory of state insurance regulators and consumer guidance.
 - [FEMA National Flood Insurance Program](https://www.floodsmart.gov/): information on flood coverage for condo unit owners.
-- Your condo association's master policy and declaration (CC&Rs): the controlling documents for what the association insures.
 
 
 *Photo: [Sehjad Khoja](https://www.pexels.com/@sehjad-khoja-2153361540) via Pexels*

@@ -93,8 +93,7 @@ Should you fight a denial? If the policy language is ambiguous or the adjuster a
 
 - [Insurance Information Institute (III)](https://www.iii.org/): consumer explanations of homeowners coverage, hurricane deductibles, and claims.
 - [IBHS (Insurance Institute for Business & Home Safety)](https://ibhs.org/): home fortification guidance for wind-prone regions.
-- FEMA / NFIP Flood Insurance Manual: what flood policies cover and exclude outside the main building.
-- Your state department of insurance: consumer guides and complaint process for hurricane claims.
+- [FEMA – Current NFIP Flood Insurance Manual](https://www.fema.gov/flood-insurance/work-with-nfip/manuals/current): what flood policies cover and exclude outside the main building.
 
 
 *Photo: [Veronica Cento](https://www.pexels.com/@veronica-cento-1227508886) via Pexels*

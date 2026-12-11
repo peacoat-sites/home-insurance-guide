@@ -115,8 +115,7 @@ While you're at it, check that your dwelling limit still reflects rebuilding cos
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): consumer guides to homeowners insurance and links to every state insurance department.
 - [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): wind-resistant roofing guidance and the FORTIFIED Home program.
-- Your state department of insurance: claim-handling deadlines, complaint filing, and rules on depreciation, matching, and assignment of benefits.
-- Federal Emergency Management Agency (FEMA): disaster assistance information when a storm is federally declared.
+- [FEMA Individuals and Households Program](https://www.fema.gov/fact-sheet/fema-individuals-and-households-program): disaster assistance information when a storm is federally declared.
 
 
 *Photo: [Michaela St](https://www.pexels.com/@michaela-st-3448542) via Pexels*

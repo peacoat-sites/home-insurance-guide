@@ -105,7 +105,6 @@ Skip this process if you're in a state where a market-of-last-resort plan is you
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): consumer guides and links to each state insurance department.
 - [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): home fortification guidance on roofs and storm damage reduction.
-- Your state department of insurance: rules on rating factors, discounts, and complaint records.
 - [Insurance Information Institute (Triple-I)](https://www.iii.org/): plain-language explanations of homeowners policy coverages and exclusions.
 
 
