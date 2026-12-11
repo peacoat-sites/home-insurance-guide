@@ -1,0 +1,69 @@
+{
+ "decide": {
+  "title": "Which one do you call?",
+  "intro": "Answer two quick questions to see which coverage fits your problem.",
+  "start": "cause",
+  "nodes": {
+   "cause": {
+    "q": "What kind of problem is it?",
+    "hint": "Think about how it happened.",
+    "options": [
+     {
+      "label": "Sudden damage, like fire, wind, theft or a burst pipe",
+      "next": "insurance"
+     },
+     {
+      "label": "Something wore out or quit working",
+      "next": "system"
+     },
+     {
+      "label": "A power surge killed an appliance",
+      "next": "surge"
+     }
+    ]
+   },
+   "system": {
+    "q": "What broke?",
+    "hint": "",
+    "options": [
+     {
+      "label": "A major system or appliance, and I have a warranty",
+      "next": "warranty"
+     },
+     {
+      "label": "A system or appliance, and I have no warranty",
+      "next": "nowarranty"
+     }
+    ]
+   },
+   "insurance": {
+    "tone": "stop",
+    "tag": "Call insurer",
+    "title": "Call your home insurance company",
+    "text": "Insurance covers sudden, accidental damage from covered perils. Check your declarations page for what is covered.",
+    "cost": ""
+   },
+   "surge": {
+    "tone": "warn",
+    "tag": "Try insurance",
+    "title": "Ask your home insurance first",
+    "text": "A power surge that kills a refrigerator might be covered by homeowner's insurance under personal property coverage. The warranty company will likely say it was not a mechanical failure.",
+    "cost": ""
+   },
+   "warranty": {
+    "tone": "warn",
+    "tag": "Call warranty",
+    "title": "Call the warranty company",
+    "text": "Warranties cover mechanical failure from normal wear and tear. Expect a service call fee, and check exclusions such as lack of maintenance.",
+    "cost": "$75 to $150 per visit"
+   },
+   "nowarranty": {
+    "tone": "ok",
+    "tag": "Pay directly",
+    "title": "Expect to handle it yourself",
+    "text": "Home insurance almost never covers mechanical breakdown or wear and tear. If you are handy and have savings, managing contractors directly can cost less than a year of premiums.",
+    "cost": ""
+   }
+  }
+ }
+}

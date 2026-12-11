@@ -54,6 +54,8 @@ If you've had a claim closed without payment in the past few years, the report's
 
 Consulting with a licensed public adjuster or an insurance attorney before accepting a denial is worth considering for any significant loss. This article isn't personal legal or financial advice, and your specific situation depends on your policy language, your state's laws, and the facts of your claim.
 
+{{< ib "decide" />}}
+
 ## The Broader Policy Question
 
 The report explicitly calls for greater regulatory oversight, including public rate filings with supporting loss data, more aggressive review of rate increase requests, and stronger consumer protections around claim denials. Those are policy recommendations, and reasonable people can debate the right mechanisms. What's harder to debate is the underlying data.

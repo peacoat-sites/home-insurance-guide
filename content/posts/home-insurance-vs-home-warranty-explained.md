@@ -92,6 +92,8 @@ That last one matters. A power surge that kills your refrigerator might be cover
 
 One thing that table doesn't capture: home insurance is a legal contract governed by your state's department of insurance, and you have formal appeal rights if a claim is denied. Home warranties are service contracts. Disputes often land in arbitration. That's a meaningful difference when things go wrong.
 
+{{< ib "decide" />}}
+
 ## How to Know If a Home Warranty Is Worth It for You
 
 A lot of people buy home warranties on autopilot, especially at closing when the title company slides one into the stack of documents.

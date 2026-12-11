@@ -94,6 +94,8 @@ Some frequently misunderstood gaps:
 
 **Home-based business:** If you run even a small business from home with inventory or client equipment there, a standard homeowner policy may not cover it. Ask specifically.
 
+{{< ib "decide" />}}
+
 ## Red Flags in a Quote You Should Never Ignore
 
 Some quotes look fantastic on paper and collapse in reality. Watch for these:

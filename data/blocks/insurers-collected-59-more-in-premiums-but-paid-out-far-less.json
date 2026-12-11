@@ -1,0 +1,79 @@
+{
+ "decide": {
+  "title": "What should you do about your coverage?",
+  "intro": "Answer two quick questions to see which step the article points to.",
+  "start": "claim",
+  "nodes": {
+   "claim": {
+    "q": "Has a claim of yours been closed without payment in the past few years?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "denial"
+     },
+     {
+      "label": "No",
+      "next": "renewal"
+     }
+    ]
+   },
+   "denial": {
+    "q": "Is the denied loss a significant one?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, it was significant",
+      "next": "pro"
+     },
+     {
+      "label": "No, it was smaller",
+      "next": "letter"
+     }
+    ]
+   },
+   "renewal": {
+    "q": "Are you renewing a policy in the next 90 days?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "checks"
+     },
+     {
+      "label": "No",
+      "next": "later"
+     }
+    ]
+   },
+   "pro": {
+    "tone": "stop",
+    "tag": "Get expert help",
+    "title": "Talk to a professional before accepting",
+    "text": "Consult a licensed public adjuster or an insurance attorney before accepting a denial on a significant loss. Also request the written explanation of the denial and read it closely.",
+    "cost": ""
+   },
+   "letter": {
+    "tone": "warn",
+    "tag": "Request the letter",
+    "title": "Get the denial in writing",
+    "text": "Many state laws require insurers to give a written explanation of a denial. A vague policy exclusion in that letter is often the start of a successful appeal. State insurance departments have consumer complaint divisions.",
+    "cost": ""
+   },
+   "checks": {
+    "tone": "warn",
+    "tag": "Check three things",
+    "title": "Ask these before you renew",
+    "text": "Ask what your wind or hurricane deductible is in dollar terms. Ask whether personal property pays replacement cost or actual cash value. Ask whether water backup and sewer overflow coverage is included.",
+    "cost": ""
+   },
+   "later": {
+    "tone": "ok",
+    "tag": "Review your policy",
+    "title": "Know your policy before a loss",
+    "text": "The same questions apply any time. Check your deductible, how property is valued, and whether water backup is covered. These are common places where coverage turns out thinner than expected.",
+    "cost": ""
+   }
+  }
+ }
+}

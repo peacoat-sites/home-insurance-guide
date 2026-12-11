@@ -1,0 +1,69 @@
+{
+ "decide": {
+  "title": "Which gap should you check in your quote?",
+  "intro": "Answer two quick questions to see which coverage gap the article says to look at.",
+  "start": "q_items",
+  "nodes": {
+   "q_items": {
+    "q": "What do you own or have that a standard policy may not fully cover?",
+    "hint": "Pick the closest match.",
+    "options": [
+     {
+      "label": "Valuable jewelry, art or collectibles",
+      "next": "o_jewelry"
+     },
+     {
+      "label": "A business run from home",
+      "next": "o_business"
+     },
+     {
+      "label": "A home with sewers, drains or underground lines",
+      "next": "q_which"
+     }
+    ]
+   },
+   "q_which": {
+    "q": "Which risk worries you more?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Water backing up through sewers or drains",
+      "next": "o_backup"
+     },
+     {
+      "label": "Underground pipes or wires from street to home",
+      "next": "o_service"
+     }
+    ]
+   },
+   "o_jewelry": {
+    "tone": "warn",
+    "tag": "Add a schedule",
+    "title": "Ask for a scheduled personal property endorsement",
+    "text": "Standard policies cap coverage on certain valuables. Jewelry often maxes out at $1,500 for theft. Make sure quotes include this or price it the same way as an add-on across all of them.",
+    "cost": ""
+   },
+   "o_business": {
+    "tone": "stop",
+    "tag": "Ask directly",
+    "title": "Ask each insurer about business coverage",
+    "text": "If you run even a small business from home with inventory or client equipment there, a standard homeowner policy may not cover it. Ask specifically.",
+    "cost": ""
+   },
+   "o_backup": {
+    "tone": "warn",
+    "tag": "Add endorsement",
+    "title": "Add water backup coverage",
+    "text": "Standard policies almost universally exclude damage from water backing up through sewers or drains. It is one of the most frequently denied claims, and the endorsement is one of the cheapest additions.",
+    "cost": "$50 to $100 a year"
+   },
+   "o_service": {
+    "tone": "warn",
+    "tag": "Add endorsement",
+    "title": "Consider service line coverage",
+    "text": "Most homeowners do not realize they are responsible for these lines. Repairs can run several thousand dollars.",
+    "cost": "Under $50 per year"
+   }
+  }
+ }
+}
