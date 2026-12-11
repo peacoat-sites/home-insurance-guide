@@ -1,8 +1,8 @@
 [
   {
-    "label": "Average Home Insurance",
+    "label": "Average Cost by State",
     "url": "/average-home-insurance-cost-by-state/",
-    "icon": "🧮",
+    "icon": "🗺️",
     "match": [
       "average",
       "cost"
@@ -10,7 +10,7 @@
     "desc": "See the average home insurance cost in your state before you shop."
   },
   {
-    "label": "Insurance Deductible",
+    "label": "Deductible Calculator",
     "url": "/home-insurance-deductible-calculator/",
     "icon": "🧮",
     "match": [
@@ -19,9 +19,9 @@
     "desc": "See how raising or lowering your deductible changes your premium."
   },
   {
-    "label": "Best Home Insurance",
+    "label": "Best Insurance Companies",
     "url": "/best-home-insurance-companies/",
-    "icon": "📈",
+    "icon": "🏆",
     "match": [
       "best",
       "companies"
@@ -29,9 +29,9 @@
     "desc": "Compare top home insurers on price, coverage, and claims service."
   },
   {
-    "label": "Replacement Cost Calc",
+    "label": "Replacement Cost Calculator",
     "url": "/home-replacement-cost-calculator/",
-    "icon": "🧮",
+    "icon": "🏠",
     "match": [
       "replacement",
       "cost"
@@ -39,9 +39,9 @@
     "desc": "Estimate what it would cost to fully rebuild your home today."
   },
   {
-    "label": "Insurance Coverage",
+    "label": "Coverage Calculator",
     "url": "/home-insurance-coverage-calculator/",
-    "icon": "🧮",
+    "icon": "🛡️",
     "match": [
       "dwelling",
       "underinsured",
