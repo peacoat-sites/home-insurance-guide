@@ -1,0 +1,19 @@
+{
+ "steps": {
+  "title": "Buy an umbrella policy",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Total assets and income",
+   "Pull current liability limits",
+   "Ask about required underlying limits",
+   "Compare three quote levels",
+   "",
+   "Ask about uninsured motorist coverage"
+  ],
+  "watch": {
+   "3": "Umbrella insurers don't just take your money. They want your underlying policies to carry minimum limits first, and if you don't, you have to cover the gap yourself.",
+   "5": "Also confirm that every vehicle, property, and driver is actually scheduled or listed.",
+   "4": "If the bundled quote has the worse exclusions, don't take it just for the discount."
+  }
+ }
+}
