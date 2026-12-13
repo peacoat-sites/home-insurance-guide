@@ -1,5 +1,5 @@
 ---
-title: "Wildfire Risk: How To Protect Your Home Insurance"
+title: "Wildfire Risk: How to Protect Your Home Insurance"
 date: 2026-06-24T12:12:28.616732+00:00
 draft: false
 description: "Learn how wildfire risk affects your home insurance rates, coverage options, and what steps homeowners can take to protect their property and policy."

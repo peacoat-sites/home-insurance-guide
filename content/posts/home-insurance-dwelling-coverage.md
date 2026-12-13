@@ -1,5 +1,5 @@
 ---
-title: "What Your Home Insurance Actually Covers Under Dwelling"
+title: "What Your Home Insurance Actually Covers Under Dwelling Coverage"
 date: 2026-05-22T08:42:42.534131+00:00
 draft: false
 description: "Learn what home insurance dwelling coverage is, what it protects, how much you need, and how to ensure your home is properly covered in case of damage or loss."

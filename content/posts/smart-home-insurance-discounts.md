@@ -1,5 +1,5 @@
 ---
-title: "40% Smart Home Insurance Discounts: What You Need"
+title: "Smart Home Insurance Discounts: What You Need to Qualify"
 date: 2026-08-02T11:08:51.066125+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false

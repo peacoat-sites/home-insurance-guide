@@ -1,5 +1,5 @@
 ---
-title: "Does Your Homeowners Policy Cover Dog Bite Claims"
+title: "Does Your Homeowners Policy Cover Dog Bite Claims?"
 date: 2026-05-21T23:20:45.610012+00:00
 draft: false
 description: "Learn how homeowners insurance covers dog bite claims, what limits apply, breed exclusions to watch for, and how to ensure you have enough liability protection."

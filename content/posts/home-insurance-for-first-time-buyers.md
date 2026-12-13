@@ -1,5 +1,5 @@
 ---
-title: "How to Shop for Homeowners Insurance: First-Time Buyers"
+title: "How to Shop for Homeowners Insurance as a First-Time Buyer"
 date: 2026-05-18T12:47:17.847300+00:00
 draft: false
 description: "How to shop for homeowners insurance as a first-time buyer: what it covers, gaps that catch buyers off guard, picking coverage amounts, and comparing policies."
