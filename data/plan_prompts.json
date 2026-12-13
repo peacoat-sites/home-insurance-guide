@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Build a home insurance plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your home and your situation, written in plain English the way a trusted independent agent would explain it.",
+  "note": "This plan is a starting point, so check the details with a licensed insurance agent or broker, your policy documents, and your state department of insurance before you act.",
+  "plans": [
+    {
+      "key": "shop",
+      "label": "Shop and compare home insurance quotes",
+      "fields": [
+        {
+          "k": "where",
+          "l": "State and ZIP code",
+          "ph": "Raleigh, NC 27601"
+        },
+        {
+          "k": "home",
+          "l": "Your home",
+          "ph": "1998 brick house, 2,000 sq ft, new roof in 2021, est. rebuild cost unknown"
+        },
+        {
+          "k": "current",
+          "l": "Current coverage and renewal date",
+          "ph": "First-time buyer, closing in 5 weeks, or: Company X, renews in March"
+        },
+        {
+          "k": "groups",
+          "l": "Groups or features that may earn discounts",
+          "ph": "veteran, retired teacher, security system, bundling with auto"
+        }
+      ],
+      "prompt": "Act as an independent homeowners insurance agent who explains things in plain English. Help me shop for homeowners insurance and compare quotes without getting confused or oversold.\n\nAbout me:\n- Location: {where}\n- My home: {home}\n- Current coverage and timing: {current}\n- Groups or features that may earn discounts: {groups}\n\nGive me:\n1. A short list of the information I should gather before asking for quotes (rebuild cost estimate, roof age, claims history, upgrades), and how to get each item.\n2. How many quotes to get and from what kinds of sources (direct insurers, captive agents, independent agents, state insurer of last resort), with the pros and cons of each for my situation.\n3. A side-by-side comparison table template listing the items to compare beyond price: dwelling limit, other structures, personal property valuation (actual cash value or replacement cost), liability limit, deductibles (including any separate wind, hail or hurricane deductible), and exclusions.\n4. The discounts I should ask about based on my groups and features, and how to ask for them.\n5. If I already have a policy: how switching mid-term works in general, what to check about cancellation terms and refunds, and how to avoid a gap in coverage. If I am buying, what my lender will require.\n6. Ten questions to ask each agent or insurer before I accept a quote.\n\nFlag anything that needs a licensed agent, attorney or my lender to confirm, and point me to official sources such as my state department of insurance and my policy documents. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices, company names or rules; tell me where to check instead."
+    },
+    {
+      "key": "lower",
+      "label": "Lower my homeowners insurance cost",
+      "fields": [
+        {
+          "k": "cost",
+          "l": "Current premium and deductible",
+          "ph": "$2,400 a year, $1,000 deductible"
+        },
+        {
+          "k": "home",
+          "l": "Your home and location",
+          "ph": "1985 house in Texas, 15-year-old roof, 1,800 sq ft"
+        },
+        {
+          "k": "extras",
+          "l": "Discount possibilities",
+          "ph": "active-duty military, nurse, alarm system, auto policy with same company"
+        },
+        {
+          "k": "history",
+          "l": "Claims history and credit situation",
+          "ph": "one water claim 3 years ago, credit fair, not sure"
+        }
+      ],
+      "prompt": "Act as a homeowners insurance advisor who helps people cut costs without leaving dangerous gaps in coverage.\n\nAbout me:\n- Current premium and deductible: {cost}\n- My home and location: {home}\n- Discount possibilities: {extras}\n- Claims history and credit situation: {history}\n\nGive me:\n1. The main factors likely driving my premium (roof age, location, claims history, credit-based insurance score where my state allows it, coverage limits, deductible) and which ones I can realistically change.\n2. A checklist of discounts to ask about for my situation (for example senior, military, veteran, nurse, teacher, security system, bundling, new roof, claims-free), with the exact wording to use when I call.\n3. How raising my deductible or adjusting coverage could change my cost, and the risk of each change, including how to decide whether I could afford the higher out-of-pocket amount.\n4. Coverage cuts that look tempting but are risky, so I can avoid them.\n5. A step-by-step plan for the next 30 days: what to gather, who to call, when to get competing quotes, and how to compare the results fairly.\n6. How surcharges, a recent claim, or my credit can affect pricing, and what I can do about each where that is allowed.\n\nFlag anything that needs a licensed agent to confirm, and point me to official sources such as my state department of insurance and my policy declarations page. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices, discount percentages or rules; tell me where to check instead."
+    },
+    {
+      "key": "claim",
+      "label": "Handle a damage claim or a denial",
+      "fields": [
+        {
+          "k": "event",
+          "l": "What happened and when",
+          "ph": "wind took off shingles and rain leaked into the attic, last Tuesday"
+        },
+        {
+          "k": "status",
+          "l": "Where the claim stands",
+          "ph": "not filed yet, or: filed 3 weeks ago, or: denied roof claim"
+        },
+        {
+          "k": "where",
+          "l": "State and insurer",
+          "ph": "Florida, Company X"
+        },
+        {
+          "k": "have",
+          "l": "What you have so far",
+          "ph": "photos, contractor estimate of $9,000, adjuster letter, no receipts"
+        }
+      ],
+      "prompt": "Act as a claims advisor with years of experience helping homeowners through property damage claims. Help me handle my situation step by step in plain English.\n\nAbout my situation:\n- What happened and when: {event}\n- Where the claim stands: {status}\n- State and insurer: {where}\n- What I have so far: {have}\n\nGive me:\n1. What to do in the next 24 to 48 hours to prevent further damage and protect my claim (temporary repairs, keeping receipts, what not to throw away).\n2. A documentation checklist: photos and video, inventory of damaged items, estimates, and a log of every call and email.\n3. How the claim process normally runs for my stage (reporting, adjuster visit, estimate, payment, possible reinspection), and the questions to ask my insurer at each step, including where to find the time limits for my state and policy.\n4. If my claim is delayed or denied: how to read the denial letter, the first steps to take, how to request a written explanation and reinspection, when an appraisal clause, a public adjuster, a contractor, or an attorney may be worth considering, and how to file a complaint with my state insurance regulator.\n5. A short script for my next call or email to the insurer, and how to keep my tone factual.\n6. Questions about my deductible, coverage type (actual cash value or replacement cost) and how a claim might affect my renewal.\n\nFlag anything that needs a licensed public adjuster, attorney or contractor, and point me to official sources such as my policy, my state department of insurance, and FEMA if a declared disaster applies. Ask me up to 3 questions first if something important is missing. Do not invent figures, deadlines, legal rules or claim outcomes; tell me where to check instead."
+    },
+    {
+      "key": "coverage",
+      "label": "Check I have the right coverage",
+      "fields": [
+        {
+          "k": "home",
+          "l": "Home type and ownership",
+          "ph": "owner of a condo, single-family home, renter, landlord of a rental"
+        },
+        {
+          "k": "where",
+          "l": "Location and main weather risks",
+          "ph": "Gulf Coast Florida, hurricanes and flooding"
+        },
+        {
+          "k": "limits",
+          "l": "Current limits (if you know them)",
+          "ph": "dwelling $300,000, personal property $150,000, liability $300,000, no flood"
+        },
+        {
+          "k": "worry",
+          "l": "What worries you most",
+          "ph": "hurricane damage, a dog, valuables, being sued, a rental unit"
+        }
+      ],
+      "prompt": "Act as an independent insurance advisor who explains coverage in plain English and has no product to sell. Help me find out whether my coverage fits my home and my risks.\n\nAbout me:\n- Home type and ownership: {home}\n- Location and main weather risks: {where}\n- Current limits: {limits}\n- What worries me most: {worry}\n\nGive me:\n1. A plain-English walk through the parts of my policy that apply to my home type (dwelling, other structures, personal property, loss of use, liability, medical payments), and what each one does.\n2. How to estimate the right dwelling limit (rebuild cost, not market value) and personal property limit (a simple home inventory method), and what to ask my insurer about replacement cost versus actual cash value.\n3. A check of common exclusions and gaps for my location and worries, such as flood, earthquake, hurricane or wind deductibles, water damage types, sewer backup, and screen enclosures, and which need separate policies or endorsements.\n4. How to decide whether I need higher liability limits or an umbrella policy, what factors raise my exposure (pool, dog, rental, guests), and the questions to ask an agent.\n5. A one-page list of questions to ask my insurer or agent, plus what to look for on my declarations page.\n6. A priority order for fixing gaps, from most urgent to nice to have.\n\nFlag anything that needs a licensed agent, attorney or flood or earthquake specialist, and point me to official sources such as my policy, my state department of insurance, and FloodSmart.gov for flood. Ask me up to 3 questions first if something important is missing. Do not invent figures, prices, coverage rules or legal requirements; tell me where to check instead."
+    }
+  ]
+}
