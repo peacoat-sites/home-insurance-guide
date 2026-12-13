@@ -5,7 +5,7 @@ draft: false
 description: "Protect your home from flood damage. Learn about flood insurance coverage, what's included, costs, and how to choose the right policy for your property."
 image: "/img/heroes/32782556.jpg"
 categories: ["Special Coverage"]
-tags: ["home", "insurance", "flood", "coverage"]
+tags: ["flood insurance", "water damage"]
 slug: "home-insurance-flood-coverage"
 affiliate_disclosure: true
 faqs:

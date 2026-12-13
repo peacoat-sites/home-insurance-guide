@@ -6,7 +6,7 @@ draft: false
 description: "How much a dog adds to home insurance depends on breed. See why insurers care, breed restrictions, what excluded means and how to find coverage."
 image: "/img/heroes/29907920.jpg"
 categories: ["Liability"]
-tags: ["breeds", "home", "insurance"]
+tags: ["pets", "premiums"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

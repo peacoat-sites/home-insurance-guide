@@ -5,7 +5,7 @@ draft: false
 description: "Learn about home insurance fine art coverage options. Protect valuable paintings, sculptures, and collectibles with specialized endorsements and policy limits."
 image: "/img/heroes/36764902.jpg"
 categories: ["Personal Property"]
-tags: ["home", "insurance", "fine", "coverage"]
+tags: ["valuables", "personal property"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

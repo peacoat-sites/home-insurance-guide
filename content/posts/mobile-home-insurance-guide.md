@@ -6,7 +6,7 @@ draft: false
 description: "Learn what mobile home insurance covers, policy types, and how to find affordable rates for your manufactured or mobile home."
 image: "/img/heroes/32437487.jpg"
 categories: ["Property Types"]
-tags: ["mobile", "home", "insurance", "guide"]
+tags: ["policy forms", "premiums"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

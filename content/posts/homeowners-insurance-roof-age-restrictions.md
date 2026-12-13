@@ -5,7 +5,7 @@ draft: false
 description: "Learn how roof age affects your homeowners insurance coverage, eligibility, and premiums. Find out what restrictions insurers impose and how to protect your hom"
 image: "/img/heroes/19089540.jpg"
 categories: ["Cost Factors"]
-tags: ["homeowners", "insurance", "roof", "restrictions"]
+tags: ["roof damage", "premiums"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

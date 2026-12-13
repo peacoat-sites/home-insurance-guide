@@ -5,7 +5,7 @@ draft: false
 description: "Loss of use in home insurance pays hotel, meals and laundry when a covered event makes your home unlivable. See what qualifies, payout limits and how to file."
 image: "/img/heroes/4246104.jpg"
 categories: ["Coverage Basics"]
-tags: ["loss", "coverage", "home", "insurance"]
+tags: ["claims", "coverage limits"]
 slug: "loss-of-use-coverage-home-insurance"
 affiliate_disclosure: true
 faqs:

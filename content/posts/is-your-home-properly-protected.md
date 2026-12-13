@@ -4,7 +4,7 @@ title: "Is Your Home Properly Protected? Take the Coverage-Fit Quiz"
 description: "Take this quick 7-question quiz to see how well-prepared your home insurance coverage really is. For general education and self-reflection, not insurance advice."
 slug: "is-your-home-properly-protected"
 date: 2026-05-27T10:00:00+00:00
-tags: ["home insurance", "coverage checkup", "homeowners", "policy review", "self-assessment"]
+tags: ["coverage limits", "personal property"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

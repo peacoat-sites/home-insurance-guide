@@ -5,7 +5,7 @@ draft: false
 description: "Learn what lender placed insurance is, why banks impose it, how it affects your mortgage, and steps you can take to avoid costly forced coverage on your propert"
 image: "/img/heroes/8441820.jpg"
 categories: ["Cost Factors"]
-tags: ["lender", "placed", "insurance"]
+tags: ["lender requirements", "premiums"]
 slug: "lender-placed-insurance"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Protect your TVs, laptops, and gadgets with home insurance electronics coverage. Learn what's covered, what's excluded, and how to maximize your policy today."
 image: "/img/heroes/12709580.jpg"
 categories: ["Personal Property"]
-tags: ["home", "insurance", "electronics", "coverage"]
+tags: ["personal property", "valuables"]
 slug: "home-insurance-electronics-coverage"
 affiliate_disclosure: true
 faqs:

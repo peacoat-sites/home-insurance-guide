@@ -6,7 +6,7 @@ draft: false
 description: "Learn how homeowners insurance handles total loss claims, what qualifies as total loss, and how to get the settlement you deserve."
 image: "/img/heroes/11846466.jpg"
 categories: ["Claims"]
-tags: ["homeowners", "insurance", "total", "loss"]
+tags: ["claims", "replacement cost", "coverage limits"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

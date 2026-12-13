@@ -6,7 +6,7 @@ draft: false
 description: "Learn what home insurance riders are, which ones protect your valuables, and how to choose the right coverage additions for your policy."
 image: "/img/heroes/7736036.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "riders", "guide"]
+tags: ["valuables", "personal property", "policy forms"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

@@ -5,7 +5,7 @@ draft: false
 description: "Protect your condo with the right homeowners insurance. Learn what HO-6 policies cover, how they differ from your HOA master policy, and how to find the best ra"
 image: "/img/heroes/31640055.jpg"
 categories: ["Property Types"]
-tags: ["homeowners", "insurance", "condos"]
+tags: ["condo insurance", "policy forms", "liability"]
 slug: "homeowners-insurance-for-condos"
 affiliate_disclosure: true
 faqs:

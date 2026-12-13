@@ -5,7 +5,7 @@ draft: false
 description: "Learn what an HO-3 homeowners insurance policy covers, including dwelling, personal property, and liability protections explained simply."
 image: "/img/heroes/357514.jpg"
 categories: ["Coverage Basics"]
-tags: ["ho-3", "policy", "explained"]
+tags: ["policy forms", "personal property", "liability"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how home insurance sublimits cap payouts for valuables, jewelry, and electronics. Discover how to protect your belongings beyond standard policy limits."
 image: "/img/heroes/29799518.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "sublimits"]
+tags: ["valuables", "coverage limits", "personal property"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

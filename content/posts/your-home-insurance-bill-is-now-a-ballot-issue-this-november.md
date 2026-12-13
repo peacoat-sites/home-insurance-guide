@@ -5,7 +5,7 @@ draft: false
 description: "Your home insurance costs are skyrocketing. Learn how this November's ballot measures could impact your premiums and what homeowners need to know before voting."
 image: "/img/heroes/7103204.jpg"
 categories: ["trending"]
-tags: ["your", "home", "insurance", "bill", "ballot"]
+tags: ["premiums", "state regulation", "insurance market"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

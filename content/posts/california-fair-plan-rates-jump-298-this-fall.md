@@ -5,7 +5,7 @@ draft: false
 description: "California FAIR Plan insurance rates are rising 29.8% this fall. Learn what this means for homeowners, why rates are climbing, and how to protect your coverage."
 image: "/img/heroes/33802507.jpg"
 categories: ["trending"]
-tags: ["california", "fair", "plan", "rates", "jump"]
+tags: ["premiums", "insurance market", "state regulation"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

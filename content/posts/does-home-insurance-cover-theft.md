@@ -6,7 +6,7 @@ draft: false
 description: "Does homeowners insurance cover theft? Yes, but payouts often fall short. See sub-limits, ACV vs. replacement cost, exclusions and how to file a theft claim."
 image: "/img/heroes/9928589.jpg"
 categories: ["Coverage Basics"]
-tags: ["does", "home", "insurance", "cover", "theft"]
+tags: ["claims", "personal property", "coverage limits"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

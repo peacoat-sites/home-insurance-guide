@@ -6,7 +6,7 @@ draft: false
 description: "Learn how additional living expenses coverage works, what percentage of costs insurers typically cover, and how to maximize your claim."
 image: "/img/heroes/4554383.jpg"
 categories: ["Claims"]
-tags: ["additional", "living", "expenses", "coverage"]
+tags: ["claims", "coverage limits"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

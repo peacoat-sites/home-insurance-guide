@@ -5,7 +5,7 @@ draft: false
 description: "Learn how FAIR plan insurance works, who qualifies, what it covers, and when its the right choice for high-risk homeowners who cant get standard coverage."
 image: "/img/heroes/7735626.jpg"
 categories: ["Special Coverage"]
-tags: ["fair", "plan", "insurance", "explained"]
+tags: ["insurance market", "state regulation"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

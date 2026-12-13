@@ -5,7 +5,7 @@ draft: false
 description: "Save on home insurance with military discounts. Learn how active duty, veterans, and their families can qualify for exclusive savings and lower their premiums t"
 image: "/img/heroes/7983768.jpg"
 categories: ["Shopping Tips"]
-tags: ["home", "insurance", "military", "discount"]
+tags: ["military coverage", "discounts"]
 slug: "home-insurance-military-discount"
 affiliate_disclosure: true
 faqs:

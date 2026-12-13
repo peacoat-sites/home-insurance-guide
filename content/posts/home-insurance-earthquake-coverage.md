@@ -5,7 +5,7 @@ draft: false
 description: "Protect your home from earthquake damage. Learn what earthquake coverage includes, how much it costs, and whether you need it in your area."
 image: "/img/heroes/15823381.jpg"
 categories: ["Special Coverage"]
-tags: ["home", "insurance", "earthquake", "coverage"]
+tags: ["earthquake", "premiums"]
 slug: "home-insurance-earthquake-coverage"
 affiliate_disclosure: true
 faqs:

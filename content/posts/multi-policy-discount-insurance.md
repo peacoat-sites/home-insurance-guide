@@ -5,7 +5,7 @@ draft: false
 description: "Save money by bundling your home, auto, and life insurance policies. Learn how multi-policy discounts work and how to maximize your savings with top insurers."
 image: "/img/heroes/6693654.jpg"
 categories: ["Shopping Tips"]
-tags: ["multi-policy", "discount", "insurance"]
+tags: ["discounts", "premiums"]
 slug: "multi-policy-discount-insurance"
 affiliate_disclosure: true
 faqs:

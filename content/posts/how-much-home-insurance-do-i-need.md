@@ -5,7 +5,7 @@ draft: false
 description: "Find out how much home insurance you really need to protect your property. Learn about coverage types, key factors, and how to calculate the right amount for yo"
 image: "/img/heroes/6761677.jpg"
 categories: ["Coverage Basics"]
-tags: ["much", "home", "insurance", "need"]
+tags: ["coverage limits", "replacement cost", "personal property"]
 slug: "how-much-home-insurance-do-i-need"
 affiliate_disclosure: true
 faqs:

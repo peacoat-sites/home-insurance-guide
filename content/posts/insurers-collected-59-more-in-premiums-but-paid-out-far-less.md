@@ -5,7 +5,7 @@ draft: false
 description: "Insurers collected 59% more in premiums while significantly reducing payouts. Discover how insurance companies are increasing profits and what it means for poli"
 image: "/img/heroes/16695380.jpg"
 categories: ["trending"]
-tags: ["insurers", "collected", "more", "premiums", "paid"]
+tags: ["premiums", "claims", "insurance market"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

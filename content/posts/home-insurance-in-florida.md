@@ -5,7 +5,7 @@ draft: false
 description: "Discover everything you need to know about home insurance in Florida, including coverage options, average costs, and tips to find the best policy for your needs"
 image: "/img/heroes/15334541.jpg"
 categories: ["State Guides"]
-tags: ["home", "insurance", "florida"]
+tags: ["hurricane", "flood insurance", "state regulation"]
 slug: "home-insurance-in-florida"
 affiliate_disclosure: true
 faqs:

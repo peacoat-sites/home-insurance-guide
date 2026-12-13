@@ -6,7 +6,7 @@ draft: false
 description: "Will your home insurance go up if you host on Airbnb? See what your homeowner's policy excludes, what AirCover is, and which coverage options to compare."
 image: "/img/heroes/30767893.jpg"
 categories: ["Property Types"]
-tags: ["home", "insurance", "coverage", "airbnb", "rentals"]
+tags: ["policy changes", "liability", "premiums"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

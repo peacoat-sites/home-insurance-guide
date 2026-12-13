@@ -6,7 +6,7 @@ draft: false
 description: "Learn how LEED certified homes qualify for substantial insurance discounts. Explore savings, eligibility requirements, and how to claim your discount."
 image: "/img/heroes/1643389.jpg"
 categories: ["Cost Factors"]
-tags: ["leed", "certified", "home", "insurance", "discount"]
+tags: ["discounts", "building codes"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

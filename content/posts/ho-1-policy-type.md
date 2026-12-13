@@ -6,7 +6,7 @@ draft: false
 description: "Understand HO-1 policy coverage limits, what's included, and whether basic homeowners insurance meets your protection needs."
 image: "/img/heroes/7734586.jpg"
 categories: ["Coverage Basics"]
-tags: ["ho-1", "policy", "type"]
+tags: ["policy forms", "coverage limits"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

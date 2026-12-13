@@ -5,7 +5,7 @@ draft: false
 description: "Learn how home insurance coverage limits work, what factors affect them, and how to choose the right amount to fully protect your home and belongings."
 image: "/img/heroes/19640440.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "coverage", "limits", "guide"]
+tags: ["coverage limits", "replacement cost", "personal property"]
 slug: "home-insurance-coverage-limits-guide"
 affiliate_disclosure: true
 faqs:

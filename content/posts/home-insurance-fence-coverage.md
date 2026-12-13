@@ -5,7 +5,7 @@ draft: false
 description: "Learn if your home insurance covers fence damage from storms, fallen trees, or vandalism, and find out what exclusions may apply to your policy."
 image: "/img/heroes/922797.jpg"
 categories: ["Property Types"]
-tags: ["home", "insurance", "fence", "coverage"]
+tags: ["claims", "wind and hail"]
 slug: "home-insurance-fence-coverage"
 affiliate_disclosure: true
 faqs:

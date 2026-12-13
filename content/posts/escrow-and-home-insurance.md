@@ -5,7 +5,7 @@ draft: false
 description: "Is home insurance cheaper in escrow? See how lenders collect payments, where escrow fails homeowners, and how to read your statement and switch insurers."
 image: "/img/heroes/32045959.jpg"
 categories: ["Cost Factors"]
-tags: ["escrow", "home", "insurance"]
+tags: ["lender requirements", "premiums"]
 slug: "escrow-and-home-insurance"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to calculate the right umbrella insurance coverage for your assets, liability risks, and financial situation."
 image: "/img/heroes/31572135.jpg"
 categories: ["Liability"]
-tags: ["much", "umbrella", "insurance", "needed"]
+tags: ["liability", "coverage limits"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

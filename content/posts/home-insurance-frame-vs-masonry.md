@@ -5,7 +5,7 @@ draft: false
 description: "Frame vs. masonry vs. masonry veneer: how ISO construction classes work, why veneer is often rated as frame, and how it changes your premium."
 image: "/img/heroes/34192130.jpg"
 categories: ["Cost Factors"]
-tags: ["home", "insurance", "frame", "masonry"]
+tags: ["premiums", "building codes"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

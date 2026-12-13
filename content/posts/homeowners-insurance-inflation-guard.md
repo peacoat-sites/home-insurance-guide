@@ -6,7 +6,7 @@ draft: false
 description: "Learn how homeowners insurance inflation guard protects your coverage as rebuild costs rise. See why it matters for your policy."
 image: "/img/heroes/15941378.jpg"
 categories: ["Coverage Basics"]
-tags: ["homeowners", "insurance", "inflation", "guard"]
+tags: ["inflation", "replacement cost"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

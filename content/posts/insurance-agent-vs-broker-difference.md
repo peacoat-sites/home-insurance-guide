@@ -6,7 +6,7 @@ draft: false
 description: "Understand the key differences between insurance agents and brokers to choose the right professional for your insurance needs and get better coverage options."
 image: "/img/heroes/8439656.jpg"
 categories: ["Shopping Tips"]
-tags: ["insurance", "agent", "broker", "difference"]
+tags: ["comparing quotes", "insurance market"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

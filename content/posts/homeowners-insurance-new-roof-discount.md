@@ -6,7 +6,7 @@ draft: false
 description: "A new roof discount usually applies to the dwelling part of your premium, and you must report it. See the real numbers, ACV vs. RCV and what to ask."
 image: "/img/heroes/37677476.jpg"
 categories: ["Cost Factors"]
-tags: ["homeowners", "insurance", "roof", "discount"]
+tags: ["discounts", "roof damage", "replacement cost"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

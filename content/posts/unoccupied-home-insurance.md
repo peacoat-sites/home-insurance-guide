@@ -6,7 +6,7 @@ draft: false
 description: "Learn how unoccupied home insurance protects vacant properties. Discover coverage options, costs, and what happens when your home sits empty."
 image: "/img/heroes/9807702.jpg"
 categories: ["Property Types"]
-tags: ["unoccupied", "home", "insurance"]
+tags: ["policy forms", "premiums"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

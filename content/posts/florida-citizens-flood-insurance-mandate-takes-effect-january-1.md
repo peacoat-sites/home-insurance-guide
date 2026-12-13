@@ -5,7 +5,7 @@ draft: false
 description: "Florida homeowners now required to carry Citizens flood insurance starting January 1. Learn about new mandate requirements, coverage details, and what it means"
 image: "/img/heroes/6471946.jpg"
 categories: ["trending"]
-tags: ["florida", "citizens", "flood", "insurance", "mandate"]
+tags: ["flood insurance", "state regulation", "policy changes"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

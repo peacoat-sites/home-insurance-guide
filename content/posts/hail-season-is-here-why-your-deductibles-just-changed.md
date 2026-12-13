@@ -5,7 +5,7 @@ draft: false
 description: "Hail Season Is Here: Why Your Deductibles Just Changed. Learn how severe weather impacts your insurance coverage and what you need to know about deductibles."
 image: "/img/heroes/4170448.jpg"
 categories: ["trending"]
-tags: ["hail", "season", "here:", "your", "deductibles"]
+tags: ["wind and hail", "deductibles"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

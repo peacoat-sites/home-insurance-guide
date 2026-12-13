@@ -6,7 +6,7 @@ draft: false
 description: "When Your Insurer Won't Cover You, the E&S Market Becomes Your Only Option. Explore excess and surplus insurance as a critical safety net for high-risk coverage"
 image: "/img/heroes/7731402.jpg"
 categories: ["trending"]
-tags: ["when", "your", "insurer", "won't", "cover"]
+tags: ["insurance market", "liability"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to file a home insurance claim for water damage step by step, avoid costly mistakes, and maximize your payout before the 14-day deadline."
 image: "/img/heroes/8089155.jpg"
 categories: ["Claims"]
-tags: ["file", "home", "insurance", "claim", "water"]
+tags: ["water damage", "claims", "plumbing damage"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

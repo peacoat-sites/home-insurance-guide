@@ -6,7 +6,7 @@ draft: false
 description: "Home insurance market fragmentation impacts renewals. Learn how carrier exits, rate hikes, and limited options affect your coverage and what to expect during re"
 image: "/img/heroes/34811976.jpg"
 categories: ["trending"]
-tags: ["home", "insurance", "enters", "fragmented", "phase:"]
+tags: ["insurance market", "premiums", "policy changes"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

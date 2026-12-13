@@ -5,7 +5,7 @@ draft: false
 description: "Find the best homeowners insurance in North Carolina. Compare coverage options, rates, and customer service from top-rated insurers."
 image: "/img/heroes/11593506.jpg"
 categories: ["State Guides"]
-tags: ["best", "homeowners", "insurance"]
+tags: ["comparing quotes", "insurer ratings"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

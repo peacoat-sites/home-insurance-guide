@@ -5,7 +5,7 @@ draft: false
 description: "Florida home insurance premiums decline slightly, but affordability challenges persist for many homeowners. Explore the latest market trends and what this means"
 image: "/img/heroes/17375721.jpg"
 categories: ["trending"]
-tags: ["florida", "home", "insurance", "premiums", "dip,"]
+tags: ["premiums", "insurance market", "hurricane"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

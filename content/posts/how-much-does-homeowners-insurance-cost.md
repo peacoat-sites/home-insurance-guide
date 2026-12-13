@@ -5,7 +5,7 @@ draft: false
 description: "Find out how much homeowners insurance costs on average, what factors affect your rate, and tips to help you save money on your annual premium."
 image: "/img/heroes/31651009.jpg"
 categories: ["Coverage Basics"]
-tags: ["much", "does", "homeowners", "insurance", "cost"]
+tags: ["premiums", "discounts"]
 slug: "how-much-does-homeowners-insurance-cost"
 affiliate_disclosure: true
 faqs:

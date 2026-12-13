@@ -5,7 +5,7 @@ draft: false
 description: "Learn what homeowners insurance fire coverage includes, what it excludes, and how to ensure your home and belongings are fully protected after a fire."
 image: "/img/heroes/11490333.jpg"
 categories: ["Coverage Basics"]
-tags: ["homeowners", "insurance", "fire", "coverage"]
+tags: ["claims", "personal property", "coverage limits"]
 slug: "homeowners-insurance-fire-coverage"
 affiliate_disclosure: true
 faqs:

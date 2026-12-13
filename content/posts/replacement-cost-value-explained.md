@@ -6,7 +6,7 @@ draft: false
 description: "Learn what replacement cost value means, how it differs from actual cash value, and why insurers often reject RCV claims without proper documentation."
 image: "/img/heroes/17511750.jpg"
 categories: ["Coverage Basics"]
-tags: ["replacement", "cost", "value", "explained"]
+tags: ["replacement cost", "claims"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

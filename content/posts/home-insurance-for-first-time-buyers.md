@@ -5,7 +5,7 @@ draft: false
 description: "How to shop for homeowners insurance as a first-time buyer: what it covers, gaps that catch buyers off guard, picking coverage amounts, and comparing policies."
 image: "/img/heroes/36729675.jpg"
 categories: ["Shopping Tips"]
-tags: ["home", "insurance", "first", "time", "buyers"]
+tags: ["comparing quotes", "coverage limits", "policy forms"]
 slug: "home-insurance-for-first-time-buyers"
 affiliate_disclosure: true
 faqs:

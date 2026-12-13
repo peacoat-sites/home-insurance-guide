@@ -5,7 +5,7 @@ draft: false
 description: "Learn what home insurance dwelling coverage is, what it protects, how much you need, and how to ensure your home is properly covered in case of damage or loss."
 image: "/img/heroes/987550.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "dwelling", "coverage"]
+tags: ["coverage limits", "replacement cost", "policy forms"]
 slug: "home-insurance-dwelling-coverage"
 affiliate_disclosure: true
 faqs:

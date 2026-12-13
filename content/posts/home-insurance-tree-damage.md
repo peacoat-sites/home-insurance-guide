@@ -5,7 +5,7 @@ draft: false
 description: "Learn what home insurance covers for tree damage, including fallen trees, debris removal, and when your neighbor's tree damages your property."
 image: "/img/heroes/5494026.jpg"
 categories: ["Claims"]
-tags: ["home", "insurance", "tree", "damage"]
+tags: ["claims", "liability"]
 slug: "home-insurance-tree-damage"
 affiliate_disclosure: true
 faqs:

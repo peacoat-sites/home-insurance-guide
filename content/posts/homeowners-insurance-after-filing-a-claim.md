@@ -5,7 +5,7 @@ draft: false
 description: "Homeowners insurance coverage after filing a claim: understand how claims affect your rates, policy renewal, and future insurability options."
 image: "/img/heroes/7821457.jpg"
 categories: ["Claims"]
-tags: ["homeowners", "insurance", "after", "filing", "claim"]
+tags: ["claims", "premiums", "policy changes"]
 slug: "homeowners-insurance-after-filing-a-claim"
 affiliate_disclosure: true
 faqs:

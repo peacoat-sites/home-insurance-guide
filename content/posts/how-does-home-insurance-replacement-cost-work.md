@@ -5,7 +5,7 @@ draft: false
 description: "Learn how home insurance replacement cost coverage works, what it pays out after a loss, and why it differs from actual cash value to protect your home fully."
 image: "/img/heroes/34192130.jpg"
 categories: ["Coverage Basics"]
-tags: ["does", "home", "insurance", "replacement", "cost"]
+tags: ["replacement cost", "claims", "coverage limits"]
 slug: "how-does-home-insurance-replacement-cost-work"
 affiliate_disclosure: true
 faqs:

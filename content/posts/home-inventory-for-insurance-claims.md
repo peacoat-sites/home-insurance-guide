@@ -5,7 +5,7 @@ draft: false
 description: "Document your belongings for insurance claims. Learn what items to photograph, how to organize your home inventory, and why it matters for claims."
 image: "/img/heroes/5717892.jpg"
 categories: ["Claims"]
-tags: ["home", "inventory", "insurance", "claims"]
+tags: ["personal property", "claims", "valuables"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

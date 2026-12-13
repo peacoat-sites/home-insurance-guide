@@ -5,7 +5,7 @@ draft: false
 description: "Nearly half of home insurance claims go unpaid. Discover what the data really reveals, why insurers deny claims, and how to protect yourself from costly rejecti"
 image: "/img/heroes/7736044.jpg"
 categories: ["trending"]
-tags: ["nearly", "half", "home", "insurance", "claims"]
+tags: ["claims", "insurance market"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

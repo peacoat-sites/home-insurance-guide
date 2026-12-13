@@ -5,7 +5,7 @@ draft: false
 description: "Learn how wildfire risk scores work, why they must now be disclosed to homebuyers, and what this means for insurance, property values, and your purchasing decis"
 image: "/img/heroes/12027849.jpg"
 categories: ["trending"]
-tags: ["your", "wildfire", "risk", "score", "disclosed"]
+tags: ["wildfire", "state regulation", "insurance market"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

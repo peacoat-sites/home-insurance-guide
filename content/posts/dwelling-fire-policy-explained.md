@@ -5,7 +5,7 @@ draft: false
 description: "A dwelling fire policy explained clearly: what it covers, 15+ key terms, 40 perils, and why $28,000 in damage claims can hinge on your form type."
 image: "/img/heroes/32381697.jpg"
 categories: ["Property Types"]
-tags: ["dwelling", "fire", "policy", "explained"]
+tags: ["policy forms", "coverage limits"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

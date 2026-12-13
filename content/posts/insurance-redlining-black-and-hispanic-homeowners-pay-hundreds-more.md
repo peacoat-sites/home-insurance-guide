@@ -6,7 +6,7 @@ draft: false
 description: "Insurance Redlining: Black and Hispanic homeowners face discriminatory pricing practices, paying hundreds more annually. Learn how systemic bias affects insuran"
 image: "/img/heroes/31651009.jpg"
 categories: ["trending"]
-tags: ["insurance", "redlining:", "black", "hispanic", "homeowners"]
+tags: ["insurance market", "state regulation", "premiums"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

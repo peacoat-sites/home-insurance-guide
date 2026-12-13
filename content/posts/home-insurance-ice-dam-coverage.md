@@ -6,7 +6,7 @@ draft: false
 description: "Learn if your home insurance covers ice dam damage, what's typically included, and how to protect your roof from winter water damage."
 image: "/img/heroes/37521798.jpg"
 categories: ["Claims"]
-tags: ["home", "insurance", "coverage"]
+tags: ["roof damage", "water damage"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

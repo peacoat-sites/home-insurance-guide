@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to identify wind damage on your roof, document it for insurance, and decide between DIY repairs and hiring a professional contractor."
 image: "/img/heroes/20764049.jpg"
 categories: ["Claims"]
-tags: ["what", "your", "roof", "damaged", "wind"]
+tags: ["roof damage", "wind and hail", "claims"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

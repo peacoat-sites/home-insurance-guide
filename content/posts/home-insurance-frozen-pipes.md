@@ -5,7 +5,7 @@ draft: false
 description: "Learn how home insurance covers frozen pipe damage, what claims are typically denied, and how to protect your home before winter strikes."
 image: "/img/heroes/36495158.jpg"
 categories: ["Claims"]
-tags: ["home", "insurance", "frozen", "pipes"]
+tags: ["plumbing damage", "water damage", "claims"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

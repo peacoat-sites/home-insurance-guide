@@ -5,7 +5,7 @@ draft: false
 description: "Discover how a home insurance umbrella policy adds extra liability protection beyond standard coverage, safeguarding your assets from costly lawsuits and unexpe"
 image: "/img/heroes/8470057.jpg"
 categories: ["Special Coverage"]
-tags: ["home", "insurance", "umbrella", "policy"]
+tags: ["liability", "coverage limits"]
 slug: "home-insurance-umbrella-policy"
 affiliate_disclosure: true
 faqs:

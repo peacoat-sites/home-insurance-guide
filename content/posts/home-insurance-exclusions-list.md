@@ -6,7 +6,7 @@ draft: false
 description: "Discover common home insurance exclusions and gaps in coverage. Learn what damages aren't covered and how to protect your property."
 image: "/img/heroes/6471946.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "exclusions", "list"]
+tags: ["policy forms", "claims", "coverage limits"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

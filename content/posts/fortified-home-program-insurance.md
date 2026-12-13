@@ -6,7 +6,7 @@ draft: false
 description: "Learn how fortified home program insurance protects your property and may lower premiums through structural improvements and risk reduction."
 image: "/img/heroes/30956383.jpg"
 categories: ["Cost Factors"]
-tags: ["fortified", "home", "program", "insurance"]
+tags: ["building codes", "hurricane", "discounts"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

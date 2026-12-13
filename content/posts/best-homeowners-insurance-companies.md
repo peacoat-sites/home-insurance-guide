@@ -5,7 +5,7 @@ draft: false
 description: "Top homeowners insurance companies judged on financial strength, coverage quality and standard exclusions, with a policy feature checklist and agent types."
 image: "/img/heroes/7821467.jpg"
 categories: ["Shopping Tips"]
-tags: ["best", "homeowners", "insurance", "companies"]
+tags: ["insurer ratings", "comparing quotes", "policy forms"]
 slug: "best-homeowners-insurance-companies"
 affiliate_disclosure: true
 faqs:

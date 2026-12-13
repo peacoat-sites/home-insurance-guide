@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to file a home insurance hail damage claim successfully. Discover tips on documenting damage, working with adjusters, and maximizing your payout."
 image: "/img/heroes/18631466.jpg"
 categories: ["Claims"]
-tags: ["home", "insurance", "hail", "damage", "claim"]
+tags: ["wind and hail", "claims", "roof damage"]
 slug: "home-insurance-hail-damage-claim"
 affiliate_disclosure: true
 faqs:

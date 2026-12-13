@@ -5,7 +5,7 @@ draft: false
 description: "A homeowners insurance binder is a temporary proof of coverage document. Learn what it includes, when you need it, and how to get one fast."
 image: "/img/heroes/7821672.jpg"
 categories: ["Shopping Tips"]
-tags: ["homeowners", "insurance", "binder"]
+tags: ["lender requirements", "policy forms"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

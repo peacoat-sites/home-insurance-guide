@@ -5,7 +5,7 @@ draft: false
 description: "Calculate your home insurance costs instantly with our free online tool. Get personalized quotes based on your home's value, location, and coverage needs."
 image: "/img/heroes/4386326.jpg"
 categories: ["Shopping Tips"]
-tags: ["home", "insurance", "calculator"]
+tags: ["comparing quotes", "premiums"]
 slug: "home-insurance-calculator"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Renters can purchase earthquake insurance as an add-on to their policy. Learn coverage options, costs, and whether it's right for you."
 image: "/img/heroes/28041688.jpg"
 categories: ["Special Coverage"]
-tags: ["renters", "earthquake", "insurance"]
+tags: ["renters insurance", "earthquake"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

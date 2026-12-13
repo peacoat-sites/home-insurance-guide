@@ -5,7 +5,7 @@ draft: false
 description: "Scheduled personal property insurance protects high-value items like jewelry and art beyond standard policy limits. Learn how it works and what it covers."
 image: "/img/heroes/261679.jpg"
 categories: ["Personal Property"]
-tags: ["scheduled", "personal", "property", "insurance"]
+tags: ["valuables", "personal property", "coverage limits"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

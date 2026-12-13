@@ -6,7 +6,7 @@ draft: false
 description: "Midwest home insurance rates are skyrocketing. Learn why premiums are doubling, what's driving the increase, and how you can find affordable coverage today."
 image: "/img/heroes/4170436.jpg"
 categories: ["trending"]
-tags: ["midwest", "home", "insurance", "rates", "doubling"]
+tags: ["premiums", "insurance market", "comparing quotes"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

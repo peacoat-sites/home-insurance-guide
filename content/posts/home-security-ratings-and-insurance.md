@@ -5,7 +5,7 @@ draft: false
 description: "Discover how home security ratings impact your insurance premiums and learn which systems can help you save money while keeping your family safe."
 image: "/img/heroes/25020272.jpg"
 categories: ["Cost Factors"]
-tags: ["home", "security", "ratings", "insurance"]
+tags: ["home security", "premiums", "discounts"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

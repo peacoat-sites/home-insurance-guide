@@ -5,7 +5,7 @@ draft: false
 description: "Discover why standard homeowners insurance falls short for landlords and what coverage you actually need to protect your rental property and income."
 image: "/img/heroes/12127809.jpg"
 categories: ["Property Types"]
-tags: ["homeowners", "insurance", "landlords"]
+tags: ["landlord insurance", "liability"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

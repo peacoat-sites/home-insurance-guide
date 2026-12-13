@@ -5,7 +5,7 @@ draft: false
 description: "Learn what condo insurance covers, how much you need, and what factors affect your policy limits and costs."
 image: "/img/heroes/33800442.jpg"
 categories: ["Property Types"]
-tags: ["much", "insurance", "needed", "condo"]
+tags: ["condo insurance", "coverage limits", "personal property"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

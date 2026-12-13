@@ -5,7 +5,7 @@ draft: false
 description: "Reinsurance rates are dropping sharply, but will policyholders see lower premiums? Learn how reinsurance market shifts impact your insurance costs and what to e"
 image: "/img/heroes/5849553.jpg"
 categories: ["trending"]
-tags: ["reinsurance", "rates", "just", "fell", "sharply."]
+tags: ["insurance market", "premiums"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

@@ -6,7 +6,7 @@ draft: false
 description: "Learn why most home insurance policies exclude trampolines and what coverage options exist for trampoline-related injuries and liability."
 image: "/img/heroes/4497804.jpg"
 categories: ["Liability"]
-tags: ["home", "insurance", "trampoline", "exclusion"]
+tags: ["liability", "policy forms"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

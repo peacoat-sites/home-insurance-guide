@@ -5,7 +5,7 @@ draft: false
 description: "Teachers often qualify for homeowners insurance discounts. Learn which insurers offer them and how much you could save on your policy."
 image: "/img/heroes/7937716.jpg"
 categories: ["Cost Factors"]
-tags: ["homeowners", "insurance", "discounts", "teachers"]
+tags: ["discounts", "premiums"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

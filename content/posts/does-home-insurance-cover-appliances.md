@@ -5,7 +5,7 @@ draft: false
 description: "Learn what home insurance covers for appliances, common exclusions, and when you might need additional protection for your kitchen and laundry equipment."
 image: "/img/heroes/5824883.jpg"
 categories: ["Coverage Basics"]
-tags: ["does", "home", "insurance", "cover", "appliances"]
+tags: ["personal property", "policy forms"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

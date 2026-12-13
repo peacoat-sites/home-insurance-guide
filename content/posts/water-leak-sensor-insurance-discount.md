@@ -5,7 +5,7 @@ draft: false
 description: "Save money on home insurance with a water leak sensor. Discover how smart leak detectors can qualify you for valuable discounts and prevent costly water damage."
 image: "/img/heroes/18274115.jpg"
 categories: ["Shopping Tips"]
-tags: ["water", "leak", "sensor", "insurance", "discount"]
+tags: ["water damage", "discounts", "home security"]
 slug: "water-leak-sensor-insurance-discount"
 affiliate_disclosure: true
 faqs:

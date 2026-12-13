@@ -5,7 +5,7 @@ draft: false
 description: "Explore the latest home insurance claims statistics including common claim types, average payouts, and what homeowners claim most frequently."
 image: "/img/heroes/7731335.jpg"
 categories: ["Claims"]
-tags: ["home", "insurance", "claims", "statistics"]
+tags: ["claims", "water damage", "roof damage"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

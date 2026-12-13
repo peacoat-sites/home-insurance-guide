@@ -5,7 +5,7 @@ draft: false
 description: "Get peace of mind with home insurance extended replacement cost coverage. Learn how it protects you from rising rebuild costs beyond your policy limit after a d"
 image: "/img/heroes/32478430.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "extended", "replacement", "cost"]
+tags: ["replacement cost", "coverage limits", "inflation"]
 slug: "home-insurance-extended-replacement-cost"
 affiliate_disclosure: true
 faqs:

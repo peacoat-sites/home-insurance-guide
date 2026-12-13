@@ -5,7 +5,7 @@ draft: false
 description: "California's new insurance commissioner champions single-payer home insurance reform. Learn how this election could reshape the state's housing crisis and insur"
 image: "/img/heroes/37978300.jpg"
 categories: ["trending"]
-tags: ["california", "just", "elected", "single-payer", "home"]
+tags: ["state regulation", "insurance market"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

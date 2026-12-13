@@ -5,7 +5,7 @@ draft: false
 description: "Switch home insurance easily with our step-by-step guide. Learn how to compare quotes, cancel old policies, and find better coverage at lower rates today."
 image: "/img/heroes/7163950.jpg"
 categories: ["Shopping Tips"]
-tags: ["switch", "home", "insurance"]
+tags: ["comparing quotes", "policy changes", "premiums"]
 slug: "how-to-switch-home-insurance"
 affiliate_disclosure: true
 faqs:

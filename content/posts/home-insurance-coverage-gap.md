@@ -6,7 +6,7 @@ draft: false
 description: "Discover why 80% of homeowners face insurance coverage gaps and what protection you're actually missing in your home policy."
 image: "/img/heroes/25649174.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "coverage"]
+tags: ["coverage limits", "policy forms"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

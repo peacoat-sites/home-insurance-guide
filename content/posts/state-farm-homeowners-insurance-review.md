@@ -5,7 +5,7 @@ draft: false
 description: "See what State Farm homeowners insurance costs and what $1,200 annual premiums cover. Compare coverage limits and deductibles for your home."
 image: "/img/heroes/7735621.jpg"
 categories: ["Shopping Tips"]
-tags: ["state", "farm", "homeowners", "insurance", "review"]
+tags: ["premiums", "insurer ratings", "coverage limits"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

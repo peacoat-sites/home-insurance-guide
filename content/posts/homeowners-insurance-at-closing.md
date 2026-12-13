@@ -5,7 +5,7 @@ draft: false
 description: "Learn what homeowners insurance at closing means, why lenders require it, and how to get covered before your closing date to avoid delays on your new home purch"
 image: "/img/heroes/8293750.jpg"
 categories: ["Shopping Tips"]
-tags: ["homeowners", "insurance", "closing"]
+tags: ["lender requirements", "policy changes"]
 slug: "homeowners-insurance-at-closing"
 affiliate_disclosure: true
 faqs:

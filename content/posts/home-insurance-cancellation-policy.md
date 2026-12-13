@@ -6,7 +6,7 @@ draft: false
 description: "Your home insurance cancellation rights depend on whether it is cancellation or nonrenewal. See what triggers cancellation and what to do in order if dropped."
 image: "/img/heroes/7734569.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "cancellation", "policy"]
+tags: ["policy changes", "state regulation"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

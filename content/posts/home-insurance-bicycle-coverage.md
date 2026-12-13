@@ -5,7 +5,7 @@ draft: false
 description: "Does home insurance cover bike theft? Sometimes, but deductibles and limits can leave you short. See your options, e-bike issues, and steps before a claim."
 image: "/img/heroes/33789298.jpg"
 categories: ["Personal Property"]
-tags: ["home", "insurance", "bicycle", "coverage"]
+tags: ["personal property", "deductibles"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

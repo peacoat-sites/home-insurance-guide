@@ -5,7 +5,7 @@ draft: false
 description: "Homeowners insurance personal property coverage protects your belongings inside and outside your home from theft, fire, and weather damage. Learn coverage limit"
 image: "/img/heroes/7464463.jpg"
 categories: ["Coverage Basics"]
-tags: ["homeowners", "insurance", "personal", "property", "coverage"]
+tags: ["personal property", "coverage limits", "valuables"]
 slug: "homeowners-insurance-personal-property-coverage"
 affiliate_disclosure: true
 faqs:

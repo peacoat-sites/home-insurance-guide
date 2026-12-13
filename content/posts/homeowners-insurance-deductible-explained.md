@@ -5,7 +5,7 @@ draft: false
 description: "Learn what a homeowners insurance deductible is, how it works, and how choosing the right amount can lower your premium and protect your finances when filing a "
 image: "/img/heroes/8962468.jpg"
 categories: ["Coverage Basics"]
-tags: ["homeowners", "insurance", "deductible", "explained"]
+tags: ["deductibles", "premiums", "claims"]
 slug: "homeowners-insurance-deductible-explained"
 affiliate_disclosure: true
 faqs:

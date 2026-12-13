@@ -5,7 +5,7 @@ draft: false
 description: "Getting married? Learn how marriage affects your homeowners insurance, what to update on your policy, and how to potentially save money by bundling coverage."
 image: "/img/heroes/36730579.jpg"
 categories: ["Life Events"]
-tags: ["homeowners", "insurance", "after", "marriage"]
+tags: ["policy changes", "discounts"]
 slug: "homeowners-insurance-after-marriage"
 affiliate_disclosure: true
 faqs:

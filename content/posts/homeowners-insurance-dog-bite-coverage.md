@@ -5,7 +5,7 @@ draft: false
 description: "Learn how homeowners insurance covers dog bite claims, what limits apply, breed exclusions to watch for, and how to ensure you have enough liability protection."
 image: "/img/heroes/7788856.jpg"
 categories: ["Liability"]
-tags: ["homeowners", "insurance", "bite", "coverage"]
+tags: ["liability", "pets", "coverage limits"]
 slug: "homeowners-insurance-dog-bite-coverage"
 affiliate_disclosure: true
 faqs:

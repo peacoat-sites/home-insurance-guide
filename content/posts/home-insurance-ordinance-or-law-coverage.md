@@ -5,7 +5,7 @@ draft: false
 description: "Learn what ordinance or law coverage means for home insurance, why standard policies may fall short, and how this add-on protects you during rebuilds or repairs"
 image: "/img/heroes/8830265.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "ordinance", "coverage"]
+tags: ["building codes", "replacement cost"]
 slug: "home-insurance-ordinance-or-law-coverage"
 affiliate_disclosure: true
 faqs:

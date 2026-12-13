@@ -5,7 +5,7 @@ draft: false
 description: "Find out how home insurance loyalty discounts work, how much you can save, and whether staying with your insurer beats switching to a cheaper policy."
 image: "/img/heroes/7877191.jpg"
 categories: ["Shopping Tips"]
-tags: ["home", "insurance", "loyalty", "discount"]
+tags: ["discounts", "comparing quotes"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

@@ -6,7 +6,7 @@ draft: false
 description: "Home insurance discounts can cut your annual premium by 20% to 40%. See the common ones, lesser known ones, typical savings, and how to get them applied."
 image: "/img/heroes/27662879.jpg"
 categories: ["Shopping Tips"]
-tags: ["home", "insurance", "discount", "programs"]
+tags: ["discounts", "premiums"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

@@ -6,7 +6,7 @@ draft: false
 description: "Walls-in insurance covers what your HOA master policy leaves out. See master policy types, loss assessment, replacement cost vs. actual cash value and limits."
 image: "/img/heroes/13877930.jpg"
 categories: ["Property Types"]
-tags: ["condo", "walls-in", "coverage"]
+tags: ["condo insurance", "coverage limits", "replacement cost"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

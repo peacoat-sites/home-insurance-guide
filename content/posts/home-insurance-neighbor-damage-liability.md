@@ -5,7 +5,7 @@ draft: false
 description: "Learn how home insurance handles neighbor damage liability, what your policy covers, and steps to take when your property causes harm to a neighbor."
 image: "/img/heroes/6292348.jpg"
 categories: ["Liability"]
-tags: ["home", "insurance", "neighbor", "damage", "liability"]
+tags: ["liability", "claims"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

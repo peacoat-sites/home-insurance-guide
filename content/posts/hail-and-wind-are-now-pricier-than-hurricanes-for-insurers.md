@@ -5,7 +5,7 @@ draft: false
 description: "Discover why hail and wind storms now cost insurers more than hurricanes, and what this costly shift in weather-related claims means for your home insurance pre"
 image: "/img/heroes/32394146.jpg"
 categories: ["trending"]
-tags: ["hail", "wind", "pricier", "than", "hurricanes"]
+tags: ["wind and hail", "hurricane", "premiums"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

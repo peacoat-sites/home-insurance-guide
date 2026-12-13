@@ -6,7 +6,7 @@ draft: false
 description: "Discover the most common reasons home insurance premiums rise and what you can do to lower your bill without sacrificing coverage."
 image: "/img/heroes/5849553.jpg"
 categories: ["Cost Factors"]
-tags: ["home", "insurance", "premium"]
+tags: ["premiums", "inflation"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

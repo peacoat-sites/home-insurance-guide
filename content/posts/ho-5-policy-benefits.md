@@ -6,7 +6,7 @@ draft: false
 description: "An HO5 policy covers your belongings on an open perils basis, shifting the burden of proof to the insurer. See HO-3 vs. HO-5 costs and who needs one."
 image: "/img/heroes/323781.jpg"
 categories: ["Coverage Basics"]
-tags: ["ho-5", "policy", "benefits"]
+tags: ["policy forms", "personal property", "premiums"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

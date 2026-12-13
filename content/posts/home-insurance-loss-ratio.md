@@ -6,7 +6,7 @@ draft: false
 description: "Understand how insurance companies use loss ratios to set home insurance premiums and what it means for your coverage costs."
 image: "/img/heroes/17142572.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "loss", "ratio"]
+tags: ["premiums", "claims"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

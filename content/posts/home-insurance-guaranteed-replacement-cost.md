@@ -6,7 +6,7 @@ draft: false
 description: "Learn how guaranteed replacement cost home insurance works, what it covers, and whether this protection is worth the added premium for your property."
 image: "/img/heroes/19832611.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "guaranteed", "replacement", "cost"]
+tags: ["replacement cost", "premiums"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

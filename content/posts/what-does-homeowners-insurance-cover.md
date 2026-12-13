@@ -5,7 +5,7 @@ draft: false
 description: "Discover what homeowners insurance covers, including dwelling protection, personal property, liability, and additional living expenses, so you can choose the ri"
 image: "/img/heroes/11489908.jpg"
 categories: ["Coverage Basics"]
-tags: ["what", "does", "homeowners", "insurance", "cover"]
+tags: ["policy forms", "personal property", "liability"]
 slug: "what-does-homeowners-insurance-cover"
 affiliate_disclosure: true
 faqs:

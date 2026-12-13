@@ -5,7 +5,7 @@ draft: false
 description: "Homeowners insurance for veterans and military families: USAA and AAFMF, what military discounts mean, the SCRA question and renting out your home during PCS."
 image: "/img/heroes/11018246.jpg"
 categories: ["Shopping Tips"]
-tags: ["best", "homeowners", "insurance", "military"]
+tags: ["military coverage", "discounts", "landlord insurance"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

@@ -5,7 +5,7 @@ draft: false
 description: "HO-8 older home insurance protects historic and aging homes at replacement cost. Learn what it covers, who needs it, and how to compare policies."
 image: "/img/heroes/12965109.jpg"
 categories: ["Coverage Basics"]
-tags: ["ho-8", "older", "home", "insurance"]
+tags: ["older homes", "replacement cost", "policy forms"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

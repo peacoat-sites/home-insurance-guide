@@ -6,7 +6,7 @@ draft: false
 description: "Understand the key differences between actual cash value and replacement cost insurance coverage, and which option protects your assets better."
 image: "/img/heroes/11846465.jpg"
 categories: ["Coverage Basics"]
-tags: ["actual", "cash", "value", "replacement", "cost"]
+tags: ["replacement cost", "claims", "personal property"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

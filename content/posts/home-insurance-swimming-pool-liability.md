@@ -5,7 +5,7 @@ draft: false
 description: "Discover how a swimming pool affects your home insurance liability coverage, what risks are involved, and how to protect yourself from costly lawsuits and accid"
 image: "/img/heroes/33560232.jpg"
 categories: ["Liability"]
-tags: ["home", "insurance", "swimming", "pool", "liability"]
+tags: ["liability", "claims"]
 slug: "home-insurance-swimming-pool-liability"
 affiliate_disclosure: true
 faqs:

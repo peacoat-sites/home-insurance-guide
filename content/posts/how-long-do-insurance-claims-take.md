@@ -5,7 +5,7 @@ draft: false
 description: "Learn typical claim processing times across auto, home, and health insurance. Discover what affects speed and how to track your claim."
 image: "/img/heroes/7731402.jpg"
 categories: ["Claims"]
-tags: ["long", "insurance", "claims", "take"]
+tags: ["claims", "state regulation"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

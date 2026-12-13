@@ -7,7 +7,7 @@ description: "Here is a meta description within the 140-155 character range:
 Discover why home insurance premiums are rising while coverage shrinks and learn how to protect "
 image: "/img/heroes/31024345.jpg"
 categories: ["trending"]
-tags: ["paying", "more", "home", "insurance", "covered"]
+tags: ["premiums", "coverage limits", "policy changes"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

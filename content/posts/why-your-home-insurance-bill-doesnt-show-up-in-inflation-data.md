@@ -5,7 +5,7 @@ draft: false
 description: "Your home insurance costs are rising faster than inflation reports suggest. Learn why premiums aren't accurately reflected in official inflation measurements an"
 image: "/img/heroes/27254207.jpg"
 categories: ["trending"]
-tags: ["your", "home", "insurance", "bill", "doesn't"]
+tags: ["premiums", "inflation", "insurance market"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

@@ -5,7 +5,7 @@ draft: false
 description: "Confused about home insurance vs home warranty? Learn the key differences, what each covers, and which one you truly need to protect your home and budget."
 image: "/img/heroes/8963081.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "home", "warranty", "explained"]
+tags: ["policy forms", "comparing quotes"]
 slug: "home-insurance-vs-home-warranty-explained"
 affiliate_disclosure: true
 faqs:

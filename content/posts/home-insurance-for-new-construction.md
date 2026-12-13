@@ -5,7 +5,7 @@ draft: false
 description: "Protect your newly built home with the right insurance coverage. Learn what new construction home insurance covers, costs, and how to find the best policy for y"
 image: "/img/heroes/33405084.jpg"
 categories: ["Property Types"]
-tags: ["home", "insurance", "construction"]
+tags: ["building codes", "policy forms"]
 slug: "home-insurance-for-new-construction"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Protect your Texas home with the right insurance coverage. Compare top providers, costs, and policy options to find the best home insurance in Texas for your ne"
 image: "/img/heroes/33282813.jpg"
 categories: ["State Guides"]
-tags: ["home", "insurance", "texas"]
+tags: ["wind and hail", "comparing quotes"]
 slug: "home-insurance-in-texas"
 affiliate_disclosure: true
 faqs:

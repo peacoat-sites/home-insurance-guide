@@ -5,7 +5,7 @@ draft: false
 description: "Refinancing your home? Learn how it affects your homeowners insurance, what updates you may need to make, and how to ensure you stay fully protected after closi"
 image: "/img/heroes/7489119.jpg"
 categories: ["Life Events"]
-tags: ["home", "insurance", "after", "refinancing"]
+tags: ["lender requirements", "policy changes"]
 slug: "home-insurance-after-refinancing"
 affiliate_disclosure: true
 faqs:

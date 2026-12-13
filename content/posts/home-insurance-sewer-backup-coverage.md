@@ -5,7 +5,7 @@ draft: false
 description: "Learn how home insurance sewer backup coverage works, what it covers, policy limits, and how to add this essential endorsement to protect your home."
 image: "/img/heroes/28447775.jpg"
 categories: ["Special Coverage"]
-tags: ["home", "insurance", "sewer", "backup", "coverage"]
+tags: ["water damage", "plumbing damage", "coverage limits"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

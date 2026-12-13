@@ -5,7 +5,7 @@ draft: false
 description: "Avoid costly home insurance shopping mistakes with these expert tips. Compare coverage, read the fine print, and find the best policy for your home."
 image: "/img/heroes/8441817.jpg"
 categories: ["Shopping Tips"]
-tags: ["home", "insurance", "shopping", "mistakes", "avoid"]
+tags: ["comparing quotes", "policy forms", "premiums"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

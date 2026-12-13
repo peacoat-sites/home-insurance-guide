@@ -5,7 +5,7 @@ draft: false
 description: "How is homeowners insurance calculated? Premiums reflect the rating factors insurers use, hidden price drivers and a checklist of ways to lower yours."
 image: "/img/heroes/3760067.jpg"
 categories: ["Coverage Basics"]
-tags: ["homeowners", "insurance", "premium", "explained"]
+tags: ["premiums", "discounts"]
 slug: "homeowners-insurance-premium-explained"
 affiliate_disclosure: true
 faqs:

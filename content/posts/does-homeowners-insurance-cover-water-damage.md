@@ -5,7 +5,7 @@ draft: false
 description: "Does homeowners insurance cover water damage? Only if it is sudden. See what policies cover, the flood gap, how claims are judged and a covered comparison."
 image: "/img/heroes/35539075.jpg"
 categories: ["Coverage Basics"]
-tags: ["does", "homeowners", "insurance", "cover", "water"]
+tags: ["water damage", "flood insurance", "claims"]
 slug: "does-homeowners-insurance-cover-water-damage"
 affiliate_disclosure: true
 faqs:

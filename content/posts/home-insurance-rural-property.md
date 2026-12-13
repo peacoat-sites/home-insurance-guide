@@ -5,7 +5,7 @@ draft: false
 description: "Rural home insurance differs from standard policies. Learn what coverage matters for farms, remote houses, and country properties."
 image: "/img/heroes/29393803.jpg"
 categories: ["Property Types"]
-tags: ["home", "insurance", "rural", "property"]
+tags: ["rural property", "coverage limits", "policy forms"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

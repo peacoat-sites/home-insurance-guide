@@ -5,7 +5,7 @@ draft: false
 description: "Discover how home insurance liability coverage protects you from costly lawsuits and accidents. Learn what it covers, policy limits, and how to choose the right"
 image: "/img/heroes/2121670.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "liability", "coverage"]
+tags: ["liability", "coverage limits"]
 slug: "home-insurance-liability-coverage"
 affiliate_disclosure: true
 faqs:

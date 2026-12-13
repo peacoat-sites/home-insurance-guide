@@ -5,7 +5,7 @@ draft: false
 description: "Learn how wildfire risk affects your home insurance rates, coverage options, and what steps homeowners can take to protect their property and policy."
 image: "/img/heroes/29693624.jpg"
 categories: ["Special Coverage"]
-tags: ["home", "insurance", "wildfire", "risk"]
+tags: ["wildfire", "premiums"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

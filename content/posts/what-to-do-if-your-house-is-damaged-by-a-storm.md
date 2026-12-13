@@ -5,7 +5,7 @@ draft: false
 description: "Learn what to do immediately after storm damage hits your home, from safety checks to insurance claims and repairs."
 image: "/img/heroes/14823609.jpg"
 categories: ["Claims"]
-tags: ["what", "your", "house", "damaged", "storm"]
+tags: ["claims", "wind and hail"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

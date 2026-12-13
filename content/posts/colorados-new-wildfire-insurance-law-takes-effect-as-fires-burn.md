@@ -6,7 +6,7 @@ draft: false
 description: "Colorado's new wildfire insurance law now protects homeowners from coverage gaps as active fires burn across the state. Learn what the law means for you."
 image: "/img/heroes/12027863.jpg"
 categories: ["trending"]
-tags: ["colorado's", "wildfire", "insurance", "takes", "effect"]
+tags: ["wildfire", "state regulation", "policy changes"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

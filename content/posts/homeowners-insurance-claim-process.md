@@ -5,7 +5,7 @@ draft: false
 description: "Homeowners insurance claim process: Step-by-step guide to filing claims, documentation requirements, and tips to expedite approval and get your settlement faste"
 image: "/img/heroes/8293746.jpg"
 categories: ["Claims"]
-tags: ["homeowners", "insurance", "claim", "process"]
+tags: ["claims", "personal property"]
 slug: "homeowners-insurance-claim-process"
 affiliate_disclosure: true
 faqs:

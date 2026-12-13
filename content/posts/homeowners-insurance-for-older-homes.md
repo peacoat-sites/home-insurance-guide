@@ -5,7 +5,7 @@ draft: false
 description: "Discover how homeowners insurance for older homes works, what coverage you need, and how to find affordable rates that protect your vintage or historic property"
 image: "/img/heroes/8157799.jpg"
 categories: ["Coverage Basics"]
-tags: ["homeowners", "insurance", "older", "homes"]
+tags: ["older homes", "building codes", "replacement cost"]
 slug: "homeowners-insurance-for-older-homes"
 affiliate_disclosure: true
 faqs:

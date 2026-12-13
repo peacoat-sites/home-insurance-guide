@@ -5,7 +5,7 @@ draft: false
 description: "Learn how the appraisal clause in home insurance resolves disputes over claim amounts, saving you time and money when you disagree with your insurer."
 image: "/img/heroes/7736029.jpg"
 categories: ["Claims"]
-tags: ["appraisal", "clause", "home", "insurance"]
+tags: ["claims", "policy forms"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

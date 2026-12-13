@@ -5,7 +5,7 @@ draft: false
 description: "Learn what homeowners insurance covers for hurricane damage, including wind, rain, and flooding, plus how to protect your home and file a claim."
 image: "/img/heroes/35541054.jpg"
 categories: ["Special Coverage"]
-tags: ["homeowners", "insurance", "hurricane", "coverage"]
+tags: ["hurricane", "wind and hail", "flood insurance"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

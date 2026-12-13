@@ -5,7 +5,7 @@ draft: false
 description: "Discover the key differences between home insurance and renters insurance, what each policy covers, and which one you need to protect your property and belongin"
 image: "/img/heroes/36729961.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "renters", "insurance"]
+tags: ["renters insurance", "personal property"]
 slug: "home-insurance-vs-renters-insurance"
 affiliate_disclosure: true
 faqs:

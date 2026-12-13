@@ -5,7 +5,7 @@ draft: false
 description: "An HOA master insurance policy rarely covers everything inside your unit. See where coverage falls apart, which documents to read, and what HO-6 should cover."
 image: "/img/heroes/36578404.jpg"
 categories: ["Property Types"]
-tags: ["master", "policy", "condo", "coverage"]
+tags: ["condo insurance", "policy forms", "coverage limits"]
 slug: "hoa-master-policy-and-condo-coverage"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Protect your valuable collectibles with the right home insurance coverage. Learn what policies cover, coverage limits, and how to insure rare items properly."
 image: "/img/heroes/4155254.jpg"
 categories: ["Personal Property"]
-tags: ["home", "insurance", "collectibles", "coverage"]
+tags: ["valuables", "personal property", "coverage limits"]
 slug: "home-insurance-collectibles-coverage"
 affiliate_disclosure: true
 faqs:

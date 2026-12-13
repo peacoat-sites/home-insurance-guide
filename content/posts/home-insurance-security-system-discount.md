@@ -5,7 +5,7 @@ draft: false
 description: "Save money on home insurance with a security system discount. Learn how installing alarms and cameras can lower your premium and better protect your home today."
 image: "/img/heroes/22491144.jpg"
 categories: ["Shopping Tips"]
-tags: ["home", "insurance", "security", "system", "discount"]
+tags: ["home security", "discounts", "premiums"]
 slug: "home-insurance-security-system-discount"
 affiliate_disclosure: true
 faqs:

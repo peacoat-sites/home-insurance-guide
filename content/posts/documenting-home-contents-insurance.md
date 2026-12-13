@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to document your home contents for insurance claims. Protect $1,200+ in valuables with proper photography and inventory methods."
 image: "/img/heroes/7857557.jpg"
 categories: ["Claims"]
-tags: ["documenting", "home", "contents", "insurance"]
+tags: ["personal property", "valuables", "claims"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how divorce affects your home insurance and what steps to take to protect your property and coverage during and after the separation process."
 image: "/img/heroes/7876038.jpg"
 categories: ["Life Events"]
-tags: ["home", "insurance", "after", "divorce"]
+tags: ["policy changes", "lender requirements"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

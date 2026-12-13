@@ -5,7 +5,7 @@ draft: false
 description: "Calculate the right personal property coverage limit for your home. Learn what to insure and avoid underinsurance gaps."
 image: "/img/heroes/36777507.jpg"
 categories: ["Personal Property"]
-tags: ["much", "personal", "property", "coverage", "needed"]
+tags: ["personal property", "coverage limits", "valuables"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

@@ -6,7 +6,7 @@ draft: false
 description: "Your insurer may be watching from above before dropping you. Learn why insurance companies use aerial surveillance and what it means for your coverage."
 image: "/img/heroes/5724030.jpg"
 categories: ["trending"]
-tags: ["your", "insurer", "watching", "from", "above"]
+tags: ["policy changes", "insurance market"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

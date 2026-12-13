@@ -5,7 +5,7 @@ draft: false
 description: "Compare home insurance quotes easily and find the best coverage at the lowest price. Save money today by reviewing multiple insurers side by side in minutes."
 image: "/img/heroes/29034871.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "quotes", "comparison"]
+tags: ["comparing quotes", "premiums", "insurance market"]
 slug: "home-insurance-quotes-comparison"
 affiliate_disclosure: true
 faqs:

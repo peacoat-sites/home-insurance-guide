@@ -6,7 +6,7 @@ draft: false
 description: "A denied home insurance claim isn't the end. Learn how to appeal, file a complaint, or hire a public adjuster to fight back and get what you're owed."
 image: "/img/heroes/7731329.jpg"
 categories: ["Claims"]
-tags: ["what", "home", "insurance", "denies", "your"]
+tags: ["claims", "state regulation"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

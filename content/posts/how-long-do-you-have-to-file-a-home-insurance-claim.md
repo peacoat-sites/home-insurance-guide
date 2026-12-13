@@ -6,7 +6,7 @@ draft: false
 description: "Learn the time limits for filing a home insurance claim, what triggers the clock, and how to avoid missing critical deadlines."
 image: "/img/heroes/6636326.jpg"
 categories: ["Claims"]
-tags: ["long", "have", "file", "home", "insurance"]
+tags: ["claims", "policy forms"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

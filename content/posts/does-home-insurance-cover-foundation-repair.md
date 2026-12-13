@@ -6,7 +6,7 @@ draft: false
 description: "Does insurance cover foundation repair? Usually not. See when coverage applies, the flood and earthquake gap, and what your policy language says."
 image: "/img/heroes/30395714.jpg"
 categories: ["Coverage Basics"]
-tags: ["does", "home", "insurance", "cover", "foundation"]
+tags: ["policy forms", "flood insurance", "earthquake"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

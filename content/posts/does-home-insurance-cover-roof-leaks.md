@@ -5,7 +5,7 @@ draft: false
 description: "Does home insurance cover roof damage? It depends on the cause. See the maintenance gap, interior damage, what to do after a leak and ACV vs. replacement cost."
 image: "/img/heroes/37701875.jpg"
 categories: ["Coverage Basics"]
-tags: ["does", "home", "insurance", "cover", "roof"]
+tags: ["roof damage", "water damage", "replacement cost"]
 slug: "does-home-insurance-cover-roof-leaks"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how homeowners insurance covers your detached garage, what damages are included, policy limits, and how to get the right amount of protection."
 image: "/img/heroes/15461302.jpg"
 categories: ["Property Types"]
-tags: ["homeowners", "insurance", "detached", "garage", "coverage"]
+tags: ["coverage limits", "policy forms"]
 author: "Diana Foster"
 author_slug: "diana-foster"
 author_title: "Claims"

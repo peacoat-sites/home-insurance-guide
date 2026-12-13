@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to resolve home insurance disputes effectively. Discover your rights, key steps to take, and expert tips to reach a fair settlement with your insurer."
 image: "/img/heroes/7433862.jpg"
 categories: ["Claims"]
-tags: ["home", "insurance", "dispute", "resolution"]
+tags: ["claims", "state regulation"]
 slug: "home-insurance-dispute-resolution"
 affiliate_disclosure: true
 author: "Carl Brooks"

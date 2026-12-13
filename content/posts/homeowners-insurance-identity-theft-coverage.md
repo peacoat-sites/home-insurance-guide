@@ -5,7 +5,7 @@ draft: false
 description: "Discover how homeowners insurance identity theft coverage protects you financially. Learn what's covered, policy limits, and whether you need additional protect"
 image: "/img/heroes/32081457.jpg"
 categories: ["Special Coverage"]
-tags: ["homeowners", "insurance", "identity", "theft", "coverage"]
+tags: ["coverage limits", "policy forms"]
 slug: "homeowners-insurance-identity-theft-coverage"
 affiliate_disclosure: true
 faqs:

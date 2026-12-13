@@ -5,7 +5,7 @@ draft: false
 description: "Learn what an insurance policy declarations page is, what key information it contains, and why this important document matters for your coverage."
 image: "/img/heroes/7821475.jpg"
 categories: ["Coverage Basics"]
-tags: ["insurance", "policy", "declarations", "page"]
+tags: ["policy forms", "coverage limits"]
 slug: "insurance-policy-declarations-page"
 affiliate_disclosure: true
 faqs:

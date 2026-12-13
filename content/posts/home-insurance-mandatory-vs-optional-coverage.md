@@ -5,7 +5,7 @@ draft: false
 description: "Is homeowners insurance mandatory? Learn when a mortgage lender requires it, what the requirement covers, and which add-on coverages are optional."
 image: "/img/heroes/7641853.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "mandatory", "optional", "coverage"]
+tags: ["lender requirements", "policy forms"]
 slug: "home-insurance-mandatory-vs-optional-coverage"
 affiliate_disclosure: true
 faqs:

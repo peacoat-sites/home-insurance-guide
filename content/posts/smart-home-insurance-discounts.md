@@ -6,7 +6,7 @@ draft: false
 description: "Discover how smart home technology can qualify you for insurance discounts up to 40%. See which devices save you money."
 image: "/img/heroes/30169978.jpg"
 categories: ["Shopping Tips"]
-tags: ["smart", "home", "insurance", "discounts"]
+tags: ["discounts", "home security"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

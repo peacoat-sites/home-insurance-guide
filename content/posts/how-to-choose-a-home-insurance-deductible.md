@@ -5,7 +5,7 @@ draft: false
 description: "Choose the right home insurance deductible by balancing upfront costs with monthly premiums. Learn how deductible amounts impact your savings and coverage today"
 image: "/img/heroes/8439732.jpg"
 categories: ["Coverage Basics"]
-tags: ["choose", "home", "insurance", "deductible"]
+tags: ["deductibles", "premiums"]
 slug: "how-to-choose-a-home-insurance-deductible"
 affiliate_disclosure: true
 faqs:

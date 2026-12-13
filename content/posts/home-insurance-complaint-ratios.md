@@ -5,7 +5,7 @@ draft: false
 description: "Complaint ratios show how often regulators found complaints against a homeowners insurer justified. Learn how to read the NAIC index and use it to compare carriers."
 image: "/img/heroes/8473782.jpg"
 categories: ["Shopping Tips"]
-tags: ["home", "insurance", "complaint", "ratios"]
+tags: ["insurer ratings", "comparing quotes", "state regulation"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

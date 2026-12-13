@@ -5,7 +5,7 @@ draft: false
 description: "Protect your valuable jewelry with home insurance coverage. Learn what's covered, policy limits, and when to add a rider for extra protection of your precious i"
 image: "/img/heroes/5737315.jpg"
 categories: ["Personal Property"]
-tags: ["home", "insurance", "jewelry", "coverage"]
+tags: ["valuables", "personal property", "coverage limits"]
 slug: "home-insurance-jewelry-coverage"
 affiliate_disclosure: true
 faqs:

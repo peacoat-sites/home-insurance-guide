@@ -5,7 +5,7 @@ draft: false
 description: "Home insurance for investment property protects your rental or vacation property from damage and liability. Compare coverage options and rates today."
 image: "/img/heroes/18082448.jpg"
 categories: ["Property Types"]
-tags: ["home", "insurance", "investment", "property"]
+tags: ["landlord insurance", "liability"]
 slug: "home-insurance-for-investment-property"
 affiliate_disclosure: true
 faqs:

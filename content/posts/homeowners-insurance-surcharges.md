@@ -5,7 +5,7 @@ draft: false
 description: "An insurance surcharge is an extra charge for a risk specific to you, like a claim, dog breed or older roof. See common triggers, how long they last and fixes."
 image: "/img/heroes/7688374.jpg"
 categories: ["Cost Factors"]
-tags: ["homeowners", "insurance", "surcharges"]
+tags: ["premiums", "claims"]
 slug: "homeowners-insurance-surcharges"
 affiliate_disclosure: true
 faqs:

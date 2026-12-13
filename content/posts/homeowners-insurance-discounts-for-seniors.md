@@ -5,7 +5,7 @@ draft: false
 description: "Discover available homeowners insurance discounts for seniors. Learn which carriers offer age-based savings and how to qualify for lower premiums."
 image: "/img/heroes/8441854.jpg"
 categories: ["Cost Factors"]
-tags: ["homeowners", "insurance", "discounts", "seniors"]
+tags: ["discounts", "premiums"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

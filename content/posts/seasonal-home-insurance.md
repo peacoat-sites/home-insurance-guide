@@ -5,7 +5,7 @@ draft: false
 description: "Protect your home year-round with seasonal home insurance. Discover coverage options, costs, and tips to safeguard your property against seasonal risks and weat"
 image: "/img/heroes/11849370.jpg"
 categories: ["Property Types"]
-tags: ["seasonal", "home", "insurance"]
+tags: ["policy changes", "premiums"]
 slug: "seasonal-home-insurance"
 affiliate_disclosure: true
 faqs:

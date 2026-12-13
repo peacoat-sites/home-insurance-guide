@@ -5,7 +5,7 @@ draft: false
 description: "House insurance in California is changing fast. See how the FAIR Plan works, how to read wildfire coverage and when to add a DIC policy."
 image: "/img/heroes/37175977.jpg"
 categories: ["State Guides"]
-tags: ["home", "insurance", "california"]
+tags: ["wildfire", "insurance market", "state regulation"]
 slug: "home-insurance-in-california"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn what homeowners insurance typically covers for hurricane damage to screen enclosures and how to file a claim."
 image: "/img/heroes/31415581.jpg"
 categories: ["Coverage Basics"]
-tags: ["screen", "enclosure", "hurricane", "damage", "coverage"]
+tags: ["hurricane", "claims"]
 author: "Kevin Park"
 author_slug: "kevin-park"
 author_title: "Risk and Pricing"

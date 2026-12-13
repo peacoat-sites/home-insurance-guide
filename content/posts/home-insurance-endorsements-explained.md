@@ -5,7 +5,7 @@ draft: false
 description: "Learn how home insurance endorsements can customize your policy to fill coverage gaps and better protect your home, belongings, and finances."
 image: "/img/heroes/34135038.jpg"
 categories: ["Coverage Basics"]
-tags: ["home", "insurance", "endorsements", "explained"]
+tags: ["policy forms", "coverage limits"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

@@ -6,7 +6,7 @@ draft: false
 description: "Discover how recent tariffs on lumber and steel are driving up home insurance costs. Learn what homeowners need to know about rising premiums and protection opt"
 image: "/img/heroes/4457372.jpg"
 categories: ["trending"]
-tags: ["tariffs", "lumber", "steel", "pushing", "your"]
+tags: ["premiums", "inflation", "insurance market"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

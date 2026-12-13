@@ -5,7 +5,7 @@ draft: false
 description: "Learn how AM Best ratings evaluate insurance company financial strength and stability. Find out what each rating means and why it matters for your policy."
 image: "/img/heroes/7488916.jpg"
 categories: ["Shopping Tips"]
-tags: ["best", "ratings", "insurance"]
+tags: ["insurer ratings", "insurance market"]
 author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"

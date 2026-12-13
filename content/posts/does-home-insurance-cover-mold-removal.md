@@ -5,7 +5,7 @@ draft: false
 description: "Find out if home insurance covers mold removal, what policies typically include, and how to file a claim for mold damage in your house."
 image: "/img/heroes/17374615.jpg"
 categories: ["Claims"]
-tags: ["does", "home", "insurance", "cover", "mold"]
+tags: ["water damage", "claims"]
 author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"

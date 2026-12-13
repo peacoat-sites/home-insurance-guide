@@ -6,7 +6,7 @@ draft: false
 description: "Understand the difference between named perils and open perils homeowners insurance. Learn what each covers and which protection level suits your home."
 image: "/img/heroes/12180092.jpg"
 categories: ["Coverage Basics"]
-tags: ["homeowners", "insurance", "named", "perils", "open"]
+tags: ["policy forms", "coverage limits"]
 author: "Laura Martinez"
 author_slug: "laura-martinez"
 author_title: "Disaster Coverage"

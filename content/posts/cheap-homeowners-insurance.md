@@ -5,7 +5,7 @@ draft: false
 description: "Cheap homeowners insurance can leave gaps. See what cheap means in a policy, how to lower your premium, and what you get at different price points."
 image: "/img/heroes/5661019.jpg"
 categories: ["Shopping Tips"]
-tags: ["cheap", "homeowners", "insurance"]
+tags: ["premiums", "coverage limits", "comparing quotes"]
 slug: "cheap-homeowners-insurance"
 affiliate_disclosure: true
 faqs:
