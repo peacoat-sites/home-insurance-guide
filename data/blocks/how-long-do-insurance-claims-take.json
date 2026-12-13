@@ -1,0 +1,99 @@
+{
+ "steps": {
+  "title": "Speed up your claim",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Stop damage and document",
+   "Write a contents list",
+   "Get your own estimate",
+   "",
+   "Calendar the proof-of-loss deadline"
+  ],
+  "watch": {
+   "2": "Tearing out wet drywall without documenting it first is a frequent self-inflicted wound.",
+   "6": "Avoidable delays on your end: vague or incomplete contents lists, no photos from before the loss, unsigned forms, a missed proof-of-loss deadline, and tossing damaged items before the adjuster sees them."
+  }
+ },
+ "decide": {
+  "title": "What should you do about a stalled claim?",
+  "intro": "Answer two quick questions to find your next step.",
+  "start": "issue",
+  "nodes": {
+   "issue": {
+    "q": "What is the main problem with your claim?",
+    "hint": "Pick the closest match.",
+    "options": [
+     {
+      "label": "Weeks pass with no movement",
+      "next": "stalled"
+     },
+     {
+      "label": "We disagree on the amount",
+      "next": "amount"
+     },
+     {
+      "label": "Suspected bad faith or wrongful denial",
+      "next": "lawyer"
+     }
+    ]
+   },
+   "stalled": {
+    "q": "Have you already asked a supervisor or claims manager?",
+    "hint": "",
+    "options": [
+     {
+      "label": "No, not yet",
+      "next": "supervisor"
+     },
+     {
+      "label": "Yes, still no movement",
+      "next": "complaint"
+     }
+    ]
+   },
+   "amount": {
+    "q": "Is the disagreement about price or about coverage?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Price",
+      "next": "appraisal"
+     },
+     {
+      "label": "Coverage",
+      "next": "lawyer"
+     }
+    ]
+   },
+   "supervisor": {
+    "tone": "ok",
+    "tag": "Ask a supervisor",
+    "title": "Escalate within the insurer",
+    "text": "Ask for a supervisor or claims manager. Put the request in writing so you have a paper trail.",
+    "cost": ""
+   },
+   "complaint": {
+    "tone": "warn",
+    "tag": "File a complaint",
+    "title": "Go to your state regulator",
+    "text": "File a complaint with your state department of insurance. It is free, and insurers typically must respond within a set time.",
+    "cost": "Free"
+   },
+   "appraisal": {
+    "tone": "warn",
+    "tag": "Check appraisal clause",
+    "title": "Look at your appraisal clause",
+    "text": "Each side appoints an appraiser to value the loss. It can resolve price disputes without a lawsuit. For large or complex losses, a public adjuster can make sense.",
+    "cost": ""
+   },
+   "lawyer": {
+    "tone": "stop",
+    "tag": "Call an attorney",
+    "title": "Talk to a licensed professional",
+    "text": "Appraisal won't resolve coverage disputes. An attorney is the step for suspected bad faith or an outright wrongful denial.",
+    "cost": ""
+   }
+  }
+ }
+}
