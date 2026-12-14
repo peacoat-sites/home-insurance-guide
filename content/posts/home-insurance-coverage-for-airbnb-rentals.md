@@ -1,5 +1,5 @@
 ---
-title: "44% of Airbnb Hosts Lack Proper Insurance Coverage"
+title: "Does Home Insurance Cover Airbnb Rentals? What Hosts Need"
 date: 2026-08-05T11:49:03.791582+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
