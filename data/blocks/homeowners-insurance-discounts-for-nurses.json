@@ -1,0 +1,19 @@
+{
+ "steps": {
+  "title": "Shop for homeowners insurance",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "4": "Any time one quote is much cheaper, look for what was removed.",
+   "5": "A discount that sounds large can be applied to just one part of the premium."
+  }
+ }
+}
