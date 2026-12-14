@@ -1,9 +1,9 @@
 ---
-title: "Foundation Repair Costs: What Home Insurance Actually Covers"
+title: "Does Home Insurance Cover Foundation Repair? When It Applies"
 date: 2026-07-16T11:24:00.543181+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Does insurance cover foundation repair? Usually not. See when coverage applies, the flood and earthquake gap, and what your policy language says."
+description: "Home insurance usually does not cover foundation repair. Coverage applies only to sudden damage, while flood and earthquake need separate policies."
 image: "/img/heroes/30395714.jpg"
 categories: ["Coverage Basics"]
 tags: ["policy forms", "flood insurance", "earthquake"]
@@ -26,11 +26,9 @@ faqs:
     a: "If your claim is over $15,000 and you've received a denial or a lowball offer, yes, it is usually worth hiring one. Public adjusters typically charge 10-15% of the claim settlement, but they know how to build the documentation and argue ensuing loss provisions in ways that most homeowners can't. Before you sign, confirm the adjuster is licensed in your state, ask for the fee in writing, and ask whether they have handled foundation or earth movement denials specifically. For example, on a hypothetical $40,000 settlement, a 10% fee would be $4,000, so the extra recovery needs to exceed that amount to make hiring one worthwhile."
 ---
 
-Most homeowners assume their insurance policy covers foundation repair. Most homeowners are wrong, and the average cost of finding out the hard way is somewhere between $5,000 and $100,000, depending on how bad things have gotten.
+**Usually no. Standard home insurance does not cover foundation repair, because policies exclude earth movement, settling, and gradual cracking.** Coverage can apply when a sudden, accidental event causes the damage, such as a burst pipe, fire, or vehicle impact. Flood and earthquake damage require separate policies.
 
-That number isn't invented. The Foundation Repair Association estimates that foundation repair in the U.S. costs homeowners between $2,000 on the low end to well over $100,000 for full replacement and stabilization on expansive clay soils. The median repair lands around $4,500 to $7,000 for pier installation or crack injection, but serious structural failure in states like Texas or Oklahoma can blow past $50,000 without blinking. And the policy sitting in your email inbox, the one you paid $1,847 a year for? It almost certainly won't touch it.
-
-Here's what actually determines coverage, and how to read your policy before you need it.
+The rest of this article explains the exceptions, including collapse provisions, the flood and earthquake gaps, and the policy terms to look for, such as the ensuing loss clause. It also covers what to do before filing a claim.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Standard homeowner policies almost never cover foundation settling, soil movement, or gradual cracking.</li><li style="margin:5px 0">Sudden, accidental events (burst pipe flooding a foundation, fire, vehicle impact) may trigger coverage, but the bar is high.</li><li style="margin:5px 0">Earth movement exclusions are near-universal; they apply even without an earthquake.</li><li style="margin:5px 0">Separate flood insurance (NFIP or private) is required for water-driven foundation damage.</li><li style="margin:5px 0">A professional structural assessment before filing a claim can be the difference between $0 and full payment.</li></ul></div>
 

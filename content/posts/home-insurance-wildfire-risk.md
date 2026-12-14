@@ -1,8 +1,8 @@
 ---
-title: "Wildfire Risk: How to Protect Your Home Insurance"
+title: "Does Home Insurance Cover Wildfire Damage, and Is It Enough?"
 date: 2026-06-24T12:12:28.616732+00:00
 draft: false
-description: "Learn how wildfire risk affects your home insurance rates, coverage options, and what steps homeowners can take to protect their property and policy."
+description: "Yes, standard home insurance covers wildfire under dwelling coverage, but low limits, capped living expenses, and non-renewals can leave real gaps."
 image: "/img/heroes/29693624.jpg"
 categories: ["Special Coverage"]
 tags: ["wildfire", "premiums"]
@@ -23,12 +23,12 @@ faqs:
    a: "Sometimes, yes, though the discount varies a lot by insurer and state. Documented defensible space, Class A roofing, and ember-resistant vents are the most commonly rewarded features. More importantly, mitigation can affect whether standard market carriers will write you a policy at all, which matters more than the premium difference."
  - q: "What does wildfire insurance NOT cover that surprises people?"
    a: "A few things catch people off guard: debris removal costs above the policy sublimit, the cost to meet updated building codes during reconstruction (often requires a separate code upgrade endorsement), landscaping replacement, and additional living expenses once the ALE coverage cap or time limit is reached. Read those specific sections before you assume you're fully covered."
-lastmod: 2026-07-08
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Most people assume their home insurance policy will cover a wildfire. After all, fire is fire, right? That assumption is getting more people badly hurt financially than almost anything else claims reviewers encounter.
+**Yes, standard homeowner policies cover wildfire under the dwelling coverage section, but whether the payout is enough depends on the policy's limits.** The Coverage A limit may be set below current rebuilding costs, and additional living expenses coverage is typically capped by a percentage of dwelling coverage and by a time limit. In high-risk areas of states such as California, Colorado, and Oregon, insurers are also non-renewing or declining new policies.
 
-The wildfire coverage picture in 2026 is genuinely complicated. And the story the industry tells in its marketing materials is nowhere close to the full picture.
+The rest of this article explains non-renewal and FAIR Plan options, how defensible space and home hardening affect coverage, and how to close underinsurance gaps with extended or guaranteed replacement cost.
 
 ---
 

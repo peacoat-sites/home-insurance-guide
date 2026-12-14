@@ -1,8 +1,8 @@
 ---
-title: "Water Damage and Homeowners Insurance: What's Covered"
+title: "Does Homeowners Insurance Cover Water Damage in Your Home?"
 date: 2026-05-31T11:11:32.534003+00:00
 draft: false
-description: "Does homeowners insurance cover water damage? Only if it is sudden. See what policies cover, the flood gap, how claims are judged and a covered comparison."
+description: "Homeowners insurance covers water damage only when it is sudden and accidental. See what policies cover, the flood and sewer gaps, and how claims are judged."
 image: "/img/heroes/35539075.jpg"
 categories: ["Coverage Basics"]
 tags: ["water damage", "flood insurance", "claims"]
@@ -23,9 +23,11 @@ author: "Mark Thompson"
 author_slug: "mark-thompson"
 author_title: "Coverage Basics"
 author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-Most homeowners assume water damage is water damage. A pipe bursts, the ceiling caves in, the floor buckles, and they reach for their insurance card confident that somewhere in that thick policy binder, this mess is covered. Claims data consistently shows that this assumption is wrong more often than it's right. The difference between a six-figure payout and a denial letter often comes down to a single word: *sudden*.
+**Homeowners insurance covers water damage only when it is sudden and accidental.** A standard HO-3 policy typically pays for burst pipes, sudden appliance failures, and roof leaks caused by a covered peril such as hail or wind. It does not cover flooding from outside the home, sewer backup without an endorsement, or gradual leaks the insurer attributes to poor maintenance.
+
+The rest of this article explains what standard policies cover, how large the flood coverage gap is, how adjusters judge whether damage was sudden, and which steps strengthen a claim. A covered versus not covered comparison table is included at the end.
 
 ## Why "Sudden" Is the Most Important Word in Your Policy
 As of June 2026, 

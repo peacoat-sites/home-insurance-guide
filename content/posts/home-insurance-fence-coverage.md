@@ -1,8 +1,8 @@
 ---
-title: "Does Homeowners Insurance Cover Fence Damage?"
+title: "Does Homeowners Insurance Cover Fences? Limits and Exclusions"
 date: 2026-06-14T11:50:39.009474+00:00
 draft: false
-description: "Learn if your home insurance covers fence damage from storms, fallen trees, or vandalism, and find out what exclusions may apply to your policy."
+description: "Yes, homeowners insurance usually covers fences under other structures coverage for wind, fire, and vandalism, but sublimits and exclusions apply."
 image: "/img/heroes/922797.jpg"
 categories: ["Property Types"]
 tags: ["claims", "wind and hail"]
@@ -23,11 +23,11 @@ author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"
 author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-Your fence comes down in a windstorm. You file a claim. The adjuster tells you it's only covered up to $500 because your policy treats fencing as "other structures" and caps it at 10% of your dwelling coverage, except yours has a sublimit buried on page 31. Homeowners in this situation are often blindsided not because they didn't read their policy, but because fences sit in a strange middle ground of home insurance that many agents gloss over at signing.
+**Yes, standard homeowners insurance (HO-3) usually covers fences, but only under Coverage B ("other structures") and only for covered causes such as wind, fire, vandalism, falling tree limbs, and vehicle impact.** The default limit is 10% of dwelling coverage, shared with garages, sheds, and other structures, and some policies add a fence-specific sublimit of $500 or $1,000. Rot, wear, insects, and flooding are excluded.
 
-So let's fix that.
+The rest of the article explains how Coverage B works, which causes of damage are covered, and which gaps to watch for, including deductibles, actual cash value payouts, shared fences, and HOA-owned fences. It also covers how to document a fence and protect its coverage.
 
 <div class="value-module">
  <div class="vm-head">Fence Coverage Gap Finder Checklist</div>

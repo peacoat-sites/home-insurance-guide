@@ -1,8 +1,8 @@
 ---
-title: "When Your Roof Leaks: What Home Insurance Covers"
+title: "Does Homeowners Insurance Cover Roof Leaks? It Depends"
 date: 2026-06-01T15:37:42.612271+00:00
 draft: false
-description: "Does home insurance cover roof damage? It depends on the cause. See the maintenance gap, interior damage, what to do after a leak and ACV vs. replacement cost."
+description: "Homeowners insurance covers roof leaks from sudden storm damage, not wear or neglect. See covered causes, interior damage, claim steps and ACV vs. RCV."
 image: "/img/heroes/37701875.jpg"
 categories: ["Coverage Basics"]
 tags: ["roof damage", "water damage", "replacement cost"]
@@ -23,9 +23,11 @@ author: "Carl Brooks"
 author_slug: "carl-brooks"
 author_title: "Policy Comparison"
 author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-You wake up to a water stain spreading across your bedroom ceiling. Maybe you heard dripping in the night, or maybe you just spotted it on a Sunday morning with coffee in hand, stomach dropping as you realize what you're looking at. Your first thought is almost certainly: *does my homeowner's insurance cover this?* The honest answer is: it depends on what caused the leak, and that distinction matters more than most people realize until they're standing in the middle of a claim denial.
+**Homeowners insurance covers a roof leak only when a sudden, accidental event causes it**, such as wind, hail, a falling tree, or lightning. Leaks from gradual wear, age, or lack of maintenance are almost certainly not covered. When the cause is covered, the policy can also pay for interior damage to ceilings, walls, and belongings, though mold from a long-undetected leak is often excluded or capped.
+
+The rest of this article explains which causes are covered and excluded, how maintenance gaps lead to denials, what each type of coverage pays inside the home, the steps to take after discovering a leak, and how actual cash value and replacement cost change a roof payout.
 
 ## What Home Insurance Actually Covers (and Why "Roof Leak" Isn't a Complete Answer)
 As of June 2026, 

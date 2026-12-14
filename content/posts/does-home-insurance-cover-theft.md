@@ -1,9 +1,9 @@
 ---
-title: "Does Home Insurance Cover Theft? What's Actually Protected"
+title: "Does Homeowners Insurance Cover Theft? What Gets Paid"
 date: 2026-07-18T10:53:32.828387+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Does homeowners insurance cover theft? Yes, but payouts often fall short. See sub-limits, ACV vs. replacement cost, exclusions and how to file a theft claim."
+description: "Yes, homeowners insurance covers theft, but sub-limits, depreciation and exclusions often shrink the payout. See what is protected and how to file a claim."
 image: "/img/heroes/9928589.jpg"
 categories: ["Coverage Basics"]
 tags: ["claims", "personal property", "coverage limits"]
@@ -26,11 +26,9 @@ faqs:
     a: "Almost certainly yes. A single claim can raise your premium 10% to 15% at renewal, and the claim stays in the CLUE (Comprehensive Loss Underwriting Exchange) database for seven years, visible to other insurers. For small losses close to your deductible, running the math before you file is worth your time."
 ---
 
-Most homeowners assume theft is covered the same way fire is. It's not. And that gap costs people real money when they finally file a claim.
+**Yes, homeowners insurance covers theft under personal property coverage (Coverage C), but the payout is often smaller than the loss.** Sub-limits typically cap jewelry at $1,500 and firearms at $2,500, and actual cash value policies subtract depreciation, so a 4-year-old laptop that cost $1,400 might pay only $350. Your deductible comes off the top as well.
 
-Standard homeowners insurance does cover theft, but the actual payout often lands well below what you lost. The reasons are specific and predictable, and most insurers won't walk you through them unprompted. In practice, the coverage looks solid on the first page of your policy and gets complicated fast once you're reading the exclusions.
-
-Here's what actually happens when someone breaks into your home, grabs your laptop, and disappears.
+The rest of this article covers what Coverage C includes, how sub-limits and scheduled riders work, the difference between actual cash value and replacement cost, how to file a theft claim, and which situations are excluded.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Standard homeowners policies cover theft under personal property (Coverage C), but sub-limits often cap payouts at $1,500 for jewelry and $2,500 for firearms.</li><li style="margin:5px 0">Actual cash value (ACV) policies depreciate stolen items, you won't get replacement cost without a specific rider.</li><li style="margin:5px 0">Items stolen from your car are typically covered by homeowners, not auto insurance, but usually subject to a $500-$1,000 deductible.</li><li style="margin:5px 0">Scheduled personal property riders are the fix for high-value items and often cost only $15-$30/year per item.</li><li style="margin:5px 0">Roughly 38% of theft claims are reduced or denied due to inadequate documentation, per industry loss data.</li></ul></div>
 

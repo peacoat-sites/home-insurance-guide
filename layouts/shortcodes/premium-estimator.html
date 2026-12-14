@@ -1,0 +1,82 @@
+{{- $d := site.Data.home_insurance_cost_by_state -}}
+{{- $rows := slice -}}
+{{- range $d.rows }}{{ $rows = $rows | append (dict "s" .state "a" (int (replaceRE "[^0-9]" "" .annual))) }}{{ end -}}
+<div class="pe-calc" id="pe-calc" data-states="{{ $rows | jsonify }}">
+<style>
+.pe-calc{margin:26px 0 30px;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
+.pe-head{padding:15px 20px;background:var(--surface2,#f5f2ec);font-weight:800;font-size:1.1rem}
+.pe-body{padding:20px}
+.pe-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.pe-label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted,#6b6860)}
+.pe-in{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);box-sizing:border-box;font-family:inherit}
+.pe-in:focus{outline:none;border-color:var(--accent,#c2410c)}
+.pe-checks{display:flex;flex-wrap:wrap;gap:10px 22px;margin:16px 0 4px;font-size:14px}
+.pe-checks label{display:flex;align-items:center;gap:8px;cursor:pointer}
+.pe-out{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.pe-card{background:var(--surface2,#f5f2ec);border-radius:12px;padding:14px 16px;text-align:center}
+.pe-card .rl{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted,#6b6860)}
+.pe-card .rv{display:block;font-size:1.8rem;font-weight:800;color:var(--accent,#c2410c);line-height:1.15;margin:2px 0}
+.pe-card .rs{display:block;font-size:11.5px;color:var(--muted,#6b6860)}
+.pe-steps{margin:16px 0 0;padding:0;list-style:none;font-size:13.5px;line-height:1.6}
+.pe-steps li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--border,rgba(0,0,0,.1));padding:5px 0}
+.pe-note{margin-top:14px;font-size:12.5px;color:var(--muted,#6b6860);line-height:1.55}
+.pe-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.pe-ctas a{display:inline-flex;align-items:center;padding:11px 17px;border-radius:10px;font-weight:700;font-size:.93rem;text-decoration:none!important}
+.pe-ctas a.p{background:var(--accent,#c2410c);color:#fff!important}
+.pe-ctas a.s{border:1px solid color-mix(in srgb,var(--accent,#c2410c) 50%,transparent);color:var(--accent,#c2410c)!important}
+@media(max-width:600px){.pe-ctas a{flex:1 1 100%;justify-content:center}}
+</style>
+<div class="pe-head">Home insurance cost estimator</div>
+<div class="pe-body">
+  <div class="pe-grid">
+    <label class="pe-label">Your state<select class="pe-in" id="pe-state"></select></label>
+    <label class="pe-label">Dwelling coverage (rebuild cost)<input class="pe-in" id="pe-dw" type="number" inputmode="numeric" min="50000" step="10000" value="400000"></label>
+  </div>
+  <div class="pe-checks">
+    <label><input type="checkbox" id="pe-new"> Brand-new home (built 2025)</label>
+    <label><input type="checkbox" id="pe-claim"> One claim in the last few years</label>
+    <label><input type="checkbox" id="pe-credit"> Poor credit</label>
+  </div>
+  <div class="pe-out">
+    <div class="pe-card"><span class="rl">Estimated per year</span><span class="rv" id="pe-year">-</span><span class="rs">benchmark, not a quote</span></div>
+    <div class="pe-card"><span class="rl">Per month</span><span class="rv" id="pe-month">-</span><span class="rs">annual / 12</span></div>
+    <div class="pe-card"><span class="rl">Vs national average</span><span class="rv" id="pe-vs">-</span><span class="rs">$2,490 for $400k coverage</span></div>
+  </div>
+  <ul class="pe-steps" id="pe-steps"></ul>
+  <p class="pe-note">How this works: it starts from NerdWallet's May 2026 median quoted rate for your state (a $400,000 dwelling, $300,000 liability, $1,000 deductible, good credit, home built in 1984), scales it by NerdWallet's national averages for each coverage amount, then applies NerdWallet's published differences for a new home, one prior claim and poor credit. Insurers can't use credit to price home insurance in California, Maryland or Massachusetts, so that box does nothing there. Your ZIP code, roof, construction type, deductible and the insurer you pick can move a real quote well away from this number.</p>
+  <div class="pe-ctas"><a class="p" href="/home-insurance-quotes-comparison/">Compare real quotes &rarr;</a><a class="s" href="/home-replacement-cost-calculator/">Work out your rebuild cost &rarr;</a></div>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('pe-calc');if(!root)return;
+  var st=JSON.parse(root.getAttribute('data-states'));
+  var tiers=[[200000,1480],[300000,1975],[400000,2490],[500000,3005],[600000,3510],[700000,3995],[800000,4445]];
+  var NAT=2490,NOCREDIT=['California','Maryland','Massachusetts'];
+  var sel=document.getElementById('pe-state');
+  st.forEach(function(r){var o=document.createElement('option');o.value=r.s;o.textContent=r.s;sel.appendChild(o)});
+  try{var saved=JSON.parse(localStorage.getItem('pe-v1')||'{}');if(saved.s)sel.value=saved.s;if(saved.dw)document.getElementById('pe-dw').value=saved.dw}catch(e){}
+  function tier(dw){
+    if(dw<=tiers[0][0])return tiers[0][1]*dw/tiers[0][0];
+    for(var i=1;i<tiers.length;i++){if(dw<=tiers[i][0]){var a=tiers[i-1],b=tiers[i];return a[1]+(b[1]-a[1])*(dw-a[0])/(b[0]-a[0])}}
+    var a=tiers[tiers.length-2],b=tiers[tiers.length-1];return b[1]+(b[1]-a[1])*(dw-b[0])/(b[0]-a[0]);
+  }
+  function $(n){return '$'+Math.round(n).toLocaleString('en-US')}
+  function calc(){
+    var s=sel.value,base=0;st.forEach(function(r){if(r.s===s)base=r.a});
+    var dw=Math.max(50000,+document.getElementById('pe-dw').value||400000);
+    var steps=[[s+' median ($400k coverage)',base]];
+    var v=base*tier(dw)/NAT;
+    if(dw!==400000)steps.push(['Adjusted to '+$(dw)+' of dwelling coverage',v]);
+    if(document.getElementById('pe-new').checked){v*=1425/2490;steps.push(['New home (2025) vs 1984 benchmark: -43%',v])}
+    if(document.getElementById('pe-claim').checked){v*=2750/2490;steps.push(['One prior claim: +10%',v])}
+    if(document.getElementById('pe-credit').checked&&NOCREDIT.indexOf(s)<0){v*=4290/2490;steps.push(['Poor credit: +72%',v])}
+    document.getElementById('pe-year').textContent=$(v);
+    document.getElementById('pe-month').textContent=$(v/12);
+    var d=Math.round((v/NAT-1)*100);document.getElementById('pe-vs').textContent=(d>0?'+':'')+d+'%';
+    document.getElementById('pe-steps').innerHTML=steps.map(function(x){return '<li><span>'+x[0]+'</span><b>'+$(x[1])+'</b></li>'}).join('');
+    try{localStorage.setItem('pe-v1',JSON.stringify({s:s,dw:dw}))}catch(e){}
+  }
+  root.addEventListener('input',calc);root.addEventListener('change',calc);calc();
+})();
+</script>
+</div>
