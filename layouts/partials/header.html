@@ -7,6 +7,13 @@
       <span>Menu</span>
     </button>
     <nav class="dw-nav" id="dw-nav" aria-label="Main">
+      <form class="dw-search dw-nav-search" action="/search/" method="get" role="search">
+        <label class="dw-sr" for="dw-q-m">Search answers</label>
+        <input id="dw-q-m" type="search" name="q" placeholder="Search 160+ answers" autocomplete="off">
+        <button type="submit" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.5 15.5L21 21"/></svg>
+        </button>
+      </form>
       <a href="/categories/coverage-basics/">Coverage</a>
       <a href="/categories/cost-factors/">Costs</a>
       <a href="/categories/claims/">Claims</a>

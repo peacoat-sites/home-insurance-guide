@@ -32,7 +32,7 @@
 <script>
 (function(){
   var fuse=null,input=document.getElementById('dw-sq'),status=document.getElementById('dw-sstatus'),list=document.getElementById('dw-sresults'),browse=document.getElementById('dw-sbrowse');
-  function esc(s){var d=document.createElement('div');d.textContent=String(s||'');return d.innerHTML}
+  function esc(s){var t=document.createElement('textarea');t.innerHTML=String(s||'');var d=document.createElement('div');d.textContent=t.value;return d.innerHTML}
   var read=[];try{read=JSON.parse(localStorage.getItem('dw-read')||'[]')}catch(e){}
   function run(q){
     q=(q||'').trim();

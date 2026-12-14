@@ -63,6 +63,7 @@ small{font-size:inherit}
 .dw-search input::placeholder{color:var(--dw-grey)}
 .dw-search:focus-within{outline:2px solid var(--dw-red);outline-offset:2px}
 .dw-search button{border:0;border-left:1.5px solid var(--dw-ink);background:var(--dw-ink);color:var(--dw-paper);width:42px;display:grid;place-items:center;cursor:pointer}
+.dw-nav-search{display:none}
 .dw-search-lg{width:100%;max-width:620px;height:54px;margin-top:22px;border-width:2px}
 .dw-search-lg input{font-size:17px;padding:0 16px}
 .dw-search-lg button{width:56px}
@@ -439,6 +440,8 @@ small{font-size:inherit}
   .dw-nav>a,.nav-tools-btn{border-bottom:1px solid var(--dw-faint);padding:15px 4px;width:100%}
   .nav-tools{display:block}
   .dw-top>.dw-top-in>.dw-search{display:none}
+  .dw-nav .dw-nav-search{display:flex;width:100%;height:46px;margin:6px 0 10px}
+  .dw-nav-search input{font-size:16px}
   .nt-panel{position:fixed;inset:0;width:auto;max-height:none;border:0;outline:0;padding:16px}
   .nt-close{display:inline-flex}
   .nt-grid{grid-template-columns:1fr}
