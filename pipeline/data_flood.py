@@ -65,12 +65,13 @@ while True:
     skip += 10000
     time.sleep(0.5)
 
-by_name = {v: k for k, v in NAMES.items()}
+by_name = {v.upper(): k for k, v in NAMES.items()}
 out_rows = []
 for name, (c, s, cs, ss) in pen.items():
-    st = by_name.get(name)
+    st = by_name.get(name.upper())
     if not st or not s:
         continue
+    name = NAMES[st]
     pd = paid.get(st, [])
     out_rows.append(dict(state=name, share=c / s, sfha_ins=cs / ss if ss else None, sfha=ss / s, claims=claims.get(st, 0), paid=len(pd),
                          median=statistics.median(pd) if len(pd) >= 50 else None, total=sum(pd)))
@@ -86,7 +87,7 @@ low = sorted([r for r in out_rows if r['sfha_ins'] is not None and r['sfha'] >= 
 lst = lambda rs, k, f: ', '.join(r['state'] + ' (' + f(r[k]) + ')' for r in rs)
 findings = [
     f"Only {pct(tc / ts)} of U.S. homes carry federal flood insurance. Even in FEMA's high-risk flood zones, where federally backed mortgages require it, just {pct(tcs / tss)} of homes are covered.",
-    f"From {first} to {last}, the NFIP paid {len(allpaid):,} flood claims totaling {money(sum(allpaid) / 1e9)} billion. The median paid claim was {money(statistics.median(allpaid))}.",
+    f"From {first} to {last}, the NFIP paid {len(allpaid):,} flood claims totaling ${sum(allpaid) / 1e9:,.1f} billion. The median paid claim was {money(statistics.median(allpaid))}.",
     f"Most money paid out: {lst(most[:3], 'total', lambda x: money(x / 1e9) + 'B')}.",
     f"Highest median payout per claim: {lst(big[:3], 'median', money)}.",
     f"Lowest share of high-risk-zone homes insured (states where at least 2% of homes are in those zones): {lst(low[:3], 'sfha_ins', pct)}.",

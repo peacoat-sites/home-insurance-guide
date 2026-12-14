@@ -13,26 +13,13 @@
   {{ $title := $best.label }}
   {{ with site.GetPage (strings.TrimSuffix "/" $best.url) }}{{ $title = replaceRE `\s*[:,(].*$` "" .Title }}{{ end }}
   {{ if $best }}
-  <aside class="rt-card" aria-label="Related tool">
-    <div class="rt-ic" aria-hidden="true">{{ $best.icon }}</div>
-    <div class="rt-main">
-      <span class="rt-kicker">Free interactive tool</span>
-      <div class="rt-title">{{ $title }}</div>
-      <p class="rt-sub">{{ $best.desc | default "A free interactive tool. Get results tailored to your situation in under a minute." }}</p>
+  <aside class="dw-panel dw-panel-tool" aria-label="Related tool">
+    <div>
+      <small>Free tool</small>
+      <h2 class="dw-panel-title">{{ $title }}</h2>
+      <p>{{ $best.desc | default "A free interactive tool. Get results tailored to your situation in under a minute." }}</p>
     </div>
-    <a href="{{ $best.url }}" class="rt-cta">Open tool &rarr;</a>
+    <a href="{{ $best.url }}" class="dw-btn">Open the tool</a>
   </aside>
-  <style>
-  .rt-card{display:flex;align-items:center;gap:16px;margin:34px 0;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}
-  .rt-ic{font-size:1.9rem;line-height:1;flex-shrink:0}
-  .rt-main{flex:1;min-width:0}
-  .rt-kicker{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#4338ca)}
-  .rt-title{font-size:1.12rem;font-weight:700;margin:2px 0 3px;color:var(--heading,#1e293b)}
-  .rt-sub{font-size:.85rem;color:var(--muted,#64748b);margin:0;line-height:1.5}
-  .rt-card a.rt-cta{flex-shrink:0;display:inline-block;padding:10px 17px;border-radius:8px;background:var(--accent,#4338ca);color:#fff;font-size:.85rem;font-weight:600;text-decoration:none;white-space:nowrap}
-  .rt-card a.rt-cta:visited{color:#fff}
-  .rt-card a.rt-cta:hover{opacity:.92;color:#fff;text-decoration:none}
-  @media(max-width:560px){.rt-card{flex-wrap:wrap}.rt-cta{width:100%;text-align:center}}
-  </style>
   {{ end }}
 {{ end }}

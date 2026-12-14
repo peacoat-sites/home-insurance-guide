@@ -14,25 +14,25 @@
   {{ with .note }}<p class="dtbl-note">{{ . }}</p>{{ end }}
 </div>
 <style>
-.dtbl{margin:28px 0;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
-.dtbl-head{padding:14px 18px;background:var(--surface2,#f5f2ec);font-weight:800;font-size:1.05rem}
+.dtbl{margin:28px 0;border:1px solid var(--border);border-radius:0;overflow:hidden;font-variant-numeric:tabular-nums}
+.dtbl-head{padding:14px 18px;background:var(--surface2);font-weight:800;font-size:1.05rem}
 .dtbl-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:14px 16px 4px}
-.dtbl-search{flex:1;min-width:180px;padding:11px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:15px;background:var(--surface,#fff);color:var(--text,#1a1a18);box-sizing:border-box}
-.dtbl-search:focus{outline:none;border-color:var(--accent,#c2410c);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#c2410c) 20%,transparent)}
+.dtbl-search{flex:1;min-width:180px;padding:11px 13px;border:1.5px solid var(--border-strong);border-radius:0;font-size:15px;background:var(--surface);color:var(--text);box-sizing:border-box}
+.dtbl-search:focus{outline:none;border-color:var(--accent);box-shadow:none}
 .dtbl-filters{display:flex;flex-wrap:wrap;gap:8px}
-.dtbl-filters select{padding:10px 12px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:14px;background:var(--surface,#fff);color:var(--text,#1a1a18)}
-.dtbl-count{font-size:12.5px;color:var(--muted,#6b6860);margin-left:auto}
+.dtbl-filters select{padding:10px 12px;border:1.5px solid var(--border-strong);border-radius:0;font-size:14px;background:var(--surface);color:var(--text)}
+.dtbl-count{font-size:12.5px;color:var(--muted);margin-left:auto}
 .dtbl-scroll{overflow-x:auto;margin-top:6px}
 .dtbl-table{width:100%;border-collapse:collapse;font-size:14px}
-.dtbl-table th,.dtbl-table td{padding:10px 13px;text-align:left;border-bottom:1px solid var(--border,rgba(0,0,0,.08));vertical-align:top;white-space:nowrap}
+.dtbl-table th,.dtbl-table td{padding:10px 13px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top;white-space:nowrap}
 .dtbl-table td.dtbl-wide,.dtbl-table th.dtbl-wide{white-space:normal;min-width:200px}
 .dtbl-table td.dtbl-primary{font-weight:700;white-space:normal}
-.dtbl-table thead th{position:sticky;top:0;background:var(--surface2,#f5f2ec);color:var(--text,#1c1917);font-weight:700;cursor:pointer;user-select:none}
-.dtbl-table thead th:hover{color:var(--accent,#c2410c)}
+.dtbl-table thead th{position:sticky;top:0;background:var(--surface2);color:var(--text);font-weight:700;cursor:pointer;user-select:none}
+.dtbl-table thead th:hover{color:var(--accent)}
 .dtbl-table thead th .dtbl-arrow{opacity:.4;font-size:10px;margin-left:4px}
-.dtbl-table thead th[aria-sort="ascending"] .dtbl-arrow,.dtbl-table thead th[aria-sort="descending"] .dtbl-arrow{opacity:1;color:var(--accent,#c2410c)}
+.dtbl-table thead th[aria-sort="ascending"] .dtbl-arrow,.dtbl-table thead th[aria-sort="descending"] .dtbl-arrow{opacity:1;color:var(--accent)}
 .dtbl-table tbody tr:nth-child(even){background:rgba(0,0,0,.018)}
-.dtbl-note{margin:10px 16px 14px;font-size:12px;color:var(--stone,#a09c94)}
+.dtbl-note{margin:10px 16px 14px;font-size:12px;color:var(--stone)}
 </style>
 <script>
 (function(){

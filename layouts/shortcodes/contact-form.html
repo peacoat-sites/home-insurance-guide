@@ -40,20 +40,20 @@
 .cf-row-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:480px){.cf-row-2{grid-template-columns:1fr}}
 .cf-field{display:flex;flex-direction:column;gap:5px}
-.cf-label{font-size:.83rem;font-weight:600;color:var(--heading,#1e293b)}
-.cf-input{padding:10px 14px;border:1.5px solid var(--border,#e2e8f0);border-radius:8px;font-size:.92rem;font-family:inherit;outline:none;background:var(--bg,#fff);color:var(--text,#334155);transition:border-color .15s}
-.cf-input:focus{border-color:var(--accent,#4338ca)}
-.cf-input.error{border-color:#ef4444}
+.cf-label{font-size:.83rem;font-weight:600;color:var(--heading)}
+.cf-input{padding:10px 14px;border:1.5px solid var(--border);border-radius:0;font-size:.92rem;font-family:inherit;outline:none;background:var(--bg);color:var(--text);transition:border-color .15s}
+.cf-input:focus{border-color:var(--accent)}
+.cf-input.error{border-color:var(--dw-red)}
 .cf-textarea{resize:vertical;min-height:130px}
-.cf-submit{padding:11px 28px;background:var(--accent,#4338ca);color:#fff;border:none;border-radius:8px;font-size:.95rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:opacity .15s;align-self:flex-start}
+.cf-submit{padding:11px 28px;background:var(--accent);color:var(--on-accent);border:none;border-radius:0;font-size:.95rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:opacity .15s;align-self:flex-start}
 .cf-submit:hover{opacity:.88}
 .cf-submit:disabled{opacity:.65;cursor:default}
 .cf-submit-spinner svg{animation:cfspin .7s linear infinite}
 @keyframes cfspin{to{transform:rotate(360deg)}}
 .cf-success{text-align:center;padding:40px 0}
-.cf-success-icon{color:var(--accent,#4338ca);margin-bottom:14px}
-.cf-success-title{font-size:1.3rem;font-weight:700;color:var(--heading,#1e293b);margin:0 0 8px}
-.cf-success-msg{color:var(--muted,#64748b);margin:0;font-size:.95rem}
+.cf-success-icon{color:var(--accent);margin-bottom:14px}
+.cf-success-title{font-size:1.3rem;font-weight:700;color:var(--heading);margin:0 0 8px}
+.cf-success-msg{color:var(--muted);margin:0;font-size:.95rem}
 </style>
 
 <script>

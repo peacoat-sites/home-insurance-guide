@@ -1,19 +1,19 @@
 <style>
-.rc-calc{margin:30px 0;border:1px solid var(--border,rgba(0,0,0,.1));border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums}
-.rc-calc-head{padding:15px 20px;background:var(--surface2,#f5f2ec);font-weight:800;font-size:1.1rem}
+.rc-calc{margin:30px 0;border:1px solid var(--border);border-radius:0;overflow:hidden;font-variant-numeric:tabular-nums}
+.rc-calc-head{padding:15px 20px;background:var(--surface2);font-weight:800;font-size:1.1rem}
 .rc-calc-body{padding:20px}
 .rc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px;margin-bottom:16px}
-.rc-label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted,#6b6860)}
-.rc-input,.rc-select{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong,rgba(0,0,0,.14));border-radius:10px;font-size:16px;color:var(--text,#1a1a18);background:var(--surface,#fff);box-sizing:border-box;font-family:inherit;transition:border-color .15s,box-shadow .15s}
-.rc-input:focus,.rc-select:focus{outline:none;border-color:var(--accent,#c2410c);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent,#c2410c) 20%,transparent)}
+.rc-label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)}
+.rc-input,.rc-select{width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:0;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit;transition:border-color .15s,box-shadow .15s}
+.rc-input:focus,.rc-select:focus{outline:none;border-color:var(--accent);box-shadow:none}
 .rc-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
-.rc-card{background:var(--surface2,#f5f2ec);border-radius:12px;padding:14px 16px;text-align:center}
-.rc-card .rl{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted,#6b6860)}
-.rc-card .rv{display:block;font-size:1.7rem;font-weight:800;color:var(--accent,#c2410c);line-height:1.15;margin:2px 0}
-.rc-card .rs{display:block;font-size:11.5px;color:var(--muted,#6b6860)}
-.rc-callout{margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent,#c2410c) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent,#c2410c) 35%,transparent);font-size:.95rem;line-height:1.5}
-.rc-callout b{color:var(--accent,#c2410c)}
-.rc-note{margin:16px 0 0;font-size:12px;color:var(--stone,#a09c94);line-height:1.5}
+.rc-card{background:var(--surface2);border-radius:0;padding:14px 16px;text-align:center}
+.rc-card .rl{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.rc-card .rv{display:block;font-size:1.7rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0}
+.rc-card .rs{display:block;font-size:11.5px;color:var(--muted)}
+.rc-callout{margin-top:16px;padding:14px 18px;border-radius:0;background:var(--surface2);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:.95rem;line-height:1.5}
+.rc-callout b{color:var(--accent)}
+.rc-note{margin:16px 0 0;font-size:12px;color:var(--stone);line-height:1.5}
 @media(max-width:560px){.rc-card .rv{font-size:1.4rem}}
 </style>
 <div class="rc-calc">
@@ -104,6 +104,6 @@ rcCalc();
 </script>
 <style>/* dark-mode: light widget boxes re-tinted from the dark surface */
 @media (prefers-color-scheme: dark) {
-  :root body .rc-callout { background: color-mix(in srgb,var(--accent,#c2410c) 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .rc-callout { background: color-mix(in srgb,var(--accent) 10%, var(--surface)) !important; border-color: var(--border); }
 }
 </style>

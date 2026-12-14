@@ -1,5 +1,5 @@
 {{- /* Home Insurance Deductible Trade-off Calculator */ -}}
-<div class="ded-calc" style="margin:30px 0;border:1px solid var(--border);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums">
+<div class="ded-calc" style="margin:30px 0;border:1px solid var(--border);border-radius:0;overflow:hidden;font-variant-numeric:tabular-nums">
   <div style="padding:15px 20px;background:var(--surface2);font-weight:800;font-size:1.1rem">
     Home Insurance Deductible Calculator
   </div>
@@ -8,28 +8,28 @@
       <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
         Current annual premium ($)
         <input id="dc-prem-cur" type="number" min="0" placeholder="e.g. 1800" oninput="dcUpdate()"
-          style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
+          style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:0;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
       </label>
       <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
         Current deductible ($)
         <input id="dc-ded-cur" type="number" min="0" placeholder="e.g. 1000" oninput="dcAutoEst()"
-          style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
+          style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:0;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
       </label>
       <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
         Proposed higher deductible ($)
         <input id="dc-ded-new" type="number" min="0" placeholder="e.g. 2500" oninput="dcAutoEst()"
-          style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
+          style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:0;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
       </label>
       <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
         Est. premium with higher deductible ($)
         <input id="dc-prem-new" type="number" min="0" placeholder="Auto-estimated below" oninput="dcUpdate()"
-          style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
+          style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:0;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
         <span id="dc-est-note" style="font-size:11px;color:var(--stone)"></span>
       </label>
       <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
         How often do you file claims?
         <select id="dc-freq" onchange="dcUpdate()"
-          style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
+          style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:0;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
           <option value="0">Never</option>
           <option value="10" selected>Once every 10+ years</option>
           <option value="7">Once every 5–10 years</option>
@@ -41,16 +41,16 @@
     <div id="dc-results" style="display:none;margin-top:24px">
       <!-- Summary cards -->
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px">
-        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
+        <div style="background:var(--surface2);border-radius:0;padding:14px 16px;text-align:center">
           <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Annual Savings</span>
           <span id="dc-annual-save" style="display:block;font-size:1.7rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0"></span>
         </div>
-        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
+        <div style="background:var(--surface2);border-radius:0;padding:14px 16px;text-align:center">
           <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Break-Even</span>
           <span id="dc-breakeven" style="display:block;font-size:1.7rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0"></span>
           <span style="font-size:11px;color:var(--stone)">years to recoup higher deductible</span>
         </div>
-        <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
+        <div style="background:var(--surface2);border-radius:0;padding:14px 16px;text-align:center">
           <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Deductible Difference</span>
           <span id="dc-ded-diff" style="display:block;font-size:1.7rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0"></span>
         </div>
@@ -75,7 +75,7 @@
       </div>
 
       <!-- Verdict -->
-      <div id="dc-verdict" style="margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:.95rem"></div>
+      <div id="dc-verdict" style="margin-top:16px;padding:14px 18px;border-radius:0;background:var(--surface2);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:.95rem"></div>
 
       <p style="margin:16px 0 0;font-size:12px;color:var(--stone)">
         <strong>Important:</strong> Never file a claim for losses under $2,000 — rate increases from a claim often cost more than the payout over 3–5 years.
@@ -83,7 +83,7 @@
       </p>
     </div>
 
-    <div id="dc-placeholder" style="margin-top:20px;padding:20px;text-align:center;color:var(--muted);font-size:14px;background:var(--surface2);border-radius:12px">
+    <div id="dc-placeholder" style="margin-top:20px;padding:20px;text-align:center;color:var(--muted);font-size:14px;background:var(--surface2);border-radius:0">
       Enter your current premium and both deductible amounts above to see your savings and break-even analysis.
     </div>
   </div>
@@ -171,7 +171,7 @@
       var costCur=pc*yrs+claims*dc;
       var costNew=pn*yrs+claims*dn;
       var winner=costNew<costCur?'Higher ded.':costCur<costNew?'Current ded.':'Tie';
-      var winColor=costNew<costCur?'#16a34a':costCur<costNew?'#dc2626':'#6b6860';
+      var winColor=costNew<costCur?'var(--dw-ink)':costCur<costNew?'var(--dw-red)':'var(--dw-grey)';
 
       var tr=document.createElement('tr');
       tr.style.borderBottom='1px solid var(--border)';

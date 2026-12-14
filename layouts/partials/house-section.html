@@ -1,0 +1,66 @@
+{{- $mode := .mode | default "full" -}}
+{{- $mark := .mark | default "" -}}
+{{- $geo := dict
+  "A1" (slice 292 104 196 30 "start")
+  "C2" (slice 70 292 0 196 "start")
+  "C1" (slice 228 281 0 146 "start")
+  "D"  (slice 428 281 566 170 "start")
+  "A2" (slice 380 400 566 226 "start")
+  "B2" (slice 575 425 566 282 "start")
+  "B1" (slice 727 430 676 376 "start")
+  "E"  (slice 234 466 0 526 "start")
+  "A4" (slice 206 546 0 606 "start")
+  "A3" (slice 470 556 566 606 "start")
+-}}
+<svg class="hs hs-{{ $mode }}" viewBox="0 0 800 660" role="img" aria-label="{{ if eq $mode "key" }}Key plan of a house with the part this article covers marked{{ else }}Cut-away drawing of a house with each insured part labelled{{ end }}" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="hs-hatch-{{ $mode }}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hs-ink" stroke-width="1"/></pattern>
+    <pattern id="hs-soil-{{ $mode }}" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r="1" class="hs-dot"/><circle cx="8" cy="8" r=".8" class="hs-dot"/></pattern>
+  </defs>
+  <g class="hs-lines" fill="none">
+    <rect x="0" y="470" width="800" height="120" fill="url(#hs-soil-{{ $mode }})" stroke="none" opacity=".45"/>
+    <line x1="0" y1="470" x2="800" y2="470" stroke-width="2"/>
+    <polyline points="132,226 330,58 528,226" stroke-width="2.5"/>
+    <polygon points="150,210 330,72 510,210" stroke-width="1.5"/>
+    <rect x="160" y="210" width="340" height="260" stroke-width="2.5"/>
+    <line x1="160" y1="340" x2="500" y2="340" stroke-width="2"/>
+    <rect x="150" y="470" width="360" height="92" fill="url(#hs-hatch-{{ $mode }})" stroke-width="2.5"/>
+    <rect x="160" y="470" width="340" height="82" class="hs-paper" stroke-width="1.5"/>
+    <rect x="200" y="250" width="56" height="62" stroke-width="1.5"/>
+    <rect x="400" y="250" width="56" height="62" stroke-width="1.5"/>
+    <line x1="400" y1="281" x2="456" y2="281" stroke-width="1"/>
+    <rect x="210" y="372" width="48" height="98" stroke-width="1.5"/>
+    <rect x="198" y="462" width="72" height="8" stroke-width="1.5"/>
+    <polyline points="300,470 300,400 380,400 380,300 440,300" stroke-width="3"/>
+    <polyline points="206,552 206,530 300,530 300,470" stroke-width="2"/>
+    <rect x="500" y="330" width="150" height="140" stroke-width="2.5"/>
+    <polyline points="492,334 575,288 658,334" stroke-width="2.5"/>
+    <rect x="525" y="380" width="100" height="90" stroke-width="1.2" stroke-dasharray="6 4"/>
+    <g stroke-width="2"><line x1="684" y1="470" x2="684" y2="420"/><line x1="712" y1="470" x2="712" y2="420"/><line x1="740" y1="470" x2="740" y2="420"/><line x1="768" y1="470" x2="768" y2="420"/><line x1="672" y1="434" x2="784" y2="434"/><line x1="672" y1="456" x2="784" y2="456"/></g>
+    <g stroke-width="2"><line x1="70" y1="470" x2="70" y2="340"/><circle cx="70" cy="292" r="56"/><circle cx="48" cy="272" r="25"/><circle cx="96" cy="304" r="28"/></g>
+    {{- if eq $mode "full" }}
+    <line x1="150" y1="616" x2="510" y2="616" stroke-width="1"/><line x1="150" y1="608" x2="150" y2="624" stroke-width="1"/><line x1="510" y1="608" x2="510" y2="624" stroke-width="1"/>
+    {{- end }}
+  </g>
+  {{- if eq $mode "full" }}
+  <text x="330" y="646" class="hs-cap" text-anchor="middle">STANDARD HO-3 HOME · SECTION A-A</text>
+  {{- end }}
+  {{- range .parts }}
+  {{- $g := index $geo .code -}}
+  {{- if $g }}
+  {{- $on := eq .code $mark -}}
+  {{- if or (eq $mode "full") $on }}
+  {{- $ax := index $g 0 }}{{ $ay := index $g 1 }}{{ $lx := index $g 2 }}{{ $ly := index $g 3 -}}
+  <a class="hs-part{{ if $on }} is-on{{ end }}" href="/{{ .slug }}/" data-code="{{ .code }}" aria-label="{{ .code }}, {{ .part }}: {{ .q }}">
+    <circle class="hs-ring" cx="{{ $ax }}" cy="{{ $ay }}" r="24"/>
+    {{- $w := cond (eq $mode "full") (add 30 (mul 8 (len .part))) 52 -}}
+    {{- $ex := cond (lt $lx $ax) (add $lx $w) $lx }}
+    <line class="hs-leader" x1="{{ $ax }}" y1="{{ $ay }}" x2="{{ $ex }}" y2="{{ add $ly 7 }}"/>
+    <line class="hs-shelf" x1="{{ $lx }}" y1="{{ add $ly 7 }}" x2="{{ add $lx $w }}" y2="{{ add $ly 7 }}"/>
+    <circle class="hs-pin" cx="{{ $ax }}" cy="{{ $ay }}" r="4.5"/>
+    <text class="hs-label" x="{{ $lx }}" y="{{ $ly }}"><tspan class="hs-code">{{ .code }}</tspan>{{ if eq $mode "full" }}<tspan dx="7">{{ .part }}</tspan>{{ end }}</text>
+  </a>
+  {{- end }}
+  {{- end }}
+  {{- end }}
+</svg>

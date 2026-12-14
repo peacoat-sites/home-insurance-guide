@@ -32,7 +32,7 @@ That clause is where insurers bury some of their most consequential terms, and t
 
 So let's fix that before you need it.
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Insurers can cancel mid-term for specific reasons only; nonrenewal rules are different and broader.</li><li style="margin:5px 0">Most states require 10-30 days notice for mid-term cancellation, 30-60 days for nonrenewal.</li><li style="margin:5px 0">Filing even one claim can trigger nonrenewal, even if the claim is approved and paid.</li><li style="margin:5px 0">You have appeal rights in most states, and using them sometimes works.</li><li style="margin:5px 0">A lapse of even one day can reset your pricing tier and cost you hundreds annually.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Insurers can cancel mid-term for specific reasons only; nonrenewal rules are different and broader.</li><li>Most states require 10-30 days notice for mid-term cancellation, 30-60 days for nonrenewal.</li><li>Filing even one claim can trigger nonrenewal, even if the claim is approved and paid.</li><li>You have appeal rights in most states, and using them sometimes works.</li><li>A lapse of even one day can reset your pricing tier and cost you hundreds annually.</li></ul></div>
 
 ## Cancellation vs. Nonrenewal: The Distinction That Actually Matters
 

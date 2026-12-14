@@ -270,15 +270,15 @@
 <style>
 .insurance-rates-moat {
   max-width: 1000px;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: inherit;
 }
 
 .rates-disclaimer {
-  background: #fffaf0;
-  border-left: 4px solid #ff9800;
+  background: var(--surface2);
+  border-left: 4px solid var(--dw-red);
   padding: 12px 16px;
   margin-bottom: 24px;
-  border-radius: 4px;
+  border-radius:0;
   font-size: 0.9em;
 }
 
@@ -294,9 +294,9 @@
 }
 
 .benchmark-card {
-  background: #f0f7ff;
-  border: 1px solid #b3d9ff;
-  border-radius: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius:0;
   padding: 16px;
   text-align: center;
 }
@@ -304,19 +304,19 @@
 .benchmark-card h4 {
   margin-top: 0;
   font-size: 0.95em;
-  color: #0066cc;
+  color: var(--muted);
 }
 
 .benchmark-value {
   font-size: 1.8em;
   font-weight: 700;
-  color: #003d99;
+  color: var(--text);
   margin: 8px 0;
 }
 
 .benchmark-detail {
   font-size: 0.85em;
-  color: #666;
+  color: var(--muted);
   margin: 0;
 }
 
@@ -332,37 +332,37 @@
 }
 
 .rates-table thead {
-  background: #f5f5f5;
+  background: transparent;
 }
 
 .rates-table th,
 .rates-table td {
   padding: 12px;
   text-align: left;
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid var(--border);
 }
 
 .rates-table th {
   font-weight: 600;
-  color: #333;
+  color: var(--text);
 }
 
 .rates-table tbody tr:hover {
-  background: #f9f9f9;
+  background: var(--surface2);
 }
 
 .negative {
-  color: #d32f2f;
+  color: var(--dw-red);
   font-weight: 600;
 }
 
 .positive {
-  color: #388e3c;
+  color: var(--text);
   font-weight: 600;
 }
 
 .trend {
-  color: #d32f2f;
+  color: var(--dw-red);
   font-weight: 500;
   font-size: 0.9em;
 }
@@ -379,28 +379,28 @@
 }
 
 .factor-card {
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius:0;
   padding: 14px;
 }
 
 .factor-card h4 {
   margin-top: 0;
   font-size: 0.9em;
-  color: #333;
+  color: var(--text);
 }
 
 .factor-value {
   font-size: 1.3em;
   font-weight: 700;
-  color: #0066cc;
+  color: var(--muted);
   margin: 8px 0;
 }
 
 .factor-detail {
   font-size: 0.85em;
-  color: #666;
+  color: var(--muted);
   margin: 0;
 }
 
@@ -412,10 +412,10 @@
 }
 
 .roof-tier {
-  background: #f9f9f9;
-  border-left: 4px solid #ff6b6b;
+  background: var(--surface2);
+  border-left: 4px solid var(--dw-red);
   padding: 14px;
-  border-radius: 4px;
+  border-radius:0;
 }
 
 .roof-tier h4 {
@@ -426,14 +426,14 @@
 .roof-cost {
   font-size: 1.2em;
   font-weight: 700;
-  color: #d32f2f;
+  color: var(--dw-red);
   margin: 8px 0;
 }
 
 .roof-tier p:last-child {
   margin-bottom: 0;
   font-size: 0.9em;
-  color: #555;
+  color: var(--muted);
 }
 
 .discounts-section {
@@ -448,19 +448,19 @@
 }
 
 .discounts-table thead {
-  background: #e8f5e9;
+  background: var(--surface2);
 }
 
 .discounts-table th,
 .discounts-table td {
   padding: 12px;
   text-align: left;
-  border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid var(--border);
 }
 
 .discounts-table th {
   font-weight: 600;
-  color: #1b5e20;
+  color: var(--text);
 }
 
 .quotes-section {
@@ -468,22 +468,22 @@
 }
 
 .quote-scenario {
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius:0;
   padding: 16px;
   margin-bottom: 16px;
 }
 
 .quote-scenario h4 {
   margin-top: 0;
-  color: #0066cc;
+  color: var(--muted);
 }
 
 .scenario-details {
-  background: #f5f5f5;
+  background: transparent;
   padding: 12px;
-  border-radius: 4px;
+  border-radius:0;
   font-size: 0.9em;
   margin-bottom: 12px;
 }
@@ -501,7 +501,7 @@
   justify-content: space-between;
   align-items: center;
   padding: 10px 0;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid var(--border);
   font-size: 0.9em;
 }
 
@@ -516,7 +516,7 @@
 .premium {
   flex: 1;
   text-align: center;
-  color: #d32f2f;
+  color: var(--dw-red);
   font-weight: 600;
 }
 
@@ -524,24 +524,24 @@
   flex: 1;
   text-align: right;
   font-size: 0.85em;
-  color: #f57c00;
+  color: var(--dw-red);
 }
 
 .typical-range {
   font-size: 0.9em;
-  color: #555;
+  color: var(--muted);
   margin: 12px 0 0 0;
 }
 
 .bundle-note {
-  color: #388e3c;
+  color: var(--text);
   font-weight: 500;
   font-size: 0.9em;
   margin-top: 8px;
 }
 
 .scenario-note {
-  color: #666;
+  color: var(--muted);
   font-size: 0.85em;
   margin-top: 8px;
 }
@@ -551,16 +551,16 @@
 }
 
 .coverage-card {
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius:0;
   padding: 16px;
   margin-bottom: 12px;
 }
 
 .coverage-card h4 {
   margin-top: 0;
-  color: #0066cc;
+  color: var(--muted);
 }
 
 .coverage-card p {
@@ -580,9 +580,9 @@
 }
 
 .trend-card {
-  background: #eceff1;
-  border: 1px solid #b0bec5;
-  border-radius: 6px;
+  background: var(--surface2);
+  border: 1px solid var(--border-strong);
+  border-radius:0;
   padding: 16px;
 }
 
@@ -594,19 +594,19 @@
 .trend-value {
   font-size: 1.5em;
   font-weight: 700;
-  color: #0066cc;
+  color: var(--muted);
   margin: 8px 0;
 }
 
 .trend-card p:last-child {
   margin-bottom: 0;
   font-size: 0.85em;
-  color: #555;
+  color: var(--muted);
 }
 
 .rates-sources {
-  background: #f5f5f5;
-  border-radius: 6px;
+  background: transparent;
+  border-radius:0;
   padding: 16px;
   margin-top: 32px;
 }
@@ -625,7 +625,7 @@
 }
 
 .rates-sources a {
-  color: #0066cc;
+  color: var(--muted);
   text-decoration: none;
 }
 
@@ -635,9 +635,9 @@
 
 .data-updated {
   font-size: 0.85em;
-  color: #666;
+  color: var(--muted);
   margin-top: 16px;
-  border-top: 1px solid #ddd;
+  border-top: 1px solid var(--border);
   padding-top: 12px;
 }
 
@@ -675,13 +675,13 @@
 </style>
 <style>/* dark-mode: light widget boxes re-tinted from the dark surface */
 @media (prefers-color-scheme: dark) {
-  :root body .rates-disclaimer { background: color-mix(in srgb, #fffaf0 10%, var(--surface)) !important; border-color: var(--border); }
-  :root body .benchmark-card { background: color-mix(in srgb, #f0f7ff 10%, var(--surface)) !important; border-color: var(--border); }
-  :root body .rates-table thead { background: color-mix(in srgb, #f5f5f5 10%, var(--surface)) !important; border-color: var(--border); }
-  :root body .roof-tier { background: color-mix(in srgb, #f9f9f9 10%, var(--surface)) !important; border-color: var(--border); }
-  :root body .discounts-table thead { background: color-mix(in srgb, #e8f5e9 10%, var(--surface)) !important; border-color: var(--border); }
-  :root body .scenario-details { background: color-mix(in srgb, #f5f5f5 10%, var(--surface)) !important; border-color: var(--border); }
-  :root body .trend-card { background: color-mix(in srgb, #eceff1 10%, var(--surface)) !important; border-color: var(--border); }
-  :root body .rates-sources { background: color-mix(in srgb, #f5f5f5 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .rates-disclaimer { background: color-mix(in srgb, var(--surface2) 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .benchmark-card { background: color-mix(in srgb, var(--surface) 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .rates-table thead { background: color-mix(in srgb, transparent 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .roof-tier { background: color-mix(in srgb, var(--surface2) 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .discounts-table thead { background: color-mix(in srgb, var(--surface2) 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .scenario-details { background: color-mix(in srgb, transparent 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .trend-card { background: color-mix(in srgb, var(--surface2) 10%, var(--surface)) !important; border-color: var(--border); }
+  :root body .rates-sources { background: color-mix(in srgb, transparent 10%, var(--surface)) !important; border-color: var(--border); }
 }
 </style>
