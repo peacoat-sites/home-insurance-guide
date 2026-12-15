@@ -1,0 +1,72 @@
+{
+ "decide": {
+  "title": "What should you do next on insurance?",
+  "intro": "Answer two quick questions to see which step the article suggests.",
+  "start": "stage",
+  "nodes": {
+   "stage": {
+    "q": "Where are you in the home buying process?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Still searching, no offer yet",
+      "next": "quotes"
+     },
+     {
+      "label": "Ready to make an offer",
+      "next": "claims"
+     }
+    ]
+   },
+   "quotes": {
+    "q": "Do you have a real insurance quote for a specific address?",
+    "hint": "",
+    "options": [
+     {
+      "label": "No, only an estimate or average",
+      "next": "getquote"
+     },
+     {
+      "label": "Yes, I have one quote",
+      "next": "compare"
+     }
+    ]
+   },
+   "claims": {
+    "q": "Have you asked for the home's claims history?",
+    "hint": "Water damage and roof claims matter most.",
+    "options": [
+     {
+      "label": "No, not yet",
+      "next": "askclaims"
+     },
+     {
+      "label": "Yes, I have it",
+      "next": "compare"
+     }
+    ]
+   },
+   "getquote": {
+    "tone": "warn",
+    "tag": "Get a real quote",
+    "title": "Get a quote before you stretch",
+    "text": "A real quote on a specific address beats any average. Get quotes while you still have leverage, before inspection deadlines and rate locks squeeze you.",
+    "cost": ""
+   },
+   "askclaims": {
+    "tone": "stop",
+    "tag": "Ask before offering",
+    "title": "Request the claims history now",
+    "text": "Ask the seller for a recent claims history, and ask your agent about water damage or roof claims. Prior claims tied to the property can affect whether a carrier will write the policy.",
+    "cost": ""
+   },
+   "compare": {
+    "tone": "ok",
+    "tag": "Compare like for like",
+    "title": "Compare several insurers",
+    "text": "Get several quotes with identical coverage limits, deductibles and endorsements. Some insurers charge up to 47 percent more than others for similar coverage.",
+    "cost": ""
+   }
+  }
+ }
+}
