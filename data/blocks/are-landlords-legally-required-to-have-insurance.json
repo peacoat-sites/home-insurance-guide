@@ -1,0 +1,97 @@
+{
+ "steps": {
+  "title": "Set up landlord insurance",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Call your current insurer first",
+   "Get landlord or DP-3 quotes",
+   "Match coverage to rebuild cost",
+   "Ask about rent loss limits",
+   "Review policy exclusions",
+   "Consider an umbrella policy",
+   ""
+  ],
+  "watch": {
+   "2": "Don't count on a clean outcome. Tell your insurer before the tenant moves in and ask in writing what they'll do.",
+   "6": "Ask for the exact definition of \"vacant\" versus \"unoccupied.\""
+  }
+ },
+ "decide": {
+  "title": "Do you need landlord insurance?",
+  "intro": "Answer two quick questions about your situation.",
+  "start": "loan",
+  "nodes": {
+   "loan": {
+    "q": "Is there a mortgage on the property?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "lender"
+     },
+     {
+      "label": "No, it is debt-free",
+      "next": "cash"
+     }
+    ]
+   },
+   "cash": {
+    "q": "Could you rebuild or defend a lawsuit from cash without selling something?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "selfins"
+     },
+     {
+      "label": "No",
+      "next": "buy"
+     }
+    ]
+   },
+   "lender": {
+    "q": "Are you still using your old homeowners policy?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, I rent the whole house",
+      "next": "switch"
+     },
+     {
+      "label": "No, I have a landlord policy",
+      "next": "keep"
+     }
+    ]
+   },
+   "selfins": {
+    "tone": "warn",
+    "tag": "Self-insure carefully",
+    "title": "Skip building cover, keep liability",
+    "text": "Self-insuring can be legitimate for a low-value, small property. Skip the building coverage before skipping liability, which is usually inexpensive relative to an uninsured lawsuit.",
+    "cost": ""
+   },
+   "buy": {
+    "tone": "stop",
+    "tag": "Get a policy",
+    "title": "Buy landlord coverage",
+    "text": "Without cash reserves, self-insuring is not a safe strategy. Get quotes for a landlord or DP-3 policy.",
+    "cost": ""
+   },
+   "switch": {
+    "tone": "stop",
+    "tag": "Call your insurer",
+    "title": "Fix your coverage now",
+    "text": "Renting can lead to denied claims or cancellation under a homeowners policy. Tell your insurer before the tenant moves in and get their answer in writing.",
+    "cost": ""
+   },
+   "keep": {
+    "tone": "ok",
+    "tag": "On track",
+    "title": "Check the details",
+    "text": "Your lender will likely be satisfied. Still review the vacancy clause, rent loss limit and exclusions.",
+    "cost": ""
+   }
+  }
+ }
+}
