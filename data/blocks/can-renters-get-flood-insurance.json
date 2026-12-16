@@ -1,0 +1,106 @@
+{
+ "steps": {
+  "title": "Get flood coverage as a renter",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Ask your landlord about flood history",
+   "Check your address on FEMA's map",
+   "Get NFIP and private quotes",
+   "",
+   "Keep digital copies offsite"
+  ],
+  "watch": {
+   "3": "A substantial portion of flood claims come from outside high-risk zones, so \"I'm not in a flood zone\" isn't a reliable reason to skip.",
+   "4": "Ask the agent exactly what's covered below the lowest elevated floor before you pay."
+  }
+ },
+ "decide": {
+  "title": "Should you buy flood coverage?",
+  "intro": "Answer two questions to see what the article suggests for your unit.",
+  "start": "floor",
+  "nodes": {
+   "floor": {
+    "q": "Which floor is your unit on?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Basement or garden level",
+      "next": "basement"
+     },
+     {
+      "label": "Ground floor",
+      "next": "savings"
+     },
+     {
+      "label": "Second floor or higher",
+      "next": "upper"
+     }
+    ]
+   },
+   "savings": {
+    "q": "Could you replace your belongings from savings within a month or two?",
+    "hint": "",
+    "options": [
+     {
+      "label": "No",
+      "next": "buy"
+     },
+     {
+      "label": "Yes",
+      "next": "maybe"
+     }
+    ]
+   },
+   "upper": {
+    "q": "Would you face displacement, or own little of value?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Displacement is a risk",
+      "next": "displace"
+     },
+     {
+      "label": "Neither applies",
+      "next": "optional"
+     }
+    ]
+   },
+   "basement": {
+    "tone": "warn",
+    "tag": "Strong yes, check limits",
+    "title": "Buy, but confirm below-grade coverage",
+    "text": "Basement units carry high risk. NFIP covers only a narrow list of items below the lowest elevated floor, so ask the agent exactly what is covered before you pay.",
+    "cost": ""
+   },
+   "buy": {
+    "tone": "stop",
+    "tag": "Buy it",
+    "title": "Buy flood coverage",
+    "text": "If you couldn't replace your belongings from savings and you live below the second floor or near water, buy it. Remember the 30-day waiting period.",
+    "cost": ""
+   },
+   "maybe": {
+    "tone": "warn",
+    "tag": "Probably worth it",
+    "title": "Get a quote and decide",
+    "text": "Ground-floor units near water carry moderate to high risk. Heavy rain floods happen outside mapped zones, so get a quote before skipping.",
+    "cost": ""
+   },
+   "displace": {
+    "tone": "warn",
+    "tag": "Consider it",
+    "title": "Weigh displacement risk",
+    "text": "Upper floors have low risk, but flood coverage can matter if you'd be displaced. Consider a good renters policy with loss-of-use first.",
+    "cost": ""
+   },
+   "optional": {
+    "tone": "ok",
+    "tag": "Often optional",
+    "title": "You may skip it",
+    "text": "Upper floors face low risk. If you own little of value, you might skip it or get minimal limits.",
+    "cost": ""
+   }
+  }
+ }
+}
