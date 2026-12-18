@@ -6,10 +6,10 @@ description: "Learn how to identify wind damage on your roof, document it for in
 image: "/img/heroes/20764049.jpg"
 categories: ["Claims"]
 tags: ["roof damage", "wind and hail", "claims"]
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "what-to-do-if-your-roof-is-damaged-by-wind"
 affiliate_disclosure: true
 faqs:

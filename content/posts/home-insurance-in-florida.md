@@ -19,10 +19,10 @@ faqs:
    a: "Yes, and I say this without hesitation. Flood zone maps are updated periodically and can be wrong. More importantly, flooding in Florida routinely happens outside designated high-risk zones. If you're in an 'X' zone and believe you're safe, consider that FEMA data shows roughly 25% of flood claims come from low-to-moderate risk areas. Flood insurance outside high-risk zones is often more affordable than people expect."
  - q: "What is a 'takeout' offer and should I accept it?"
    a: "A takeout offer means a private insurer wants to assume your Citizens policy. You're not required to accept, but declining means you stay with Citizens. Before deciding, compare the new policy's coverage terms side by side with your Citizens policy, not just the premium. Pay particular attention to the hurricane deductible, roof coverage terms, and any exclusions that weren't in your Citizens policy. Florida's insurance market is genuinely hard right now, and I won't pretend otherwise. But homeowners who understand their policy, document their property, make smart coverage decisions, and stay"
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you've recently opened a homeowner insurance renewal notice in Florida and felt your stomach drop, you're not imagining things. Florida homeowners pay an average premium roughly three times the national average. In some coastal counties, insurers have simply stopped writing new policies altogether. Several major carriers have exited the state entirely in the last few years.

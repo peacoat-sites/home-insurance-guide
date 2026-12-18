@@ -19,10 +19,10 @@ faqs:
    a: "Your primary residence needs a homeowners policy. A second property that's vacant or being rented out needs different coverage entirely: a vacant home policy or a landlord/dwelling fire policy. A standard homeowners policy won't cover you correctly for those situations."
  - q: "Is it worth getting an umbrella policy right after getting married?"
    a: "For most couples combining two incomes and meaningful assets, yes. The cost is low relative to the protection. If you have a dog, a pool, a trampoline, or a history of entertaining at home, I'd consider it a near-priority rather than a nice-to-have."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Getting married changes your insurance situation faster than most newlyweds realize. The gap between "we should probably update that" and actually doing it has cost couples real money.

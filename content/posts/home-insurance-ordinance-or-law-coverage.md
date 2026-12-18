@@ -19,10 +19,10 @@ faqs:
    a: "They're related but not identical. Increased cost of construction (ICC) is a term also used in the National Flood Insurance Program context. In homeowner's policies, it typically refers to Coverage C within an ordinance or law package. If an agent uses the terms interchangeably, ask them to clarify which components are actually included."
  - q: "Will my insurer tell me if I'm underinsured in this area?"
    a: "Probably not proactively. Insurers aren't obligated to audit your coverage needs at renewal. It's your responsibility to understand what you have. A good independent agent who knows your local market is the best resource here, but ultimately, you need to ask the question directly: 'Do I have ordinance or law coverage, what components does it include, and is my sublimit realistic for a full rebuild in my municipality?'"
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your house burns down. The fire department clears the scene, your adjuster walks the lot, and you're ready to rebuild. Then the city steps in. Your home was built in 1978, and current building codes require upgraded electrical panels, additional fire blocking in the walls, and a sprinkler system the original structure never had. The cost to bring the new build up to code adds $40,000 to your reconstruction bill. Your standard homeowner's policy covers what was there before. Not what the law now requires. That $40,000 is yours to absorb, unless you have ordinance or law coverage.

@@ -19,10 +19,10 @@ faqs:
    a: "Yes, always. Renewal time is your best leverage point. Call at least 30 days before your renewal date, ask whether any new discounts apply, mention any home improvements you've made, and let them know you're getting competing quotes. Agents have more flexibility than most people realize, and a customer who's clearly about to leave gets more attention than a passive auto-renewal."
  - q: "What's the difference between market value and replacement cost, and why does it matter?"
    a: "Market value is what your home would sell for, including the land. Replacement cost is what it would cost to rebuild the structure from scratch at current construction prices, without the land. You insure the structure, not the land. In most markets, replacement cost is significantly lower than market value, but in high-cost construction areas it can be the opposite. Getting this number right protects you from both over-paying on premium and being under-covered after a total loss."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 The average American homeowner pays over $2,000 a year for home insurance, and a significant chunk of that cost is completely optional. Not optional in the "skip the coverage and hope for the best" sense, but optional in the sense that most people have never asked the right questions, never shopped their policy, and never taken a few targeted steps that could shave hundreds of dollars off their annual premium without sacrificing real protection. Home insurance pricing systems have specific levers that can lower costs. The savings are often hiding in overlooked discounts, policy structures, and coverage choices that most homeowners never examine.

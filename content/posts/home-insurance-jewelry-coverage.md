@@ -19,10 +19,10 @@ faqs:
    a: "It can. Jewelry claims are still claims on your homeowner policy, and some carriers do rate accordingly. This is worth discussing with your agent, and it's part of why some people with high-value pieces prefer a standalone specialty policy where the claims history doesn't follow them back to their home policy."
  - q: "What's the difference between an endorsement and a floater for jewelry?"
    a: "They're typically the same thing, just different terms carriers use. A scheduled personal property endorsement, a jewelry floater, a valuable articles rider, these all refer to adding specific high-value items to your policy with individual coverage limits and broader perils. Don't let the terminology confusion stop you from asking your agent directly what options your carrier offers."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people have no idea their jewelry is barely covered by their home insurance policy. Not as a minor gap. As in, you could lose a $6,000 engagement ring in a house fire and walk away with maybe $1,500. Adjusters see this happen to claimants more times than they can count.

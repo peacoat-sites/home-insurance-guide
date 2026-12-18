@@ -19,10 +19,10 @@ faqs:
    a: "Invited guests are covered under your personal liability coverage if they're injured and you're found negligent. Trespassers, especially children, can still trigger liability under the attractive nuisance doctrine even without an invitation. This is exactly why fencing and gate requirements exist."
  - q: "Does a hot tub require the same disclosures as a pool?"
    a: "Yes, in most cases. Hot tubs carry their own injury and liability risks (scalding, drowning, electrical hazards) and are treated similarly to pools by most insurers. Disclose it, ask about specific coverage terms, and make sure it's properly maintained. A neglected hot tub is a liability waiting to happen."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A neighbor's kid drowned in a backyard pool outside Columbus, Ohio in 2017. The family who owned the pool thought they had solid homeowner's insurance. They didn't. Their liability limit was $100,000. The lawsuit exceeded $400,000. Their policy had a specific exclusion because they hadn't told their insurer about the pool when it was installed. They lost their home.

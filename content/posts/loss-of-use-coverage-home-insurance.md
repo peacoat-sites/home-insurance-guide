@@ -19,10 +19,10 @@ faqs:
    a: "No. Your landlord's policy covers the building structure and the landlord's liability. It doesn't cover your personal property or your additional living expenses. That's precisely what your own renters insurance is for. If you don't have renters insurance, you'd have no coverage for displacement costs."
  - q: "Should I get a water leak sensor to help protect my loss of use exposure?"
    a: "Honestly, yes. Not because it changes your insurance, but because catching a slow leak early can prevent the kind of extensive water damage that leads to displacement in the first place. A water leak sensor placed near appliances, water heaters, and under sinks costs very little and can prevent a six-figure claim, including months of living somewhere else. (This site may earn a commission from qualifying purchases.)"
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your kitchen catches fire on a Tuesday night. By midnight the flames are out, but the smoke is so thick your home isn't livable. You're standing in your driveway at 1 a.m. with your family, nowhere to go. The next morning your insurance company calls and tells you they'll cover the hotel, the meals, the laundry while repairs happen. That's loss of use coverage. And if you've never read that section of your policy, you probably don't know what you actually have.

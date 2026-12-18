@@ -19,10 +19,10 @@ faqs:
    a: "It can. Some insurers give higher credits for cellular-based systems because landline systems can be defeated by cutting the phone line. Cellular and broadband-connected systems are considered more reliable by underwriters. Ask your insurer if they differentiate."
  - q: "Can I lose the discount after I get it?"
    a: "Yes. If your monitoring service lapses, you cancel your contract, or your monitoring company loses its UL certification status, the credit can be removed at renewal. Some insurers audit this annually. Keep your monitoring active and your certificates current."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Say a homeowner pays $850 for a professional installation with 24/7 monitoring, the whole deal. The insurer gives a 2% credit on a $1,400 premium. That's $28 a year. At that rate, it takes about thirty years to recover the installation cost, before counting any monitoring fees. This kind of outcome doesn't mean security systems are bad. It happens because people don't ask the right questions before they buy.

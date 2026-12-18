@@ -19,10 +19,10 @@ faqs:
    a: "Yes, in most cases. Call your insurer, tell them what you have, provide whatever documentation they request (usually a photo or a receipt), and ask them to apply the discount going forward. You likely won't get a refund on past premiums, but there's no reason to keep paying the higher rate."
  - q: "Do water sensors affect my deductible or how a claim is handled?"
    a: "No, they don't change your deductible or the claims process directly. What they can do is reduce the scope of damage before a claim is even necessary, which is ultimately more valuable than a discount. An insurer can't raise your rates for having sensors, either."
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most homeowners have no idea their insurer might cut their premium just for plugging in a $20 sensor. Water damage is expensive enough that some insurers now treat early leak detection as worth rewarding, and it can change how you think about the risk entirely.

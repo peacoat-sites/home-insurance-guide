@@ -19,10 +19,10 @@ faqs:
    a: "Necessary is a strong word. But without one, you're reconstructing your entire life's worth of belongings from memory, usually while stressed and displaced. Insurers don't hand money over on your word: they want documentation. A video walkthrough stored in a fireproof document safe or uploaded to cloud storage takes an hour and changes the entire claims experience. The site may earn a commission."
  - q: "Do I need a separate policy for my home office?"
    a: "Possibly. Standard policies have limited coverage for business equipment kept at home, often $2,500 or less. They generally don't cover business liability on your property. If you work from home, run a side business, or store inventory or business equipment, ask specifically about home office endorsements or whether a separate business owner's policy is appropriate."
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most homeowners carry 20% too little insurance. That's not a rounding error. If your house costs $400,000 to rebuild and your policy covers $320,000, you're eating an $80,000 loss yourself after a total loss. When you're standing in the ash, that gap doesn't look smaller.

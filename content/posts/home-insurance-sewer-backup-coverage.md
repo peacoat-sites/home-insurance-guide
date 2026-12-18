@@ -6,10 +6,10 @@ description: "Learn how home insurance sewer backup coverage works, what it cove
 image: "/img/heroes/28447775.jpg"
 categories: ["Special Coverage"]
 tags: ["water damage", "plumbing damage", "coverage limits"]
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "home-insurance-sewer-backup-coverage"
 affiliate_disclosure: true
 faqs:

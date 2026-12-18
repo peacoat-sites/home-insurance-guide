@@ -19,10 +19,10 @@ faqs:
    a: "Yes. The duty to defend is actually one of the most valuable parts of liability coverage. Your insurer is obligated to provide you with a legal defense when a covered claim is made against you, even if the lawsuit turns out to be groundless. Legal defense costs alone in a civil case can run into tens of thousands of dollars. This is separate from the settlement or judgment your insurer would pay. It means you don't have to pay out of pocket for an attorney the moment someone files a claim."
  - q: "Can my liability coverage be canceled or non-renewed after I file a claim?"
    a: "Technically, yes, though insurers are regulated in how and when they can do this. A single liability claim generally doesn't automatically result in cancellation. However, multiple claims in a short period, or a claim that reveals a persistent high-risk condition on your property, can lead to non-renewal. Some insurers also exclude certain conditions from future coverage once a claim has been filed. This is another reason to consult with an independent agent rather than just accepting whatever your renewal notice says."
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your neighbor slips on your icy front steps, breaks her wrist, and ends up with $18,000 in medical bills and six weeks of lost wages. You're a good person. You feel terrible. You also have a homeowner's policy. Now here's the question that will keep you up at night until you actually read that policy: does your liability coverage actually protect you from what comes next?

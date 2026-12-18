@@ -19,10 +19,10 @@ faqs:
     a: "It's the policy form type. HO-3 is the most common homeowner policy, covering your dwelling on an 'open perils' basis (everything is covered unless specifically excluded) and your personal property on a 'named perils' basis (only specific events are covered). HO-5 offers broader personal property coverage. HO-4 is renters insurance. These abbreviations show up at the top of most declarations pages."
   - q: "Should I review my declarations page every year?"
     a: "Yes. Every year without exception. Your rebuild costs change, your belongings change, your home improvements change. A covered porch addition that you never reported to your insurer could mean your Coverage A is too low. Set a calendar reminder for two weeks before your renewal date and actually read it."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people glance at their declarations page once, shove it in a drawer, and never think about it again until they're filing a claim. That one page (sometimes two) is the most consequential document in your relationship with your insurer. Getting comfortable with it before disaster strikes is one of the smartest things you can do as a homeowner.

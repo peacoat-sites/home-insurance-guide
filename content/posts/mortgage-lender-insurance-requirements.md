@@ -19,10 +19,10 @@ faqs:
    a: "Force-placed insurance is a policy your mortgage servicer purchases on your behalf if you let your homeowners coverage lapse. It protects the lender's interest in the structure only. It does not cover your belongings, liability, or additional living expenses, and it's priced at a significant premium over what you'd pay on the open market. Avoid it by setting a calendar reminder before your homeowners policy renews each year, and confirming your servicer has your current insurer's information on file."
  - q: "Can I get a lower coverage limit than my lender requires if my home is paid off?"
    a: "Once your mortgage is paid off, your lender has no authority over your insurance decisions. You can carry whatever coverage you choose. That said, carrying inadequate insurance on a paid-off home is a real financial risk that the absence of a lender requirement doesn't make disappear. Your home's replacement cost doesn't care whether you have a mortgage."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your mortgage approval came through, and now there's a five-page insurance requirements document sitting in your email. Nobody explained this part. You're staring at terms like "dwelling coverage equal to replacement cost" and "loss payee endorsement" and wondering if your current homeowner's policy even qualifies, or whether you need to buy something entirely different before closing.

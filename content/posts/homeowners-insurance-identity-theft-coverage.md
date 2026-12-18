@@ -19,10 +19,10 @@ faqs:
    a: "Yes. The identity theft rider is available on renters insurance policies as well, not just homeowner's policies. If you rent, ask your insurer the same questions. The coverage structure is typically identical."
  - q: "Is this the same as cyber insurance?"
    a: "Not exactly. Some insurers have started offering 'personal cyber' endorsements that are broader and include things like ransomware, cyberbullying response costs, and online fraud. Identity theft riders are narrower and focused on traditional identity fraud. If you're offered a 'personal cyber' endorsement, read carefully what it includes and compare the cost to a basic identity theft rider before deciding which fits your situation."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Identity theft can be devastating. A victim might spend months disputing fraudulent charges, filing police reports, and writing documentation they never expected to need, only to discover later that their homeowner's insurance policy included an identity theft rider they'd never activated. The coverage was available, but buried in the endorsements section most people don't read.

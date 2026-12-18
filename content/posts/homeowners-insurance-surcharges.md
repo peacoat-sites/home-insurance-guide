@@ -19,10 +19,10 @@ faqs:
    a: "It depends on your state. Most states require insurers to provide a written explanation when a premium increases beyond a certain threshold due to individual underwriting factors. A broad rate increase applied to all policyholders may not require individual notice. If your increase feels personal and unexplained, contact your state's department of insurance. The NAIC website can direct you to your specific state regulator."
  - q: "I disputed a CLUE error. How long does it take to resolve, and will my premium come down?"
    a: "LexisNexis is required to investigate disputes within 30 days under the Fair Credit Reporting Act (FCRA), which covers consumer reporting agencies. If the error is corrected, you can then present the updated report to your insurer and request a re-rating. Whether your premium comes down depends on whether the disputed item was the basis for the surcharge, and most insurers won't make the change retroactively. You'll typically see the correction reflected at your next renewal."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-26
 ---
 A surcharge in homeowners insurance is an extra charge added to your premium because of something specific to you or your home, such as a claim, a dog breed, a trampoline, or an older roof. It is different from a general rate increase, which applies to a whole group of policyholders. Maybe you opened your renewal notice and the number is higher than last year, maybe $200 or $400 more, with no explanation beyond a vague line about "rate adjustments." You're not sure whether to call your agent, shop around, or just pay it and move on. Surcharges are one of the least explained, most consequential parts of homeowners insurance, and most policyholders never fully understand what triggered them or what they can do about it.

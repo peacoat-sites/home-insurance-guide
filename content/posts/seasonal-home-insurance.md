@@ -19,10 +19,10 @@ faqs:
    a: "A water backup endorsement covers damage from a backed-up sewer or drain, or a failed sump pump. Flood insurance covers water that enters your home from rising external water sources. They're addressing different scenarios, and in some situations, you'd want both."
  - q: "Can I get coverage for a home I only live in part of the year?"
    a: "Yes, but you need to tell your insurer it's a secondary or seasonal property. Standard homeowner's policies often have vacancy clauses that can void or reduce coverage if the home sits empty for more than 30 to 60 days. A proper seasonal or secondary home policy, or a vacancy endorsement, keeps you protected during those gaps."
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most homeowners renew their insurance policy every year without reading it. They get the bill, they pay it, they move on. It's easy to overlook this step.

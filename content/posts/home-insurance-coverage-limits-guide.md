@@ -19,10 +19,10 @@ faqs:
    a: "Actual cash value (ACV) pays what your item was worth at the time of the loss, factoring in depreciation. Replacement cost value (RCV) pays what it would cost to buy the same item new today. The difference is significant. A five-year-old laptop might have an ACV of $150 but cost $900 to replace. Many policies default to ACV for personal property. You can often upgrade to replacement cost coverage for personal property for a modest additional premium. Check your policy declarations page to see which you have."
  - q: "Should I tell my insurer about home improvements?"
    a: "Yes, and promptly. Renovations increase your home's replacement cost. If you remodel your kitchen for $60,000 and don't report it, your Coverage A limit hasn't changed to reflect the new value. After a total loss, your insurer could argue your coverage was inadequate for the risk and potentially limit your payout. Report improvements as they're completed, even if renewal isn't coming up for months."
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your house burns down. The foundation survives. Everything else is ash. You call your insurer expecting relief, and they hit you with the number: your dwelling coverage limit is $280,000, but rebuilding costs in your area have jumped to $420,000 since you last touched your policy. You're out $140,000. Nothing closes that gap automatically.

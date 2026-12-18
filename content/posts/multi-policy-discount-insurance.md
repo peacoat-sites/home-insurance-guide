@@ -19,10 +19,10 @@ faqs:
    a: "Every two years is a reasonable floor. More often if you've had a major life change (new home, teen driver added to auto, significant home renovation) or if you've noticed your premiums increasing more than 5% to 6% at renewal. Loyalty discounts are real, but they don't always keep pace with rate increases."
  - q: "What happens to my discount if I need to remove one policy from the bundle?"
    a: "You'll typically lose the multi-policy discount on the remaining policy, which means the premium goes up even though you didn't change that coverage. Factor this in when you're deciding whether to keep, say, a motorcycle policy you rarely use. Dropping it might cost you more in lost bundling discounts than the policy itself was running."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people stumble on the multi-policy discount the way they stumble on a lot of things about insurance: by accident, usually years after they've already overpaid. A coworker mentions it. A new agent brings it up during a quote. Or you finally read your renewal notice closely and notice you're paying $340 a year more than your neighbor for almost identical coverage.

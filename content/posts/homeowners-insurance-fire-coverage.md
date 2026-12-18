@@ -19,10 +19,10 @@ faqs:
    a: "Generally no. Negligence on your part does not void fire coverage. Homeowners insurance is explicitly designed to cover accidental and negligent fires. The exceptions are intentional acts, fraud, or exclusions specifically named in your policy. An adjuster will ask how the fire started, but an honest accidental cause is not grounds for denial."
  - q: "Should I hire a public adjuster after a major fire loss?"
    a: "For significant losses, many people find a public adjuster valuable. They work for you, not the insurer, and handle documentation, estimation, and negotiation on your behalf. They typically charge 10 to 15 percent of the final settlement. That cost can be worth it on a complex total-loss claim. Be cautious of anyone who approaches you unsolicited at your property in the days after a fire. Legitimate public adjusters exist, but so do opportunists. Verify their license through your state's insurance department before signing anything."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You just watched the news coverage of a house fire three blocks away, or maybe you smelled smoke last night and it got you thinking. Or perhaps you're sitting down to renew your policy and you're staring at a declarations page that might as well be written in a foreign language. Whatever brought you here, you're asking the right question at the right time: does my homeowners insurance actually cover fire damage, and what does that really mean in practice? The answer is mostly yes, but the word "mostly" is doing a lot of heavy lifting in that sentence, and that's exactly what we need to unpack.

@@ -19,10 +19,10 @@ faqs:
    a: "No. A builder's warranty comes from the builder who constructed your home and typically covers structural defects and workmanship for a set period after construction. A home warranty is a separate service contract you purchase. If you're in a new home, confirm what your builder's warranty covers before buying an additional home warranty plan."
  - q: "Are home warranties regulated like insurance?"
    a: "Not in the same way. Home insurance is regulated by state insurance commissioners, which means there are consumer protections, required disclosures, and formal complaint processes. Home warranties are regulated more loosely, often as service contracts under state consumer protection laws. The National Association of Insurance Commissioners has pushed for clearer consumer protections in this space, but regulation still varies significantly by state."
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Home insurance and a home warranty cover opposite problems, and home insurance is the one you need, while a warranty is optional.** Insurance pays for sudden, accidental damage from covered perils like fire, windstorm, or theft, and it is required if you have a mortgage. A home warranty is a service contract that pays for mechanical failure from normal wear and tear on systems and appliances, with a service fee of $75 to $150 per visit.

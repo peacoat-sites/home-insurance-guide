@@ -19,10 +19,10 @@ faqs:
     a: "This is one of the most common post-claim disputes. You can negotiate with your insurer, hire a public adjuster to advocate on your behalf, or invoke your policy's appraisal clause. Document everything and get multiple contractor bids in writing before accepting a settlement."
   - q: "Is replacement cost coverage worth the higher premium?"
     a: "For most homeowners, yes, without much hesitation. The premium difference between ACV and RCV policies is rarely dramatic, but the difference in payout after a serious loss can be tens of thousands of dollars. The exception might be if your home is very old and you're planning to sell soon, but even then, you're still on the hook for repairs in the meantime."
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people find out what "replacement cost" actually means at the worst possible moment: standing in a gutted living room, smoke still in the air, waiting for an adjuster to tell them what they're getting back.

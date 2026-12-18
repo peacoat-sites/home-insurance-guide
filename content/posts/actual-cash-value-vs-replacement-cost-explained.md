@@ -7,10 +7,10 @@ description: "Understand the key differences between actual cash value and repla
 image: "/img/heroes/11846465.jpg"
 categories: ["Coverage Basics"]
 tags: ["replacement cost", "claims", "personal property"]
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "actual-cash-value-vs-replacement-cost-explained"
 affiliate_disclosure: true
 faqs:

@@ -8,7 +8,7 @@
     <div class="dw-art-tb">
       <span class="dw-tbc"><small>Sheet</small>{{ with $part }}{{ .code }} · {{ .part }}{{ else }}{{ $cat | default "General" }}{{ end }}</span>
       <span class="dw-tbc"><small>Topic</small>{{ with $catURL }}<a href="{{ . }}">{{ $cat }}</a>{{ else }}General{{ end }}</span>
-      {{ with .Params.author }}<span class="dw-tbc"><small>Drawn by</small><a href="/{{ $authorSlug }}/" rel="author">{{ . }}</a> <em>(pen name)</em></span>{{ end }}
+      {{ with .Params.author }}<span class="dw-tbc"><small>Drawn by</small><a href="/{{ $authorSlug }}/" rel="author">{{ . }}</a></span>{{ end }}
       <span class="dw-tbc"><small>{{ if gt .Lastmod .PublishDate }}Revised{{ else }}Issued{{ end }}</small><time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ if gt .Lastmod .PublishDate }}{{ .Lastmod.Format "Jan 2, 2006" }}{{ else }}{{ .PublishDate.Format "Jan 2, 2006" }}{{ end }}</time></span>
       <span class="dw-tbc"><small>Reading</small>{{ .ReadingTime }} min · <a href="/editorial-standards/">How we write</a></span>
     </div>
@@ -78,7 +78,7 @@
       <span class="dw-byline-mark" aria-hidden="true">{{ substr . 0 1 | upper }}</span>
       <div>
         <small>Drawn by</small>
-        <a href="/{{ $authorSlug }}/" rel="author">{{ . }}</a> <em>(pen name)</em>
+        <a href="/{{ $authorSlug }}/" rel="author">{{ . }}</a>
         {{ with $.Params.author_bio }}<p>{{ . }}</p>{{ end }}
         <p>This article was drafted with AI writing tools and checked by an automated accuracy pass before publishing. <a href="/editorial-standards/">How we write and check articles</a>.</p>
       </div>

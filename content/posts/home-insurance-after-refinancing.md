@@ -19,10 +19,10 @@ faqs:
    a: "Not directly, but it's a smart trigger to re-evaluate. Refinancing often coincides with changes in home value or planned renovations, both of which can affect how much dwelling coverage you should carry. At minimum, use it as a prompt to verify your replacement cost estimate is current."
  - q: "Will my insurer notify me if there's a problem with my policy after refinancing?"
    a: "They'll try. But notices go to the address on file, and if you've moved or if your contact information has drifted, things fall through the cracks. Don't rely on your insurer to catch problems created by your refinance. Take about 20 minutes after closing to verify everything yourself."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most homeowners who just refinanced their mortgage have no idea they may have accidentally broken their insurance policy.

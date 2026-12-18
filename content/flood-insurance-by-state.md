@@ -2,9 +2,9 @@
 title: "Flood Insurance by State: Coverage Rates and Claim Payouts"
 slug: "flood-insurance-by-state"
 date: 2026-11-30
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "What share of homes in each state have flood insurance, how many high-risk homes are covered, and what NFIP flood claims paid from 2016 to 2025, from FEMA data."
 categories: ["Coverage Basics"]
 featured_depth: true

@@ -19,10 +19,10 @@ faqs:
    a: "Possibly, yes. Filing a claim for fence damage, especially a relatively small one, can affect your loss history and trigger a rate increase at renewal. Many homeowners find the long-term cost of the rate impact outweighs the payout on smaller claims. It's worth doing the math before you file."
  - q: "Can I get more coverage for an expensive fence?"
    a: "Yes. Talk to your agent about increasing your Coverage B limit or adding an endorsement for other structures. If you have a high-value fence, a shared gate system, or a long perimeter, this is one of the cheaper upgrades you can make to your policy and one that most agents won't proactively suggest."
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Yes, standard homeowners insurance (HO-3) usually covers fences, but only under Coverage B ("other structures") and only for covered causes such as wind, fire, vandalism, falling tree limbs, and vehicle impact.** The default limit is 10% of dwelling coverage, shared with garages, sheds, and other structures, and some policies add a fence-specific sublimit of $500 or $1,000. Rot, wear, insects, and flooding are excluded.

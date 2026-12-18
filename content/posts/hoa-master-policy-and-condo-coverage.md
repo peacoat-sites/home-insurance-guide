@@ -19,10 +19,10 @@ faqs:
    a: "The HOA master policy covers liability in common areas, not inside your unit. Incidents that happen within your unit fall under your personal liability coverage, which is part of your HO-6 policy. Without it, you'd be personally responsible for any resulting claims."
  - q: "What happens if a pipe in my unit leaks and damages my neighbor's unit?"
    a: "This is where things get genuinely complicated and fact-specific. Your HO-6 liability coverage may respond if the damage was caused by your negligence. Your CC&Rs may also allocate responsibility between owners. Some situations involve both policies. This is exactly the scenario where having your own policy with solid liability limits matters most, and where consulting your agent before anything happens is worth the time."
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many condo owners assume they're fully covered because their HOA pays for insurance. This assumption can be costly, sometimes resulting in tens of thousands of dollars in uncovered losses.

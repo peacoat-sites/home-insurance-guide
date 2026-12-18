@@ -19,10 +19,10 @@ faqs:
    a: "You have options. Start by requesting a detailed written explanation of how they calculated the offer. You can submit additional documentation, contractor bids, or photos. If you can't resolve the dispute informally, most policies have an appraisal clause: both sides hire independent appraisers, and an umpire resolves disagreements. As a last resort, you can file a complaint with your state insurance commissioner or consult a policyholder attorney."
  - q: "What's the difference between a claims adjuster and a public adjuster?"
    a: "A claims adjuster represents your insurance company. A public adjuster represents you, the policyholder. Public adjusters are licensed professionals who assess your damage independently and help negotiate your settlement. They make sense on large, complicated claims where you feel outmatched. For a straightforward small claim, the cost of hiring one may exceed the benefit."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **To file a home insurance claim, stop any ongoing damage, document the loss with photos and video, then call your insurer promptly to open a claim and get a claim number.** Report quickly, because delayed reporting is one of the most common reasons insurers reduce or deny claims. Keep every receipt for emergency repairs, since that cost is typically reimbursable.

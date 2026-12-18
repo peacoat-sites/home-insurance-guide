@@ -11,15 +11,9 @@ layout: "about-page"
 
 Home Insurance Clear explains homeowners insurance in plain language: what policies cover, how premiums are set, how to file a claim and how to compare insurers.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Carl Brooks](/carl-brooks/)**: policy comparison and the fine print in home insurance contracts
-- **[Diana Foster](/diana-foster/)**: the claims process and settlement disputes
-- **[Kevin Park](/kevin-park/)**: how insurers price risk and where coverage gaps hide
-- **[Laura Martinez](/laura-martinez/)**: coverage for storms, wildfire, flood and other large losses
-- **[Mark Thompson](/mark-thompson/)**: what home insurance covers and how to choose limits
+Every article is published under one byline, the Home Insurance Clear Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

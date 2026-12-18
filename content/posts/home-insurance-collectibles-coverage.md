@@ -19,10 +19,10 @@ faqs:
    a: "You'll only be paid what it was insured for at the time of the claim. If a card was scheduled at $3,000 and it's now worth $15,000, you're receiving $3,000. Review and update scheduled values regularly, especially for items in categories with volatile markets like sports cards, coins, or vintage electronics."
  - q: "Is theft of collectibles covered by a standard homeowner's policy?"
    a: "Theft is generally a covered peril, but two things can undercut your claim: sublimits that cap the payout well below actual value, and exclusions for mysterious disappearance if you can't demonstrate a theft actually occurred. Scheduled coverage removes both problems for items you've listed individually."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Say a collector has a basement full of vintage baseball cards, including a 1952 Topps Mickey Mantle inherited from a parent. Depending on grading, a card like that could be worth somewhere in the neighborhood of $50,000 to $80,000. The collector has homeowner's insurance and assumes the cards are covered. Then a burst pipe soaks the basement, and the claim reveals a $2,500 sublimit on collectibles. This is a hypothetical, but the gap it shows is real, and you can check for it today by finding the sublimits section of your policy and comparing it to what your collection is worth.

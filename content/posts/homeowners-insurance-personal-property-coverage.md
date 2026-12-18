@@ -19,10 +19,10 @@ faqs:
    a: "Possibly. Insurers track claim history, and a filed claim can affect your renewal premium or even your eligibility with some carriers. This doesn't mean you shouldn't file legitimate claims. It means you should weigh small losses against your deductible and the potential rate impact before automatically filing. A $900 loss with an $1,000 deductible is a non-starter anyway. A $15,000 loss is exactly what insurance is for."
  - q: "Does renters insurance cover personal property the same way?"
    a: "Broadly, yes. Renters insurance includes personal property coverage that functions similarly: covered perils, ACV vs. RCV options, and sub-limits for certain item categories. The key difference is that renters insurance doesn't include dwelling coverage (that's the landlord's responsibility). If you're renting, your belongings are not covered by your landlord's policy, period. The structure is. Your stuff is not."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your basement floods after a pipe bursts overnight. Furniture ruined. Television gone. Kids' gaming equipment destroyed. You call your insurer confident you're covered, and the adjuster hits you with the number: $4,200. Your losses? You're looking at $12,000, maybe more. How'd this happen? You had actual cash value coverage, not replacement cost. Your five-year-old couch wasn't worth what a new one costs today.

@@ -3,8 +3,8 @@ title: "Best Home Insurance Companies: Side-by-Side Carrier Comparison"
 hide_title: true
 date: 2026-06-10
 slug: "best-home-insurance-companies"
-author: "Diana Foster"
-author_slug: "diana-foster"
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
 categories: ["Insurance Carriers"]
 description: "The best home insurance companies compared by J.D. Power rating, AM Best financial strength, and average premium, plus tips for getting the best rate."
 image: "https://images.pexels.com/photos/19744812/pexels-photo-19744812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"

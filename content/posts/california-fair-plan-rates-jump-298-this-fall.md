@@ -6,10 +6,10 @@ description: "California FAIR Plan insurance rates are rising 29.8% this fall. L
 image: "/img/heroes/33802507.jpg"
 categories: ["trending"]
 tags: ["premiums", "insurance market", "state regulation"]
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "california-fair-plan-rates-jump-298-this-fall"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z

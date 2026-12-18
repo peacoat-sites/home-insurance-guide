@@ -19,10 +19,10 @@ faqs:
    a: "Generally, yes, if your policy covers the type of damage caused. If a neighbor's tree falls on your roof during a storm, your own homeowner policy typically covers the repair to your structure (minus your deductible), regardless of whether the neighbor was negligent. Whether you can recover that deductible from the neighbor depends on whether they were negligent (e.g., a known dead tree they ignored). This is a common source of neighbor disputes. Document everything."
  - q: "How much liability coverage do I actually need in Texas?"
    a: "Standard policies typically include $100,000 in personal liability coverage. I'll be honest, that number hasn't kept pace with the cost of serious injuries or lawsuits. Many homeowners consider $300,000 to $500,000 as a more realistic floor, and if you have significant assets, a personal umbrella policy (usually sold separately) adds an additional layer of protection at a relatively low cost. Talk to a licensed agent about your specific situation before making that call."
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many Texas homeowners assume their policy works like a neighbor's policy in Ohio or Colorado. It doesn't. Texas is one of the few states where insurers can use policy forms that aren't used anywhere else in the country, where the wind and hail deductible system is genuinely unlike anything you'll encounter in other markets, and where a growing number of carriers are quietly refusing to renew policies in entire ZIP codes without much explanation. If you're buying a home here, renewing a policy, or just wondering why your premium jumped 30% this year, you need to understand how this market actually works. Not the brochure version.

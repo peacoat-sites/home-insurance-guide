@@ -19,10 +19,10 @@ faqs:
     a: "Prior claims can affect your ability to get coverage, your premium, or both. Insurers check the CLUE (Comprehensive Loss Underwriting Exchange) report on a property, not just on you personally. A home with multiple water claims in the last five years is going to be a harder write. Find this out early so you're not surprised."
   - q: "What happens if my insurance lapses after closing?"
     a: "Your lender will find out, usually faster than you'd expect. They require you to maintain continuous coverage as a loan condition. If your policy lapses, they can purchase force-placed insurance on your behalf and bill it to your escrow account. Force-placed insurance is expensive, covers only the structure (not your belongings), and protects the lender, not you. Avoid it entirely."
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most first-time buyers don't realize their mortgage won't close without proof of homeowners insurance already in place. Not pending. Not "I have an agent looking into it." Bound and paid. That requirement catches people off guard three days before closing, and the scramble that follows almost always costs them money.

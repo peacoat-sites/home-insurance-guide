@@ -6,10 +6,10 @@ description: "Renters can purchase earthquake insurance as an add-on to their po
 image: "/img/heroes/28041688.jpg"
 categories: ["Special Coverage"]
 tags: ["renters insurance", "earthquake"]
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "can-renters-get-earthquake-insurance"
 affiliate_disclosure: true
 faqs:

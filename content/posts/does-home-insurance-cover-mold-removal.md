@@ -6,10 +6,10 @@ description: "Find out if home insurance covers mold removal, what policies typi
 image: "/img/heroes/17374615.jpg"
 categories: ["Claims"]
 tags: ["water damage", "claims"]
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "does-home-insurance-cover-mold-removal"
 affiliate_disclosure: true
 faqs:

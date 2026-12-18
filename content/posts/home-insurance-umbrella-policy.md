@@ -23,10 +23,10 @@ faqs:
    a: "It depends on your total exposed assets, not just the value of the home. A common starting point is to buy enough coverage to protect your net worth, including home equity, investments and savings, and to consider future income as well. If your assets exceed your homeowner's liability limit, an umbrella is worth serious consideration."
  - q: "Is umbrella homeowners insurance the same as a homeowner's policy?"
    a: "No. An umbrella policy is excess liability coverage that sits on top of your homeowner's and auto policies. It pays only after those underlying liability limits are exhausted, and it does not cover damage to your own home."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-26
 ---
 Your neighbor's kid breaks his arm on your backyard trampoline. The family sues. Your homeowner's liability limit is $300,000, but the lawsuit demands $750,000. Your standard policy pays its cap and stops. The remaining $450,000 is your problem. An umbrella policy would have covered it. Most people find out what an umbrella does, and doesn't do, only after they need one.

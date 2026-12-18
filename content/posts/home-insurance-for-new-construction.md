@@ -19,10 +19,10 @@ faqs:
    a: "Insurers generally accept the certificate of occupancy in lieu of an independent inspection for new construction. But getting your own inspection before closing is still worth the cost. It protects you independently of insurance, and anything flagged before closing is the builder's problem to fix, not yours."
  - q: "What happens if there's a fire during construction before I move in?"
    a: "If the builder's risk policy is still active, it covers the structure. Your homeowner's policy likely hasn't started yet, or if it has, it may have limitations on unoccupied structures. This is one reason to understand the exact transition date and, if construction is delayed, to ask both your insurer and the builder how extended construction timelines affect coverage."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You closed on your brand-new home last Thursday. The builder handed over the keys, you signed a stack of papers, and your lender confirmed your homeowner's policy was in place. Everything feels buttoned up. Then a pipe fitting fails behind the drywall during week two, and you discover your policy has a construction defect exclusion that your agent never mentioned. Welcome to new construction insurance, where the gaps are real and the marketing language is designed to make you feel covered when you're not.

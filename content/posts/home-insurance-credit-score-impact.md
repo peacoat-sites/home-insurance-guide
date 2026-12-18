@@ -19,10 +19,10 @@ faqs:
    a: "Most negative items, late payments, collections, defaults, age off your credit report after seven years. Bankruptcies can remain for up to ten years. As these items age and eventually fall off, your credit-based insurance score will generally improve assuming you've maintained better habits since. The trajectory matters as much as the absolute score."
  - q: "My credit dropped during a divorce. What can I do?"
    a: "Request a life event exception from your insurer. Document the timeline: when the divorce proceedings began, how they affected joint accounts, any errors introduced to your report. Most states with credit scoring rules require insurers to offer this exception process in writing. Submit a formal written request, keep a copy, and follow up in writing if you don't hear back. If your insurer refuses to engage, your state insurance department has a consumer complaints process."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people know a bad credit score will tank their car loan interest rate. Far fewer realize it can tack hundreds of dollars onto their home insurance bill every year, sometimes more than a speeding ticket or a prior claim would cost. The gap between a policyholder with excellent credit and one with poor credit often surprises people unfamiliar with the industry.

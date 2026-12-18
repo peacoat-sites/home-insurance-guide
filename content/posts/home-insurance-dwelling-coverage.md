@@ -19,10 +19,10 @@ faqs:
    a: "You bear the difference out of pocket. This is the scenario that destroys people financially after a major disaster. If you don't have an extended or guaranteed replacement cost endorsement, your insurer's obligation ends at your stated Coverage A limit. This is why reviewing your limit annually and after renovations is so important."
  - q: "Does dwelling coverage apply to detached structures on my property?"
    a: "No. Detached structures like a separate garage, fence, or storage shed fall under Coverage B, other structures. This is a separate sublimit, typically set at 10% of your Coverage A dwelling limit by default. If you have significant detached structures, verify that 10% is actually sufficient to rebuild them."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most homeowners think their house is fully covered the moment they sign the dotted line. A common scenario: a fire destroys the kitchen, and the homeowner discovers their dwelling coverage limit was set four years ago based on a rough online estimate, construction costs have jumped 40% since then, and there's now a $90,000 gap between what the insurer will pay and what it actually costs to rebuild. Dwelling coverage is the spine of your homeowner's policy, and most people don't truly understand how it works until something goes wrong.

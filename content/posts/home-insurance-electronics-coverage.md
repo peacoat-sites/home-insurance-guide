@@ -19,10 +19,10 @@ faqs:
    a: "Largely yes, with the same gaps. Personal property coverage in a renters policy works on the same named-perils or open-perils logic, with the same ACV versus replacement cost distinction, and the same sub-limits on computers and electronics. If you're renting, the coverage questions here apply to you in equal measure."
  - q: "Can I insure a home recording studio or video production setup under my homeowner's policy?"
    a: "Probably not fully, and this is a real trap. Equipment used for business purposes is often excluded or severely sub-limited under personal property coverage. A home business endorsement or a separate inland marine policy designed for professional equipment is usually the right answer here. Talk to a licensed independent agent about what fits your setup."
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A basement flood can destroy expensive electronics. A homeowner with a 75-inch Samsung QLED, two gaming consoles, and a Sonos surround system sitting in four inches of water would likely face a total loss. Standard homeowner's policies typically do not cover water damage from flooding, leaving the owner to absorb the full cost of replacement.

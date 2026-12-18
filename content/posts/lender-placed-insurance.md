@@ -19,10 +19,10 @@ faqs:
     a: "No. The lender selects the insurer. You can end the force-placed policy by providing proof of your own coverage, but you have no say in which company is used or what the premium will be."
   - q: "What if the force-placed policy premium caused me to miss a mortgage payment?"
     a: "This gets complicated fast. Contact your loan servicer in writing, dispute the charge if it was applied in error, and document everything. If you're not getting resolution, file a complaint with your state's insurance department and consider reaching out to the CFPB. A HUD-approved housing counselor can also help you sort through your options at no cost."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most homeowners don't realize their insurance can be replaced without their permission. Then they get the bill.

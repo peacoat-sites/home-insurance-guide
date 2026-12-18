@@ -19,10 +19,10 @@ faqs:
    a: "ACV is actual cash value, meaning the insurer pays what your damaged materials are worth today after depreciation. RCV is replacement cost value, meaning they pay what it costs to replace them with new materials. If your policy is ACV, a 15-year-old roof might get you a fraction of what a new one costs. This is one of the more significant coverage differences to understand before you need to make a claim."
  - q: "What if the hail damaged my car in the driveway, not just the house?"
    a: "Your homeowner's policy won't cover your car. Vehicle hail damage falls under the comprehensive portion of your auto insurance policy. These are separate claims filed separately, with separate deductibles."
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most homeowners have no idea their hail claim has already been partially decided before they even call their insurer. The adjuster arriving at your house isn't walking in neutral. They're working from a damage threshold matrix, a regional hail history database, and years of training on how to separate "cosmetic" damage from "functional" damage. That distinction alone determines whether you get a check or a denial letter.

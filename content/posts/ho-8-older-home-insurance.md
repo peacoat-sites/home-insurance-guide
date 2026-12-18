@@ -6,10 +6,10 @@ description: "HO-8 older home insurance protects historic and aging homes at rep
 image: "/img/heroes/12965109.jpg"
 categories: ["Coverage Basics"]
 tags: ["older homes", "replacement cost", "policy forms"]
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "ho-8-older-home-insurance"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z

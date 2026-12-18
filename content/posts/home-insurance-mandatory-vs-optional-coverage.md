@@ -23,10 +23,10 @@ faqs:
    a: "Requirements generally come from mortgage lenders, so a homeowner with no mortgage may not be required to carry a policy. Going without coverage means you would pay for any loss to the home or any liability claim yourself. Check with your state insurance department or a licensed agent about requirements that apply to you."
  - q: "What happens if I let my required home insurance lapse?"
    a: "If your mortgage requires coverage and your policy lapses, the lender can buy a policy on your behalf and charge it to your escrow. This is called lender-placed or force-placed insurance. It protects the lender's investment rather than yours, and the premium is often much higher than a policy you would buy yourself."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-26
 ---
 Your mortgage lender requires home insurance. You buy it, pay the premium, and assume you're covered. Then a pipe bursts in the wall, ruins the hardwood floors, and you file a claim, only to learn your policy covers the pipe repair but not the floor replacement because water damage from "slow leaks" gets classified differently than sudden damage. The claim gets denied. This happens constantly, and it's not buried in fine print so much as hidden in plain sight, in the gap between what people assume coverage means and what it actually says.

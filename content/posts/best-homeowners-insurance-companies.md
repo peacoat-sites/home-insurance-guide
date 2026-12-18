@@ -19,10 +19,10 @@ faqs:
    a: "Open perils covers any loss that isn't specifically excluded. Named perils only covers events explicitly listed in the policy. Open perils provides broader protection and is generally worth paying for. The HO-3 form covers your dwelling on open perils but your personal property on named perils. An HO-5 policy extends open perils to your contents as well. Ask whether an HO-5 or equivalent endorsement is available if you have significant personal property."
  - q: "How often should I review my homeowners insurance policy?"
    a: "At minimum, once a year at renewal. But also review it after any major renovation or addition to your home, after a large purchase (jewelry, electronics, art), after your mortgage is paid off, and after major changes in local construction costs. A policy that hasn't been updated since you bought the house can quietly fall behind. For example, if rebuilding your home would cost $450,000 today but your dwelling limit is still $300,000, you are underinsured by $150,000, and a total loss would leave you to cover that gap yourself."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A pipe bursts. Your kitchen floods. The damage is real, the stress is real, and then your insurer calls to say they'll cover about half of what repairs actually cost.

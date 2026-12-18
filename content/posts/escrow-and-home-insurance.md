@@ -19,10 +19,10 @@ faqs:
    a: "No, and conflating the two is a real mistake. Lenders typically require coverage equal to the loan balance or replacement cost, definitions vary, and their minimum has nothing to do with whether you'd be made whole after a loss. Replacement cost valuations, which most good policies use, should reflect actual current construction costs in your area, which have risen sharply since 2020. Review your dwelling limit every couple of years, not just when you renew."
  - q: "Will escrow automatically handle my flood insurance premium too?"
    a: "Sometimes, but not always. Federal law requires lenders to escrow flood insurance premiums for certain higher-risk loans, but not universally. If you're in a required flood zone, ask your servicer directly whether flood is being escrowed. If you're not in a required zone but bought flood coverage voluntarily, it's almost certainly not in escrow, you're paying that directly, and you need to track it yourself."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most homeowners never actually pay their home insurance premium. The bill goes straight to an escrow account, the servicer writes the check, and the homeowner sees a line item on their mortgage statement and moves on. Convenient, right? It is, until it isn't.

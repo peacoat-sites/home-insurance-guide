@@ -19,10 +19,10 @@ faqs:
    a: "Unlike flood insurance, which federally backed lenders require for properties in designated flood zones, there is no federal mandate requiring earthquake insurance. Your mortgage lender can't typically force you to buy it. That said, if you own a home in a very high-risk zone, some lenders do require it as a loan condition, so check your loan documents."
  - q: "What does 'loss assessment coverage' mean in the context of condos and earthquakes?"
    a: "If you own a condo in a seismic area, your homeowners association's master policy may not fully cover the building for earthquake damage. When repair costs exceed the master policy coverage, the HOA can assess individual unit owners for their share of the gap. Loss assessment coverage on your individual condo policy pays for those assessments, up to your policy limit. This is a real and often overlooked exposure for condo owners in high-risk zones."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your house just survived a 5.8-magnitude earthquake. The walls are standing, but a load-bearing chimney has collapsed, your foundation has visible cracks, and the gas line inside one wall has sheared. You call your insurance company, relieved that you've been paying premiums faithfully for years. Then you hear four words that will haunt you: "Earthquake damage isn't covered."

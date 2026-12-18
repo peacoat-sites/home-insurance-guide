@@ -19,10 +19,10 @@ faqs:
    a: "Treat it as an estimate, not a final answer. Insurers have an incentive to write accurate policies, but their calculators still rely on the inputs you provide and a cost database that may not reflect the most current local conditions. Always cross-check with at least one other tool, and ask your agent to walk through the assumptions the calculator used."
  - q: "How often should I recalculate my home's replacement cost?"
    a: "At minimum, once a year at renewal. More often if you've done significant renovations, if local construction costs have shifted sharply, or if you've had a major weather event in your area that's put contractor demand through the roof. A coverage level that was accurate two years ago may have drifted meaningfully out of step with what it would actually cost to rebuild today."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 Pick your state and how much it would cost to rebuild your home, and the estimator below gives a benchmark yearly and monthly premium. It uses NerdWallet's May 2026 median quoted rates for every state and its published averages for different coverage amounts, home ages, claims history and credit, so you can see how each one moves the number.

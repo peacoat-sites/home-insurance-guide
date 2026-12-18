@@ -6,10 +6,10 @@ description: "Find the best homeowners insurance in North Carolina. Compare cove
 image: "/img/heroes/11593506.jpg"
 categories: ["State Guides"]
 tags: ["comparing quotes", "insurer ratings"]
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "best-homeowners-insurance-in-nc"
 affiliate_disclosure: true
 faqs:

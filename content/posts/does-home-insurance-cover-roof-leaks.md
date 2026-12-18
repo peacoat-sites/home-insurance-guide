@@ -19,10 +19,10 @@ faqs:
    a: "Some insurers are increasingly reluctant to provide full replacement cost coverage on roofs over 15-20 years old, depending on material and condition. Some will only offer ACV for older roofs, and some may require a roof inspection before binding or renewing your policy. If your roof is aging, ask your insurer directly about how its age affects your coverage terms. You may also be able to get a partial roof replacement to extend coverage eligibility."
  - q: "What should I do if my claim is denied?"
    a: "Read the denial letter carefully and ask for the specific policy language they're relying on. You have the right to an itemized explanation. From there, you can file a formal complaint through your state's department of insurance (the NAIC website provides links to every state regulator), request a re-inspection with your own contractor's documentation, or invoke the appraisal clause in your policy, which brings in a neutral appraiser to resolve disagreements about damage value. For significant disputes, a licensed public adjuster or an attorney who specializes in insurance claims can also hel"
-author: "Carl Brooks"
-author_slug: "carl-brooks"
-author_title: "Policy Comparison"
-author_bio: "Carl Brooks is the byline used at Home Insurance Clear for articles on policy comparison and the fine print in home insurance contracts. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Homeowners insurance covers a roof leak only when a sudden, accidental event causes it**, such as wind, hail, a falling tree, or lightning. Leaks from gradual wear, age, or lack of maintenance are almost certainly not covered. When the cause is covered, the policy can also pay for interior damage to ceilings, walls, and belongings, though mold from a long-undetected leak is often excluded or capped.

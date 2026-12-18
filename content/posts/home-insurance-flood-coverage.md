@@ -19,10 +19,10 @@ faqs:
    a: "Lenders only require flood insurance for federally backed mortgages on properties in high-risk Special Flood Hazard Areas. If you're in a lower-risk zone or you own your home outright, it's optional. That doesn't mean you don't need it. Given that a substantial percentage of flood claims come from outside mapped high-risk zones, voluntarily carrying coverage is worth the cost for many homeowners."
  - q: "What's the single biggest mistake homeowners make with flood coverage?"
    a: "Waiting too long to buy it is a common mistake. People who live in flood-prone areas often know they should have coverage, keep meaning to get around to it, and then a weather event arrives. With a standard 30-day waiting period on NFIP policies, deciding to buy this week in response to a forecast storm often means you're already too late. Buy it on a day when nothing threatening is on the horizon and you won't be scrambling."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your basement fills with two feet of water after a heavy rainstorm. You call your insurance company, relieved that you've been paying your homeowners premium for years. Then comes the gut punch: "I'm sorry, but flood damage isn't covered under your policy." That call happens thousands of times every year. Flood exclusions are one of the most consistently misunderstood gaps in residential insurance, and they catch good, responsible homeowners completely off guard.

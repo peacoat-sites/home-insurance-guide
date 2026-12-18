@@ -19,10 +19,10 @@ faqs:
    a: "This is an important sequence to understand. Under a replacement cost value policy, depreciation is initially withheld. You receive the actual cash value minus your deductible, then you can claim the depreciation holdback after completing repairs. Under an actual cash value policy, you receive the depreciated value minus your deductible, with no additional payment. The combination of depreciation and a high deductible can significantly reduce your net recovery, particularly on older homes or aging systems."
  - q: "Will raising my deductible always lower my premium?"
    a: "Generally yes, but not always proportionally. Going from a $500 to a $1,000 deductible often produces a more meaningful premium reduction than going from $2,500 to $5,000. The relationship isn't linear, and the savings vary significantly by state, insurer, and coverage amount. Always ask for the specific dollar difference before making a decision based on the assumption that a higher deductible equals meaningful savings."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Picture a homeowner who files a roof claim after a hailstorm. Say she has a standard $1,000 deductible, the damage comes in at $4,200, and she expects a check for $3,200. Then a letter arrives explaining that her policy has a separate wind and hail deductible equal to 2% of her dwelling coverage, which is $380,000. That deductible is $7,600, more than the damage, so the insurer owes her nothing. Her out-of-pocket cost isn't $1,000. It's the full $4,200 repair bill. Many buyers have never heard of a percentage deductible because nobody explains it at purchase. Check your own policy for one before a storm does it for you.

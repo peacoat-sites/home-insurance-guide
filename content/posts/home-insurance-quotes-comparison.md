@@ -19,10 +19,10 @@ faqs:
    a: "It depends on your financial situation and your claims history. Raising a deductible from $1,000 to $2,500 might save you $150 to $200 per year on your premium, but it also means absorbing an additional $1,500 out of pocket on any claim. If you have a solid emergency fund and a clean claims history, a higher deductible can make sense. If a $2,500 out-of-pocket would genuinely strain your finances, it's probably not the right trade-off."
  - q: "Do I need separate flood or earthquake coverage?"
    a: "In almost every case, yes, if you face those risks. Standard homeowner policies exclude both. Flood insurance is available through the National Flood Insurance Program (NFIP) or private carriers. Earthquake insurance is a separate endorsement or standalone policy. Even if you're not in a high-risk zone, FEMA data consistently shows that a large share of flood claims come from moderate- and low-risk areas. Talk to a licensed agent about the specific risks in your ZIP code."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **To compare home insurance quotes, get three to five quotes built on identical coverage specs, then judge them on protection, not price.** Give every insurer the same dwelling limit, deductible, personal property type (replacement cost or actual cash value) and liability limit. Quotes for the same home differ because each carrier scores risk and rebuilding cost in its own way.

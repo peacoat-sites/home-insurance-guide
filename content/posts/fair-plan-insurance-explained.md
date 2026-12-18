@@ -6,10 +6,10 @@ description: "Learn how FAIR plan insurance works, who qualifies, what it covers
 image: "/img/heroes/7735626.jpg"
 categories: ["Special Coverage"]
 tags: ["insurance market", "state regulation"]
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "fair-plan-insurance-explained"
 affiliate_disclosure: true
 faqs:

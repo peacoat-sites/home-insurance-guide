@@ -3,8 +3,8 @@ title: "Home Insurance Glossary: 38 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every home insurance term you keep running into, defined in plain English. 38 definitions, alphabetical, written for beginners."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

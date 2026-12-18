@@ -19,10 +19,10 @@ faqs:
    a: "Yes, but it's manageable. Insurers pull a C.L.U.E. report on the property, not just on you as a policyholder, so claims by previous owners can sometimes show up. Most insurers look at the past three to five years, and a single claim doesn't automatically disqualify you. However, if you've had multiple water damage or liability claims recently, some carriers may decline coverage or surcharge. If you're concerned, check your C.L.U.E. report before you start shopping so you know what they'll see. There's a deeper look at how claims history affects your options in this article on homeowners insura"
  - q: "Is it worth switching if I've only had my current policy for a year?"
    a: "Possibly. Some policies have a loyalty discount that takes a few years to vest, so you'd want to check whether leaving early forfeits a future discount. But if the new policy offers significantly better coverage or price, a year in is fine to switch. Don't let sunk-time thinking keep you in a policy that isn't serving you."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most homeowners think [switching insurance](/home-insurance-shopping-mistakes-to-avoid/) is way more complicated than it actually is. Many people stay with the same insurer for a decade, quietly overpaying by 30-40%, simply because they didn't know the whole process takes less than a week and costs nothing. Switching home insurance is one of the easiest financial moves you can make. You don't have to wait for renewal. You don't have to fight anyone. You just need to know what to do in the right order.

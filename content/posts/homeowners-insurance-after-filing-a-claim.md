@@ -19,10 +19,10 @@ faqs:
    a: "For significant losses, a public adjuster who works exclusively on your behalf (not the insurer's) can sometimes negotiate a higher settlement. They typically charge a percentage of the final claim payout, often between 10 and 15 percent. For smaller claims, the fee may not be worth it. For losses involving major structural damage or complex situations, they're worth considering. Our guide on the homeowners insurance claim process covers this in more detail."
  - q: "What if I can't find coverage after multiple claims?"
    a: "Start with your state's FAIR plan as a short-term solution. Work with an independent agent who has access to surplus lines carriers, which specialize in non-standard risks. Focus on home improvements that reduce future claim likelihood. And give it time. As claims age on your CLUE report, your options in the standard market will improve."
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You filed a claim last spring after a burst pipe soaked your hardwood floors. The repair went smoothly, the check arrived, and you felt relieved the whole thing was behind you. Then your renewal notice showed up. Your premium jumped 18%. You called your agent, who explained it in vague terms about "risk recalculation," and suddenly you realized: filing that claim started a process you didn't fully understand, and you're still in the middle of it.

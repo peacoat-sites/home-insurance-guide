@@ -19,10 +19,10 @@ faqs:
    a: "The big exclusions on standard policies include floods (you need a separate NFIP or private flood policy), earthquakes (separate policy or endorsement), sewer backup (usually an endorsement), normal wear and tear, maintenance issues, and pest infestations. Mold is often excluded or severely sublimited. If your home is in a flood zone, your mortgage lender will require separate flood coverage. Even if you're not in a designated flood zone, more than 20% of flood claims come from properties outside high-risk areas."
  - q: "Should I file every small claim?"
    a: "Almost certainly not. Claims stay on your CLUE report for five to seven years and can raise your premium, affect your ability to get coverage elsewhere, or get your policy non-renewed. A useful rule of thumb: if the loss is less than two to three times your deductible, seriously consider paying out of pocket. For example, with a $1,000 deductible, a $2,500 repair is in the range where paying yourself may make sense, since the claim payout would be only $1,500 and the claim could still affect your premiums. Your insurance is best preserved for the large, unexpected losses that could actually threaten your financial stability."
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 The average American pays somewhere around $1,400 to $2,000 a year for homeowners insurance, yet nearly identical houses on the same street are routinely quoted at wildly different premiums. For example, one homeowner might pay $1,100 annually. A neighbor with the same square footage and roof age might pay $2,600. The difference can come down to claims history, credit score, and one detail most homeowners never think to ask about: a water damage claim filed years earlier at a previous address can follow a buyer to every new quote. Homeowners insurance pricing follows a logic buried in systems most buyers never see. Understanding those systems is how you stop guessing and start shopping smart.

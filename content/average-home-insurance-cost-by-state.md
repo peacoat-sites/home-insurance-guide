@@ -4,9 +4,9 @@ date: 2026-01-01
 lastmod: 2026-11-23
 draft: false
 description: "2026 average home insurance cost in every state, from $900 a year in Hawaii to $7,255 in Oklahoma, plus what drives the gap and how to check your premium."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 ---
 
 The typical U.S. homeowner pays about **$2,490 a year** ($208 a month) for home insurance in 2026, according to NerdWallet's May 2026 rate analysis. Where you live changes that number more than almost anything else. Oklahoma tops the list at $7,255 a year, about eight times Hawaii's $900. Search or sort the table to see where your state falls.

@@ -19,10 +19,10 @@ faqs:
    a: "Start with the FAIR Plan plus a DIC policy. Contact a surplus lines broker, not just a standard captive agent, because surplus lines insurers operate outside the standard market and have more flexibility on risk selection. Also check whether your home qualifies for any insurer currently writing in California, some have resumed limited writing for homes that meet wildfire hardening standards. The California Department of Insurance's website lists admitted carriers and has updated resources for homeowners in your situation."
  - q: "Does homeowner's insurance in California cover earthquakes?"
    a: "No. Earthquake coverage is specifically excluded from standard homeowner's policies in California. It's available as a separate policy, often through the California Earthquake Authority (CEA) or private insurers. Given that California has both significant wildfire and seismic risk, this is a gap that matters. The CEA offers several tiers of earthquake coverage, including more affordable basic policies that cover your dwelling but not personal property. Worth a real conversation with your agent."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You just got a non-renewal notice in the mail. Your insurer, the one you've had for eleven years, is dropping you. Not because you filed too many claims. Not because you missed a payment. Because your zip code is now on an internal risk model that penciled out the wrong way. This is happening to California homeowners by the tens of thousands right now, and if it hasn't happened to you personally, there's a good chance it's happened to someone on your street.

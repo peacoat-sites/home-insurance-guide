@@ -19,10 +19,10 @@ faqs:
    a: "Inflation guard is an endorsement that automatically increases your Coverage A limit each year by a set percentage to track construction cost inflation. ERC is a percentage buffer beyond whatever your limit happens to be. Ideally, you'd have both: an inflation guard keeping your base limit current, and ERC providing a buffer for unexpected cost spikes."
  - q: "Should I also install water leak detection if I'm thinking about coverage improvements?"
    a: "Water damage is one of the most common and costly homeowners claims, and it's worth addressing alongside your coverage review. Installing water leak sensors (the site may earn a commission) near appliances and in basements can catch slow leaks before they become major claims. Some insurers offer premium discounts for documented smart home devices, so ask your agent directly. The bottom line is that most homeowners are one disaster away from discovering their policy doesn't do what they think it does. Extended replacement cost isn't a luxury add-on. For anyone living in an area with weather ris"
-author: "Laura Martinez"
-author_slug: "laura-martinez"
-author_title: "Disaster Coverage"
-author_bio: "Laura Martinez is the byline used at Home Insurance Clear for articles on coverage for storms, wildfire, flood and other large losses. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most homeowners walk around convinced that if their house burns down, insurance will rebuild it. That assumption has wiped out entire families. It happens repeatedly: a home insured for $350,000, appraised two years prior. Wildfire tears through. Suddenly every contractor within 50 miles is booked, lumber prices spike 40%, and your $350,000 policy covers maybe $290,000 worth of today's construction costs. The gap? Your pocket. Extended replacement cost coverage was designed specifically to close that gap, and yet most people buying homeowners insurance have no idea it exists, let alone how it works.

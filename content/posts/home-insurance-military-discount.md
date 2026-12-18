@@ -19,10 +19,10 @@ faqs:
    a: "Some policies include vacancy clauses that can limit or void coverage if a home is unoccupied for 30 to 60 consecutive days. The Servicemembers Civil Relief Act (SCRA) offers some protections in other financial contexts, but it doesn't specifically prevent a vacancy clause from applying. Ask your insurer directly, and consider a deployment endorsement if one is available."
  - q: "Is it worth bundling home and auto insurance for a military discount?"
    a: "Bundling discounts (home plus auto with the same insurer) are often larger than the military discount alone. If a given insurer offers both, getting a bundled quote is almost always worth doing. Just make sure the policy terms on both sides still make sense for your situation, not just the combined price."
-author: "Diana Foster"
-author_slug: "diana-foster"
-author_title: "Claims"
-author_bio: "Diana Foster is the byline used at Home Insurance Clear for articles on the claims process and settlement disputes. It is a pen name, not a public adjuster; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 If you're active-duty, a veteran, or a military spouse renewing your homeowner's policy right now, you're probably wondering if there's a discount waiting for you. Short answer: sometimes yes, sometimes it's buried deep in the fine print, and sometimes what gets marketed as a "military discount" is really just good branding. Military discounts vary widely in what they cover and how much they save. It's worth checking the fine print rather than assuming a discount label delivers real savings.

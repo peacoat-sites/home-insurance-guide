@@ -19,10 +19,10 @@ faqs:
    a: "In insurance language, 'flood' has a very specific meaning: water that originates from outside your home, from storm surge, rising rivers, heavy rainfall accumulating on the ground, or overflowing bodies of water. This is categorically excluded from standard homeowners policies. Water damage, by contrast, refers to water that originates from within your home's systems (pipes, appliances, plumbing fixtures). Understanding this distinction is essential, because what looks like 'flooding' to you may be 'flood' in the insurer's terms, and vice versa."
  - q: "Can my claim be denied because of lack of maintenance?"
    a: "Yes, and this happens regularly. Insurers call it the 'maintenance exclusion,' and it's one of the most common reasons water damage claims are denied or reduced. The insurer's position is that homeowners have an obligation to maintain their property and address known defects. If they can show, through physical evidence or your own statements, that the problem existed for an extended period before causing damage, they can deny coverage on the grounds that a reasonable homeowner would have identified and repaired it. This is why ongoing maintenance documentation matters."
-author: "Mark Thompson"
-author_slug: "mark-thompson"
-author_title: "Coverage Basics"
-author_bio: "Mark Thompson is the byline used at Home Insurance Clear for articles on what home insurance covers and how to choose limits. It is a pen name, not a licensed agent; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Homeowners insurance covers water damage only when it is sudden and accidental.** A standard HO-3 policy typically pays for burst pipes, sudden appliance failures, and roof leaks caused by a covered peril such as hail or wind. It does not cover flooding from outside the home, sewer backup without an endorsement, or gradual leaks the insurer attributes to poor maintenance.

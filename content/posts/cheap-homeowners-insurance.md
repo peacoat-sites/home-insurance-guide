@@ -19,10 +19,10 @@ faqs:
    a: "A named perils policy (often called HO-1 or HO-2) only covers the specific causes of loss listed in the policy. If it's not on the list, it's not covered. An open perils policy (HO-3 or HO-5) covers all causes of loss except those explicitly excluded. Open perils is the broader coverage and the standard for most homeowner policies today. Budget policies sometimes revert to named perils on personal property even when the structure is on open perils. Check which applies to your Contents coverage (Coverage C) specifically."
  - q: "Does my credit score really affect my homeowners insurance premium?"
    a: "In most U.S. states, yes. Insurers use an insurance-based credit score (slightly different from your lending credit score) as a rating factor, based on research showing a correlation between credit behavior and claims frequency. A lower score can meaningfully raise your premium. Improving your credit over time may lead to rate reductions at renewal. A small number of states, including California, Maryland, and Massachusetts, restrict or prohibit this practice, so check your state's rules if this is a concern."
-author: "Kevin Park"
-author_slug: "kevin-park"
-author_title: "Risk and Pricing"
-author_bio: "Kevin Park is the byline used at Home Insurance Clear for articles on how insurers price risk and where coverage gaps hide. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Home Insurance Clear Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You find a homeowners policy for $67 a month and feel like you just beat the system. Then a pipe bursts inside your wall, soaks three rooms, and you file a claim, only to learn that "sudden and accidental" discharge is covered but the slow leak that caused the real damage isn't. Your $67 policy pays out almost nothing. Scenarios like this are common, because many policies exclude long-term seepage and leaks. The price on the declarations page is not the story. The story is what the policy actually does when something goes wrong. Before you buy, read the water damage exclusions and ask the agent how the policy treats a leak that went undetected for weeks.
