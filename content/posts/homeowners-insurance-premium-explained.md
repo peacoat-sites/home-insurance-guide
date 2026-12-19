@@ -1,5 +1,5 @@
 ---
-title: "How Is Homeowners Insurance Calculated and Priced"
+title: "How Is Homeowners Insurance Calculated and Priced?"
 date: 2026-05-27T21:29:04.426709+00:00
 draft: false
 description: "How is homeowners insurance calculated? Premiums reflect the rating factors insurers use, hidden price drivers and a checklist of ways to lower yours."

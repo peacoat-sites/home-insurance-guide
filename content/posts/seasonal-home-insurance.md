@@ -1,5 +1,5 @@
 ---
-title: "When To Switch Your Home Insurance for the Seasons"
+title: "When to Switch Your Home Insurance for the Seasons"
 date: 2026-06-05T12:21:32.426204+00:00
 draft: false
 description: "Protect your home year-round with seasonal home insurance. Discover coverage options, costs, and tips to safeguard your property against seasonal risks and weat"
