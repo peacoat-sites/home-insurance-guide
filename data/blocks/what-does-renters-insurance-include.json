@@ -1,0 +1,70 @@
+{
+ "steps": {
+  "title": "Build a home inventory",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Record every room",
+   "Price at today's retail",
+   "Total and compare to limit",
+   "Check high-value items",
+   ""
+  ],
+  "watch": {}
+ },
+ "decide": {
+  "title": "What should you do about your valuables?",
+  "intro": "Answer two questions to see what the article suggests.",
+  "start": "worth",
+  "nodes": {
+   "worth": {
+    "q": "Is any single item worth more than the sublimit?",
+    "hint": "Think jewelry, camera kit, or a musical instrument.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "schedule"
+     },
+     {
+      "label": "No or not sure",
+      "next": "business"
+     }
+    ]
+   },
+   "business": {
+    "q": "Do you work from home with business gear?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, employer or business items",
+      "next": "bizpolicy"
+     },
+     {
+      "label": "No",
+      "next": "checkpolicy"
+     }
+    ]
+   },
+   "schedule": {
+    "tone": "warn",
+    "tag": "Schedule the item",
+    "title": "Ask about scheduling it",
+    "text": "A scheduled item is covered individually and often has fewer exclusions. Many such endorsements include accidental loss.",
+    "cost": ""
+   },
+   "bizpolicy": {
+    "tone": "stop",
+    "tag": "Needs own policy",
+    "title": "Get separate business cover",
+    "text": "Employer-owned equipment and business inventory are commonly excluded or capped. A home-based business generally needs its own policy.",
+    "cost": ""
+   },
+   "checkpolicy": {
+    "tone": "ok",
+    "tag": "Check your policy",
+    "title": "Read the special limits section",
+    "text": "Exact figures vary by insurer and state. Check your own policy's special limits of liability section.",
+    "cost": ""
+   }
+  }
+ }
+}
