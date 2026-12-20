@@ -1,7 +1,7 @@
 ---
 title: "Florida Home Insurance: What Coverage You Actually Need"
 date: 2026-05-18T04:00:10.696760+00:00
-draft: false
+draft: true
 description: "Discover everything you need to know about home insurance in Florida, including coverage options, average costs, and tips to find the best policy for your needs"
 image: "/img/heroes/15334541.jpg"
 categories: ["State Guides"]

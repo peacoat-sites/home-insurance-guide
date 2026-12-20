@@ -57,7 +57,7 @@ How do you find that number? Three ways, ranked by accuracy:
 2. **Use your insurer's estimator.** Most big carriers have one built in. It's useful but remember: it's an approximation designed for speed, not the custom tile work or the addition you permitted last spring.
 3. **Ask your contractor.** They know local labor rates inside out. Their estimate plus an online cost calculator for your region gets you close enough.
 
-Once you have that number, hunt for a policy with **[guaranteed replacement cost](/how-does-home-insurance-replacement-cost-work/)** or **extended replacement cost** coverage. Extended is standard: if construction costs spike, it pays 20-50% above your limit. Guaranteed replacement covers the rebuild no matter what the actual cost runs. Don't mix up "replacement cost" coverage (what the rebuild actually costs) with "actual cash value" (replacement cost minus depreciation). Actual cash value is cheaper. It's cheaper for a reason.
+Once you have that number, hunt for a policy with **[guaranteed replacement cost](/replacement-cost-value-explained/)** or **extended replacement cost** coverage. Extended is standard: if construction costs spike, it pays 20-50% above your limit. Guaranteed replacement covers the rebuild no matter what the actual cost runs. Don't mix up "replacement cost" coverage (what the rebuild actually costs) with "actual cash value" (replacement cost minus depreciation). Actual cash value is cheaper. It's cheaper for a reason.
 
 ---
 
@@ -99,7 +99,7 @@ Two critical details:
 
 Standard home insurance doesn't cover floods. Doesn't cover earthquakes. Both need separate policies. Neither is optional if you face those risks.
 
-Flood insurance comes through private carriers and the National Flood Insurance Program (NFIP). If you're in a FEMA flood zone, your lender mandates it. If you're not, you might still need it: roughly 20% of flood claims happen outside high-risk zones. One inch of water causes an average $25,000 in damage, according to FEMA.
+Flood insurance comes through private carriers and the National Flood Insurance Program (NFIP). If you're in a FEMA flood zone, your lender mandates it. If you're not, you might still need it: roughly 20% of flood claims happen outside high-risk zones. Even one inch of water can cause costly damage.
 
 Earthquakes need their own endorsement or separate policy in most states. California, the Pacific Northwest, or anywhere near the New Madrid fault zone, this is real risk management, not optional.
 

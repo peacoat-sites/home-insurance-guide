@@ -1,7 +1,7 @@
 ---
 title: "Military Home Insurance Discounts Explained"
 date: 2026-06-03T14:09:27.424711+00:00
-draft: false
+draft: true
 description: "Save on home insurance with military discounts. Learn how active duty, veterans, and their families can qualify for exclusive savings and lower their premiums t"
 image: "/img/heroes/7983768.jpg"
 categories: ["Shopping Tips"]

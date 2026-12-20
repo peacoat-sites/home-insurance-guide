@@ -1,7 +1,7 @@
 ---
 title: "Why Your Home Insurance Bill Doesn't Show Up in Inflation Data"
 date: 2026-07-21T11:42:47.700621+00:00
-draft: false
+draft: true
 description: "Your home insurance costs are rising faster than inflation reports suggest. Learn why premiums aren't accurately reflected in official inflation measurements an"
 image: "/img/heroes/27254207.jpg"
 categories: ["trending"]

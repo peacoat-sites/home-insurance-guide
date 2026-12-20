@@ -69,7 +69,6 @@
       <div class="rc-card"><span class="rl">Replacement Cost</span><span class="rv" id="rc-r1">—</span><span class="rs">Estimated rebuild value</span></div>
       <div class="rc-card"><span class="rl">Dwelling Coverage</span><span class="rv" id="rc-r2">—</span><span class="rs">+20% buffer (inflation &amp; code)</span></div>
       <div class="rc-card"><span class="rl">Personal Property</span><span class="rv" id="rc-r3">—</span><span class="rs">50–70% of dwelling</span></div>
-      <div class="rc-card"><span class="rl">Est. Monthly Premium</span><span class="rv" id="rc-r4">—</span><span class="rs">Very rough estimate</span></div>
     </div>
     <div class="rc-callout">
       <b>Important:</b> Your land is <b>NOT</b> insured — only the structure. Never insure for market value; insure for what it would cost to <em>rebuild</em> from the ground up.
@@ -92,13 +91,11 @@ function rcCalc(){
   var dwellingCoverage=replacementCost*1.20;
   var propertyLow=dwellingCoverage*0.50;
   var propertyHigh=dwellingCoverage*0.70;
-  var monthlyPremium=dwellingCoverage*0.00125/12;
 
   function fmt(n){return '$'+Math.round(n).toLocaleString('en-US');}
   document.getElementById('rc-r1').textContent=fmt(replacementCost);
   document.getElementById('rc-r2').textContent=fmt(dwellingCoverage);
   document.getElementById('rc-r3').textContent=fmt(propertyLow)+'–'+fmt(propertyHigh);
-  document.getElementById('rc-r4').textContent=fmt(monthlyPremium)+'/mo';
 }
 rcCalc();
 </script>

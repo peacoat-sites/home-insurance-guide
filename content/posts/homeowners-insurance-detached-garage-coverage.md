@@ -1,7 +1,7 @@
 ---
 title: "Does Your Detached Garage Have Insurance Coverage?"
 date: 2026-06-15T15:35:56.180062+00:00
-draft: false
+draft: true
 description: "Learn how homeowners insurance covers your detached garage, what damages are included, policy limits, and how to get the right amount of protection."
 image: "/img/heroes/15461302.jpg"
 categories: ["Property Types"]

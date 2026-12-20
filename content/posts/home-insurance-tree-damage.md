@@ -29,8 +29,6 @@ You wake up at 2 a.m. to a sound like a cannon going off. A massive oak from you
 
 When a neighbor's tree falls and damages a house, homeowners often discover they misunderstood their coverage. Most homeowners don't read the fine print until they're standing in a room with a tree in it.
 
-Let me walk you through how this actually works.
-
 ## Who Pays When a Tree Falls on Your House
 
 Here's the answer that surprises almost everyone: it almost never matters whose tree it was. What matters is what the tree hit.

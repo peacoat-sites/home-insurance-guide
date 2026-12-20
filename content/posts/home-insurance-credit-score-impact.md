@@ -88,8 +88,6 @@ Insurers don't itemize it. There's no line on your declarations page saying "cre
 
 ## Practical Steps to Protect and Improve Your Position
 
-If you're in this situation, here's what I'd do.
-
 **Step 1: Check your credit reports for errors.** Go to AnnualCreditReport.com and pull all three. Errors happen constantly, and a single erroneous collection account tanks your insurance score. Dispute it directly with the bureau.
 
 **Step 2: Ask your insurer about re-rating.** If your credit's improved since you bought your policy, request a re-run. Many insurers will do this annually on request. Some do it automatically at renewal. Some don't do it at all. You have to ask.

@@ -1,7 +1,7 @@
 ---
 title: "What Your HO-3 Policy Actually Covers"
 date: 2026-06-15T15:33:56.013544+00:00
-draft: false
+draft: true
 description: "Learn what an HO-3 homeowners insurance policy covers, including dwelling, personal property, and liability protections explained simply."
 image: "/img/heroes/357514.jpg"
 categories: ["Coverage Basics"]

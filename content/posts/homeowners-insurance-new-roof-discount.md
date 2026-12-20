@@ -38,7 +38,7 @@ Roofs fail in costly ways: wind damage, hail damage, water intrusion from cracke
 
 ## What the numbers actually look like
 
-The Insurance Information Institute notes that [roof age](/homeowners-insurance-roof-age-restrictions/) and condition are among the top factors insurers use to price homeowner policies. But the discount range varies widely by carrier and by state.
+The Insurance Information Institute notes that [roof age](/homeowners-insurance-new-roof-discount/) and condition are among the top factors insurers use to price homeowner policies. But the discount range varies widely by carrier and by state.
 
 Discount ranges vary by carrier and state, and the table below is a rough illustration of relative size only, not sourced rate data. Ranges are estimates and actual discounts depend on your insurer's filed rates.
 
@@ -73,9 +73,9 @@ One detail many homeowners miss: some carriers send an inspection request after 
 
 ## Where the real money is hiding: ACV vs. RCV
 
-This section deserves extra attention because this [coverage gap](/home-insurance-coverage-gap/) can cause serious financial damage to policyholders, and it doesn't get nearly enough attention.
+This section deserves extra attention because this [coverage gap](/home-insurance-coverage-calculator/) can cause serious financial damage to policyholders, and it doesn't get nearly enough attention.
 
-Many policies written today include a provision that covers your roof on an [Actual Cash Value](/actual-cash-value-vs-replacement-cost-explained/) basis rather than Replacement Cost Value once the roof reaches a certain age (often 10 years, sometimes 15). The IBHS home fortification guides are a good reference here; they're explicit about how material age affects both performance and insurability. Under ACV, your insurer depreciates the roof's value. A 15-year-old roof that cost $18,000 to replace might only get you $6,000 in a claim payout after depreciation. You're on the hook for the rest.
+Many policies written today include a provision that covers your roof on an [Actual Cash Value](/replacement-cost-value-explained/) basis rather than Replacement Cost Value once the roof reaches a certain age (often 10 years, sometimes 15). The IBHS home fortification guides are a good reference here; they're explicit about how material age affects both performance and insurability. Under ACV, your insurer depreciates the roof's value. A 15-year-old roof that cost $18,000 to replace might only get you $6,000 in a claim payout after depreciation. You're on the hook for the rest.
 
 A new roof almost always resets your coverage to full replacement cost. The coverage reset is often worth more over the policy's life than the premium discount itself.
 

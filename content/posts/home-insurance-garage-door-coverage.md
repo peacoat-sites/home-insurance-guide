@@ -1,7 +1,7 @@
 ---
 title: "Does Insurance Cover Backing Into a Garage Door?"
 date: 2026-06-23T12:27:21.658353+00:00
-draft: false
+draft: true
 description: "Does insurance cover backing into a garage door? It depends on the cause. See what is covered for openers, sensors, detached garages, and steps after damage."
 image: "/img/heroes/17158676.jpg"
 categories: ["Claims"]

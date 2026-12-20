@@ -1,7 +1,7 @@
 ---
 title: "Who Needs to Update Home Insurance After a Divorce?"
 date: 2026-07-01T12:28:33.671133+00:00
-draft: false
+draft: true
 description: "Learn how divorce affects your home insurance and what steps to take to protect your property and coverage during and after the separation process."
 image: "/img/heroes/7876038.jpg"
 categories: ["Life Events"]

@@ -1,7 +1,7 @@
 ---
 title: "Cheap Homeowners Insurance Without Sacrificing Coverage"
 date: 2026-05-25T08:38:16.784270+00:00
-draft: false
+draft: true
 description: "Cheap homeowners insurance can leave gaps. See what cheap means in a policy, how to lower your premium, and what you get at different price points."
 image: "/img/heroes/5661019.jpg"
 categories: ["Shopping Tips"]
@@ -66,7 +66,7 @@ This is where it gets practical. There's a real difference between lowering your
 
 **Step 1: Raise your deductible strategically.** Going from a $1,000 to a $2,500 deductible can cut your annual premium by 10% to 20% at many carriers. The trade-off makes sense if you have an emergency fund that covers the higher deductible. If you don't have $2,500 liquid, don't take the higher deductible.
 
-**Step 2: Bundle your auto and home policies.** [Multi-policy discounts](/multi-policy-discount-insurance/) are real and often range from 5% to 15%. Just verify the bundled home policy still has the coverage terms you need. A cheap bundled policy is still a cheap policy.
+**Step 2: Bundle your auto and home policies.** [Multi-policy discounts](/home-insurance-discount-programs/) are real and often range from 5% to 15%. Just verify the bundled home policy still has the coverage terms you need. A cheap bundled policy is still a cheap policy.
 
 **Step 3: Ask about every discount the carrier offers.** Many people miss: new roof discounts, security system discounts, claims-free discounts, loyalty discounts, and discounts for newer construction. Some carriers offer a discount if you pay annually instead of monthly. Call and ask for the full discount list.
 

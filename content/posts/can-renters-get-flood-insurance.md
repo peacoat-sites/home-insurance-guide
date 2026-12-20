@@ -1,7 +1,7 @@
 ---
 title: "Can Renters Get Flood Insurance? Your Coverage Options"
 date: 2026-12-16T04:39:04.011582+00:00
-draft: false
+draft: true
 description: "Yes, renters can purchase flood insurance through the National Flood Insurance Program or private insurers. Learn what's covered and how to get a policy."
 image: ""
 categories: ["Special Coverage"]
@@ -35,7 +35,7 @@ That's the short version. The longer version involves a 30-day waiting period, a
 
 A standard renters policy (usually an HO-4 form) covers your belongings against named perils like fire, theft, and wind. Flood is carved out. The exclusion typically reads something like "water damage" caused by flood, surface water, waves, tidal water, or overflow of a body of water, whether or not driven by wind.
 
-People get tripped up by the vocabulary. A [burst pipe](/does-home-insurance-cover-a-burst-pipe/) in the unit above you? That's usually covered. Water backing up through a floor drain during a heavy storm? Often excluded unless you've added a water backup endorsement. Water coming across a parking lot and through your door? Flood, excluded.
+People get tripped up by the vocabulary. A [burst pipe](/does-homeowners-insurance-cover-water-damage/) in the unit above you? That's usually covered. Water backing up through a floor drain during a heavy storm? Often excluded unless you've added a water backup endorsement. Water coming across a parking lot and through your door? Flood, excluded.
 
 The NFIP defines flood as a general and temporary condition in which two or more acres of normally dry land, or two or more properties (at least one of them yours), are inundated by water. Private policies tend to follow similar logic.
 

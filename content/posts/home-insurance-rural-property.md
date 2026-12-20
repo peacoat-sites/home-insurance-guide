@@ -37,7 +37,7 @@ Insurance companies rate your property's fire risk on a scale called the ISO Pub
 
 The PPC score depends on three things: the fire department's equipment and staffing, the water supply available to fight a fire, and your property's distance from the responding station. Rural well water and long response times hurt you on all three. If your home is more than five miles from a fire station or more than 1,000 feet from a fire hydrant (or any reliable water supply), expect to land in Class 8 or worse.
 
-What can actually move the needle: some insurers offer a discount if your home has a [swimming pool](/home-insurance-swimming-pool-liability/) or large tank that the fire department can draft from, or if you have a monitored alarm system. Ask your insurer directly whether a dry hydrant installation (a simple, permanent pipe fitting in a pond or cistern) would change your PPC rating or trigger a discount. Some rural fire departments will document that an adequate water source exists, which can bump you to a Class 8S (split class), slightly improving your rate.
+What can actually move the needle: some insurers offer a discount if your home has a [swimming pool](/home-insurance-liability-coverage/) or large tank that the fire department can draft from, or if you have a monitored alarm system. Ask your insurer directly whether a dry hydrant installation (a simple, permanent pipe fitting in a pond or cistern) would change your PPC rating or trigger a discount. Some rural fire departments will document that an adequate water source exists, which can bump you to a Class 8S (split class), slightly improving your rate.
 
 ## The "Other Structures" Problem
 

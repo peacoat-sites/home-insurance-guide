@@ -2,7 +2,7 @@
 title: "Home Insurance Coverage Gaps Most Homeowners Miss"
 date: 2026-07-14T11:16:57.436301+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Discover why 80% of homeowners face insurance coverage gaps and what protection you're actually missing in your home policy."
 image: "/img/heroes/25649174.jpg"
 categories: ["Coverage Basics"]

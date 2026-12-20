@@ -40,7 +40,7 @@ These terms get used interchangeably by homeowners, and that's a mistake. They'r
 
 Mid-term cancellation means your insurer ends coverage before the policy expires. Most states heavily restrict when a company can do this. Legitimate reasons typically include nonpayment of premium, material misrepresentation on the application (you said your roof was 5 years old, it was 19), or a property condition that makes the risk uninsurable (a fire that renders the home uninhabitable, for instance). After the first 60 days of a new policy, many states add even stricter limits on cancellation grounds.
 
-Nonrenewal is different. When your policy term ends, typically after 12 months, the insurer can decline to renew for almost any underwriting reason, depending on your state. Too many claims. A [roof age](/homeowners-insurance-roof-age-restrictions/) that now exceeds their guidelines. A change in their appetite for your ZIP code. Nonrenewal is the quieter, perfectly legal way insurers exit relationships they don't want anymore, and it happens far more often than outright cancellation.
+Nonrenewal is different. When your policy term ends, typically after 12 months, the insurer can decline to renew for almost any underwriting reason, depending on your state. Too many claims. A [roof age](/homeowners-insurance-new-roof-discount/) that now exceeds their guidelines. A change in their appetite for your ZIP code. Nonrenewal is the quieter, perfectly legal way insurers exit relationships they don't want anymore, and it happens far more often than outright cancellation.
 
 The notice requirements vary by state and situation:
 

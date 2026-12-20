@@ -28,7 +28,7 @@ faqs:
 
 Most people buying a mobile home don't think much about insurance until the bank requires it. Then they grab whatever policy is cheapest, sign it, and move on. That decision costs people real money when something goes wrong. Cheap policies often have high deductibles, narrow coverage, or exclusions that don't show up until a claim is filed.
 
-Mobile [home insurance](/home-insurance-mandatory-vs-optional-coverage/) is not the same as standard homeowner's insurance. The coverage forms are different, the loss calculations work differently, and the risks the industry assigns to manufactured housing are genuinely distinct. You might be wondering whether your current policy actually covers what you think it does. That's the right question to be asking.
+Mobile [home insurance](/mortgage-lender-insurance-requirements/) is not the same as standard homeowner's insurance. The coverage forms are different, the loss calculations work differently, and the risks the industry assigns to manufactured housing are genuinely distinct. You might be wondering whether your current policy actually covers what you think it does. That's the right question to be asking.
 
 Here's what insurers don't advertise and what you should pin down before you renew.
 

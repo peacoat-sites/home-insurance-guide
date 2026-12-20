@@ -1,7 +1,7 @@
 ---
 title: "Home Insurance After Refinancing: What You Need to Update"
 date: 2026-06-09T12:29:12.570861+00:00
-draft: false
+draft: true
 description: "Refinancing your home? Learn how it affects your homeowners insurance, what updates you may need to make, and how to ensure you stay fully protected after closi"
 image: "/img/heroes/7489119.jpg"
 categories: ["Life Events"]

@@ -1,7 +1,7 @@
 ---
 title: "Wind Damaged Roof: 5 Steps to Assess and Repair"
 date: 2026-12-05T18:29:48.084442+00:00
-draft: false
+draft: true
 description: "Learn how to identify wind damage on your roof, document it for insurance, and decide between DIY repairs and hiring a professional contractor."
 image: "/img/heroes/20764049.jpg"
 categories: ["Claims"]

@@ -55,8 +55,8 @@ General information, not legal advice. Your policy wording controls what is cove
 
 - [How to File a Homeowners Insurance Claim Successfully](/homeowners-insurance-claim-process/)
 - [$11,000 Water Damage Claims: How to File and Get Paid](/how-to-file-a-home-insurance-claim-for-water-damage/)
-- [Home Inventory for Insurance: 12 Items That Prove Ownership](/home-inventory-for-insurance-claims/)
-- [Actual Cash Value vs Replacement Cost: Which Covers More](/actual-cash-value-vs-replacement-cost-explained/)
+- [Home Inventory for Insurance: 12 Items That Prove Ownership](/home-insurance-claim-checklist/)
+- [Actual Cash Value vs Replacement Cost: Which Covers More](/replacement-cost-value-explained/)
 
 ## Sources
 

@@ -1,7 +1,7 @@
 ---
 title: "Insurance for Electronic Devices: What Home Policies Cover"
 date: 2026-06-08T13:59:17.909338+00:00
-draft: false
+draft: true
 description: "Protect your TVs, laptops, and gadgets with home insurance electronics coverage. Learn what's covered, what's excluded, and how to maximize your policy today."
 image: "/img/heroes/12709580.jpg"
 categories: ["Personal Property"]
@@ -68,7 +68,7 @@ Check your state's insurance department website (the NAIC's state map will point
 
 The fix depends entirely on what you own and how prone you are to breaking things.
 
-**[Scheduled personal property endorsement](/scheduled-personal-property-insurance/).** For individual items worth serious money, you can "schedule" them on the policy at an agreed value. That $4,000 camera setup, the $2,500 gaming PC, the high-end audio system. You pay a bit more upfront, but you get broader coverage (usually including accidental damage) and zero depreciation headaches. I'd recommend it for anything worth more than $1,000.
+**[Scheduled personal property endorsement](/home-insurance-fine-art-coverage/).** For individual items worth serious money, you can "schedule" them on the policy at an agreed value. That $4,000 camera setup, the $2,500 gaming PC, the high-end audio system. You pay a bit more upfront, but you get broader coverage (usually including accidental damage) and zero depreciation headaches. I'd recommend it for anything worth more than $1,000.
 
 **Equipment breakdown coverage.** It's an endorsement, unglamorous, but it pays when your refrigerator's control board dies or your home theater receiver just quits. Not many people think to ask for it until something actually breaks.
 

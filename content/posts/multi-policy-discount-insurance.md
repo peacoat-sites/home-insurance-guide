@@ -1,7 +1,7 @@
 ---
 title: "Multi-Policy Insurance Discount: Where Bundling Pays"
 date: 2026-06-10T12:48:30.791074+00:00
-draft: false
+draft: true
 description: "Save money by bundling your home, auto, and life insurance policies. Learn how multi-policy discounts work and how to maximize your savings with top insurers."
 image: "/img/heroes/6693654.jpg"
 categories: ["Shopping Tips"]

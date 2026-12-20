@@ -1,7 +1,7 @@
 ---
 title: "Hail and Wind Are Now Pricier Than Hurricanes for Insurers"
 date: 2026-07-02T11:59:30.444967+00:00
-draft: false
+draft: true
 description: "Discover why hail and wind storms now cost insurers more than hurricanes, and what this costly shift in weather-related claims means for your home insurance pre"
 image: "/img/heroes/32394146.jpg"
 categories: ["trending"]

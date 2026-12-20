@@ -1,7 +1,7 @@
 ---
 title: "Renters Insurance Coverage: What's Actually Protected"
 date: 2026-12-19T15:18:31.708608+00:00
-draft: false
+draft: true
 description: "Learn what renters insurance covers, from personal belongings to liability protection, and what gaps you need to know about."
 image: ""
 categories: ["Coverage Basics"]

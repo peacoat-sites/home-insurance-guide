@@ -1,7 +1,7 @@
 ---
 title: "What You Must Know About Insurance at Closing"
 date: 2026-06-09T12:30:54.707671+00:00
-draft: false
+draft: true
 description: "Learn what homeowners insurance at closing means, why lenders require it, and how to get covered before your closing date to avoid delays on your new home purch"
 image: "/img/heroes/8293750.jpg"
 categories: ["Shopping Tips"]

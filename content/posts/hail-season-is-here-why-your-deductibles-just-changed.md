@@ -1,7 +1,7 @@
 ---
 title: "Hail Season Is Here: Why Your Deductibles Just Changed"
 date: 2026-07-03T11:59:22.202791+00:00
-draft: false
+draft: true
 description: "Hail Season Is Here: Why Your Deductibles Just Changed. Learn how severe weather impacts your insurance coverage and what you need to know about deductibles."
 image: "/img/heroes/4170448.jpg"
 categories: ["trending"]
@@ -59,7 +59,7 @@ The geographic concentration is real too. Corridor areas from Texas north throug
 
 If you're in a hail-prone area, reading your policy word-for-word isn't optional anymore. Here's what matters:
 
-First, identify your hail deductible. Call your agent or log into your carrier's website and pull up your declarations page. Look for any deductible labeled specifically for hail, wind, or weather. If it's higher than $2,500, understand that's what you'll pay out of pocket if your roof gets hammered. Some policies stack these deductibles, meaning if a single storm causes both [hail and wind damage](/hail-and-wind-are-now-pricier-than-hurricanes-for-insurers/), you could be paying two separate deductibles.
+First, identify your hail deductible. Call your agent or log into your carrier's website and pull up your declarations page. Look for any deductible labeled specifically for hail, wind, or weather. If it's higher than $2,500, understand that's what you'll pay out of pocket if your roof gets hammered. Some policies stack these deductibles, meaning if a single storm causes both [hail and wind damage](/why-did-my-home-insurance-premium-go-up/), you could be paying two separate deductibles.
 
 Second, check for exclusions. Search your policy document for the word "hail" and read everything around it. If you see language like "hail damage is excluded" or "hail damage is not covered," call your agent immediately and ask if you can buy back that coverage through an endorsement. Some carriers will sell it to you. Others won't. The ones that won't are already acknowledging they don't want the exposure.
 

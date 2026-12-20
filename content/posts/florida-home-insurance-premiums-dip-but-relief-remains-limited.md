@@ -1,7 +1,7 @@
 ---
 title: "Florida Home Insurance Premiums Dip, But Relief Remains Limited"
 date: 2026-12-08T21:39:06.797799+00:00
-draft: false
+draft: true
 description: "Florida home insurance premiums decline slightly, but affordability challenges persist for many homeowners. Explore the latest market trends and what this means"
 image: "/img/heroes/17375721.jpg"
 categories: ["trending"]

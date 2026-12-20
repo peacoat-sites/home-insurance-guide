@@ -1,7 +1,7 @@
 ---
 title: "Personal Property Coverage: How Much Do You Actually Need?"
 date: 2026-12-04T18:30:37.864495+00:00
-draft: false
+draft: true
 description: "Calculate the right personal property coverage limit for your home. Learn what to insure and avoid underinsurance gaps."
 image: "/img/heroes/36777507.jpg"
 categories: ["Personal Property"]
@@ -83,7 +83,7 @@ Even a generous Coverage C has internal ceilings. Standard forms commonly cap ce
 - Business property kept at home
 - Electronics in vehicles
 
-The exact dollar caps vary by insurer and state, so don't rely on a number from an article. Read the "special limits of liability" section of your policy. If your engagement ring, camera kit, or coin collection exceeds those caps, you need [scheduled personal property](/scheduled-personal-property-insurance/) (sometimes called a floater or rider), which lists items individually, often with broader coverage and no deductible. Appraisals are typically required.
+The exact dollar caps vary by insurer and state, so don't rely on a number from an article. Read the "special limits of liability" section of your policy. If your engagement ring, camera kit, or coin collection exceeds those caps, you need [scheduled personal property](/home-insurance-fine-art-coverage/) (sometimes called a floater or rider), which lists items individually, often with broader coverage and no deductible. Appraisals are typically required.
 
 ## What isn't covered at all
 
@@ -95,7 +95,7 @@ Other common gaps: motor vehicles (generally covered by auto policies) and high-
 
 Review your inventory annually, and also after weddings, new babies, big purchases, or a home office build-out. Inflation in replacement prices means last year's list probably undercounts. [Your state's insurance department](https://www.naic.org/state_web_map.htm) can explain local rules about valuation and claims, and publishes consumer guides on inventories.
 
-One practical decision rule: if your total replacement estimate is under about 60% of your current [Coverage C limit](/home-insurance-coverage-limits-guide/), you likely have room and could spend your premium dollars elsewhere (like a replacement cost endorsement). If your estimate is close to the limit or above, raise it. A skeptical eye on the in-between zone is fair, since you'll almost certainly forget things.
+One practical decision rule: if your total replacement estimate is under about 60% of your current [Coverage C limit](/home-insurance-coverage-calculator/), you likely have room and could spend your premium dollars elsewhere (like a replacement cost endorsement). If your estimate is close to the limit or above, raise it. A skeptical eye on the in-between zone is fair, since you'll almost certainly forget things.
 
 ## Sources
 

@@ -40,7 +40,7 @@
   <div class="pe-out">
     <div class="pe-card"><span class="rl">Estimated per year</span><span class="rv" id="pe-year">-</span><span class="rs">benchmark, not a quote</span></div>
     <div class="pe-card"><span class="rl">Per month</span><span class="rv" id="pe-month">-</span><span class="rs">annual / 12</span></div>
-    <div class="pe-card"><span class="rl">Vs national average</span><span class="rv" id="pe-vs">-</span><span class="rs">$2,490 for $400k coverage</span></div>
+    <div class="pe-card"><span class="rl">Vs national average</span><span class="rv" id="pe-vs">-</span><span class="rs" id="pe-vs-l">$2,490 national median for $400,000 coverage</span></div>
   </div>
   <ul class="pe-steps" id="pe-steps"></ul>
   <p class="pe-note">How this works: it starts from NerdWallet's May 2026 median quoted rate for your state (a $400,000 dwelling, $300,000 liability, $1,000 deductible, good credit, home built in 1984), scales it by NerdWallet's national averages for each coverage amount, then applies NerdWallet's published differences for a new home, one prior claim and poor credit. Insurers can't use credit to price home insurance in California, Maryland or Massachusetts, so that box does nothing there. Your ZIP code, roof, construction type, deductible and the insurer you pick can move a real quote well away from this number.</p>
@@ -72,7 +72,7 @@
     if(document.getElementById('pe-credit').checked&&NOCREDIT.indexOf(s)<0){v*=4290/2490;steps.push(['Poor credit: +72%',v])}
     document.getElementById('pe-year').textContent=$(v);
     document.getElementById('pe-month').textContent=$(v/12);
-    var d=Math.round((v/NAT-1)*100);document.getElementById('pe-vs').textContent=(d>0?'+':'')+d+'%';
+    var natAt=tier(dw),d=Math.round((v/natAt-1)*100);document.getElementById('pe-vs').textContent=(d>0?'+':'')+d+'%';var vl=document.getElementById('pe-vs-l');if(vl)vl.textContent=$(Math.round(natAt))+' national median for '+$(dw)+' coverage';
     document.getElementById('pe-steps').innerHTML=steps.map(function(x){return '<li><span>'+x[0]+'</span><b>'+$(x[1])+'</b></li>'}).join('');
     try{localStorage.setItem('pe-v1',JSON.stringify({s:s,dw:dw}))}catch(e){}
   }

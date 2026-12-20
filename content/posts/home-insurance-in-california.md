@@ -1,7 +1,7 @@
 ---
 title: "California Home Insurance: What Actually Covers Your House"
 date: 2026-05-28T05:44:22.032303+00:00
-draft: false
+draft: true
 description: "House insurance in California is changing fast. See how the FAIR Plan works, how to read wildfire coverage and when to add a DIC policy."
 image: "/img/heroes/37175977.jpg"
 categories: ["State Guides"]

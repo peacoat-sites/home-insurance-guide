@@ -55,7 +55,7 @@ What sets these off? A handful of causes account for most surcharges homeowners 
 
 **Attractive nuisances.** That's what insurers call trampolines and pools because they increase liability exposure. Add either one without telling your insurer, and you've got a coverage gap. Tell them, and you'll usually get surcharged or need a rider.
 
-**[Roof age and condition](/homeowners-insurance-roof-age-restrictions/).** Roofs over 15 to 20 years old increasingly get surcharged or downgraded to actual cash value (ACV) coverage instead of replacement cost ([SageSure](https://sagesure.com/insurance-insights/roof-replacement-cost-acv/)). It's a significant coverage cut dressed up as a pricing adjustment.
+**[Roof age and condition](/homeowners-insurance-new-roof-discount/).** Roofs over 15 to 20 years old increasingly get surcharged or downgraded to actual cash value (ACV) coverage instead of replacement cost ([SageSure](https://sagesure.com/insurance-insights/roof-replacement-cost-acv/)). It's a significant coverage cut dressed up as a pricing adjustment.
 
 **Credit-based insurance scores.** Most states let insurers use credit information as a rating factor. A dip in your credit score translates directly into a higher premium. The [Insurance Information Institute](https://www.iii.org/) has published guidance on how this works, and it's worth understanding if you've had any financial disruptions lately.
 

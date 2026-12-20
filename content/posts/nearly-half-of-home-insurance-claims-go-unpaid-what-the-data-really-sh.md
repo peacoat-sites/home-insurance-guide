@@ -1,7 +1,7 @@
 ---
 title: "Nearly Half of Home Insurance Claims Go Unpaid: What the Data Really Shows"
 date: 2026-06-30T12:05:44.586787+00:00
-draft: false
+draft: true
 description: "Nearly half of home insurance claims go unpaid. Discover what the data really reveals, why insurers deny claims, and how to protect yourself from costly rejecti"
 image: "/img/heroes/7736044.jpg"
 categories: ["trending"]

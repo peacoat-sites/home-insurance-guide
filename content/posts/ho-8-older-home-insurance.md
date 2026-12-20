@@ -1,7 +1,7 @@
 ---
 title: "HO-8 Insurance for Older Homes: Full Coverage Guide"
 date: 2026-06-25T12:12:57.217914+00:00
-draft: false
+draft: true
 description: "HO-8 older home insurance protects historic and aging homes at replacement cost. Learn what it covers, who needs it, and how to compare policies."
 image: "/img/heroes/12965109.jpg"
 categories: ["Coverage Basics"]
@@ -33,7 +33,7 @@ Many people don't realize until filing a claim that the HO-8 doesn't pay what it
 
 Insurers call this "common construction" and it's perfectly legal. The NAIC publishes consumer guidance on policy forms, and if you read their materials on older home coverage, you'll find this spelled out plainly, but almost nobody reads them before signing.
 
-[Compare that to an HO-3](/ho-3-policy-explained/), which pays replacement cost on structure. The HO-8 pays functional replacement cost, which is a categorically different thing. For a craftsman bungalow with old-growth wood details, that difference can easily represent tens of thousands of dollars in a claim.
+[Compare that to an HO-3](/homeowners-insurance-named-perils-vs-open-perils/), which pays replacement cost on structure. The HO-8 pays functional replacement cost, which is a categorically different thing. For a craftsman bungalow with old-growth wood details, that difference can easily represent tens of thousands of dollars in a claim.
 
 The named-peril structure matters too. Most HO-8 policies cover only the perils specifically listed: fire, lightning, windstorm, hail, explosion, riot, aircraft, vehicles, smoke, vandalism, theft, and volcanic eruption. That's it. Anything not on that list isn't covered. An HO-3 works the opposite way, covering everything except what's explicitly excluded. That inversion is huge, and it catches people completely off guard.
 

@@ -1,7 +1,7 @@
 ---
 title: "Swimming Pool Liability Insurance: What Homeowners Need"
 date: 2026-06-05T12:23:51.208601+00:00
-draft: false
+draft: true
 description: "Discover how a swimming pool affects your home insurance liability coverage, what risks are involved, and how to protect yourself from costly lawsuits and accid"
 image: "/img/heroes/33560232.jpg"
 categories: ["Liability"]

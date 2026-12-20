@@ -2,7 +2,7 @@
 title: "Why Midwest Home Insurance Rates Are Doubling Before Your Eyes"
 date: 2026-07-24T11:28:22.576792+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Midwest home insurance rates are skyrocketing. Learn why premiums are doubling, what's driving the increase, and how you can find affordable coverage today."
 image: "/img/heroes/4170436.jpg"
 categories: ["trending"]
@@ -45,11 +45,11 @@ The national average itself tells the broader story. Premiums are up a cumulativ
 
 Insurers have known about tornado and hail risk in the Midwest for decades, obviously. So why is 2026 feeling different? The answer isn't just frequency. It's frequency combined with severity combined with rebuilding costs that are still elevated from post-pandemic supply chain disruption. A hail event that would have generated a $15,000 roof claim in 2018 might generate a $24,000 claim today for the same house. When you layer record storm counts on top of inflated replacement costs, you get loss ratios that force underwriters to act fast.
 
-Reinsurance pricing is the other piece that doesn't get talked about enough in mainstream coverage. The big carriers don't absorb all that risk themselves. They buy reinsurance, essentially insurance for insurers, and [reinsurance rates](/reinsurance-rates-just-fell-sharply-will-your-premium-follow/) for severe convective storm exposure have climbed sharply since 2022. When reinsurance gets more expensive, that cost travels downstream to your policy. It's not a conspiracy. It's math.
+Reinsurance pricing is the other piece that doesn't get talked about enough in mainstream coverage. The big carriers don't absorb all that risk themselves. They buy reinsurance, essentially insurance for insurers, and [reinsurance rates](/why-did-my-home-insurance-premium-go-up/) for severe convective storm exposure have climbed sharply since 2022. When reinsurance gets more expensive, that cost travels downstream to your policy. It's not a conspiracy. It's math.
 
 ## What the Coverage Gaps Actually Look Like
 
-Here's where homeowners most often get caught off guard. The rate increases get the headlines, but the coverage erosion happening alongside them is just as important. Insurers under margin pressure have been quietly raising deductibles, capping roof coverage, and switching from replacement cost to [actual cash value](/actual-cash-value-vs-replacement-cost-explained/) on older roofs. A lot of Midwest homeowners don't know their policy changed until they file a hail claim and find out their 14-year-old roof is worth $4,200 in actual cash value, not $18,000 to replace it. To avoid that surprise, check your declarations page and any roof endorsement for the words actual cash value or roof surface payment schedule, and ask your agent at what roof age the switch happens.
+Here's where homeowners most often get caught off guard. The rate increases get the headlines, but the coverage erosion happening alongside them is just as important. Insurers under margin pressure have been quietly raising deductibles, capping roof coverage, and switching from replacement cost to [actual cash value](/replacement-cost-value-explained/) on older roofs. A lot of Midwest homeowners don't know their policy changed until they file a hail claim and find out their 14-year-old roof is worth $4,200 in actual cash value, not $18,000 to replace it. To avoid that surprise, check your declarations page and any roof endorsement for the words actual cash value or roof surface payment schedule, and ask your agent at what roof age the switch happens.
 
 Sub-limits on outbuildings, detached garages, and farm structures have also tightened in Nebraska and Oklahoma markets specifically. If you haven't re-read your declarations page in the last 18 months, do it this week. Not later. This week.
 

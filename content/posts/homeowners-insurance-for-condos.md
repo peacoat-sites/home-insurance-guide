@@ -37,7 +37,7 @@ The HOA master policy comes in two flavors, and which one your association carri
 
 **All-in** (also called "single entity") goes further. It covers original fixtures and installations inside the unit, like factory-spec flooring and standard kitchen appliances. But here's the catch: it only covers what was original to the unit when built. That $12,000 kitchen renovation you did in 2021 probably isn't included.
 
-Before you buy a single day of HO-6 coverage (that's the specific policy type for condo owners), get a copy of the HOA's [master policy declaration page](/hoa-master-policy-and-condo-coverage/). Read it. If your association won't hand it over, that's a red flag worth noting before you close on a unit.
+Before you buy a single day of HO-6 coverage (that's the specific policy type for condo owners), get a copy of the HOA's [master policy declaration page](/condo-walls-in-coverage/). Read it. If your association won't hand it over, that's a red flag worth noting before you close on a unit.
 
 The [Insurance Information Institute](https://www.iii.org/) has a solid breakdown of how master policies interact with individual HO-6 coverage, and it's worth reading before your next renewal.
 

@@ -1,7 +1,7 @@
 ---
 title: "Rising Home Insurance Costs Reshape the Home Buying Process"
 date: 2026-12-15T07:12:15.029951+00:00
-draft: false
+draft: true
 description: "Rising home insurance costs are reshaping how buyers approach homeownership. Learn why premiums are increasing and how to plan your budget accordingly."
 image: ""
 categories: ["trending"]

@@ -1,7 +1,7 @@
 ---
 title: "What Is Not Covered by an Umbrella Policy?"
 date: 2026-05-19T07:40:50.095874+00:00
-draft: false
+draft: true
 description: "Discover how a home insurance umbrella policy adds extra liability protection beyond standard coverage, safeguarding your assets from costly lawsuits and unexpe"
 image: "/img/heroes/8470057.jpg"
 categories: ["Special Coverage"]

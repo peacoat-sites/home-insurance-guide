@@ -1,7 +1,7 @@
 ---
 title: "California Just Elected a Single-Payer Home Insurance Commissioner"
 date: 2026-11-16T19:55:33.227097+00:00
-draft: false
+draft: true
 description: "California's new insurance commissioner champions single-payer home insurance reform. Learn how this election could reshape the state's housing crisis and insur"
 image: "/img/heroes/37978300.jpg"
 categories: ["trending"]
@@ -16,7 +16,7 @@ affiliate_disclosure: true
 
 California elected a single-payer home insurance commissioner on November 3, 2026, and if you own a home in the state, the implications go well beyond a change in office. Jane Kim, a former San Francisco supervisor, beat state senator Ben Allen with 53% of the vote on a platform that most political observers considered a long shot just 18 months ago: replacing private home insurers with a government-run disaster insurance program. She takes office January 4, 2027, and while no legislation exists yet, the direction of travel is clear and consequential.
 
-The backdrop that made Kim's win possible is a California home insurance market that has been deteriorating in plain sight. The [California FAIR Plan](/california-fair-plan-rates-jump-298-this-fall/), the state's insurer of last resort, held 696,562 policies as of June 2026, a 157% increase since September 2022. A 29.1% average rate hike on FAIR Plan policies took effect October 15, 2026, just weeks before the election. Major private carriers have been restricting or exiting the state for years, and California homeowners collectively spend roughly $18 billion annually on home insurance, with somewhere between $3 billion and $6 billion of that going specifically toward wildfire coverage. That's the money Kim wants redirected to a state agency.
+The backdrop that made Kim's win possible is a California home insurance market that has been deteriorating in plain sight. The [California FAIR Plan](/fair-plan-insurance-explained/), the state's insurer of last resort, held 696,562 policies as of June 2026, a 157% increase since September 2022. A 29.1% average rate hike on FAIR Plan policies took effect October 15, 2026, just weeks before the election. Major private carriers have been restricting or exiting the state for years, and California homeowners collectively spend roughly $18 billion annually on home insurance, with somewhere between $3 billion and $6 billion of that going specifically toward wildfire coverage. That's the money Kim wants redirected to a state agency.
 
 She's pointing to international precedents, specifically Spain, France, and New Zealand, as evidence that government-managed disaster coverage can work at scale without the profit margin and marketing overhead that private insurers build into their premiums.
 

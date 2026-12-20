@@ -41,7 +41,7 @@ Enter your home's square footage, construction quality, year built, garage type,
 
 **Personal property coverage** (Coverage C) is separate from dwelling coverage. It covers your belongings, furniture, electronics, clothing, appliances. Most standard policies set it at 50–70% of your dwelling coverage automatically, but you can adjust this. High-value items like jewelry, art, or collectibles may need a scheduled personal property endorsement.
 
-The **monthly premium estimate** is extremely rough, it reflects a national average of about 0.125–0.15% of dwelling value annually. Your actual premium will depend heavily on your location, claims history, deductible, credit score (in most states), and the specific insurer you choose.
+This tool estimates rebuild cost only. To see what that coverage amount is likely to cost per year in your state, use the [home insurance premium estimator](/home-insurance-calculator/). Your actual premium will depend heavily on your location, claims history, deductible, credit score (in most states), and the specific insurer you choose.
 
 ## When to Update Your Coverage Estimate
 

@@ -1,7 +1,7 @@
 ---
 title: "When Your Roof's Age Makes Insurance Impossible"
 date: 2026-06-22T15:13:37.082404+00:00
-draft: false
+draft: true
 description: "Learn how roof age affects your homeowners insurance coverage, eligibility, and premiums. Find out what restrictions insurers impose and how to protect your hom"
 image: "/img/heroes/19089540.jpg"
 categories: ["Cost Factors"]

@@ -1,7 +1,7 @@
 ---
 title: "How Home Security Ratings Affect Your Insurance Premiums"
 date: 2026-06-16T14:53:03.631240+00:00
-draft: false
+draft: true
 description: "Discover how home security ratings impact your insurance premiums and learn which systems can help you save money while keeping your family safe."
 image: "/img/heroes/25020272.jpg"
 categories: ["Cost Factors"]

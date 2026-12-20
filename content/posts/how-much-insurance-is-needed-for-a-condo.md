@@ -1,7 +1,7 @@
 ---
 title: "Condo Insurance Coverage: How Much Protection You Actually Need"
 date: 2026-12-06T18:21:49.673681+00:00
-draft: false
+draft: true
 description: "Learn what condo insurance covers, how much you need, and what factors affect your policy limits and costs."
 image: "/img/heroes/33800442.jpg"
 categories: ["Property Types"]
@@ -84,7 +84,7 @@ Two choices matter more than the limit:
 
 Liability covers you if someone is hurt in your unit or you cause damage to someone else's, including the unit below you after a leak. That last one is more likely than a stranger slipping on your floor. In a condo, you share walls and plumbing with neighbors, so exposure is real.
 
-Many HO-6 policies offer personal liability limits starting at $100,000, and plenty of people stop there. A common recommendation is $300,000 to $500,000, and if you have savings, home equity, or higher income, an [umbrella policy](/home-insurance-umbrella-policy/) adds more for a relatively low cost. Ask your agent for the actual price difference rather than assuming.
+Many HO-6 policies offer personal liability limits starting at $100,000, and plenty of people stop there. A common recommendation is $300,000 to $500,000, and if you have savings, home equity, or higher income, an [umbrella policy](/home-insurance-liability-coverage/) adds more for a relatively low cost. Ask your agent for the actual price difference rather than assuming.
 
 ## Loss of use, and what's usually excluded
 

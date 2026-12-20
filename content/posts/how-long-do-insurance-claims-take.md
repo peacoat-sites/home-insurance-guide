@@ -1,7 +1,7 @@
 ---
 title: "How Long Do Insurance Claims Take? Timeline by Type"
 date: 2026-12-13T01:42:33.902379+00:00
-draft: false
+draft: true
 description: "Learn typical claim processing times across auto, home, and health insurance. Discover what affects speed and how to track your claim."
 image: "/img/heroes/7731402.jpg"
 categories: ["Claims"]
@@ -101,7 +101,7 @@ Steps that tend to help, in order:
 
 If weeks pass with no real movement, escalate in layers. Ask for a supervisor or claims manager. Then file a complaint with your state department of insurance, which is free, and insurers typically must respond to those inquiries within a set time. Complaints get attention because regulators track them.
 
-For a genuine disagreement over amount, check your policy for an [appraisal clause](/appraisal-clause-home-insurance/). It lets each side appoint an appraiser to value the loss, and it can resolve price disputes without a lawsuit (it won't resolve coverage disputes, which is a distinction people miss). A public adjuster, who typically charges a percentage of the settlement, can make sense for large or complex losses. For a small claim, the fee often isn't worth it. An attorney is the step for suspected bad faith or an outright wrongful denial. Talk to a licensed professional in your state before committing to any of these.
+For a genuine disagreement over amount, check your policy for an [appraisal clause](/what-to-do-if-home-insurance-denies-your-claim/). It lets each side appoint an appraiser to value the loss, and it can resolve price disputes without a lawsuit (it won't resolve coverage disputes, which is a distinction people miss). A public adjuster, who typically charges a percentage of the settlement, can make sense for large or complex losses. For a small claim, the fee often isn't worth it. An attorney is the step for suspected bad faith or an outright wrongful denial. Talk to a licensed professional in your state before committing to any of these.
 
 One more caution: be careful about contractors who offer to "handle the insurance" and ask you to sign an assignment of benefits. Rules vary widely by state, and signing one can hand away control of your claim.
 

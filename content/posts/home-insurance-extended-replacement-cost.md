@@ -51,7 +51,7 @@ Insurance companies offer "replacement cost estimators," but these tools have re
 
 This is where ERC earns its keep. This is also where the percentage you choose genuinely matters.
 
-After a major storm, flood, or wildfire, reconstruction costs in the hit area skyrocket. Labor dries up. Materials get scarce. Supply chains break. Contractors vanish overnight. IBHS home fortification guides show that post-event construction costs in disaster zones can run 20 to 50 percent higher than pre-event rates. Not a fringe case. Standard post-disaster reality.
+After a major storm, flood, or wildfire, reconstruction costs in the hit area skyrocket. Labor dries up. Materials get scarce. Supply chains break. Contractors vanish overnight. Post-event construction costs in disaster zones can run well above pre-event rates. Not a fringe case. Standard post-disaster reality.
 
 With 25% ERC and costs spiking 40%, there is a gap, which is why 25% ERC alone leaves most homeowners exposed. For most homeowners in moderate to high-risk areas, 50% ERC is defensible minimum territory. Guaranteed replacement cost, when available, eliminates the ceiling problem entirely.
 

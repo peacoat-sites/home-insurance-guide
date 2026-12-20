@@ -39,15 +39,15 @@ A standard HO-3 homeowners policy is written for owner-occupied residences. The 
 
 Here's the practical problem: many landlords don't realize their coverage is invalid until they file a claim. By then it's too late to fix it retroactively. Some insurers will cancel your policy outright when they discover the property is tenant-occupied. Others will void specific claims tied to rental activity. Either way, you're exposed.
 
-If you only rent occasionally, say you list your home on Airbnb during summer while you travel, you might qualify for a home-sharing endorsement. But if you're renting a property full-time and you don't live there, you need a [landlord insurance policy](/homeowners-insurance-for-landlords/), sometimes called a dwelling fire policy or DP-3. These are not the same thing as homeowners insurance. The distinction matters enormously.
+If you only rent occasionally, say you list your home on Airbnb during summer while you travel, you might qualify for a home-sharing endorsement. But if you're renting a property full-time and you don't live there, you need a [landlord insurance policy](/home-insurance-for-investment-property/), sometimes called a dwelling fire policy or DP-3. These are not the same thing as homeowners insurance. The distinction matters enormously.
 
 ## What Landlord Insurance Actually Covers
 
 Landlord insurance, specifically a DP-3 policy, is designed for non-owner-occupied residential rental properties. Here's what a solid landlord policy typically includes:
 
-**Dwelling coverage:** Protects the structure itself, including the roof, walls, built-in appliances, and permanently attached fixtures. This is the core of any rental property policy, and you'll want it set at replacement cost value, not actual cash value. The difference can be tens of thousands of dollars in a serious loss. If you want to understand how that gap works, the [home insurance replacement cost vs actual cash value](/actual-cash-value-vs-replacement-cost-explained/) comparison is worth reading before you choose a policy.
+**Dwelling coverage:** Protects the structure itself, including the roof, walls, built-in appliances, and permanently attached fixtures. This is the core of any rental property policy, and you'll want it set at replacement cost value, not actual cash value. The difference can be tens of thousands of dollars in a serious loss. If you want to understand how that gap works, the [home insurance replacement cost vs actual cash value](/replacement-cost-value-explained/) comparison is worth reading before you choose a policy.
 
-**Other structures coverage:** Covers [detached garages, fences, and sheds](/homeowners-insurance-detached-garage-coverage/) on the property.
+**Other structures coverage:** Covers [detached garages, fences, and sheds](/home-insurance-fence-coverage/) on the property.
 
 **Liability coverage:** This protects you if a tenant or guest is injured on the property and sues you. Landlord liability cases can reach six figures quickly, so skimping here is a mistake. Most landlords should carry at least $300,000 in liability, and many advisors recommend $500,000 or more for multi-unit properties. A separate umbrella policy is worth exploring if you have multiple rental units.
 
@@ -92,7 +92,7 @@ Purchase price and replacement cost are two different numbers. In many markets r
 
 Use a replacement cost estimator, or ask your insurer for a RCE (replacement cost estimate) on the dwelling. You can also use a [home insurance calculator](/home-insurance-calculator/) to get a realistic starting benchmark. Then confirm those numbers with your agent.
 
-The Insurance Information Institute recommends reviewing your coverage annually, not just at renewal, specifically because construction costs shift. The [home insurance coverage limits guide](/home-insurance-coverage-limits-guide/) has additional detail on how to structure limits across every coverage type on your policy.
+The Insurance Information Institute recommends reviewing your coverage annually, not just at renewal, specifically because construction costs shift. The [home insurance coverage limits guide](/home-insurance-coverage-calculator/) has additional detail on how to structure limits across every coverage type on your policy.
 
 One more thing: if you have a mortgage on the rental property, your lender will have minimum insurance requirements. Meeting the lender's minimums is not the same as being fully covered. Lenders care about protecting their loan balance. You need to protect the full replacement cost of the asset you own.
 

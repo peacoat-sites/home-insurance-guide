@@ -1,7 +1,7 @@
 ---
 title: "How Is Homeowners Insurance Calculated and Priced?"
 date: 2026-05-27T21:29:04.426709+00:00
-draft: false
+draft: true
 description: "How is homeowners insurance calculated? Premiums reflect the rating factors insurers use, hidden price drivers and a checklist of ways to lower yours."
 image: "/img/heroes/3760067.jpg"
 categories: ["Coverage Basics"]
@@ -35,7 +35,7 @@ That gap is real, and it's common. Homeowners insurance premiums are calculated 
 
 Your premium buys you a specific set of promises, not a blanket guarantee that your insurer will cover whatever goes wrong.
 
-A [standard HO-3 policy](/ho-3-policy-explained/), which is what most homeowners carry, covers your dwelling, other structures on the property, personal property, loss of use, personal liability, and medical payments to others. Each bucket has its own limit, and every limit is a ceiling you can hit faster than you'd expect.
+A [standard HO-3 policy](/homeowners-insurance-named-perils-vs-open-perils/), which is what most homeowners carry, covers your dwelling, other structures on the property, personal property, loss of use, personal liability, and medical payments to others. Each bucket has its own limit, and every limit is a ceiling you can hit faster than you'd expect.
 
 The dwelling coverage limit, often called Coverage A, is the single biggest driver of your premium. This number should reflect what it would cost to rebuild your home from scratch at current labor and materials prices, not its market value. These two figures are rarely the same. After the supply chain chaos of recent years drove construction costs sharply upward, millions of homeowners discovered they were significantly underinsured when they filed claims. The Insurance Information Institute consistently flags this as one of the most common and costly coverage mistakes homeowners make.
 

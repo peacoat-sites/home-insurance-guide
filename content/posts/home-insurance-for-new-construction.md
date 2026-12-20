@@ -1,7 +1,7 @@
 ---
 title: "New Construction Home Insurance: What Builders Miss"
 date: 2026-05-23T11:11:02.589910+00:00
-draft: false
+draft: true
 description: "Protect your newly built home with the right insurance coverage. Learn what new construction home insurance covers, costs, and how to find the best policy for y"
 image: "/img/heroes/33405084.jpg"
 categories: ["Property Types"]

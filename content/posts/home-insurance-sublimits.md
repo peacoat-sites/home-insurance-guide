@@ -1,7 +1,7 @@
 ---
 title: "Hidden Limits in Your Home Insurance Policy"
 date: 2026-07-02T12:01:22.606720+00:00
-draft: false
+draft: true
 description: "Learn how home insurance sublimits cap payouts for valuables, jewelry, and electronics. Discover how to protect your belongings beyond standard policy limits."
 image: "/img/heroes/29799518.jpg"
 categories: ["Coverage Basics"]
@@ -42,7 +42,7 @@ A helpful way to picture it: think of your total policy like a budget envelope. 
 
 The [Insurance Information Institute](https://www.iii.org/) lays out the standard categories that most policies cap separately, and the list is longer than people expect. Jewelry and watches. Firearms. Silverware and goldware. Business property kept at home. Cash and bank notes. Securities. Watercraft. And increasingly, electronics have their own sublimit in some policies.
 
-Standard sublimit amounts vary by insurer, but a typical [HO-3 policy](/ho-3-policy-explained/) will cap jewelry theft coverage somewhere between $1,000 and $2,500. Cash is often capped at $200. Securities at $1,500. These numbers haven't moved meaningfully in years, even as the value of what people own has climbed considerably.
+Standard sublimit amounts vary by insurer, but a typical [HO-3 policy](/homeowners-insurance-named-perils-vs-open-perils/) will cap jewelry theft coverage somewhere between $1,000 and $2,500. Cash is often capped at $200. Securities at $1,500. These numbers haven't moved meaningfully in years, even as the value of what people own has climbed considerably.
 
 ## The Categories That Bite People Most Often
 

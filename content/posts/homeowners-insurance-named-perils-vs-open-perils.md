@@ -48,7 +48,7 @@ This is why the form on your declarations page matters: if you have a standard H
 
 So your roof gets the good coverage. Your stuff gets the old coverage. That asymmetry is a deliberate product design, not an accident, and it's caught a lot of people off guard.
 
-The HO-5 policy, which is less commonly offered and not available in every state or from every carrier, extends open-perils coverage to [personal property](/scheduled-personal-property-insurance/) too. It's the genuinely complete version. Agents often don't mention it as an option.
+The HO-5 policy, which is less commonly offered and not available in every state or from every carrier, extends open-perils coverage to [personal property](/home-insurance-fine-art-coverage/) too. It's the genuinely complete version. Agents often don't mention it as an option.
 
 ## How the Two Types Compare
 
@@ -66,11 +66,11 @@ Premiums vary enormously by location, home age, claims history, and carrier, so 
 
 This is where the rubber meets the road.
 
-**Scenario 1:** A homeowner in Ohio has an HO-3. A burst pipe in January floods her finished basement, ruining flooring, a sectional sofa, and roughly $6,000 in holiday decorations stored in bins. The burst pipe is a sudden accidental discharge, so the structural damage (subfloor, walls, drywall) is covered under open perils. The sofa? Her policy's named perils list includes "accidental discharge of water from a plumbing system," so she's fine there too. But the decorations in those bins were in a separate storage room she had designated as business storage. Her adjuster flagged it. She got maybe 40% of what she expected after applying sublimits for business property.
+**Scenario 1:** Suppose a homeowner in Ohio has an HO-3. A burst pipe in January floods her finished basement, ruining flooring, a sectional sofa, and roughly $6,000 in holiday decorations stored in bins. The burst pipe is a sudden accidental discharge, so the structural damage (subfloor, walls, drywall) is covered under open perils. The sofa? Her policy's named perils list includes "accidental discharge of water from a plumbing system," so she's fine there too. But the decorations in those bins were in a separate storage room she had designated as business storage. Her adjuster could flag it. She could end up with maybe 40% of what she expected after applying sublimits for business property.
 
 Scenario → She didn't know her HO-3 had a $2,500 sublimit on business property. She got $2,500 on $4,000 in stored inventory. A rider would have cost her about $80/year.
 
-**Scenario 2:** A homeowner in Arizona has an HO-2. A monsoon storm kicks a 40-pound palm frond through his kitchen window. Windstorm is on the named perils list, so he's covered for the window and interior damage. Total claim: $3,847, paid out. But a week later he notices the stucco on the north wall has cracked in a pattern consistent with the storm's pressure differential. His adjuster says there's no way to prove the storm caused it versus pre-existing settling. Claim denied on that portion. Under an open-perils policy, the burden would have been on the insurer to prove the storm didn't cause it. That distinction is worth knowing.
+**Scenario 2:** Suppose a homeowner in Arizona has an HO-2. A monsoon storm kicks a 40-pound palm frond through his kitchen window. Windstorm is on the named perils list, so he's covered for the window and interior damage. Total claim: $3,847, paid out. But a week later he notices the stucco on the north wall has cracked in a pattern consistent with the storm's pressure differential. His adjuster says there's no way to prove the storm caused it versus pre-existing settling. Claim denied on that portion. Under an open-perils policy, the burden would have been on the insurer to prove the storm didn't cause it. That distinction is worth knowing.
 
 Scenario → Named perils, homeowner had to prove causation → $1,200 in stucco repair denied. Under HO-3, likely covered.
 

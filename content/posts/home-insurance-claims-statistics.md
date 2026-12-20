@@ -1,7 +1,7 @@
 ---
 title: "What Most Home Insurance Claims Get Denied For"
 date: 2026-06-27T11:19:15.055951+00:00
-draft: false
+draft: true
 description: "Explore the latest home insurance claims statistics including common claim types, average payouts, and what homeowners claim most frequently."
 image: "/img/heroes/7731335.jpg"
 categories: ["Claims"]

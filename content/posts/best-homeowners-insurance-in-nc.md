@@ -57,7 +57,7 @@ You can get a rough sense of your rebuild cost using a [home replacement cost ca
 
 Personal property coverage defaults to actual cash value (ACV) in many base policies. ACV means depreciation applies. A five-year-old laptop that cost $1,500 might settle for $400. [Replacement cost value](/replacement-cost-value-explained/) (RCV) endorsements typically add 10%–15% to your premium and are almost always worth it. The exception: if your personal property is mostly old, low-value items, ACV might suffice and the premium savings go in your pocket.
 
-Liability coverage defaults of $100,000 are common. That's too low for most homeowners, particularly if you have a pool, a trampoline, or significant assets to protect. Bumping to $300,000 or $500,000 usually costs less than $30–$50 extra per year. If you have substantial net worth, a personal [umbrella policy](/home-insurance-umbrella-policy/) on top of that is the smart move.
+Liability coverage defaults of $100,000 are common. That's too low for most homeowners, particularly if you have a pool, a trampoline, or significant assets to protect. Bumping to $300,000 or $500,000 usually costs less than $30–$50 extra per year. If you have substantial net worth, a personal [umbrella policy](/home-insurance-liability-coverage/) on top of that is the smart move.
 
 ## What Coverage Features to Compare Side by Side
 

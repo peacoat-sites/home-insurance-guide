@@ -2,7 +2,7 @@
 title: "Actual Cash Value vs Replacement Cost: Which Covers More"
 date: 2026-07-26T11:11:36.298233+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Understand the key differences between actual cash value and replacement cost insurance coverage, and which option protects your assets better."
 image: "/img/heroes/11846465.jpg"
 categories: ["Coverage Basics"]
@@ -38,7 +38,7 @@ These aren't just insurance jargon. They represent two fundamentally different p
 
 Here's the part that trips people up: ACV isn't a bad-faith trick. It's a coherent valuation method. It just happens to be the one that benefits the insurer more than you.
 
-The formula is essentially: [replacement cost](/how-does-home-insurance-replacement-cost-work/) minus depreciation. Depreciation is calculated based on the item's expected lifespan and its age at the time of the loss. Your 12-year-old roof gets depreciated. Your 8-year-old refrigerator gets depreciated. Your 15-year-old hardwood floors get depreciated. What sounds like a fair accounting principle turns into a rude surprise when you realize that a roof with a 20-year lifespan, damaged at year 12, gets paid out at 40% of its replacement value.
+The formula is essentially: [replacement cost](/replacement-cost-value-explained/) minus depreciation. Depreciation is calculated based on the item's expected lifespan and its age at the time of the loss. Your 12-year-old roof gets depreciated. Your 8-year-old refrigerator gets depreciated. Your 15-year-old hardwood floors get depreciated. What sounds like a fair accounting principle turns into a rude surprise when you realize that a roof with a 20-year lifespan, damaged at year 12, gets paid out at 40% of its replacement value.
 
 Worked example: A homeowner in suburban Ohio has wind damage to a shingle roof. Contractor estimate to replace it: $14,200. The roof is 10 years old with a 25-year expected lifespan, so the insurer depreciates it 40%. ACV payout: $8,520, minus the deductible. The homeowner is out of pocket for the rest, or they defer repairs. Neither option is great.
 

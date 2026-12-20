@@ -56,7 +56,7 @@ There are other meaningful gaps:
 - Vehicles aren't covered (that's what comprehensive auto coverage handles).
 - Damage from mold or mildew that you could have prevented after the flood isn't covered.
 
-Because NFIP caps are modest, homeowners with higher-value properties often need excess flood insurance from private carriers, which layers additional coverage above NFIP limits. If you're trying to understand how your overall coverage fits together, our [home insurance coverage limits guide](/home-insurance-coverage-limits-guide/) walks through what "enough" actually looks like for your specific home.
+Because NFIP caps are modest, homeowners with higher-value properties often need excess flood insurance from private carriers, which layers additional coverage above NFIP limits. If you're trying to understand how your overall coverage fits together, our [home insurance coverage limits guide](/home-insurance-coverage-calculator/) walks through what "enough" actually looks like for your specific home.
 
 ## The National Flood Insurance Program vs. Private Flood Insurance
 

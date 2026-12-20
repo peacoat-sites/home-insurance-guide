@@ -1,7 +1,7 @@
 ---
 title: "Screen Enclosure Hurricane Damage: What Insurance Covers"
 date: 2026-12-10T00:27:14.291018+00:00
-draft: false
+draft: true
 description: "Learn what homeowners insurance typically covers for hurricane damage to screen enclosures and how to file a claim."
 image: "/img/heroes/31415581.jpg"
 categories: ["Coverage Basics"]
@@ -37,7 +37,7 @@ Many owners assume a lanai or pool cage is just part of the house. Often it isn'
 
 Standard homeowners forms (ISO HO-3, for example) split coverage into Coverage A (the dwelling and attached structures), Coverage B (other structures, typically 10% of Coverage A by default), Coverage C (belongings), and so on. An enclosure attached to the house can be treated as part of the dwelling. A free-standing pool cage, or one that insurer guidelines consider separate, may land under Coverage B.
 
-That distinction matters. If it's under Coverage B, your claim competes with your fence, shed, and [detached garage](/homeowners-insurance-detached-garage-coverage/) for the same pot of money. On a house with a Coverage A of $400,000, the default Coverage B would be $40,000. A big pool cage plus a shed plus fencing can eat that quickly.
+That distinction matters. If it's under Coverage B, your claim competes with your fence, shed, and [detached garage](/home-insurance-fence-coverage/) for the same pot of money. On a house with a Coverage A of $400,000, the default Coverage B would be $40,000. A big pool cage plus a shed plus fencing can eat that quickly.
 
 Some insurers write special terms instead. Florida carriers in particular have used endorsements or form language that:
 

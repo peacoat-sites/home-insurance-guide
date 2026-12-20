@@ -40,7 +40,7 @@ Most homeowners find out what their policy doesn't cover right after something b
 | Liability (Coverage E) | N/A | Protects against injury claims and property damage; typically starts at $100,000 |
 | Medical Payments (Coverage F) | N/A | No-fault coverage for guest injuries; small amounts for minor incidents |
 
-A standard homeowners policy, technically an [HO-3](/ho-3-policy-explained/) in most states, bundles several different coverages together. They work differently. Mixing them up is where people stumble.
+A standard homeowners policy, technically an [HO-3](/homeowners-insurance-named-perils-vs-open-perils/) in most states, bundles several different coverages together. They work differently. Mixing them up is where people stumble.
 
 **Dwelling coverage (Coverage A)** rebuilds the physical structure of your home if a covered peril damages it. That word "covered" does a lot of work. An HO-3 covers the dwelling on an "open perils" basis, meaning everything's covered except what's explicitly excluded. Sounds broad. It is. But the exclusions list is longer than most people realize.
 

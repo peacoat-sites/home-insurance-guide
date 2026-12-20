@@ -1,7 +1,7 @@
 ---
 title: "Landlord Insurance: Protection Beyond Standard Homeowners"
 date: 2026-06-27T11:16:59.591951+00:00
-draft: false
+draft: true
 description: "Discover why standard homeowners insurance falls short for landlords and what coverage you actually need to protect your rental property and income."
 image: "/img/heroes/12127809.jpg"
 categories: ["Property Types"]

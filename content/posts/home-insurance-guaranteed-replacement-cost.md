@@ -26,7 +26,7 @@ faqs:
     a: "Request an independent replacement cost appraisal from a certified appraiser, or ask your insurer for a detailed breakdown of how they calculated your current limit. If your policy was written before 2022 and hasn't been substantially updated, there's a reasonable chance the limit is stale."
 ---
 
-Most homeowners assume their insurance will rebuild their house after a total loss. That assumption is wrong often enough that it catches people off guard at the worst possible moment. The policy in the drawer says "[replacement cost](/how-does-home-insurance-replacement-cost-work/)." The check that arrives covers maybe 70 cents on the dollar. The gap between those two things has a name, and understanding it could save you six figures.
+Most homeowners assume their insurance will rebuild their house after a total loss. That assumption is wrong often enough that it catches people off guard at the worst possible moment. The policy in the drawer says "[replacement cost](/replacement-cost-value-explained/)." The check that arrives covers maybe 70 cents on the dollar. The gap between those two things has a name, and understanding it could save you six figures.
 
 Standard replacement cost coverage rebuilds your home up to the dwelling limit you chose when you bought the policy. That limit is a number you probably picked years ago, maybe with help from an agent using a per-square-foot calculator that hasn't been updated since lumber was cheap. Guaranteed replacement cost (GRC) is different: it promises to rebuild your home fully, period, regardless of what that costs, even if reconstruction blows past your stated limit. Some insurers call it "[extended replacement cost](/home-insurance-extended-replacement-cost/)" or "unlimited replacement cost," and the distinctions between those matter more than most agents will tell you.
 
@@ -55,7 +55,7 @@ These two terms get used interchangeably in marketing materials. They are not th
 | Guaranteed Replacement Cost | Pays full rebuild cost regardless of limit | No stated ceiling | Total losses; major post-disaster cost spikes |
 | Actual Cash Value | Pays replacement cost minus depreciation | N/A (pays less than rebuild cost) | Rarely sufficient for total losses |
 
-A concrete example of why this matters: A homeowner in Austin, Texas carries a $380,000 dwelling limit on a policy written in early 2020. After a fire in 2026, contractors quote $590,000 to rebuild, reflecting current labor and materials costs. Extended replacement cost at 25% would pay $475,000, leaving her $115,000 short. Guaranteed replacement cost would pay the full $590,000.
+A concrete example of why this matters: suppose a homeowner in Austin, Texas carries a $380,000 dwelling limit on a policy written in early 2020. After a fire in 2026, contractors quote $590,000 to rebuild, reflecting current labor and materials costs. Extended replacement cost at 25% would pay $475,000, leaving her $115,000 short. Guaranteed replacement cost would pay the full $590,000.
 
 Scenario: Texas homeowner, $380K limit, [total loss](/homeowners-insurance-total-loss/) in 2026 → Extended replacement cost (25%) pays $475K → Gap of $115,000 still owed by homeowner.
 Scenario: Same homeowner with GRC → Insurer pays full $590K rebuild → Gap: $0.

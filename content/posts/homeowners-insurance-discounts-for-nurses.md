@@ -1,7 +1,7 @@
 ---
 title: "Homeowners Insurance Discounts for Nurses: What You Qualify For"
 date: 2026-12-14T01:30:41.705424+00:00
-draft: false
+draft: true
 description: "Nurses often qualify for homeowners insurance discounts. Learn which carriers offer them and how to apply for savings on your policy."
 image: "/img/heroes/14721.jpg"
 categories: ["Cost Factors"]

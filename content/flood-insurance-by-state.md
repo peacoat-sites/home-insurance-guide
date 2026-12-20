@@ -37,7 +37,7 @@ Search for your state or click a column to sort. "Homes in high-risk zones" is t
 
 The gap in the table is the real story: most homes, including many in high-risk zones, have no flood coverage at all, and a single flood claim commonly runs into the tens of thousands of dollars. Our guide to [flood coverage and home insurance](/home-insurance-flood-coverage/) explains how NFIP and private flood policies work alongside your homeowners policy.
 
-Storm damage is often split between policies. Wind damage from a hurricane is usually covered by homeowners insurance, while storm surge and rising water fall under flood insurance, as covered in [hurricane coverage](/homeowners-insurance-hurricane-coverage/). And not all water damage is flood damage: a burst pipe is typically a homeowners claim, as explained in [does homeowners insurance cover water damage](/does-homeowners-insurance-cover-water-damage/).
+Storm damage is often split between policies. Wind damage from a hurricane is usually covered by homeowners insurance, while storm surge and rising water fall under flood insurance, as covered in [hurricane coverage](/home-insurance-flood-coverage/). And not all water damage is flood damage: a burst pipe is typically a homeowners claim, as explained in [does homeowners insurance cover water damage](/does-homeowners-insurance-cover-water-damage/).
 
 ## Methodology
 

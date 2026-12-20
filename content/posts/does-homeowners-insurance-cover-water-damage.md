@@ -69,7 +69,7 @@ Let me break this down plainly, because the marketing language on insurance webs
 - Foundation seepage or water intrusion through cracks in basement walls
 - Mold that results from a long-standing moisture problem, though mold remediation from a sudden covered event is often included up to a sublimit
 
-I'll be honest: the sewer backup exclusion surprises more policyholders than almost anything else. A city main backs up, raw sewage floods your basement, and your standard policy won't pay a dime unless you added that rider. Call your agent today and ask specifically whether you have it.
+The sewer backup exclusion surprises more policyholders than almost anything else. A city main backs up, raw sewage floods your basement, and your standard policy won't pay a dime unless you added that rider. Call your agent today and ask specifically whether you have it.
 
 ## The Flood Coverage Gap (It's Bigger Than You Think)
 

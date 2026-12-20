@@ -1,7 +1,7 @@
 ---
 title: "Home Insurance and Neighbor Damage Liability Explained"
 date: 2026-06-17T13:34:30.669627+00:00
-draft: false
+draft: true
 description: "Learn how home insurance handles neighbor damage liability, what your policy covers, and steps to take when your property causes harm to a neighbor."
 image: "/img/heroes/6292348.jpg"
 categories: ["Liability"]

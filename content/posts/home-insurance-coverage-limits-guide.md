@@ -1,7 +1,7 @@
 ---
 title: "Coverage Limits That Actually Protect Your Home"
 date: 2026-05-18T13:45:36.283483+00:00
-draft: false
+draft: true
 description: "Learn how home insurance coverage limits work, what factors affect them, and how to choose the right amount to fully protect your home and belongings."
 image: "/img/heroes/19640440.jpg"
 categories: ["Coverage Basics"]
@@ -48,7 +48,7 @@ This happens constantly. Insurance companies don't make a big deal about it. But
 
 A coverage limit is the maximum dollar amount your insurer will pay for a covered loss. Simple enough. Except it isn't.
 
-Your standard homeowner policy, what the industry calls an [HO-3, bundles several coverages](/ho-3-policy-explained/) into one document. Each has its own separate limit. They don't combine. If dwelling coverage maxes out, personal property coverage doesn't fill the hole. You do.
+Your standard homeowner policy, what the industry calls an [HO-3, bundles several coverages](/homeowners-insurance-named-perils-vs-open-perils/) into one document. Each has its own separate limit. They don't combine. If dwelling coverage maxes out, personal property coverage doesn't fill the hole. You do.
 
 Here's what you're actually buying:
 

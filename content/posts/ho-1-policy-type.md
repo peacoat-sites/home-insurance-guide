@@ -80,7 +80,7 @@ That's the part that should make you skeptical. An HO-1 that costs only 15-20% l
 
 ## The Real Cost Calculation
 
-Premiums for HO-1 policies vary widely and there are no reliable apples-to-apples numbers across states, so a confident average isn't possible. What can be said is that the discount relative to an HO-3 is often smaller than people expect. As a rough example, it might fall between $150 and $400 annually depending on the home's value and location. Meanwhile, the [coverage gap](/home-insurance-coverage-gap/) on a single mid-size water damage or falling object claim can run $8,000 to $25,000 out of pocket.
+Premiums for HO-1 policies vary widely and there are no reliable apples-to-apples numbers across states, so a confident average isn't possible. What can be said is that the discount relative to an HO-3 is often smaller than people expect. As a rough example, it might fall between $150 and $400 annually depending on the home's value and location. Meanwhile, the [coverage gap](/home-insurance-coverage-calculator/) on a single mid-size water damage or falling object claim can run $8,000 to $25,000 out of pocket.
 
 Run that math. Three years of $300 savings is $900. One excluded claim costs you multiples of that.
 

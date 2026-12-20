@@ -47,7 +47,7 @@ The mysterious disappearance exclusion catches more people off guard than any ot
 
 ## Scheduled Personal Property: The Fix Nobody Buys Until It's Too Late
 
-The right solution for jewelry worth more than a few hundred dollars is a [scheduled personal property endorsement](/scheduled-personal-property-insurance/) (sometimes called a "floater" or "rider"). You list each piece individually, assign a value to it, and pay a small additional premium to cover it properly.
+The right solution for jewelry worth more than a few hundred dollars is a [scheduled personal property endorsement](/home-insurance-fine-art-coverage/) (sometimes called a "floater" or "rider"). You list each piece individually, assign a value to it, and pay a small additional premium to cover it properly.
 
 What you get in exchange is significant. Scheduled jewelry is typically covered on an "open perils" basis, meaning everything is covered unless specifically excluded. That includes mysterious disappearance. It also usually comes with no deductible, worldwide coverage (so your ring is covered in Paris, not just in your house), and coverage at the agreed or appraised value rather than whatever depreciated amount an adjuster might assign.
 

@@ -1,7 +1,7 @@
 ---
 title: "Storm Damage to Your House: 7 Steps to Take Right Now"
 date: 2026-12-02T00:39:57.597070+00:00
-draft: false
+draft: true
 description: "Learn what to do immediately after storm damage hits your home, from safety checks to insurance claims and repairs."
 image: "/img/heroes/14823609.jpg"
 categories: ["Claims"]
@@ -81,7 +81,7 @@ Get your own contractor estimate before you agree to any settlement number. A li
 If you get a settlement offer you believe is too low, you have options:
 
 1. Request a re-inspection and submit your contractor's estimate formally.
-2. Invoke the **[appraisal clause](/appraisal-clause-home-insurance/)**, which most HO-3 policies include. Each party hires their own appraiser; those two appraisers select a neutral umpire; two out of three agree on a final number. This costs money but can produce a fairer result.
+2. Invoke the **[appraisal clause](/what-to-do-if-home-insurance-denies-your-claim/)**, which most HO-3 policies include. Each party hires their own appraiser; those two appraisers select a neutral umpire; two out of three agree on a final number. This costs money but can produce a fairer result.
 3. Hire a **public adjuster**. They advocate for you, not the insurer. The fee is typically 10–15% of your final settlement, deducted from your payout. Worth it on large claims; less clearly so on small ones.
 4. File a complaint with your state's department of insurance if you believe the insurer is acting in bad faith or unreasonably delaying.
 
@@ -99,7 +99,7 @@ The Insurance Information Institute (III) has guidance on vetting contractors af
 
 ## Preparing for Next Time
 
-If you got through this storm and realized your documentation was thin, your policy had gaps you didn't know about, or your [coverage limits](/home-insurance-coverage-limits-guide/) were stale, that's information you can act on now.
+If you got through this storm and realized your documentation was thin, your policy had gaps you didn't know about, or your [coverage limits](/home-insurance-coverage-calculator/) were stale, that's information you can act on now.
 
 A home inventory is the single best preparation tool. The NAIC's free home inventory app lets you document your belongings before disaster, not after. Store a copy off-site or in the cloud. A fireproof, waterproof document safe (you can find rated options on Amazon, and this site may earn a commission on qualifying purchases) is worth having for your policy documents, photos of your home's exterior and roof, and contractor records.
 

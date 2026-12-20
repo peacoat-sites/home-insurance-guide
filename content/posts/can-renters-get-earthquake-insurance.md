@@ -1,7 +1,7 @@
 ---
 title: "Can Renters Get Earthquake Insurance? What You Need to Know"
 date: 2026-12-03T12:08:35.960518+00:00
-draft: false
+draft: true
 description: "Renters can purchase earthquake insurance as an add-on to their policy. Learn coverage options, costs, and whether it's right for you."
 image: "/img/heroes/28041688.jpg"
 categories: ["Special Coverage"]
@@ -61,7 +61,7 @@ If your insurer says no, ask an independent agent. They can shop several carrier
 
 ## Deductibles are the catch
 
-Earthquake deductibles don't work like your $500 or $1,000 renters deductible. They're usually a percentage of your [coverage limit](/home-insurance-coverage-limits-guide/), and the range offered commonly runs from about 5% to 25%, depending on the insurer and program. Confirm the exact options with your quote.
+Earthquake deductibles don't work like your $500 or $1,000 renters deductible. They're usually a percentage of your [coverage limit](/home-insurance-coverage-calculator/), and the range offered commonly runs from about 5% to 25%, depending on the insurer and program. Confirm the exact options with your quote.
 
 **Example:** Say you carry $40,000 in personal property earthquake coverage with a 15% deductible. The deductible is $40,000 × 0.15 = $6,000. A quake destroys $20,000 of belongings. You'd receive roughly $14,000 ($20,000 minus $6,000), assuming no other limits apply. If damage totals only $5,000, you'd get nothing.
 

@@ -1,7 +1,7 @@
 ---
 title: "What Homeowners Insurance Really Costs Monthly"
 date: 2026-05-28T03:59:19.501456+00:00
-draft: false
+draft: true
 description: "Find out how much homeowners insurance costs on average, what factors affect your rate, and tips to help you save money on your annual premium."
 image: "/img/heroes/31651009.jpg"
 categories: ["Coverage Basics"]

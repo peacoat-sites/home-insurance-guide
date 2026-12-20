@@ -29,7 +29,7 @@ Your basement floods after a pipe bursts overnight. Furniture ruined. Television
 
 This gap catches many policyholders off guard, because most people never check whether their policy pays actual cash value or replacement cost until a claim is already open. Look at your declarations page today and confirm which one applies to your belongings.
 
-Personal property coverage is one of the most misunderstood parts of a [homeowners insurance policy](/ho-3-policy-explained/). People assume it works like a shopping reimbursement. It doesn't. The difference between understanding how it actually functions and getting blindsided by a payout comes down to knowing where the limits live and what questions to ask before you file a claim.
+Personal property coverage is one of the most misunderstood parts of a [homeowners insurance policy](/homeowners-insurance-named-perils-vs-open-perils/). People assume it works like a shopping reimbursement. It doesn't. The difference between understanding how it actually functions and getting blindsided by a payout comes down to knowing where the limits live and what questions to ask before you file a claim.
 
 ## What Personal Property Coverage Actually Is
 As of June 2026, 
@@ -72,7 +72,7 @@ If you own an engagement ring worth $8,000 and it's stolen, you might collect $1
 
 The solution is a [scheduled personal property endorsement](/home-insurance-endorsements-explained/), sometimes called a personal articles floater. You provide an appraisal or receipt, the insurer covers that specific item for its actual value, and the sub-limit disappears. You usually also get broader coverage, including mysterious disappearance (the ring falls off your finger somewhere, you don't know where). Premiums for these endorsements are generally reasonable, often $10 to $30 per year per $1,000 of insured value, though this varies by item and location.
 
-For a complete breakdown of how these limits stack up across your whole policy, the [home insurance coverage limits guide](/home-insurance-coverage-limits-guide/) walks through each coverage layer in detail.
+For a complete breakdown of how these limits stack up across your whole policy, the [home insurance coverage limits guide](/home-insurance-coverage-calculator/) walks through each coverage layer in detail.
 
 ## Off-Premises Coverage: Your Stuff Away From Home
 

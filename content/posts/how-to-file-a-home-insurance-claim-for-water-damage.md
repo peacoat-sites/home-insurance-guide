@@ -1,9 +1,9 @@
 ---
-title: "$11,000 Water Damage Claims: How to File and Get Paid"
+title: "How to File a Water Damage Insurance Claim and Get Paid"
 date: 2026-07-10T12:17:24.914913+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
-description: "Learn how to file a home insurance claim for water damage step by step, avoid costly mistakes, and maximize your payout before the 14-day deadline."
+description: "Learn how to file a home insurance claim for water damage step by step, document the damage, deal with the adjuster, and avoid the mistakes that shrink payouts."
 image: "/img/heroes/8089155.jpg"
 categories: ["Claims"]
 tags: ["water damage", "claims", "plumbing damage"]
@@ -71,7 +71,7 @@ As of July 2026, the NFIP average flood policy premium runs around $700 to $900 
 
 ## How to Actually File: The Step-by-Step Part
 
-I'll be straight: the claims process itself isn't complicated. What makes it go wrong is skipping steps, letting the insurer's timeline run your schedule, and not understanding what you're agreeing to when you sign things.
+The claims process itself isn't complicated. What makes it go wrong is skipping steps, letting the insurer's timeline run your schedule, and not understanding what you're agreeing to when you sign things.
 
 1. Mitigate and document simultaneously. Stop the source, then photograph before doing anything else.
 
@@ -89,27 +89,25 @@ I'll be straight: the claims process itself isn't complicated. What makes it go 
 
 ## The Numbers You Need to Understand
 
-<div class="stat-chart"><div class="sc-title">Average water damage claim payout by cause (USD)</div><div class="sc-row"><span class="sc-label">Burst pipe</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$11,098</span></div><div class="sc-row"><span class="sc-label">Appliance failure</span><span class="sc-track"><span class="sc-bar" style="width:87%"></span></span><span class="sc-val">$9,621</span></div><div class="sc-row"><span class="sc-label">Roof leak (storm)</span><span class="sc-track"><span class="sc-bar" style="width:71%"></span></span><span class="sc-val">$7,843</span></div><div class="sc-row"><span class="sc-label">Sewer backup</span><span class="sc-track"><span class="sc-bar" style="width:57%"></span></span><span class="sc-val">$6,342</span></div><div class="sc-row"><span class="sc-label">HVAC leak</span><span class="sc-track"><span class="sc-bar" style="width:38%"></span></span><span class="sc-val">$4,215</span></div><div class="sc-src">Source: Insurance Information Institute / Verisk Analytics</div></div>
-
 These figures reflect industry averages. Your specific payout depends on your policy's actual cash value (ACV) versus replacement cost value (RCV) provision, which is one of the most consequential differences in any homeowner policy and one that almost nobody thinks about at purchase.
 
 ACV pays what your damaged property is worth today, after depreciation. RCV pays what it costs to replace it new. On a 10-year-old hardwood floor, ACV might pay 40 cents on the dollar. RCV pays the full replacement cost. Most policies are RCV on the structure but check whether yours applies to contents separately.
 
-The depreciation schedule adjusters use isn't public, but [IBHS fortification research](https://ibhs.org/) and industry sources confirm that flooring, cabinetry, and roofing components depreciate aggressively in most carrier models. Knowing this before the adjuster arrives means you can push back with your own contractor's current material costs.
+The depreciation schedule adjusters use isn't public, but flooring, cabinetry, and roofing components are commonly depreciated heavily. Knowing this before the adjuster arrives means you can push back with your own contractor's current material costs.
 
 ## Three Claim Outcomes Worth Learning From
 
-A homeowner in Phoenix had a water heater fail and release roughly 50 gallons into a finished garage. She photographed before calling anyone, had a restoration company on-site within four hours, and met the adjuster in person. Total settlement: $14,200. Paid in 11 days. That's how it goes when every step is clean.
+For example, suppose a homeowner in Phoenix has a water heater fail and release roughly 50 gallons into a finished garage. She photographs the damage before calling anyone, has a restoration company on-site within four hours, and meets the adjuster in person. Total settlement: $14,200. Paid in 11 days. That's how it can go when every step is clean.
 
 A homeowner in suburban Chicago had a slow-seeping supply line under a bathroom vanity that finally caused the subfloor to fail. He filed a claim for $22,000 in repairs. The adjuster found staining consistent with months-long exposure. Claim denied entirely. Not even a partial payment. Gradual damage, full exclusion. The kicker: the repair cost was real, but the damage pattern told a story his policy couldn't cover.
 
-One more. A reader named Theresa from Atlanta filed a water damage claim after a sudden pipe burst in her attic spread through two bedrooms. The insurer's initial scope totaled $8,400. She hired a public adjuster at 12% fee. Final settlement: $21,700, with the public adjuster taking about $2,600. Net gain over going it alone: roughly $10,700. Not every claim works out that way, but on large structural losses with contents damage, a good public adjuster earns their cut.
+One more. For example, suppose a homeowner files a water damage claim after a sudden pipe burst in the attic spreads through two bedrooms. The insurer's initial scope totals $8,400. The homeowner hires a public adjuster at a 12% fee. Final settlement: $21,700, with the public adjuster taking about $2,600. Net gain over going it alone: roughly $10,700. Not every claim works out that way, but on large structural losses with contents damage, a good public adjuster earns their cut.
 
 ## Sources
 
 - [Insurance Information Institute (III)](https://www.iii.org/): Industry data on claim frequency, average payouts, and water damage statistics
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): State-by-state regulatory guidance, licensed adjuster directories, and consumer complaint data
-- [IBHS (Insurance Institute for Business & Home Safety)](https://ibhs.org/): Structural vulnerability research, including water intrusion and depreciation modeling
+- [IBHS (Insurance Institute for Business & Home Safety)](https://ibhs.org/): Research on how homes hold up against water and wind damage
 - [FEMA / National Flood Insurance Program](https://www.floodsmart.gov/): NFIP policy structure, average premiums, and flood zone mapping
 - [Verisk](https://www.verisk.com/): Data analytics provider covering insurance risk information
 

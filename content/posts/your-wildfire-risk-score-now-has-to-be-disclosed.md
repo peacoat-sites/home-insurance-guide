@@ -1,7 +1,7 @@
 ---
 title: "Your Wildfire Risk Score Now Has to Be Disclosed"
 date: 2026-06-19T13:25:36.298693+00:00
-draft: false
+draft: true
 description: "Learn how wildfire risk scores work, why they must now be disclosed to homebuyers, and what this means for insurance, property values, and your purchasing decis"
 image: "/img/heroes/12027849.jpg"
 categories: ["trending"]
@@ -45,7 +45,7 @@ Transparency about your risk score is genuinely useful. It's not, by itself, goi
 
 This is where risk score disclosure becomes a tool rather than a solution. If you can see your score, understand your risk category, and then look at your policy's dwelling coverage limit with fresh eyes, you might finally ask the question that matters: does the amount on my declarations page actually reflect what it would cost to rebuild my home today, at current labor and material prices?
 
-The answer, for most people in high-risk zones, is no. Replacement costs have climbed steeply since most policies were last adjusted. [California's wildfire losses in 2025](/california-fair-plan-rates-jump-298-this-fall/) made this brutally visible. State Farm alone had paid $22.4 billion on 2025 LA wildfire claims by early 2026, with a 30% rate increase request filed in June 2024 still working through regulators. Those numbers reflect real replacement costs in a market where construction labor and materials are expensive and in short supply after a disaster. Your policy limits were probably set before that reality fully landed.
+The answer, for most people in high-risk zones, is no. Replacement costs have climbed steeply since most policies were last adjusted. [California's wildfire losses in 2025](/fair-plan-insurance-explained/) made this brutally visible. State Farm alone had paid $22.4 billion on 2025 LA wildfire claims by early 2026, with a 30% rate increase request filed in June 2024 still working through regulators. Those numbers reflect real replacement costs in a market where construction labor and materials are expensive and in short supply after a disaster. Your policy limits were probably set before that reality fully landed.
 
 ## How to Actually Use This Law Right Now
 

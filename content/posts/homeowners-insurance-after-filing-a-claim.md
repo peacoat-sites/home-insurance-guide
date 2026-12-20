@@ -52,7 +52,7 @@ The type of claim matters enormously. Weather-related claims, like wind damage f
 
 Frequency matters even more than size. One significant claim often has less impact than two small ones in three years. Claim frequency can indicate elevated ongoing risk to an insurer, which can result in non-renewal even for smaller claims.
 
-If you want to understand exactly how increases are calculated and what thresholds to watch, our [home insurance coverage limits guide](/home-insurance-coverage-limits-guide/) breaks down the underwriting logic in a way that's genuinely useful for planning.
+If you want to understand exactly how increases are calculated and what thresholds to watch, our [home insurance coverage limits guide](/home-insurance-coverage-calculator/) breaks down the underwriting logic in a way that's genuinely useful for planning.
 
 ## Non-Renewal vs. Cancellation: Know the Difference
 
@@ -104,7 +104,7 @@ Home hardening is one of the most overlooked tools here. Upgrades like impact-re
 
 Installing a water leak sensor in your basement or near your water heater is a concrete step that costs very little and demonstrates proactive risk management. [Water leak sensors on Amazon](https://www.amazon.com/s?k=water+leak+sensor) can run under $30 and some insurers will offer discounts for them (the site may earn a commission on purchases made through that link).
 
-Bundling your home and auto insurance with the same carrier is another lever. You can learn more about how [home insurance bundling discounts](/multi-policy-discount-insurance/) work and whether they apply even after a claim, which they often do.
+Bundling your home and auto insurance with the same carrier is another lever. You can learn more about how [home insurance bundling discounts](/home-insurance-discount-programs/) work and whether they apply even after a claim, which they often do.
 
 And keep a detailed home inventory. If you ever file another claim, a documented inventory speeds up settlement and reduces disputes. Apps like Encircle or Sortly make this easy. A [fireproof document safe on Amazon](https://www.amazon.com/s?k=fireproof+document+safe) is also worth having for your policy documents and receipts (commission disclosure applies).
 

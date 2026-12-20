@@ -1,7 +1,7 @@
 ---
 title: "Home Insurance Complaint Ratios: Which Insurers Perform Best"
 date: 2026-11-18T18:28:10.893155+00:00
-draft: false
+draft: true
 description: "Complaint ratios show how often regulators found complaints against a homeowners insurer justified. Learn how to read the NAIC index and use it to compare carriers."
 image: "/img/heroes/8473782.jpg"
 categories: ["Shopping Tips"]

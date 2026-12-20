@@ -2,7 +2,7 @@
 title: "How Long Do You Have to File a Home Insurance Claim?"
 date: 2026-08-06T11:54:26.387657+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn the time limits for filing a home insurance claim, what triggers the clock, and how to avoid missing critical deadlines."
 image: "/img/heroes/6636326.jpg"
 categories: ["Claims"]
@@ -26,7 +26,7 @@ faqs:
     a: "A timely denial triggers a separate clock: your policy's suit limitation clause, typically one to two years from the date of loss (not the denial date), sets a deadline for legal action. Some states extend or void shorter contractual limitations. If you've received a denial you believe is wrong, consult a public adjuster or a policyholder's attorney before that suit limitation expires."
 ---
 
-Most people don't think about the claims deadline until they're already past it. You've just dealt with a [burst pipe](/does-home-insurance-cover-a-burst-pipe/), a tree through your roof, or a break-in, and filing paperwork is the last thing on your mind. Then, weeks later, you finally sit down to call your insurer and someone mentions "the filing window" in a tone that makes your stomach drop. You might be wondering: did I wait too long? How long did I actually have?
+Most people don't think about the claims deadline until they're already past it. You've just dealt with a [burst pipe](/does-homeowners-insurance-cover-water-damage/), a tree through your roof, or a break-in, and filing paperwork is the last thing on your mind. Then, weeks later, you finally sit down to call your insurer and someone mentions "the filing window" in a tone that makes your stomach drop. You might be wondering: did I wait too long? How long did I actually have?
 
 Here's the key point: the answer is more complicated than insurers tend to let on, and the industry does not exactly advertise where the traps are.
 

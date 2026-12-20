@@ -1,7 +1,7 @@
 ---
 title: "Home Inventory for Insurance: 12 Items That Prove Ownership"
 date: 2026-11-16T16:58:34.849126+00:00
-draft: false
+draft: true
 description: "Document your belongings for insurance claims. Learn what items to photograph, how to organize your home inventory, and why it matters for claims."
 image: "/img/heroes/5717892.jpg"
 categories: ["Claims"]
@@ -46,7 +46,7 @@ Room by room is the right framework. Work systematically so nothing gets skipped
 - Purchase price and date, even approximate
 - A photo or video showing the item and, where possible, the serial number plate
 
-For clothing, an exact item count per category is enough ("14 dress shirts, 8 pairs of dress shoes"). For jewelry, art, instruments, and firearms, get a formal appraisal. These categories get scrutinized most by adjusters, and they're also capped under standard Coverage C [personal property](/scheduled-personal-property-insurance/) limits.
+For clothing, an exact item count per category is enough ("14 dress shirts, 8 pairs of dress shoes"). For jewelry, art, instruments, and firearms, get a formal appraisal. These categories get scrutinized most by adjusters, and they're also capped under standard Coverage C [personal property](/home-insurance-fine-art-coverage/) limits.
 
 The categories people most commonly underestimate:
 

@@ -1,7 +1,7 @@
 ---
 title: "Home Contents Insurance: How to Document Your Valuables"
 date: 2026-11-20T18:05:06.691301+00:00
-draft: false
+draft: true
 description: "Learn how to document your home contents for insurance claims. Protect $1,200+ in valuables with proper photography and inventory methods."
 image: "/img/heroes/7857557.jpg"
 categories: ["Claims"]

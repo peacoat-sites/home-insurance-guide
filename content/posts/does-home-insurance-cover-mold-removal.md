@@ -36,7 +36,7 @@ Before your claim goes anywhere, the adjuster's first job is to trace the mold b
 
 If a pipe burst suddenly in January and you filed a claim in January, any mold that grew as a direct result of that water damage will typically be covered. The mold is treated as a downstream consequence of a covered peril. That's the scenario where coverage actually kicks in.
 
-If the mold grew because a slow drip under your sink went unnoticed for eight months, you're almost certainly out of luck. Policies uniformly exclude damage resulting from neglect or a long-term maintenance problem. The insurer's position, which I'll be honest is defensible, is that homeowners have a duty to maintain their property and catch problems early. A leak that's been feeding mold behind your cabinet for most of a year is a maintenance failure, not a sudden accident.
+If the mold grew because a slow drip under your sink went unnoticed for eight months, you're almost certainly out of luck. Policies uniformly exclude damage resulting from neglect or a long-term maintenance problem. The insurer's position, which is defensible, is that homeowners have a duty to maintain their property and catch problems early. A leak that's been feeding mold behind your cabinet for most of a year is a maintenance failure, not a sudden accident.
 
 The word "sudden" is doing a lot of work in standard homeowner policies. It appears in the covered perils language, and it's the hinge point for most mold disputes.
 

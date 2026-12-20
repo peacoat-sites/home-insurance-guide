@@ -29,7 +29,7 @@ Say a homeowner pays $850 for a professional installation with 24/7 monitoring, 
 
 The security system discount is maybe the most misunderstood feature in home insurance. Insurers market it constantly, but the actual savings swing wildly depending on your company, where you live, what type of system you've got, and how well you document it. Done right? The combination of real premium reductions plus genuine theft and fire protection absolutely pencils out. Done wrong, you're paying a monthly monitoring fee for a discount that barely covers a tank of gas.
 
-Let me walk you through how these discounts actually work, where the hidden costs live, and how to squeeze every dollar out of them.
+This article explains how these discounts actually work, where the hidden costs live, and how to squeeze every dollar out of them.
 
 ## How Insurers Actually Calculate Your Security Discount
 

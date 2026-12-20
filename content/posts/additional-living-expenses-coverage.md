@@ -2,7 +2,7 @@
 title: "What Additional Living Expenses Cover and Where Limits Apply"
 date: 2026-08-11T10:38:49.096421+00:00
 lastmod: 2026-12-14T16:00:00Z
-draft: false
+draft: true
 description: "Additional living expenses coverage pays the extra cost of living away from home after a covered loss, usually capped near 20% of dwelling coverage."
 image: "/img/heroes/4554383.jpg"
 categories: ["Claims"]

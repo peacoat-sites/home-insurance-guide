@@ -1,7 +1,7 @@
 ---
 title: "Update Your Homeowners Insurance After Getting Married"
 date: 2026-06-11T13:49:08.894083+00:00
-draft: false
+draft: true
 description: "Getting married? Learn how marriage affects your homeowners insurance, what to update on your policy, and how to potentially save money by bundling coverage."
 image: "/img/heroes/36730579.jpg"
 categories: ["Life Events"]

@@ -1,7 +1,7 @@
 ---
 title: "File a Hail Damage Claim Without Getting Denied"
 date: 2026-06-04T12:22:46.951352+00:00
-draft: false
+draft: true
 description: "Learn how to file a home insurance hail damage claim successfully. Discover tips on documenting damage, working with adjusters, and maximizing your payout."
 image: "/img/heroes/18631466.jpg"
 categories: ["Claims"]

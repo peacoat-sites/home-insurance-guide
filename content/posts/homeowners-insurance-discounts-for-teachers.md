@@ -1,7 +1,7 @@
 ---
 title: "Homeowners Insurance Discounts for Teachers"
 date: 2026-12-11T02:59:15.877454+00:00
-draft: false
+draft: true
 description: "Teachers often qualify for homeowners insurance discounts. Learn which insurers offer them and how much you could save on your policy."
 image: "/img/heroes/7937716.jpg"
 categories: ["Cost Factors"]
@@ -98,7 +98,7 @@ For documenting what you own, a home inventory app or a simple video walkthrough
 
 ## How to shop in order
 
-1. Pull your current declarations page and note every [coverage limit](/home-insurance-coverage-limits-guide/) and deductible.
+1. Pull your current declarations page and note every [coverage limit](/home-insurance-coverage-calculator/) and deductible.
 2. List groups you belong to: union, association, alumni, credit union, retiree group.
 3. Get at least three quotes with matching coverage. Ask each about affinity discounts by naming your groups.
 4. Request a written list of every discount applied. Missing ones can be added.

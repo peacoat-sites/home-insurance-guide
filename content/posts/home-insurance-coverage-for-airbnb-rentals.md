@@ -2,7 +2,7 @@
 title: "Does Home Insurance Cover Airbnb Rentals? What Hosts Need"
 date: 2026-08-05T11:49:03.791582+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Will your home insurance go up if you host on Airbnb? See what your homeowner's policy excludes, what AirCover is, and which coverage options to compare."
 image: "/img/heroes/30767893.jpg"
 categories: ["Property Types"]

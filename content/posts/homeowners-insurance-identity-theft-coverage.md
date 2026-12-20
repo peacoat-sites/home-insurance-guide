@@ -1,7 +1,7 @@
 ---
 title: "Does Your Homeowners Policy Cover Identity Theft?"
 date: 2026-05-28T11:55:57.910793+00:00
-draft: false
+draft: true
 description: "Discover how homeowners insurance identity theft coverage protects you financially. Learn what's covered, policy limits, and whether you need additional protect"
 image: "/img/heroes/32081457.jpg"
 categories: ["Special Coverage"]

@@ -1,7 +1,7 @@
 ---
 title: "State Farm Homeowners Insurance Review: Coverage, Claims and Costs"
 date: 2026-11-22T21:51:54.048855+00:00
-draft: false
+draft: true
 description: "See what State Farm homeowners insurance costs and what $1,200 annual premiums cover. Compare coverage limits and deductibles for your home."
 image: "/img/heroes/7735621.jpg"
 categories: ["Shopping Tips"]
@@ -33,7 +33,7 @@ This article isn't a glowing endorsement or a takedown. It's a close look at wha
 
 ## What State Farm's Standard Policy Actually Covers
 
-Most State Farm homeowners policies are written on the HO-3 form, which is the most common policy type in the country. That form covers your dwelling on an "open perils" basis, meaning it pays for any cause of loss unless specifically excluded. Your [personal property](/scheduled-personal-property-insurance/), by contrast, is covered on a "named perils" basis under a standard HO-3, meaning it only pays for the specific causes listed in the policy. That's a distinction most buyers miss at purchase time, and it matters enormously when a claim gets denied.
+Most State Farm homeowners policies are written on the HO-3 form, which is the most common policy type in the country. That form covers your dwelling on an "open perils" basis, meaning it pays for any cause of loss unless specifically excluded. Your [personal property](/home-insurance-fine-art-coverage/), by contrast, is covered on a "named perils" basis under a standard HO-3, meaning it only pays for the specific causes listed in the policy. That's a distinction most buyers miss at purchase time, and it matters enormously when a claim gets denied.
 
 [Dwelling coverage](/home-insurance-dwelling-coverage/) under State Farm's HO-3 typically includes fire, wind, hail, lightning, weight of ice or snow, theft, and vandalism. The standard liability limit starts at $100,000, but most advisors and state insurance regulators suggest that's too low for most households. State Farm lets you increase it, and an umbrella policy on top is worth asking about if you have significant assets.
 
@@ -70,7 +70,7 @@ The [National Association of Insurance Commissioners (NAIC)](https://www.naic.or
 
 ## Pricing and Discounts
 
-State Farm's premiums vary enormously by state, home age, construction type, and local risk factors. There's no honest way to quote a "typical" premium here, and anyone who gives you a precise number without knowing your specific situation is guessing. What's real: bundling home and auto policies with State Farm is one of the more reliable [multi-policy discounts](/multi-policy-discount-insurance/) available, and it can be substantial. But bundling only makes sense if the combined premium beats what you'd pay splitting the policies between two companies. Run both scenarios before you decide.
+State Farm's premiums vary enormously by state, home age, construction type, and local risk factors. There's no honest way to quote a "typical" premium here, and anyone who gives you a precise number without knowing your specific situation is guessing. What's real: bundling home and auto policies with State Farm is one of the more reliable [multi-policy discounts](/home-insurance-discount-programs/) available, and it can be substantial. But bundling only makes sense if the combined premium beats what you'd pay splitting the policies between two companies. Run both scenarios before you decide.
 
 Other discounts State Farm advertises include: impact-resistant roofing material (meaningful in hail-prone areas), home alert protection for connected smoke and burglar alarms, claims-free discount, and new-home discount. Some of these stack; some don't. Ask your agent explicitly which discounts you qualify for and to show you the premium with and without each one applied.
 

@@ -1,7 +1,7 @@
 ---
 title: "Senior Homeowners Insurance Discounts: Save on Your Policy"
 date: 2026-12-07T23:25:44.708024+00:00
-draft: false
+draft: true
 description: "Discover available homeowners insurance discounts for seniors. Learn which carriers offer age-based savings and how to qualify for lower premiums."
 image: "/img/heroes/8441854.jpg"
 categories: ["Cost Factors"]
@@ -85,7 +85,7 @@ A few things change when you retire or downsize, and none are discounts, but the
 
 If you're home most of the day, tell the insurer; it can help. If you spend winters away, though, read the vacancy and unoccupancy clauses. Many policies limit coverage for freezing pipes, vandalism, or water damage after 30 to 60 consecutive days unoccupied. Ask what the exact trigger is and what you must do (shut off water, keep heat at a set temperature) to stay covered.
 
-If you rent part of the home, run a home business, or have a family member living in it, the policy may need an endorsement. Also check whether ordinance or law coverage is included, since [older homes](/ho-8-older-home-insurance/) often need code upgrades during repair that standard policies pay only a limited amount toward.
+If you rent part of the home, run a home business, or have a family member living in it, the policy may need an endorsement. Also check whether ordinance or law coverage is included, since [older homes](/homeowners-insurance-for-older-homes/) often need code upgrades during repair that standard policies pay only a limited amount toward.
 
 And flood is excluded from standard policies. If you're near water, see [how flood coverage and NFIP claims look by state](/flood-insurance-by-state/) before assuming you're protected.
 

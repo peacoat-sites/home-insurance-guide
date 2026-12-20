@@ -26,7 +26,7 @@ faqs:
     a: "Not always. Some insurers restrict HO-5 availability to newer homes (typically under 30-40 years old), well-maintained properties, or homes below certain replacement cost thresholds. Older homes with outdated electrical or plumbing may be limited to HO-3 or a dwelling policy. Ask your agent directly before assuming you qualify."
 ---
 
-Most homeowners have no idea that their policy covers [personal property](/scheduled-personal-property-insurance/) losses very differently depending on whether they chose the standard form or the open perils version. The gap between those two approaches, over the life of a homeownership, can easily run into tens of thousands of dollars in denied or reduced claims. Yet fewer than one in five policyholders can explain what form their policy uses. They typically find out at the worst possible moment.
+Most homeowners have no idea that their policy covers [personal property](/home-insurance-fine-art-coverage/) losses very differently depending on whether they chose the standard form or the open perils version. The gap between those two approaches, over the life of a homeownership, can easily run into tens of thousands of dollars in denied or reduced claims. Yet fewer than one in five policyholders can explain what form their policy uses. They typically find out at the worst possible moment.
 
 If you're reading this because you're shopping for coverage, or because you just got your renewal notice and something felt off, this guide is for you. You might be wondering whether an HO-5 is actually worth the higher premium, or whether it's just an upsell. Fair question. The answer depends on what you own and how much aggravation you can tolerate at claim time. Below is what the form actually does, because most of what's written about it online stops right at the surface.
 
@@ -83,17 +83,17 @@ Whether that math works in your favor depends heavily on what you own. If your p
 | Relative annual premium | Baseline | ~10-15% higher |
 | Best fit | Average-risk households | High-value contents, collectors |
 
-The valuation row matters more than most people check. Many HO-3 policies default to [actual cash value](/actual-cash-value-vs-replacement-cost-explained/) (ACV) on personal property, meaning depreciation applies. A 4-year-old laptop worth $1,800 new might pay out $600 under ACV. The HO-5 almost universally defaults to replacement cost value (RCV) on contents, one of its strongest practical advantages. Always verify this on your declarations page; policies marketed as HO-5 occasionally have ACV contents riders buried in the endorsement stack with certain regional carriers.
+The valuation row matters more than most people check. Many HO-3 policies default to [actual cash value](/replacement-cost-value-explained/) (ACV) on personal property, meaning depreciation applies. A 4-year-old laptop worth $1,800 new might pay out $600 under ACV. The HO-5 almost universally defaults to replacement cost value (RCV) on contents, one of its strongest practical advantages. Always verify this on your declarations page; policies marketed as HO-5 occasionally have ACV contents riders buried in the endorsement stack with certain regional carriers.
 
 ## Who Actually Needs an HO-5
 
-I'll be direct here. The HO-5 is not for everyone, and I'd feel bad telling you otherwise just to seem thorough.
+The HO-5 is not for everyone, and it would be misleading to suggest otherwise just to seem thorough.
 
 If you rent out your home, you need a different form entirely (DP-3 or similar). If your personal property is modest in value, the named perils coverage of an HO-3 plus a few specific endorsements (accidental breakage, for example) might be the cheaper path to similar protection. The [Insurance Information Institute](https://www.iii.org/) notes that most catastrophic personal property losses, fire, major theft, and storm damage, are covered under both forms anyway. The HO-5 earns its premium in the gray-zone claims, the ambiguous losses, the cracked, the missing, and the mysteriously broken.
 
 Here's who I'd tell to look hard at HO-5 without hesitation: anyone with a home music studio, camera or video equipment over $5,000, a wine collection, art purchases, jewelry beyond what they've already scheduled, or a home office full of equipment they actually use. Also: anyone who's ever been in a claims dispute and lost. You paid the premium every month for years. The HO-5 at least puts you in a better negotiating position when something goes sideways.
 
-A practical step I always recommend: before renewing, run a home inventory. Seriously. Use an app like Encircle or even the free NAIC Home Inventory app, photograph everything in every room, and store it somewhere other than your house (cloud, a [document safe](https://www.amazon.com/s?k=fireproof+document+safe&tag=contentportfo-20) at minimum). That inventory is what makes any personal property claim, HO-3 or HO-5, actually payable at a fair amount. Without it, you're negotiating from memory against someone with a spreadsheet. *(The site may earn a commission on the safe link.)*
+A practical step before renewing: run a home inventory. Use an app like Encircle or even the free NAIC Home Inventory app, photograph everything in every room, and store it somewhere other than the house (cloud, a [document safe](https://www.amazon.com/s?k=fireproof+document+safe&tag=contentportfo-20) at minimum). That inventory is what makes any personal property claim, HO-3 or HO-5, actually payable at a fair amount. Without it, the policyholder is negotiating from memory against someone with a spreadsheet. *(The site may earn a commission on the safe link.)*
 
 ## Sources
 

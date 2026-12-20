@@ -26,7 +26,7 @@ faqs:
     a: "It depends on two things: whether the mold resulted from a covered sudden loss (the ice dam event) and whether your policy has a mold sublimit. Many HO-3 policies cap mold coverage at $5,000 to $10,000 and deny it entirely if the mold indicates long-term moisture rather than a single event. File fast, document everything, and dry out the space immediately to give yourself the best chance."
 ---
 
-Most homeowners assume a [burst pipe](/does-home-insurance-cover-a-burst-pipe/) is the worst winter can do to their house. They're wrong. Ice dams quietly rack up more than **$1 billion in property damage across the U.S. every winter**, according to the Insurance Information Institute (III), and the coverage question is genuinely more complicated than most people realize until they're standing in a bedroom with a wet ceiling.
+Most homeowners assume a [burst pipe](/does-homeowners-insurance-cover-water-damage/) is the worst winter can do to their house. They're wrong. Ice dams quietly rack up more than **$1 billion in property damage across the U.S. every winter**, according to the Insurance Information Institute (III), and the coverage question is genuinely more complicated than most people realize until they're standing in a bedroom with a wet ceiling.
 
 Here's the part that makes this topic tricky: ice dam damage sits in a coverage gray zone that insurers don't go out of their way to explain. Your policy might cover the interior [water damage](/does-homeowners-insurance-cover-water-damage/) but deny the roof repair. Or cover the emergency roof work but deny the insulation replacement. It's common for a homeowner to get a check for the drywall and nothing for the damaged attic, because those two items can fall under different policy provisions with different exclusions. Two claims. One storm. One house. Ask your adjuster to list which provision applies to each damaged item, so you can see where the gaps are.
 
@@ -62,7 +62,7 @@ Many homeowners assume their own account of events is the primary driver of whet
 
 Adjusters look for tide marks, staining patterns, and mold growth. If mold is present, that's a red flag for gradual damage, and most policies exclude mold remediation unless it directly results from a covered sudden loss. A policy might pay for water-damaged drywall but deny the mold treatment on the same wall if the mold indicates moisture sat there for two or more weeks. The gap between the storm and the claim filing matters enormously here.
 
-A homeowner in Minnesota filed a claim in February 2025 for ceiling and wall damage after a January cold snap. By the time she filed, there was visible mold in two rooms. The insurer paid $6,200 for structural drying and drywall replacement but denied $3,800 in mold remediation, citing the gradual damage clause. She appealed, provided weather records showing the ice dam formed in a 60-hour window, and eventually recovered $2,100 of the mold costs. It took four months. The lesson: file fast, and don't let mold develop before you report.
+For example, suppose a homeowner in Minnesota filed a claim in February 2025 for ceiling and wall damage after a January cold snap. By the time she filed, there was visible mold in two rooms. The insurer paid $6,200 for structural drying and drywall replacement but denied $3,800 in mold remediation, citing the gradual damage clause. She appealed, provided weather records showing the ice dam formed in a 60-hour window, and eventually recovered $2,100 of the mold costs. It took four months. The lesson: file fast, and don't let mold develop before you report.
 
 ## Policy Language That Changes Everything
 
@@ -97,7 +97,7 @@ For the short term, roof de-icing cables (also called heat tape) can be installe
 
 A [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor&tag=contentportfo-20) placed in your attic near the eaves can catch early infiltration before it becomes a ceiling collapse. Worth the $30. (The site may earn a commission on that link.) A [home inventory app](https://www.amazon.com/s?k=home+inventory+app&tag=contentportfo-20) to document your belongings before any loss is equally worth the hour it takes to set up.
 
-Real scenario: a homeowner in Wisconsin added $800 in blown-in attic insulation in fall 2023, bringing the attic to R-52. The following two winters, with comparable snowfall to the previous five years, produced zero ice dams. His neighbor, with the original R-19 insulation, filed a $14,000 claim last winter. That math is not subtle.
+Hypothetical scenario: suppose a homeowner in Wisconsin added $800 in blown-in attic insulation in fall 2023, bringing the attic to R-52. The following two winters, with comparable snowfall to the previous five years, produced zero ice dams. A neighbor, with the original R-19 insulation, filed a $14,000 claim last winter. That math is not subtle.
 
 ## Sources
 

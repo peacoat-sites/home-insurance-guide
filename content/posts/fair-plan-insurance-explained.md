@@ -30,7 +30,7 @@ Most homeowners have never heard of a FAIR plan until the moment they desperatel
 
 The scale of the problem only becomes clear when you look at outcomes on the consumer side.  A common and devastating misunderstanding is that a FAIR plan covers personal belongings after a wildfire when it typically does not. She lost everything. Her policy covered the structure. That was it.
 
-Let me tell you what FAIR plans actually are, where they fall short, and what you genuinely need to know before you end up in one.
+This article explains what FAIR plans actually are, where they fall short, and what is worth knowing before ending up in one.
 
 ## What a FAIR Plan Actually Is (Not What You Assume)
 

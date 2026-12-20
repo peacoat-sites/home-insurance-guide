@@ -2,7 +2,7 @@
 title: "How Tariffs on Lumber and Steel Are Pushing Up Your Home Insurance"
 date: 2026-07-29T11:52:23.349223+00:00
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Discover how recent tariffs on lumber and steel are driving up home insurance costs. Learn what homeowners need to know about rising premiums and protection opt"
 image: "/img/heroes/4457372.jpg"
 categories: ["trending"]
@@ -15,7 +15,7 @@ slug: "how-tariffs-on-lumber-and-steel-are-pushing-up-your-home-insurance"
 affiliate_disclosure: true
 ---
 
-If you've opened your homeowner's insurance renewal letter recently and done a double-take at the number, you're not imagining things. Premiums are up again in 2026, and the explanation your insurer probably isn't giving you involves something you might not expect: the same trade tariffs making headlines on lumber, steel, and aluminum are quietly showing up in your [insurance bill](/why-your-home-insurance-bill-doesnt-show-up-in-inflation-data/). This isn't a future concern. It's happening now, and understanding why it's happening is the first step toward doing something about it.
+If you've opened your homeowner's insurance renewal letter recently and done a double-take at the number, you're not imagining things. Premiums are up again in 2026, and the explanation your insurer probably isn't giving you involves something you might not expect: the same trade tariffs making headlines on lumber, steel, and aluminum are quietly showing up in your [insurance bill](/why-did-my-home-insurance-premium-go-up/). This isn't a future concern. It's happening now, and understanding why it's happening is the first step toward doing something about it.
 
 Here's the short version: when it costs more to rebuild a house, it costs your insurer more to pay a claim. And when claims get more expensive, premiums follow. According to Insurify's March 2026 analysis, U.S. home insurance premiums are projected to rise 4% this year to an average of $3,057, making 2026 the fifth consecutive year of increases. That follows a 12% jump in 2025. Since 2021, premiums have climbed 46%, roughly three times the rate of general inflation. Severe weather gets most of the blame in press releases, and it deserves a share of it. But tariffs are now a real second engine driving costs upward, and most policyholders have no idea.
 

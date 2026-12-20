@@ -1,7 +1,7 @@
 ---
 title: "Is Homeowners Insurance Mandatory? Required vs. Optional"
 date: 2026-05-25T03:05:17.076057+00:00
-draft: false
+draft: true
 description: "Is homeowners insurance mandatory? Learn when a mortgage lender requires it, what the requirement covers, and which add-on coverages are optional."
 image: "/img/heroes/7641853.jpg"
 categories: ["Coverage Basics"]
@@ -37,7 +37,7 @@ Is homeowners insurance mandatory? In practice, it depends on whether you have a
 
 ## What "Standard" Coverage Actually Means (And What It Doesn't)
 
-A standard homeowner's policy, [usually called an HO-3](/ho-3-policy-explained/), covers your dwelling, other structures, personal property, liability, and loss of use. That sounds comprehensive. It isn't.
+A standard homeowner's policy, [usually called an HO-3](/homeowners-insurance-named-perils-vs-open-perils/), covers your dwelling, other structures, personal property, liability, and loss of use. That sounds comprehensive. It isn't.
 
 The HO-3 is the industry baseline, but "standard" doesn't mean "complete." The Insurance Information Institute describes the HO-3 as open-peril coverage for the dwelling itself, meaning it covers damage from any cause except those specifically excluded. Personal property, however, is typically named-peril, meaning it only covers losses from causes the policy explicitly lists. That's a meaningful distinction most policyholders don't catch until they're filing a claim.
 

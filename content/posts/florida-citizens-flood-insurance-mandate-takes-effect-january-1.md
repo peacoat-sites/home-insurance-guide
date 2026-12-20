@@ -1,7 +1,7 @@
 ---
 title: "Florida Citizens Flood Insurance Mandate Takes Effect January 1"
 date: 2026-12-02T00:42:06.944380+00:00
-draft: false
+draft: true
 description: "Florida homeowners now required to carry Citizens flood insurance starting January 1. Learn about new mandate requirements, coverage details, and what it means"
 image: "/img/heroes/6471946.jpg"
 categories: ["trending"]
@@ -68,7 +68,7 @@ What's the waiting period? If the policy takes 30 days to activate and you need 
 
 What does the building coverage limit cover? NFIP maxes out at $250,000 for the structure. If your home's replacement value exceeds that, an NFIP policy alone leaves a gap. Use a [Replacement Cost Calc](/home-replacement-cost-calculator/) to estimate what your home would actually cost to rebuild today before you pick a coverage limit.
 
-What's excluded? Flood policies typically don't cover [detached garages](/homeowners-insurance-detached-garage-coverage/), landscaping, swimming pools, fences, or anything in a basement beyond the mechanicals. Know what you're not buying.
+What's excluded? Flood policies typically don't cover [detached garages](/home-insurance-fence-coverage/), landscaping, swimming pools, fences, or anything in a basement beyond the mechanicals. Know what you're not buying.
 
 The mandate exists because Florida's legislature made a judgment that Citizens' exposure to uninsured flood losses was untenable. Whether you agree with that reasoning or not, the deadline is January 1. The non-renewal notices are already going out. Waiting another week is a gamble with your wind coverage as the stake. Talk to a licensed Florida insurance professional before the end of December, and read whatever policy document you're handed before you sign.
 

@@ -1,7 +1,7 @@
 ---
 title: "5 Home Insurance Mistakes That Cost Homeowners"
 date: 2026-06-18T12:44:07.675560+00:00
-draft: false
+draft: true
 description: "Avoid costly home insurance shopping mistakes with these expert tips. Compare coverage, read the fine print, and find the best policy for your home."
 image: "/img/heroes/8441817.jpg"
 categories: ["Shopping Tips"]

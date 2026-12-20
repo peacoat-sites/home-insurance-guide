@@ -1,7 +1,7 @@
 ---
 title: "You Are Paying More for Home Insurance but Covered for Less"
 date: 2026-06-17T13:37:11.261972+00:00
-draft: false
+draft: true
 description: "Here is a meta description within the 140-155 character range:
 
 Discover why home insurance premiums are rising while coverage shrinks and learn how to protect "
