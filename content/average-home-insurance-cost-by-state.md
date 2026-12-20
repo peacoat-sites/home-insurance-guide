@@ -3,10 +3,14 @@ title: "Average Home Insurance Cost by State (2026)"
 date: 2026-01-01
 lastmod: 2026-11-23
 draft: false
-description: "2026 average home insurance cost in every state, from $900 a year in Hawaii to $7,255 in Oklahoma, plus what drives the gap and how to check your premium."
+description: "The average home insurance cost is $2,490 a year. See state figures built from quotes across every ZIP code, and how to check your own premium."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
+slug: "average-home-insurance-cost-by-state"
+faqs:
+  - q: "What is the average home insurance cost by ZIP code?"
+    a: "Premiums are priced by address, so ZIP code matters. The state averages here are medians of quoted rates across every ZIP code in the state, for a sample home with $400,000 dwelling coverage and a $1,000 deductible; the national figure is $2,490 a year. Your ZIP code can land above or below your state's number, so get quotes from at least three insurers for your address."
 ---
 
 The typical U.S. homeowner pays about **$2,490 a year** ($208 a month) for home insurance in 2026, according to NerdWallet's May 2026 rate analysis. Where you live changes that number more than almost anything else. Oklahoma tops the list at $7,255 a year, about eight times Hawaii's $900. Search or sort the table to see where your state falls.

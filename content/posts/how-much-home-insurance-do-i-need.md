@@ -1,8 +1,8 @@
 ---
-title: "Calculate Your Ideal Home Insurance Coverage Today"
+title: "Calculate House Insurance: How Much Coverage You Need"
 date: 2026-05-30T10:57:52.818842+00:00
 draft: false
-description: "Find out how much home insurance you really need to protect your property. Learn about coverage types, key factors, and how to calculate the right amount for yo"
+description: "To calculate house insurance, start with your home's replacement cost, not market value, then add other structures, belongings, loss of use and liability."
 image: "/img/heroes/6761677.jpg"
 categories: ["Coverage Basics"]
 tags: ["coverage limits", "replacement cost", "personal property"]
@@ -19,6 +19,8 @@ faqs:
    a: "Necessary is a strong word. But without one, you're reconstructing your entire life's worth of belongings from memory, usually while stressed and displaced. Insurers don't hand money over on your word: they want documentation. A video walkthrough stored in a fireproof document safe or uploaded to cloud storage takes an hour and changes the entire claims experience. The site may earn a commission."
  - q: "Do I need a separate policy for my home office?"
    a: "Possibly. Standard policies have limited coverage for business equipment kept at home, often $2,500 or less. They generally don't cover business liability on your property. If you work from home, run a side business, or store inventory or business equipment, ask specifically about home office endorsements or whether a separate business owner's policy is appropriate."
+ - q: "How do I calculate house insurance coverage?"
+   a: "Start with Coverage A by getting a replacement cost estimate from an appraiser, your insurer's tool, or a contractor. Then compare detached structures with 10% of that limit, inventory your belongings for Coverage C, estimate rental costs over the rebuild timeline for Coverage D, and set liability at $300,000 minimum. Review the numbers annually."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
