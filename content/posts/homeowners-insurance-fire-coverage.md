@@ -49,7 +49,7 @@ A standard [HO-3 policy](/ho-3-policy-explained/), which is what most American h
 
 **Personal property (Coverage C)** covers your belongings inside the home: furniture, clothing, electronics, appliances you own, artwork. The critical thing here is whether your policy covers personal property at actual cash value or replacement cost value. Actual cash value deducts depreciation, so that five-year-old couch that cost $1,200 might net you $300. Replacement cost value pays you what it actually costs to buy a comparable couch today. That difference matters enormously when you've lost everything.
 
-**Additional living expenses (Coverage D)**, also called loss of use, pays for your temporary housing, meals above your normal food costs, laundry, and other expenses while your home is being repaired or rebuilt. If you're displaced for eight months, Coverage D is what keeps you from choosing between your mortgage and a hotel room.
+**Additional living expenses (Coverage D):** Also called loss of use, pays for your temporary housing, meals above your normal food costs, laundry, and other expenses while your home is being repaired or rebuilt. If you're displaced for eight months, Coverage D is what keeps you from choosing between your mortgage and a hotel room.
 
 You might be wondering if smoke damage gets treated the same as fire damage. It does. Smoke damage from a fire in your home, even if the fire itself was contained to one room, is covered as part of the fire loss. The adjuster will assess both together.
 

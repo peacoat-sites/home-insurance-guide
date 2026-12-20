@@ -50,10 +50,10 @@ The comparison below draws on J.D. Power 2024 Home Insurance Study scores, AM Be
 
 ## Tips for Getting the Best Rate
 
-1. **Bundle home and auto**, most carriers offer 5–20% discounts for combining policies
-2. **Raise your deductible**, increasing from $500 to $1,000 or $2,500 can meaningfully lower your premium
+1. **Bundle home and auto:** Most carriers offer 5–20% discounts for combining policies
+2. **Raise your deductible:** Increasing from $500 to $1,000 or $2,500 can meaningfully lower your premium
 3. **Install monitored security and smoke systems**, often 5–10% discounts
-4. **Ask about loyalty discounts**, some carriers reward long-term customers
-5. **Shop every 2–3 years**, rates change and your best option today may not be best in three years
+4. **Ask about loyalty discounts:** Some carriers reward long-term customers
+5. **Shop every 2–3 years:** Rates change and your best option today may not be best in three years
 
 To estimate how much dwelling coverage you should carry before you shop, try our [home replacement cost calculator](/home-replacement-cost-calculator/).

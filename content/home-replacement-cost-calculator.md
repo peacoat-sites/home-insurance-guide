@@ -22,10 +22,10 @@ Your land is never insured under a standard homeowners policy. A fire that destr
 
 Rebuilding a home after a disaster is consistently more expensive than building an equivalent new-construction home on a clean lot. Reasons include:
 
-- **Debris removal costs**, hauling away the wreckage before construction can begin
-- **Code upgrades**, local building codes often require upgrades to current standards (electrical, plumbing, energy efficiency) when a home is rebuilt
-- **Inflation**, construction costs have risen sharply in recent years; a cost estimate from five years ago is likely too low
-- **Post-disaster demand**, labor and material prices spike after regional disasters when every homeowner on the block needs the same contractors
+- **Debris removal costs:** Hauling away the wreckage before construction can begin
+- **Code upgrades:** Local building codes often require upgrades to current standards (electrical, plumbing, energy efficiency) when a home is rebuilt
+- **Inflation:** Construction costs have risen sharply in recent years; a cost estimate from five years ago is likely too low
+- **Post-disaster demand:** Labor and material prices spike after regional disasters when every homeowner on the block needs the same contractors
 
 For these reasons, most insurance professionals recommend adding a **20% buffer** on top of your raw replacement cost estimate. Some insurers offer extended replacement cost or guaranteed replacement cost endorsements that automatically cover overages.
 
@@ -48,9 +48,9 @@ The **monthly premium estimate** is extremely rough, it reflects a national aver
 You should revisit your dwelling coverage limit:
 
 - **Every 2–3 years** as a routine check
-- **After major renovations**, a kitchen remodel or addition can significantly increase replacement cost
+- **After major renovations:** A kitchen remodel or addition can significantly increase replacement cost
 - **After significant local construction cost increases**, if lumber prices or labor wages spike in your area, your existing limit may fall short
-- **When switching insurers**, use the comparison as a negotiating point
+- **When switching insurers:** Use the comparison as a negotiating point
 
 For the most accurate figure, ask your insurance company to run a replacement cost estimator (tools like CoreLogic or Marshall & Swift are industry standard), or hire a licensed appraiser who specializes in insurance valuations.
 

@@ -47,7 +47,7 @@ Home and renters insurance are built on the same three pillars: personal propert
 
 **[Liability protection](/home-insurance-liability-coverage/)** works almost identically in both. A guest slips on your icy front steps and sues. Your dog bites a neighbor. Liability coverage pays for legal defense and judgments up to your policy limit. Homeowners typically have higher default limits, but renters can and should buy comparable amounts.
 
-**Additional living expenses**, sometimes called loss of use coverage, pays for hotel stays and meals if your home becomes uninhabitable due to a covered loss. Renters get this too. A fire forces you out of your apartment for three months? Your renters policy covers temporary housing.
+**Additional living expenses:** Sometimes called loss of use coverage, pays for hotel stays and meals if your home becomes uninhabitable due to a covered loss. Renters get this too. A fire forces you out of your apartment for three months? Your renters policy covers temporary housing.
 
 The biggest divergence is **dwelling coverage**. Homeowners have it; renters don't need it. [Dwelling coverage](/home-insurance-dwelling-coverage/) rebuilds the actual house. For homeowners, it needs to reflect the full replacement cost of the structure, not the market value of the property. A lot of people mix those up.
 
