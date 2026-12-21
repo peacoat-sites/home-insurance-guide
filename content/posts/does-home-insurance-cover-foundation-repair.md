@@ -1,9 +1,9 @@
 ---
 title: "Does Home Insurance Cover Foundation Repair? When It Applies"
 date: 2026-07-16T11:24:00.543181+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "Home insurance usually does not cover foundation repair. Coverage applies only to sudden damage, while flood and earthquake need separate policies."
+description: "Home insurance usually won't cover foundation repair. A sudden burst pipe or fire may qualify; flood and earthquake need separate policies."
 image: "/img/heroes/30395714.jpg"
 categories: ["Coverage Basics"]
 tags: ["policy forms", "flood insurance", "earthquake"]
@@ -24,6 +24,8 @@ faqs:
     a: "Not in the traditional sense. There's no standalone 'foundation insurance' product on the mass market. Some home warranty companies offer structural coverage as an add-on, but read the fine print: most exclude pre-existing conditions and have payout caps that won't cover serious repairs. Service line coverage, available as a policy endorsement from many insurers, covers underground utility lines and can sometimes be stretched to cover pipe-related foundation events."
   - q: "Should I hire a public adjuster for a foundation claim?"
     a: "If your claim is over $15,000 and you've received a denial or a lowball offer, yes, it is usually worth hiring one. Public adjusters typically charge 10-15% of the claim settlement, but they know how to build the documentation and argue ensuing loss provisions in ways that most homeowners can't. Before you sign, confirm the adjuster is licensed in your state, ask for the fee in writing, and ask whether they have handled foundation or earth movement denials specifically. For example, on a hypothetical $40,000 settlement, a 10% fee would be $4,000, so the extra recovery needs to exceed that amount to make hiring one worthwhile."
+  - q: "Does home insurance cover foundation settling?"
+    a: "Generally no. Settling, shrinkage, bulging, and expansion are explicitly excluded in standard HO-3 policies, and insurers typically deny these claims as earth movement or gradual deterioration."
 ---
 
 **Usually no. Standard home insurance does not cover foundation repair, because policies exclude earth movement, settling, and gradual cracking.** Coverage can apply when a sudden, accidental event causes the damage, such as a burst pipe, fire, or vehicle impact. Flood and earthquake damage require separate policies.
@@ -55,6 +57,26 @@ For example, if a homeowner discovers a burst supply line under her slab after n
 **Vehicle or aircraft impact.** A car drives into your garage and damages a load-bearing wall that transfers stress to the foundation. Covered under most policies. Bizarre, but it's in the forms.
 
 **Collapse.** This one's worth reading carefully. Many policies include a "collapse" provision that covers sudden structural failure caused by specific perils: hidden insect damage, weight of ice or snow, certain construction defects. The definition of "collapse" matters enormously here. Some policies require the structure to actually fall down. Others define collapse as "substantial structural impairment." Get the definition in writing before you assume you're covered.
+
+## Does homeowners insurance cover foundation problems? Covered vs. not covered
+
+Homeowners insurance usually does not cover foundation problems. It may pay only when a sudden, accidental event causes the damage, and even then the foundation repair itself is often the hardest part to get paid.
+
+| Situation | Usually covered? |
+|---|---|
+| Settling, shrinkage, or soil expansion | No, excluded |
+| Gradual cracking or wear and tear | No, treated as gradual deterioration |
+| Earth movement, even without an earthquake | No, near-universal exclusion |
+| Flood-driven damage | No, needs NFIP or private flood insurance |
+| Earthquake damage | No, needs separate earthquake insurance |
+| Burst pipe that suddenly undermines the foundation | Possibly, with a plumber's report and a structural engineer's assessment |
+| Fire or explosion damaging structural elements | Typically yes, under fire coverage |
+| Vehicle impact to a load-bearing wall | Covered under most policies |
+| Collapse from a listed peril | Depends on how the policy defines collapse |
+
+The ensuing loss clause is the other exception to check. If an excluded cause, such as earth movement, leads to a covered peril like a gas line break, the resulting damage may be paid even though the foundation repair itself is not.
+
+The deciding factor is timing. Insurers look at when the damage started, not when it was discovered, so a documented sudden event is what separates a paid claim from a denial.
 
 ## The Flood and Earthquake Problem
 

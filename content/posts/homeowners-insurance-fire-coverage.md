@@ -2,7 +2,7 @@
 title: "Does Homeowners Insurance Cover Fire Damage?"
 date: 2026-05-23T03:32:50.529878+00:00
 draft: false
-description: "Learn what homeowners insurance fire coverage includes, what it excludes, and how to ensure your home and belongings are fully protected after a fire."
+description: "Yes, homeowners insurance typically covers fire and smoke damage. See what is covered, what is excluded, and the gaps that can reduce a fire claim."
 image: "/img/heroes/11490333.jpg"
 categories: ["Coverage Basics"]
 tags: ["claims", "personal property", "coverage limits"]
@@ -19,15 +19,30 @@ faqs:
    a: "Generally no. Negligence on your part does not void fire coverage. Homeowners insurance is explicitly designed to cover accidental and negligent fires. The exceptions are intentional acts, fraud, or exclusions specifically named in your policy. An adjuster will ask how the fire started, but an honest accidental cause is not grounds for denial."
  - q: "Should I hire a public adjuster after a major fire loss?"
    a: "For significant losses, many people find a public adjuster valuable. They work for you, not the insurer, and handle documentation, estimation, and negotiation on your behalf. They typically charge 10 to 15 percent of the final settlement. That cost can be worth it on a complex total-loss claim. Be cautious of anyone who approaches you unsolicited at your property in the days after a fire. Legitimate public adjusters exist, but so do opportunists. Verify their license through your state's insurance department before signing anything."
+ - q: "Does homeowners insurance cover wildfires?"
+   a: "A standard HO-3 policy may still cover wildfire damage, but in high-risk areas some insurers have stopped writing new policies or have issued non-renewals. If that happens, a state FAIR Plan may be a backup, usually with narrower coverage at higher cost. Contact your state insurance department before your policy lapses."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 You just watched the news coverage of a house fire three blocks away, or maybe you smelled smoke last night and it got you thinking. Or perhaps you're sitting down to renew your policy and you're staring at a declarations page that might as well be written in a foreign language. Whatever brought you here, you're asking the right question at the right time: does my homeowners insurance actually cover fire damage, and what does that really mean in practice? The answer is mostly yes, but the word "mostly" is doing a lot of heavy lifting in that sentence, and that's exactly what needs unpacking.
 
 ---
+
+## Does homeowners insurance cover fire?
+
+Yes. A standard homeowners policy covers fire and smoke damage, and it usually pays under several parts of the policy at once. Most American homeowners carry an HO-3 policy, which covers fire in four main areas:
+
+- **Dwelling (Coverage A):** repairs or rebuilds the structure, including walls, roof, flooring, built-in appliances, and an attached garage.
+- **Other structures (Coverage B):** detached garages, fences, sheds, and gazebos, typically limited to 10% of the dwelling limit.
+- **Personal property (Coverage C):** furniture, clothing, electronics, and artwork, paid at either actual cash value or replacement cost value.
+- **Additional living expenses (Coverage D):** temporary housing, extra meal costs, and laundry while the home is repaired or rebuilt.
+
+Smoke damage is treated as part of the fire loss, even if the flames stayed in one room.
+
+Coverage has limits, though. Fire claims can be denied or reduced for intentional fires, homes left vacant for 30 to 60 consecutive days, and belongings above sublimits (jewelry is often capped at $1,500). The biggest gap is an underinsured dwelling limit: if rebuilding costs $480,000 and the limit is $350,000, the shortfall is $130,000. Policy wording varies, so check the declarations page or ask a licensed agent.
 
 ## What Fire Coverage Actually Includes (And What You Assume It Does)
 

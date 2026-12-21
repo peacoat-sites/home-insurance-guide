@@ -2,7 +2,7 @@
 title: "Does Your Home Insurance Cover Flood Damage?"
 date: 2026-05-18T21:04:54.471287+00:00
 draft: false
-description: "Protect your home from flood damage. Learn about flood insurance coverage, what's included, costs, and how to choose the right policy for your property."
+description: "No. Standard homeowners insurance excludes flood damage. Learn what water damage is covered, what isn't, and how NFIP or private flood policies fill the gap."
 image: "/img/heroes/32782556.jpg"
 categories: ["Special Coverage"]
 tags: ["flood insurance", "water damage"]
@@ -19,13 +19,28 @@ faqs:
    a: "Lenders only require flood insurance for federally backed mortgages on properties in high-risk Special Flood Hazard Areas. If you're in a lower-risk zone or you own your home outright, it's optional. That doesn't mean you don't need it. Given that a substantial percentage of flood claims come from outside mapped high-risk zones, voluntarily carrying coverage is worth the cost for many homeowners."
  - q: "What's the single biggest mistake homeowners make with flood coverage?"
    a: "Waiting too long to buy it is a common mistake. People who live in flood-prone areas often know they should have coverage, keep meaning to get around to it, and then a weather event arrives. With a standard 30-day waiting period on NFIP policies, deciding to buy this week in response to a forecast storm often means you're already too late. Buy it on a day when nothing threatening is on the horizon and you won't be scrambling."
+ - q: "Is flood damage normally covered in a homeowners insurance policy?"
+   a: "No. Flood damage is normally excluded from standard homeowners policies, and about 90% of them explicitly exclude it. Coverage requires a separate flood policy from the NFIP or a private insurer."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2026-12-21T16:00:00Z
 ---
 Your basement fills with two feet of water after a heavy rainstorm. You call your insurance company, relieved that you've been paying your homeowners premium for years. Then comes the gut punch: "I'm sorry, but flood damage isn't covered under your policy." That call happens thousands of times every year. Flood exclusions are one of the most consistently misunderstood gaps in residential insurance, and they catch good, responsible homeowners completely off guard.
+
+## Does homeowners insurance cover flood damage?
+
+No, a standard homeowners policy does not cover flood damage. Flood is normally listed in the excluded perils, so a separate flood policy is needed, either through the National Flood Insurance Program (NFIP) or a private insurer.
+
+The key test is where the water comes from:
+
+- **Usually covered:** water from a burst pipe inside the house, or rain that gets in after a covered peril such as roof damage.
+- **Usually excluded:** water that enters from outside, flowing over land and through the foundation or doors, including storm surge and heavy rain runoff.
+
+The article notes that about 90% of homeowners policies explicitly exclude flood, and only 1 in 25 homeowners carry separate flood insurance. Flood damage is concentrated and catastrophic, which is why insurers historically could not price it sustainably and why the NFIP was created in 1968.
+
+Flood coverage is also not limited to high-risk zones. About 40% of NFIP flood claims come from properties outside high-risk flood zones. A homeowners insurer should still be called after any water damage, because some portions of a claim may fall under a covered peril and the adjuster has to evaluate it.
 
 ## Why Standard Homeowners Insurance Doesn't Cover Floods
 
