@@ -36,11 +36,11 @@ The agent vs. broker distinction sounds like insider jargon. It's not. It's the 
 
 ## Who an Agent Is Actually Working For
 
-Here's where I'd push back on what most people assume. "Agent" is a legal term, and it means the person is acting on behalf of a principal. In insurance, that principal is typically the insurance company, not you.
+Here is where a common assumption deserves pushback. "Agent" is a legal term, and it means the person is acting on behalf of a principal. In insurance, that principal is typically the insurance company, not you.
 
 There are two flavors of agents. Captive agents work exclusively for one carrier. Think of the person at a neighborhood office with a single insurer's logo on the window. They can only quote you that company's products. If that company's homeowner policy has a gap you need filled, the captive agent can't send you somewhere else. They're not permitted to. Independent agents, by contrast, have contracts with multiple insurers, sometimes as many as 15 or 20, and can shop your risk among those carriers. They still represent those insurers in the transaction, but having options means they can at least find a better product fit.
 
-What most people don't realize is that both types of agents are compensated by commissions from the insurer, typically 8-15% of the premium, depending on the carrier and the state. That commission structure isn't inherently bad, but it does mean that when an agent is choosing between two policies that both "work" for you, the one with the higher commission might edge out the one that's a better deal. I'm not accusing agents of being dishonest. I'm saying the incentive exists, and you should know it's there.
+What most people don't realize is that both types of agents are compensated by commissions from the insurer, typically 8-15% of the premium, depending on the carrier and the state. That commission structure isn't inherently bad, but it does mean that when an agent is choosing between two policies that both "work" for you, the one with the higher commission might edge out the one that's a better deal. This is not an accusation that agents are dishonest. The point is that the incentive exists, and it helps to know it's there.
 
 ## What a Broker Does Differently
 

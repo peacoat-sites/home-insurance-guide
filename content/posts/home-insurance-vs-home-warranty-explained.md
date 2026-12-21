@@ -106,7 +106,7 @@ A home warranty is more likely to be worth it if:
 
 1. **Your home's major systems are old.** An HVAC system over 10 years old or a water heater over 8 years old is approaching the end of its expected life. A warranty can offset replacement costs, though check plan limits carefully, since some cap payouts at amounts lower than actual replacement costs.
 
-2. **You don't have a robust emergency fund.** If a $3,500 furnace replacement would genuinely strain your finances, a warranty offers predictability. You know your exposure is the service fee, not the full repair bill.
+2. **You don't have a robust emergency fund.** If a $3,500 furnace replacement would strain your finances, a warranty offers predictability. You know your exposure is the service fee, not the full repair bill.
 
 3. **You're buying an older home.** New construction often comes with a builder's warranty on systems and appliances for one to two years. But an older home with original systems is a different calculation.
 

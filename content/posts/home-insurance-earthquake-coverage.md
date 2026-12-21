@@ -89,7 +89,7 @@ To figure out what coverage levels you actually need, use a [home insurance calc
 
 ## Where You Live Determines Almost Everything
 
-Seismic risk in the United States is not evenly distributed. California gets most of the headlines, and the risk there is genuinely severe. The California Earthquake Authority (CEA) is a publicly managed insurance program that provides the majority of residential earthquake policies sold in that state. If you're a California homeowner, the CEA is likely your primary option, and its policy structure, deductibles, and exclusions deserve careful attention.
+Seismic risk in the United States is not evenly distributed. California gets most of the headlines, and the risk there is severe. The California Earthquake Authority (CEA) is a publicly managed insurance program that provides the majority of residential earthquake policies sold in that state. If you're a California homeowner, the CEA is likely your primary option, and its policy structure, deductibles, and exclusions deserve careful attention.
 
 But California isn't the only high-risk zone. The New Madrid Seismic Zone runs through Missouri, Arkansas, Tennessee, Kentucky, and Illinois, and it has produced some of the largest earthquakes in recorded North American history. The Pacific Northwest, including Oregon and Washington, faces a Cascadia Subduction Zone risk that scientists describe as potentially catastrophic. South Carolina, Nevada, Utah, and Alaska all carry significant seismic exposure.
 

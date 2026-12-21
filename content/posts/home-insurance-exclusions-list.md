@@ -28,7 +28,7 @@ faqs:
 
 Most homeowners read their policy once, file it in a drawer, and assume they're covered. They're not wrong about the basics. But the gap between what they think they have and what they actually have? That gap is where adjusters and insurance professionals regularly see the worst surprises: people who've just had the worst week of their year and are about to have a worse conversation.
 
-The exclusions section of a standard HO-3 policy is not a footnote. It's closer to half the document, and it's written in language designed to be technically clear while remaining practically opaque to anyone who didn't go to law school. Let me fix that.
+The exclusions section of a standard HO-3 policy is not a footnote. It's closer to half the document, and it's written in language designed to be technically clear while remaining practically opaque to anyone who didn't go to law school. The explanation below puts it in plain language.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Standard HO-3 policies exclude floods, earthquakes, sewer backup, and gradual damage, all four require separate coverage or endorsements.</li><li>Mold claims are routinely denied if the insurer can show the source was a long-term, unaddressed leak rather than sudden water damage.</li><li>"Ordinance or law" exclusions can leave you paying tens of thousands in code-upgrade costs after a covered loss.</li><li>Home-based business equipment is typically capped at $2,500 under standard policies, often a fraction of its actual replacement cost.</li><li>Reviewing your declarations page annually, not just at purchase, is the only way to catch coverage that's drifted out of sync with your actual risk.</li></ul></div>
 

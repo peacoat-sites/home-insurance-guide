@@ -52,7 +52,7 @@ The type of claim matters enormously. Weather-related claims, like wind damage f
 
 Frequency matters even more than size. One significant claim often has less impact than two small ones in three years. Claim frequency can indicate elevated ongoing risk to an insurer, which can result in non-renewal even for smaller claims.
 
-If you want to understand exactly how increases are calculated and what thresholds to watch, our [home insurance coverage limits guide](/home-insurance-coverage-calculator/) breaks down the underwriting logic in a way that's genuinely useful for planning.
+If you want to understand exactly how increases are calculated and what thresholds to watch, the [home insurance coverage limits guide](/home-insurance-coverage-calculator/) breaks down the underwriting logic in a way that's useful for planning.
 
 ## Non-Renewal vs. Cancellation: Know the Difference
 
@@ -86,7 +86,7 @@ If your claim history is making it difficult to find standard market coverage, a
 
 ## What to Think About Before Filing Your Next Claim
 
-This is the part I wish more people understood before they pick up the phone. Filing a claim is not always the right move, even when you have a legitimate loss.
+This is the part more people should understand before they pick up the phone. Filing a claim is not always the right move, even when there is a legitimate loss.
 
 Consider your deductible. If your deductible is $2,500 and the repair costs $3,100, you're collecting $600 from your insurer. That might trigger a surcharge worth far more than $600 over the next three to five years. In that scenario, paying out of pocket is almost certainly smarter.
 

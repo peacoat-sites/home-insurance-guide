@@ -25,7 +25,7 @@ faqs:
     a: "Always try the private market first. The Beach Plan exists as an insurer of last resort, and its rates are typically higher than private alternatives for comparable coverage. If private carriers will write wind coverage for your property, that's usually the better option financially. If they won't, which is increasingly common on the barrier islands, the Beach Plan is your backstop, not your first call."
 ---
 
-North Carolina homeowners face a genuinely complicated insurance market right now. Coastal exposure, hail-prone piedmont counties, and a state wind pool that covers some properties but not others mean that what counts as "good" coverage here depends heavily on your zip code. The short answer: there's no single best insurer for everyone in NC, but there are specific features, exclusions, and regional quirks you need to understand before signing anything.
+North Carolina homeowners face a complicated insurance market right now. Coastal exposure, hail-prone piedmont counties, and a state wind pool that covers some properties but not others mean that what counts as "good" coverage here depends heavily on your zip code. The short answer: there's no single best insurer for everyone in NC, but there are specific features, exclusions, and regional quirks to understand before signing anything.
 
 The state's insurance environment has tightened considerably. After years of above-average hurricane and severe weather losses, some carriers have restricted new business in coastal counties or raised wind deductibles significantly. Shoppers who compare only premium price are setting themselves up for a nasty surprise at claim time.
 

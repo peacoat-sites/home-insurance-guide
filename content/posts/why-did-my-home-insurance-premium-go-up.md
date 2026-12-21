@@ -30,7 +30,7 @@ Your renewal notice arrives in the mail, and the new premium is $340 higher than
 
 Welcome to the part of homeowner insurance that companies prefer you don't examine too closely.
 
-Premiums routinely climb for reasons that have nothing to do with the individual homeowner's risk. The industry has a talent for making systemic cost-shifting look like personal accountability. Some premium increases are legitimate and genuinely reflect your changed risk profile. Others are just the insurer passing along business losses from across the country, or across the state, and hoping you won't push back or shop around. Knowing which is which is the only way to respond intelligently.
+Premiums routinely climb for reasons that have nothing to do with the individual homeowner's risk. The industry has a talent for making systemic cost-shifting look like personal accountability. Some premium increases are legitimate and reflect your changed risk profile. Others are just the insurer passing along business losses from across the country, or across the state, and hoping you won't push back or shop around. Knowing which is which is the only way to respond intelligently.
 
 ## The Real Drivers Behind Rising Premiums
 
@@ -75,7 +75,7 @@ Florida's number there is not a typo. Several major carriers have exited that ma
 
 ## Three Real Scenarios
 
-I want to walk through what this actually looks like in practice, because the abstract gets slippery fast.
+It helps to walk through what this actually looks like in practice, because the abstract gets slippery fast.
 
 **Scenario 1:** For example, consider a homeowner in suburban Denver with no claims, solid credit, and a house built in 2004 whose premium jumps $280 in one year. The insurer's catastrophe model may have updated, reclassifying the county as elevated hail risk after several consecutive damaging hail years, while the dwelling coverage limit was also auto-adjusted upward to reflect reconstruction cost inflation. Both factors could combine to drive the increase, and shopping three competitors might reveal one offering equivalent coverage for $190 less.
 

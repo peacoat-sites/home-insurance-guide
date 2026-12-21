@@ -62,11 +62,11 @@ Perils-based policies (and most HO-3s are "open perils" for the dwelling but "na
 
 Flooding is also excluded under a standard homeowner policy, full stop. If your fence washes away in a flash flood, you need a separate NFIP flood policy or private flood insurance.
 
-One more thing: neighbor situations. If your neighbor's tree falls on your fence, assume the neighbor isn't responsible. That's the general rule, unless you can prove negligence (meaning you told them in writing the tree was dead or diseased and they ignored it). In most cases, you'd file with your own insurer and pay your deductible. Whether your insurer then pursues the neighbor's liability coverage is their problem, not yours. I know that feels backwards.
+One more thing: neighbor situations. If your neighbor's tree falls on your fence, assume the neighbor isn't responsible. That's the general rule, unless you can prove negligence (meaning you told them in writing the tree was dead or diseased and they ignored it). In most cases, you'd file with your own insurer and pay your deductible. Whether your insurer then pursues the neighbor's liability coverage is their problem, not yours. This can feel backwards.
 
 ## The Actual Gaps You Need to Watch For
 
-Let me be direct: the coverage gaps around fences are worse than most people expect, and the insurance industry has no incentive to advertise them.
+To be direct: the coverage gaps around fences are worse than most people expect, and the insurance industry has no incentive to advertise them.
 
 **The deductible problem.** If your fence takes $1,800 in wind damage and you have a $2,000 deductible, you're paying out of pocket regardless of your coverage limits. Fences are one of those claims where the math often doesn't justify filing, because even if you're covered, the claim can affect your rates for years. A reasonable rule of thumb is to think hard before filing anything under about $3,000 to $4,000 in damage. That range shifts depending on your state and insurer, but the principle holds. Before you decide, get a repair estimate and ask your agent how a claim could affect your renewal.
 

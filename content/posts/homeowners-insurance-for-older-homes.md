@@ -27,7 +27,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 You buy a charming 1920s Craftsman bungalow, fall in love with the original hardwood floors and built-in cabinetry, and then your insurance renewal notice arrives with a premium that makes your stomach drop. Or worse: you file a claim after a pipe bursts and discover your policy pays only a fraction of the actual repair cost because of something buried in the fine print called "actual cash value." This is one of the most common and painful surprises in the claims process, and it hits older home owners especially hard.
 
-Homes built before 1980 present a genuinely different risk profile than new construction. The materials are different, the systems are different, and the way insurers price and limit coverage reflects that. Understanding those differences before you buy or renew a policy can save you thousands of dollars and a lot of heartbreak.
+Homes built before 1980 present a different risk profile than new construction. The materials are different, the systems are different, and the way insurers price and limit coverage reflects that. Understanding those differences before you buy or renew a policy can save you thousands of dollars and a lot of heartbreak.
 
 ---
 
@@ -79,7 +79,7 @@ This is the single most important coverage concept for owners of older homes, an
 
 **Actual cash value (ACV)** pays replacement cost minus depreciation. For a 30-year-old roof or a vintage heating system, depreciation can be enormous. The insurer determines both the replacement cost and the depreciation percentage, and you often have limited ability to argue the numbers.
 
-The problem for older home owners is that replacement cost coverage can be expensive and hard to get, for exactly the reason it's valuable: these homes genuinely cost more to repair properly. Some insurers offer a middle option called "[extended replacement cost](/home-insurance-extended-replacement-cost/)" or "guaranteed replacement cost," which adds a buffer, usually 20 to 50 percent, above your policy's dwelling limit. For an older home with hard-to-source materials, that buffer can be the difference between a full rebuild and a check that leaves you short.
+The problem for older home owners is that replacement cost coverage can be expensive and hard to get, for exactly the reason it's valuable: these homes cost more to repair properly. Some insurers offer a middle option called "[extended replacement cost](/home-insurance-extended-replacement-cost/)" or "guaranteed replacement cost," which adds a buffer, usually 20 to 50 percent, above your policy's dwelling limit. For an older home with hard-to-source materials, that buffer can be the difference between a full rebuild and a check that leaves you short.
 
 Ask your agent these directly:
 
@@ -119,7 +119,7 @@ Use this before signing anything. If you can't answer a question, that's a red f
 
 ---
 
-Owning an older home is genuinely different from owning new construction, and your insurance strategy needs to reflect that. The coverage gaps are real, the exclusions are real, and the consequences of getting it wrong show up at the worst possible moment. Take the time to read your policy, ask hard questions, and if you're unsure whether your coverage is adequate, consider a consultation with an independent insurance agent who specializes in older or historic properties. It's the kind of investment that costs almost nothing upfront and can make an enormous difference when you actually need it.
+Owning an older home is different from owning new construction, and your insurance strategy needs to reflect that. The coverage gaps are real, the exclusions are real, and the consequences of getting it wrong show up at the worst possible moment. Take the time to read your policy, ask hard questions, and if you're unsure whether your coverage is adequate, consider a consultation with an independent insurance agent who specializes in older or historic properties. It's the kind of investment that costs almost nothing upfront and can make an enormous difference when you actually need it.
 
 ## Sources
 

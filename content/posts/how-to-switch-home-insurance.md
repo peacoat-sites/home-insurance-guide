@@ -68,7 +68,7 @@ Start by gathering your current policy details:
 
 Every insurer you apply to will pull a C.L.U.E. report, which shows your claims on the property. You can request your own free C.L.U.E. report through LexisNexis, and it's smart to review it before shopping so there are no surprises. Errors on C.L.U.E. reports happen, and an incorrect claims history can raise your quotes artificially.
 
-Next, document your home's current condition. Photos, a rough inventory of high-value items, details about recent upgrades like a new roof or updated electrical panel. These protect you if you ever need to file a claim. A simple home inventory app, whether that's a dedicated tool like Encircle or even a systematic walkthrough video saved to cloud storage, is invaluable. Keeping a backup of your documents in a [fireproof document safe](https://www.amazon.com/s?k=fireproof+document+safe&tag=contentportfo-20) (affiliate link) is something I recommend to everyone, not just people switching policies.
+Next, document your home's current condition. Photos, a rough inventory of high-value items, details about recent upgrades like a new roof or updated electrical panel. These protect you if you ever need to file a claim. A simple home inventory app, whether that's a dedicated tool like Encircle or even a systematic walkthrough video saved to cloud storage, is invaluable. Keeping a backup of your documents in a [fireproof document safe](https://www.amazon.com/s?k=fireproof+document+safe&tag=contentportfo-20) (affiliate link) is a good practice for everyone, not just people switching policies.
 
 ## How to Shop and Compare Quotes the Right Way
 
@@ -113,9 +113,9 @@ If switching mid-term (before your renewal), this same process applies. There's 
 
 Switching home insurance is simple, but a few avoidable errors can turn a smooth process into a headache.
 
-**Cancelling before your new policy is active.** I've already said this, but it's the single most common mistake and the most consequential. Always confirm your new policy is bound before initiating cancellation.
+**Cancelling before your new policy is active.** This point bears repeating, because it is the single most common mistake and the most consequential. Always confirm your new policy is bound before initiating cancellation.
 
-**Chasing the cheapest option without checking coverage.** There are genuinely competitive policies available, and looking for [cheap homeowners insurance](/how-to-lower-homeowners-insurance-cost/) isn't inherently wrong. But cheap policies sometimes get there by lowering liability limits, removing loss-of-use coverage, or using actual cash value instead of replacement cost. Know what you're giving up before you decide it's worth it.
+**Chasing the cheapest option without checking coverage.** There are competitive policies available, and looking for [cheap homeowners insurance](/how-to-lower-homeowners-insurance-cost/) isn't inherently wrong. But cheap policies sometimes get there by lowering liability limits, removing loss-of-use coverage, or using actual cash value instead of replacement cost. Know what you're giving up before you decide it's worth it.
 
 **Forgetting to cancel autopay.** If your old premium is charged automatically to a card or bank account rather than through escrow, cancel that payment method after your policy ends. You don't want to pay two months of premiums.
 

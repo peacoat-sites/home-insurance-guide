@@ -85,7 +85,7 @@ A calculator is only as accurate as what you feed it. Garbage in, garbage out.
 | Flood coverage | Water damage from flooding | Not covered; requires separate policy |
 | Earthquake coverage | Seismic damage | Not covered; requires separate policy |
 
-This is where I need you to pay close attention, because this is where claims go sideways.
+This is where close attention matters, because this is where claims go sideways.
 
 **Code upgrade costs.** When your home is rebuilt after a loss, local building codes may require upgrades that didn't exist when the house was originally built. Wider doorways, upgraded electrical panels, hurricane strapping, fire-resistant materials. These upgrades aren't optional, and they aren't free. Standard policies without an "ordinance or law" endorsement don't automatically pay for them. The Insurance Information Institute at [iii.org](https://www.iii.org/) specifically flags ordinance or law coverage as one of the most commonly overlooked endorsements homeowners need, especially in homes built before the 1990s.
 

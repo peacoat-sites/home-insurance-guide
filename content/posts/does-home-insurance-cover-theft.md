@@ -58,7 +58,7 @@ As of July 2026, the most common sub-limits look like this:
 
 For example, consider a homeowner whose engagement ring was stolen during a break-in. She had $80,000 in personal property coverage and assumed the ring was covered. The payout she received: $1,500. The ring was worth $9,200. She had no scheduled rider. This is not an edge case.
 
-The fix is a [scheduled personal property](/home-insurance-fine-art-coverage/) endorsement, sometimes called a "floater." You list each high-value item separately, provide an appraisal, and insure it for its actual value. The cost is genuinely low, often $15 to $30 per year per $1,000 of value, sometimes with no deductible on claims. For a $9,000 ring, you're looking at roughly $135 to $270 a year to close that gap completely.
+The fix is a [scheduled personal property](/home-insurance-fine-art-coverage/) endorsement, sometimes called a "floater." You list each high-value item separately, provide an appraisal, and insure it for its actual value. The cost is low, often $15 to $30 per year per $1,000 of value, sometimes with no deductible on claims. For a $9,000 ring, the cost is roughly $135 to $270 a year to close that gap completely.
 
 ## ACV vs. Replacement Cost: The Depreciation Problem
 
@@ -94,7 +94,7 @@ Adjuster notes about how organized the documentation is can influence settlement
 
 ## What's Specifically Excluded
 
-A few scenarios genuinely surprise policyholders:
+A few scenarios surprise policyholders:
 
 **Theft by someone you invited in.** A contractor who pockets your watch, a babysitter who walks off with your iPad. If there's no forced entry, insurers scrutinize these claims harder, and some explicitly exclude theft "by persons lawfully on the premises." Read your policy language carefully here.
 

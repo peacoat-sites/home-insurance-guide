@@ -23,16 +23,16 @@ faqs:
   - q: "What is a 'reservation of rights' letter, and should I be worried if I get one?"
     a: "A reservation of rights letter means the insurer is investigating your claim but reserving the right to deny coverage later. It's not a denial, but it's a signal that they see a potential coverage issue. If you get one, take it seriously: document everything, and consider consulting an attorney so you know where you stand."
   - q: "Will fighting a denied claim raise my insurance rates?"
-    a: "Filing claims can affect your rates, but contesting a denial is not the same as filing a new claim. If you're disputing an existing claim, you're not triggering a new incident on your record. That said, once a claim is on your loss history, it's there regardless of how it resolves, which is a genuinely unfair reality of how loss reporting works."
+    a: "Filing claims can affect your rates, but contesting a denial is not the same as filing a new claim. If you're disputing an existing claim, you're not triggering a new incident on your record. That said, once a claim is on your loss history, it's there regardless of how it resolves, which is an unfair reality of how loss reporting works."
 ---
 
-Many policyholders are genuinely shocked when a claim is denied. The first reaction is usually confusion, not anger. You paid premiums for years, something terrible happened to your home, and now the insurer is saying no. That confusion can turn into panic, and sometimes into a resignation that costs people thousands of dollars they were actually owed.
+Many policyholders are shocked when a claim is denied. The first reaction is usually confusion, not anger. You paid premiums for years, something terrible happened to your home, and now the insurer is saying no. That confusion can turn into panic, and sometimes into a resignation that costs people thousands of dollars they were actually owed.
 
 Here is the most important thing to know: a denial is not the end. It is frequently the beginning of a negotiation that the insurer is counting on you not to know how to have.
 
 ## What the Denial Letter Is Actually Telling You
 
-Read it again. Slowly. I mean this literally, because most people scan the letter, see the word "denied," and stop reading. The specific language in that letter is your roadmap.
+Read it again. Slowly. This is meant literally, because most people scan the letter, see the word "denied," and stop reading. The specific language in that letter is your roadmap.
 
 Insurers are required by state law to give you a written reason for every denial. The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) has model regulations on this, and virtually every state has adopted some version of them. That means the letter can't just say "claim denied." It has to cite a policy provision, an exclusion, or a factual finding. That cited reason is the thing you're going to challenge.
 
@@ -42,7 +42,7 @@ Cause-of-loss disputes are among the most common denial fights, and they are whe
 
 ## The First 48 Hours After You Get That Letter
 
-Don't call and yell. I know it's tempting. It accomplishes nothing, and it can actually complicate things if the call is recorded and you say something that later gets characterized as an admission.
+Don't call and yell. It's tempting, but it accomplishes nothing, and it can actually complicate things if the call is recorded and you say something that later gets characterized as an admission.
 
 Do this instead:
 
@@ -90,7 +90,7 @@ The question most people ask is how long all of this will take. Here is a rough 
 
 ## Filing a Complaint With Your State Insurance Department
 
-I can't tell you how underused this tool is. Most policyholders don't know it exists, or assume it won't do anything. They're wrong.
+This tool is widely underused. Most policyholders don't know it exists, or assume it won't do anything. They're wrong.
 
 Your state insurance department is the regulatory body that licenses your insurer and can sanction them. When you file a complaint, the insurer is required to formally respond. Not just to you. To a regulator. That changes the dynamic considerably.
 

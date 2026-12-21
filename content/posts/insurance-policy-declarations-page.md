@@ -76,7 +76,7 @@ Flood. Earthquake. Sewer backup. Mold in most cases.
 
 These exclusions won't jump out at you on the declarations page because the declarations page lists what IS covered, not what isn't. The absence is the message. If you live in a flood-prone area and you're scanning your declarations page for the word "flood" and you don't see it, that's not an oversight. It's not covered. Flood insurance is a separate policy, usually through the National Flood Insurance Program or a private carrier.
 
-The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) publishes consumer guides that are genuinely useful for understanding what standard homeowner policies do and don't cover. Worth bookmarking.
+The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) publishes consumer guides that are useful for understanding what standard homeowner policies do and don't cover. Worth bookmarking.
 
 Many homeowners assume their declarations page covers jewelry, art, or firearms at full replacement value. It usually doesn't, not without a separate rider or endorsement called a "scheduled personal property" addition. High-value items need to be listed and appraised separately. Check your policy for sublimits on these categories, and ask your agent what a scheduled item would cost to add.
 

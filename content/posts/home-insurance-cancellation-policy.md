@@ -60,13 +60,13 @@ Here's something many homeowners [first time](/home-insurance-for-first-time-buy
 
 A carrier might cite "underwriting guidelines" as the nonrenewal reason when the real driver is a portfolio-level decision to reduce exposure in a coastal county or wildfire zone. That's legal. It's also frustrating, because "underwriting guidelines" is a phrase that gives you almost nothing to push back against.
 
-What I'd watch for: if you receive a nonrenewal notice and you haven't filed claims, your property hasn't changed, and you've paid on time for years, ask the insurer specifically which underwriting guideline changed. Put that request in writing. Sometimes you'll get a meaningful answer. Sometimes you'll get a form letter, which tells you this is a geographic or business decision, not a personal one about your risk.
+One thing to watch for: if a nonrenewal notice arrives and no claims have been filed, the property hasn't changed, and payments have been on time for years, ask the insurer specifically which underwriting guideline changed. Put that request in writing. Sometimes the response is a meaningful answer. Sometimes it is a form letter, which indicates this is a geographic or business decision, not a personal one about the policyholder's risk.
 
 Worked example: A homeowner in Sonoma County, California gets a nonrenewal notice after 8 years, zero claims, always paid on time. Insurer cites "updated wildfire risk assessment." She contacts her state's Department of Insurance, documents the timeline, and files a complaint. The DOI review confirms the insurer followed state procedure correctly. She doesn't get the policy back, but she gets a 60-day extension instead of 30 to find replacement coverage, which her agent uses to place her in the California FAIR Plan. Not a perfect outcome, but better than scrambling in two weeks.
 
 ## What Triggers Cancellation That Insurers Won't Advertise
 
-Let me just say this directly: filing claims increases your risk of nonrenewal, even when the claims are legitimate and covered. The industry talks about "claims history" in neutral language, but what they mean is that two water damage claims in three years will flag your account in most carriers' systems, and some will decline to renew you.
+Filing claims increases the risk of nonrenewal, even when the claims are legitimate and covered. The industry talks about "claims history" in neutral language, but what that means is that two water damage claims in three years will flag an account in most carriers' systems, and some will decline to renew the policy.
 
 This doesn't mean you should never file a claim. But it does mean you should think carefully before filing small ones. A $3,800 roof repair claim you could pay out-of-pocket might cost you your policy, which then costs you 15-25% more with a new carrier who sees you as a higher risk.
 
@@ -80,7 +80,7 @@ Adding a short-term rental. If you start listing on Airbnb and your insurer find
 
 ## When the Insurer Cancels You: What to Do in the Right Order
 
-Move fast. That's the main thing. Here's how I'd sequence it:
+Move fast. That's the main thing. Here's a suggested sequence:
 
 First, read the notice carefully for the stated reason. Is it nonpayment? Because if so, paying immediately sometimes reinstates coverage and the notice is essentially a warning. Call and ask. Some carriers will reinstate after cure of a payment default, especially if you've been a customer for years.
 

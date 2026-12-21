@@ -54,7 +54,7 @@ Then there's liability. If someone slips in your unit, or if your washing machin
 
 Loss of use coverage is often overlooked but valuable. If your unit becomes uninhabitable after a covered loss, this covers your hotel bills and additional living expenses while repairs happen. In a major city, that can run $150 to $300 per night easily. Loss of use costs can exceed repair costs when shared building systems like elevators, HVAC, or plumbing stacks require months to fix.
 
-And then there's loss assessment coverage, which I want to spend a moment on because it's genuinely misunderstood.
+And then there's loss assessment coverage, which deserves a moment of attention because it's widely misunderstood.
 
 ## Loss Assessment: The Coverage Nobody Explains Properly
 
@@ -79,7 +79,7 @@ Here's a comparison that illustrates why upgrading from ACV to replacement cost 
 | ACV (kitchen cabinets, 12 yrs) | $18,000 | 55% | $8,100 | $9,900 |
 | Replacement Cost (same cabinets) | $18,000 | None applied | $18,000 | $0 |
 
-The premium difference between ACV and replacement cost on an HO-6 policy is often $80 to $200 per year. The potential out-of-pocket difference in a real claim is thousands. I know which one I'd choose.
+The premium difference between ACV and replacement cost on an HO-6 policy is often $80 to $200 per year. The potential out-of-pocket difference in a real claim is thousands. For most unit owners, replacement cost is the stronger choice.
 
 ## How to Figure Out How Much Coverage You Actually Need
 
@@ -107,7 +107,7 @@ Worked example three: A high-rise unit in Miami, bare-walls HOA policy, 750 squa
 
 ---
 
-One last thing, and I mean this: pull out your current HO-6 policy tonight, find the declarations page, and look at your dwelling coverage limit. Then walk through your unit and honestly estimate what it would cost to rebuild the interior from scratch. If those two numbers are close, great. If there's a gap, you know what to do. Most people are surprised by what they find, and not in a good way.
+One last thing, and it is worth taking seriously: pull out your current HO-6 policy tonight, find the declarations page, and look at your dwelling coverage limit. Then walk through your unit and honestly estimate what it would cost to rebuild the interior from scratch. If those two numbers are close, great. If there's a gap, you know what to do. Most people are surprised by what they find, and not in a good way.
 
 *Photo: [Krakograff Textures](https://www.pexels.com/@krakograff-textures-124842124) via Pexels*
 

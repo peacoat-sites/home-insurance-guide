@@ -29,8 +29,6 @@ Most landlords buying a dwelling fire policy have no idea that the "fire" in the
 
 The distinction is easy to miss, and it often surfaces at claim time. Picture a landlord with a rental in central Ohio who has paid premiums on a DP-1 policy for six years without filing a claim. A pipe bursts, and the claim is denied, because DP-1 is a named-peril form and sudden water discharge is not on its short list. He assumed he had something close to comprehensive coverage. He had the cheapest dwelling fire form available, which covers little beyond what a mortgage lender requires to see on the declarations page. This is a hypothetical example, but the pattern is common. Before you renew, read the list of covered perils on your form and check whether water damage is on it.
 
-That's the conversation I want to have here.
-
 ## What a Dwelling Fire Policy Actually Is
 
 A dwelling fire policy, often called a "DP policy," is a property insurance contract designed for homes that don't qualify for or don't need a full HO-3 homeowner policy. That typically means rental properties, vacant homes, homes under renovation, older structures that standard carriers won't touch, and secondary residences where the owner isn't present most of the time.
@@ -41,7 +39,7 @@ The "fire" name comes from the 1943 New York Standard Fire Policy, which was the
 
 ## The Three Forms, Without the Sales Pitch
 
-Here's where I want to slow down, because this is where people get hurt.
+This is the point that calls for extra care, because it is where people get hurt.
 
 **DP-1** is a named-peril policy covering a short list of causes: fire, lightning, and internal explosion. Some carriers add windstorm, hail, smoke, vandalism, and a few others as endorsements, but the base form is brutally narrow. It almost always pays on an actual cash value (ACV) basis, meaning depreciation gets subtracted from your claim payment. A 15-year-old roof that burns? You might get 40 cents on the dollar. For example, a landlord who expects a check for $28,000 could receive $11,400 once depreciation is applied. Ask your carrier how depreciation is calculated before you buy.
 

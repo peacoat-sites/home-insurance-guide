@@ -20,7 +20,7 @@ faqs:
   - q: "Do endorsements automatically renew?"
     a: "Generally yes, but not always at the same terms. Insurers can adjust sub-limits, change exclusions, or reprice endorsements at renewal. Don't assume last year's endorsement is identical to this year's without checking."
   - q: "Is there a standard set of endorsements every homeowner should have?"
-    a: "There's no universal answer, but water backup coverage and personal property replacement cost coverage are the two I'd push almost every homeowner toward reviewing seriously. After that, it depends on your property, assets, and risk profile."
+    a: "There's no universal answer, but water backup coverage and personal property replacement cost coverage are the two that almost every homeowner should review seriously. After that, it depends on your property, assets, and risk profile."
   - q: "Will adding endorsements trigger a policy review or make me harder to insure?"
     a: "Adding endorsements doesn't typically trigger underwriting scrutiny by itself. Scheduling high-value items might prompt an appraisal requirement, but that's routine, not a red flag. If you're worried about this, ask your agent directly before making changes."
 lastmod: 2026-11-16T16:00:00Z
@@ -42,7 +42,7 @@ The Insurance Information Institute ([III](https://www.iii.org/)) breaks down en
 
 ## The Ones That Actually Matter
 
-You'll hear a lot about scheduled [personal property](/homeowners-insurance-personal-property-coverage/) endorsements, and they genuinely deserve the attention. Your base policy covers personal property, but usually with sub-limits on categories like jewelry (often $1,500 or $2,500), firearms (often $2,500), and electronics. If you own a $7,000 engagement ring and it falls down a drain while you're washing dishes, you're going to collect maybe $1,500 and fight for the rest. A scheduled endorsement lists the item specifically, usually after an appraisal, and covers it for that appraised value.
+You'll hear a lot about scheduled [personal property](/homeowners-insurance-personal-property-coverage/) endorsements, and they deserve the attention. Your base policy covers personal property, but usually with sub-limits on categories like jewelry (often $1,500 or $2,500), firearms (often $2,500), and electronics. If you own a $7,000 engagement ring and it falls down a drain while you're washing dishes, you're going to collect maybe $1,500 and fight for the rest. A scheduled endorsement lists the item specifically, usually after an appraisal, and covers it for that appraised value.
 
 Worked example: A homeowner in Phoenix had her diamond earrings stolen from a hotel room during travel. Her base policy had a $1,500 jewelry sublimit, and theft away from home was further restricted. Her scheduled personal property endorsement, which she'd added for $180/year, covered the earrings at their appraised value of $6,200. Net difference: $4,700.
 
@@ -50,7 +50,7 @@ The second one people consistently underestimate is water backup and sump overfl
 
 Worked example: A homeowner in suburban Chicago skipped the water backup endorsement because it felt redundant with flood insurance. During a heavy rain event, her sump failed and flooded the basement. Flood insurance doesn't cover sump backup (a nuance that trips people up constantly). No endorsement, no coverage. The remediation bill: $34,000.
 
-Equipment breakdown is one I'd push more people toward. It covers the mechanical failure of home systems, things like your HVAC compressor dying, your water heater cracking from pressure, or your refrigerator's motor giving out. Standard policies cover damage from sudden perils like fire or lightning. They don't cover the systems just... failing. Equipment breakdown endorsements often run under $50/year and can cover repair or replacement costs that hit several thousand dollars. I honestly think this one is underrated and undersold.
+Equipment breakdown is one that more people should consider. It covers the mechanical failure of home systems, things like your HVAC compressor dying, your water heater cracking from pressure, or your refrigerator's motor giving out. Standard policies cover damage from sudden perils like fire or lightning. They don't cover the systems simply failing. Equipment breakdown endorsements often run under $50/year and can cover repair or replacement costs that hit several thousand dollars. This coverage is often considered underrated and undersold.
 
 ## The Ones You Might Be Overpaying For
 
@@ -64,7 +64,7 @@ Equipment breakdown is one I'd push more people toward. It covers the mechanical
 
 Home business endorsements occupy a complicated middle ground. If you're running a significant business from home, you probably need a separate in-home business policy, not just an endorsement. Endorsements for home office coverage often cap business property at $2,500 to $5,000 and provide limited liability protection. If your business has clients coming to your home, significant inventory, or employees, an endorsement is probably not enough, and you should be talking to a commercial lines agent rather than bolting something onto your homeowner policy and hoping.
 
-Identity theft restoration endorsements are also worth scrutinizing. Some are genuinely useful, particularly those that include resolution services (real people who help you navigate the disputes). Others are thin and basically just reimburse you for postage and notary fees. Read what's actually included before you pay $30 to $50 a year for it.
+Identity theft restoration endorsements are also worth scrutinizing. Some are useful, particularly those that include resolution services (real people who help you navigate the disputes). Others are thin and basically just reimburse you for postage and notary fees. Read what's actually included before you pay $30 to $50 a year for it.
 
 ## Replacement Cost vs. Actual Cash Value: The Endorsement You Might Not Know You Need
 
@@ -72,7 +72,7 @@ A common assumption is that "replacement cost coverage" on a dwelling automatica
 
 The premium difference is usually modest, often 10 to 15% more on the personal property portion of your premium. For most households with any significant furniture, appliances, or electronics, the replacement cost endorsement on personal property is worth carrying. Current pricing (as of July 2026) varies by insurer and region, but you're often looking at $20 to $75 added to your annual premium for this change.
 
-The IBHS ([Insurance Institute for Business and Home Safety](https://ibhs.org/)) doesn't speak to this directly, but their home fortification guides do reinforce something I'd add here: a thorough home inventory makes both the replacement cost endorsement and scheduled property endorsements dramatically more effective. No inventory means disputes about what you owned and what it was worth. A detailed one, with photos and receipts, closes that argument fast. There are solid home inventory apps (like Encircle or the III's own free tool) that make this less painful than it sounds. (The site may earn a commission on linked products.)
+The IBHS ([Insurance Institute for Business and Home Safety](https://ibhs.org/)) doesn't speak to this directly, but their home fortification guides do reinforce a related point: a thorough home inventory makes both the replacement cost endorsement and scheduled property endorsements dramatically more effective. No inventory means disputes about what you owned and what it was worth. A detailed one, with photos and receipts, closes that argument fast. There are solid home inventory apps (like Encircle or the III's own free tool) that make this less painful than it sounds. (The site may earn a commission on linked products.)
 
 Worked example: A homeowner lost most of her furniture and appliances in a kitchen fire that spread. She had actual cash value on personal property. Her total payout for personal property: $18,400. An insurance professional estimated replacement cost coverage would have resulted in a payout closer to $31,000 for the same items. The endorsement would have cost her roughly $45/year.
 

@@ -53,9 +53,9 @@ Many insurers bundle water leak sensors into a broader "smart home discount" cat
 
 Say you buy a $200 whole-home water monitoring system specifically to chase a discount. When you call your insurer, you may find you don't qualify, or that the discount is something like $14 a year (an example figure). That doesn't mean sensors are a bad idea. It means the insurance savings pitch shouldn't be your primary motivation for buying one. Ask your insurer what qualifies before you spend the money.
 
-The devices themselves range from dead simple to genuinely sophisticated. At the low end, you've got passive sensors like the [Govee or Govee WiFi Water Sensor](https://www.amazon.com/s?k=govee+water+leak+sensor&tag=contentportfo-20) that sit on the floor and send an app alert when water is detected. (Disclosure: this site may earn a commission from Amazon purchases.) Around $20 to $30 each, no subscription, no installation. At the high end, systems like Flo by Moen or Phyn actually monitor your main water line for flow anomalies and can automatically shut off your water supply if something looks wrong. Those run $300 to $600 for the device, plus installation.
+The devices themselves range from dead simple to highly sophisticated. At the low end, there are passive sensors like the [Govee or Govee WiFi Water Sensor](https://www.amazon.com/s?k=govee+water+leak+sensor&tag=contentportfo-20) that sit on the floor and send an app alert when water is detected. (Disclosure: this site may earn a commission from Amazon purchases.) Around $20 to $30 each, no subscription, no installation. At the high end, systems like Flo by Moen or Phyn actually monitor your main water line for flow anomalies and can automatically shut off your water supply if something looks wrong. Those run $300 to $600 for the device, plus installation.
 
-The shutoff systems are where insurer interest really spikes. Automatic water shutoff is the feature that genuinely moves the needle on claims. If your pipe bursts at 2 a.m. and the system shuts your water off before the adjuster even gets the call, you've potentially turned a $40,000 claim into a $4,000 one. Some insurers with formal discount programs specifically require an automatic shutoff device to qualify for the deeper discounts.
+The shutoff systems are where insurer interest really spikes. Automatic water shutoff is the feature that moves the needle on claims. If your pipe bursts at 2 a.m. and the system shuts your water off before the adjuster even gets the call, you've potentially turned a $40,000 claim into a $4,000 one. Some insurers with formal discount programs specifically require an automatic shutoff device to qualify for the deeper discounts.
 
 ## How to Actually Find Out If You Qualify
 
@@ -63,15 +63,15 @@ Don't guess. Call your insurer directly and ask these specific questions:
 
 Do you offer a discount for water leak sensors or automatic water shutoff devices? If yes, what type of device qualifies? Does it need to be professionally installed? What documentation do I need to provide? What is the discount, and is it applied to my full premium or a specific coverage line?
 
-That last question matters more than most people realize. A 10% discount on your "water damage coverage" might sound meaningful but could translate to $8 off a $1,200 annual premium. Or it could be $60. The range is genuinely wide and you won't know until you ask.
+That last question matters more than most people realize. A 10% discount on your "water damage coverage" might sound meaningful but could translate to $8 off a $1,200 annual premium. Or it could be $60. The range is wide and you won't know until you ask.
 
-Some insurers are starting to partner with device manufacturers directly. You might see offers through your insurer's app or member portal where they'll subsidize the cost of a sensor or give you one free in exchange for sharing data. The research on how widely that data gets used is mixed, and I'd encourage you to read the terms carefully before opting into any data-sharing arrangement.
+Some insurers are starting to partner with device manufacturers directly. You might see offers through your insurer's app or member portal where they'll subsidize the cost of a sensor or give you one free in exchange for sharing data. The research on how widely that data gets used is mixed, so it's worth reading the terms carefully before opting into any data-sharing arrangement.
 
 Worth mentioning: the [IBHS home fortification guides](https://ibhs.org/) include water intrusion prevention as part of their broader resilience framework, and some insurers who align their underwriting with IBHS standards do weight water mitigation devices more heavily. If your insurer participates in a Fortified program, that's a conversation worth having.
 
 ## The Argument for Sensors That Has Nothing to Do with Insurance
 
-Even if your insurer offers zero discount, I'd still tell you to buy sensors. Specifically, I'd put them in these spots first: behind the washing machine, under the water heater, under the refrigerator if it has an ice maker, and under any sink in a finished basement or lower level.
+Even if an insurer offers zero discount, buying sensors is still worth considering. The spots to prioritize first are behind the washing machine, under the water heater, under the refrigerator if it has an ice maker, and under any sink in a finished basement or lower level.
 
 You can do that for under $100 total with basic passive sensors. WiFi-connected sensors in the $25 to $40 range per unit are worth it if you're not home often and want app alerts. For the peace of mind alone, that's a reasonable spend.
 

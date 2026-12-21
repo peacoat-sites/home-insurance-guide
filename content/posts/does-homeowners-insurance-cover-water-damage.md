@@ -51,7 +51,7 @@ This doesn't mean you're helpless. It means you need to understand exactly what 
 | Gradual leaks/seepage | Not covered | No |
 | Foundation seepage | Not covered | No |
 
-Let me break this down plainly, because the marketing language on insurance websites is genuinely misleading on this point.
+Here is a plain breakdown, because the marketing language on insurance websites is misleading on this point.
 
 **Generally covered under a standard HO-3:**
 
@@ -95,7 +95,7 @@ Here's what they look at:
 
 The practical implication: document everything before a loss happens. Keep receipts for repairs. Take photos of your roof, your appliances, your plumbing connections. A home inventory app can help you track the condition and age of major systems.
 
-If you do file a claim, photograph the damage extensively before any cleanup, get the plumber's or contractor's written assessment, and be careful about statements suggesting you were aware of a pre-existing condition. This is not a suggestion to be dishonest. I mean be precise, because loose language in a recorded statement can be used to reframe a sudden event as a gradual one.
+If you do file a claim, photograph the damage extensively before any cleanup, get the plumber's or contractor's written assessment, and be careful about statements suggesting you were aware of a pre-existing condition. This is not a suggestion to be dishonest. The point is to be precise, because loose language in a recorded statement can be used to reframe a sudden event as a gradual one.
 
 ## Practical Steps to Reduce Your Risk and Strengthen Your Coverage Position
 
@@ -138,7 +138,7 @@ The NAIC maintains a directory of state insurance departments at [naic.org/state
 | Mold from sudden covered water event | Partial | Often covered to a sublimit |
 | Water used to fight a house fire | Yes | Standard coverage |
 
-Water damage is genuinely one of the most complicated coverage areas in personal lines insurance, and the gap between what people expect and what policies actually deliver is wide enough to cause real financial harm. The best time to understand your coverage is before anything goes wrong, which means reading your policy, asking specific questions about exclusions, and adding endorsements that match your actual risk. If you're already dealing with a claim, consider consulting a public adjuster or an attorney who specializes in insurance disputes before you accept a denial as final. Your state's insurance department, accessible through [naic.org](https://www.naic.org/state_web_map.htm), can also help you understand your rights and file a complaint if you believe a claim was mishandled. You have more options than most insurers will tell you about.
+Water damage is one of the most complicated coverage areas in personal lines insurance, and the gap between what people expect and what policies actually deliver is wide enough to cause real financial harm. The best time to understand your coverage is before anything goes wrong, which means reading your policy, asking specific questions about exclusions, and adding endorsements that match your actual risk. If you're already dealing with a claim, consider consulting a public adjuster or an attorney who specializes in insurance disputes before you accept a denial as final. Your state's insurance department, accessible through [naic.org](https://www.naic.org/state_web_map.htm), can also help you understand your rights and file a complaint if you believe a claim was mishandled. You have more options than most insurers will tell you about.
 
 ## Sources & References
 

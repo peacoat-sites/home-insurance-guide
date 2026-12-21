@@ -19,11 +19,11 @@ faqs:
   - q: "Can I add open perils coverage for personal property to my existing HO-3?"
     a: "Usually yes. Most carriers offer a personal property replacement cost or 'open perils' endorsement that extends all-risk coverage to your belongings. Expect to pay roughly $100–$300 more per year depending on your home value and location. Ask your agent specifically for an 'HO-5 equivalent endorsement' or 'special personal property coverage.'"
   - q: "Does open perils mean everything is covered?"
-    a: "No, and the phrase 'all-risk' is genuinely misleading. Every open-perils policy has a list of exclusions, and those exclusions are where the real action is. Flood, earthquake, neglect, intentional damage, and normal deterioration are excluded almost universally. Read the exclusions list, not just the coverage descriptions."
+    a: "No, and the phrase 'all-risk' is misleading. Every open-perils policy has a list of exclusions, and those exclusions are where the real action is. Flood, earthquake, neglect, intentional damage, and normal deterioration are excluded almost universally. Read the exclusions list, not just the coverage descriptions."
   - q: "What happens if I can't prove what caused my damage under a named perils policy?"
     a: "Your claim can be denied. If the cause of damage isn't clearly identifiable as a listed peril, the insurer has no obligation to pay under a named perils policy. This is exactly why documentation (photos, dated purchase records, maintenance logs) matters so much before a loss ever happens."
   - q: "Is an HO-5 policy worth the extra premium?"
-    a: "For most homeowners with significant personal property, newer electronics, or home-based business equipment? Honestly, yes. The gap between HO-3 and HO-5 premiums is usually modest, and the coverage difference on personal property claims is substantial. It's one of the few insurance upgrades I'd call genuinely worth the ask, not just an upsell."
+    a: "For most homeowners with significant personal property, newer electronics, or home-based business equipment? Yes. The gap between HO-3 and HO-5 premiums is usually modest, and the coverage difference on personal property claims is substantial. It's one of the few insurance upgrades that is worth the ask, not just an upsell."
 ---
 
 Most homeowners don't find out what their policy actually covers until they're standing in a soaked living room at 11pm, phone in hand, trying to remember where they put their [declarations page](/insurance-policy-declarations-page/). That is the worst time to learn the rules. A denied claim is often not about fraud or negligence. It usually traces back to a misunderstanding baked in at the time of purchase, when the agent said "you're covered" and nobody asked, "covered for what, exactly?" Ask that question before you need to, and write down the answer.
@@ -48,7 +48,7 @@ This is why the form on your declarations page matters: if you have a standard H
 
 So your roof gets the good coverage. Your stuff gets the old coverage. That asymmetry is a deliberate product design, not an accident, and it's caught a lot of people off guard.
 
-The HO-5 policy, which is less commonly offered and not available in every state or from every carrier, extends open-perils coverage to [personal property](/home-insurance-fine-art-coverage/) too. It's the genuinely complete version. Agents often don't mention it as an option.
+The HO-5 policy, which is less commonly offered and not available in every state or from every carrier, extends open-perils coverage to [personal property](/home-insurance-fine-art-coverage/) too. It's the complete version. Agents often don't mention it as an option.
 
 ## How the Two Types Compare
 
@@ -84,7 +84,7 @@ When you file under a named perils policy and the adjuster asks you to describe 
 
 The [IBHS home fortification research](https://ibhs.org/) also points out something relevant here: homes built with better wind-resistance standards generate cleaner claim narratives because the damage patterns are more consistent with known perils. Which sounds abstract until you realize that "the storm did this" is easier to prove when your home has documented fortification. Something to keep in mind if you're in a storm-prone area and on a named-perils policy.
 
-One practical move I'd recommend for any household, regardless of policy type: build a home inventory and store it somewhere your insurer can access it if your house burns down. Paper copies in the house are useless in a total loss. A fireproof document safe (something like the [AmazonBasics Fireproof Document Bag](https://www.amazon.com/s?k=fireproof+document+bag) or similar, and yes, this site may earn a commission on that) combined with a cloud backup of photos from an app like Encircle or Sortly is the actual move. For named perils claims especially, proving what you owned before the loss is on you.
+One practical move for any household, regardless of policy type: build a home inventory and store it somewhere the insurer can access it if the house burns down. Paper copies in the house are useless in a total loss. A fireproof document safe (something like the [AmazonBasics Fireproof Document Bag](https://www.amazon.com/s?k=fireproof+document+bag) or similar, and yes, this site may earn a commission on that) combined with a cloud backup of photos from an app like Encircle or Sortly is the actual move. For named perils claims especially, proving what was owned before the loss is on the policyholder.
 
 ## Sources
 

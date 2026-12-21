@@ -44,7 +44,7 @@ The inspector who verifies FORTIFIED work isn't your contractor. It's an indepen
 
 This is where the program either makes sense or doesn't, depending on your state.
 
-Alabama has the most mature market for this. The Alabama Department of Insurance, partly through the Strengthen Alabama Homes grant program, has been subsidizing FORTIFIED certifications since around 2012, and the results are documented. Homeowners with FORTIFIED Gold designations have seen premium reductions averaging 25-30% in some coastal markets, though I'd be cautious about treating those figures as guarantees. Your insurer, your location, and your current risk profile all affect what discount you'll actually see.
+Alabama has the most mature market for this. The Alabama Department of Insurance, partly through the Strengthen Alabama Homes grant program, has been subsidizing FORTIFIED certifications since around 2012, and the results are documented. Homeowners with FORTIFIED Gold designations have seen premium reductions averaging 25-30% in some coastal markets, though those figures should not be treated as guarantees. Your insurer, your location, and your current risk profile all affect what discount you'll actually see.
 
 Louisiana, South Carolina, and Mississippi have followed with their own incentive structures. As of July 2026, Louisiana's insurer participation requirements have expanded, meaning more carriers operating in the state are obligated to offer discounts for FORTIFIED certifications. The [Insurance Information Institute (III)](https://www.iii.org/) has been tracking state-by-state adoption, and the trend is clearly moving toward broader recognition, though unevenly.
 
@@ -57,7 +57,7 @@ Here's a comparison of what to generally expect by tier and market:
 | Gold (full envelope) | $20,000 - $50,000+ | 20-35% premium reduction | AL coastal, LA coastal |
 | Bronze (new construction) | $2,000 - $5,000 over standard build | Same discount range | Any participating state |
 
-These ranges are drawn from IBHS published data and industry reporting, not invented. Individual results vary, and I can't stress enough: call your current insurer before you spend a dollar on FORTIFIED work and ask them specifically whether they recognize the designation and what discount they offer at each tier. Get it in writing.
+These ranges are drawn from IBHS published data and industry reporting, not invented. Individual results vary, and it cannot be stressed enough: call your current insurer before you spend a dollar on FORTIFIED work and ask them specifically whether they recognize the designation and what discount they offer at each tier. Get it in writing.
 
 ## Worked Examples from Real Scenarios
 
@@ -65,7 +65,7 @@ These ranges are drawn from IBHS published data and industry reporting, not inve
 
 **New construction buyer in Baton Rouge:** Builder offered FORTIFIED Silver as an upgrade for $4,400 on a $285,000 home. Buyer's insurer offered a 19% premium discount. At a projected premium of $2,600 without FORTIFIED, the discount saves $494/year. Payback: under 9 years, with a certified home that may also command a higher resale price.
 
-**Texas homeowner in the DFW suburbs (hail-heavy market):** Pursued Bronze primarily for hail protection. Paid $11,200 for reroof to FORTIFIED Bronze standards with Class 4 shingles. Insurer offered only a 7% discount (roughly $210/year on a $3,000 premium) because Texas carrier participation in FORTIFIED recognition is still thin. Payback: 53 years. For this homeowner, the math didn't work on savings alone. The resilience value might still justify it, but I wouldn't frame it as a financial win in that market.
+**Texas homeowner in the DFW suburbs (hail-heavy market):** Pursued Bronze primarily for hail protection. Paid $11,200 for reroof to FORTIFIED Bronze standards with Class 4 shingles. Insurer offered only a 7% discount (roughly $210/year on a $3,000 premium) because Texas carrier participation in FORTIFIED recognition is still thin. Payback: 53 years. For this homeowner, the math didn't work on savings alone. The resilience value might still justify it, but it shouldn't be framed as a financial win in that market.
 
 That third scenario is the one people don't talk about enough. The FORTIFIED designation is only as valuable as your insurer's willingness to recognize it.
 
@@ -75,11 +75,11 @@ The IBHS maintains a directory of FORTIFIED-certified contractors and evaluators
 
 The inspector is the gatekeeper. After work is complete, the IBHS-certified evaluator comes out, checks the installation against the standard, and if everything passes, the homeowner receives a certificate and the property gets logged in the IBHS database. Your insurer should be able to verify the designation directly. If they ask you to submit the certificate yourself and just take your word for it, push back. Ask them to check the IBHS registry. That verification step is how you avoid paying for a designation that doesn't actually lower your premium.
 
-One timing note that only someone who's been through this knows: inspections often have a backlog, especially post-storm season. If you're planning a FORTIFIED reroof, schedule the evaluation appointment before the work starts, not after. A 6-week wait for an inspector while your certificate is pending is a genuinely irritating way to delay your premium discount.
+One timing note: inspections often have a backlog, especially post-storm season. If you're planning a FORTIFIED reroof, schedule the evaluation appointment before the work starts, not after. A 6-week wait for an inspector while your certificate is pending is an irritating way to delay your premium discount.
 
 ## Does It Actually Make Homes Sturdier?
 
-The performance data is more compelling than I expected. IBHS tracked homes in Hurricane Sally (2020) and found that FORTIFIED-designated homes in the affected Alabama coastal area experienced dramatically lower rates of roof failure compared to similar homes without the designation. The numbers weren't even close. Standard roofs in the same wind field were failing at rates exceeding 30% in some neighborhoods, while FORTIFIED homes held. That's the kind of thing that matters at claim time, not just premium renewal time.
+The performance data is more compelling than might be expected. IBHS tracked homes in Hurricane Sally (2020) and found that FORTIFIED-designated homes in the affected Alabama coastal area experienced dramatically lower rates of roof failure compared to similar homes without the designation. The numbers weren't even close. Standard roofs in the same wind field were failing at rates exceeding 30% in some neighborhoods, while FORTIFIED homes held. That's the kind of thing that matters at claim time, not just premium renewal time.
 
 The research is somewhat narrower on Silver and Gold performance, since those designations are less common and it's harder to isolate variables at scale. But the physics behind sealed roof decks and impact-rated openings are well-established. This isn't speculative building science.
 

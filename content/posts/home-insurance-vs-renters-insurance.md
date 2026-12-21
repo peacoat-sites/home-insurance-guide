@@ -69,7 +69,7 @@ One thing worth understanding: personal belongings are often covered at actual c
 
 ## How Much Does Each Policy Cost, and What Affects the Price?
 
-Renters insurance is genuinely one of the cheapest financial protections available. You're looking at $15 to $30 per month for reasonable personal property coverage and liability protection, though your actual rate depends on location, coverage limits, and claims history. In high-cost or high-crime areas, you'll pay more.
+Renters insurance is one of the cheapest financial protections available. You're looking at $15 to $30 per month for reasonable personal property coverage and liability protection, though your actual rate depends on location, coverage limits, and claims history. In high-cost or high-crime areas, you'll pay more.
 
 Home insurance costs significantly more because the insurer is on the hook for the structure, which can cost hundreds of thousands of dollars to rebuild. Average annual premiums vary widely by state, home age, construction type, and proximity to flood zones or wildfire areas. [Your state's insurance department](https://www.naic.org/state_web_map.htm) publishes rate comparison tools showing what insurers in your area charge for comparable coverage. Use them.
 
@@ -100,7 +100,7 @@ Standard policies often include $100,000 in liability. If you have significant a
 
 **Step 4: Identify what's not covered and fill the gaps.**
 
-Flood, earthquake, and sewer backup are the most common exclusions. In a flood-prone area, add flood insurance. In California or the Pacific Northwest, consider earthquake coverage. Sewer backup riders are usually inexpensive and protect against a genuinely disgusting and common claim.
+Flood, earthquake, and sewer backup are the most common exclusions. In a flood-prone area, add flood insurance. In California or the Pacific Northwest, consider earthquake coverage. Sewer backup riders are usually inexpensive and protect against a disgusting and common claim.
 
 **Step 5: Store your policy documents somewhere you can access them after a disaster.**
 

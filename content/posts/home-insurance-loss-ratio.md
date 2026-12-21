@@ -85,7 +85,7 @@ Here's a practical three-step approach:
 
 Look up the carrier's homeowner loss ratio for the past three years. A single bad year (especially one tied to a named catastrophe) is less meaningful than a sustained trend above 85%. A trend tells you something about pricing discipline and underwriting quality.
 
-Check the complaint ratio alongside it. A carrier with a 55% loss ratio and a complaint ratio in the top quartile for their size is probably getting there by fighting claims aggressively. That's not a company I'd trust when I actually need them.
+Check the complaint ratio alongside it. A carrier with a 55% loss ratio and a complaint ratio in the top quartile for their size is probably getting there by fighting claims aggressively. That's not a company a policyholder can trust when they actually need it.
 
 Ask your agent directly: "Has this carrier filed for any rate increases in our state in the past 18 months?" Agents don't always volunteer this, but they're required to answer honestly when asked. As of August 2026, many carriers are mid-cycle on rate filings they pushed through in 2024 and 2025.
 

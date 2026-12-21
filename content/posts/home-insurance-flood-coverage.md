@@ -68,7 +68,7 @@ Because NFIP caps are modest, homeowners with higher-value properties often need
 | Waiting period | 30 days (standard) | Often 10-14 days |
 | Basement contents | Excluded | Sometimes covered |
 
-The NFIP isn't your only option anymore. Private flood insurance has expanded significantly, and for some homeowners it's genuinely a better fit. Here's how they stack up:
+The NFIP isn't your only option anymore. Private flood insurance has expanded significantly, and for some homeowners it's a better fit. Here's how they stack up:
 
 | Feature | NFIP | Private Flood Insurance |
 |---|---|---|
@@ -126,7 +126,7 @@ It's also smart to maintain a home inventory, since any claim requires you to do
 
 ## What to Do If You've Already Experienced Flood Damage
 
-If water has come in and you don't have flood coverage, you're in a genuinely hard spot. A few things still apply.
+If water has come in and you don't have flood coverage, you're in a hard spot. A few things still apply.
 
 First, document everything before you touch it. Photograph and video every room, every damaged item. Date your documentation with your phone's timestamp. Even if you're filing for federal disaster assistance through FEMA, you'll need that evidence.
 

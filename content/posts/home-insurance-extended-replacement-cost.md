@@ -33,7 +33,7 @@ Standard [dwelling coverage](/home-insurance-dwelling-coverage/) pays to rebuild
 
 Extended replacement cost (ERC) changes the math by adding a buffer, usually stated as a percentage above your dwelling limit. You'll see 25%, 50%, or sometimes higher. Say your home's insured for $400,000 with 50% ERC. You've now got up to $600,000 in dwelling coverage if reconstruction costs run over.
 
-Almost no agents explain the difference between extended replacement cost and guaranteed replacement cost. They sound the same. They absolutely aren't. Guaranteed replacement cost (GRC) means the insurer pays whatever rebuilding costs, period, no upper limit. ERC has a ceiling. That ceiling matters, and I'll show you why.
+Almost no agents explain the difference between extended replacement cost and guaranteed replacement cost. They sound the same. They absolutely aren't. Guaranteed replacement cost (GRC) means the insurer pays whatever rebuilding costs, period, no upper limit. ERC has a ceiling. That ceiling matters, and the reason is explained below.
 
 Then there's the third option most people end up with without even knowing it: actual cash value, or ACV. This one subtracts depreciation. Your 15-year-old roof gets destroyed? ACV covers what a 15-year-old roof is worth today, not what installation of a new roof costs. For dwelling coverage, ACV is a trap. Most homeowners should start from replacement cost coverage of some kind.
 
@@ -49,7 +49,7 @@ Insurance companies offer "replacement cost estimators," but these tools have re
 
 ## The Post-Disaster Spike Problem
 
-This is where ERC earns its keep. This is also where the percentage you choose genuinely matters.
+This is where ERC earns its keep. This is also where the percentage you choose matters.
 
 After a major storm, flood, or wildfire, reconstruction costs in the hit area skyrocket. Labor dries up. Materials get scarce. Supply chains break. Contractors vanish overnight. Post-event construction costs in disaster zones can run well above pre-event rates. Not a fringe case. Standard post-disaster reality.
 

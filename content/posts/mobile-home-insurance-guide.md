@@ -17,7 +17,7 @@ faqs:
   - q: "Is mobile home insurance required by law?"
     a: "No state legally mandates it the way car insurance is required. But if you have a mortgage or chattel loan on your home, your lender will require it. If you rent a lot in a mobile home park, the park lease agreement almost certainly requires it as well."
   - q: "Can I use a regular homeowner's policy on a mobile home?"
-    a: "No. A standard HO-3 policy form excludes manufactured and mobile homes by definition. You need a policy specifically written for manufactured housing, typically on an MH or HO-7 form. If an agent writes you an HO-3 on a mobile home, I'd consider that a red flag worth investigating."
+    a: "No. A standard HO-3 policy form excludes manufactured and mobile homes by definition. You need a policy specifically written for manufactured housing, typically on an MH or HO-7 form. If an agent writes an HO-3 on a mobile home, that is a red flag worth investigating."
   - q: "Does mobile home insurance cover the land?"
     a: "No. A mobile home policy covers the structure and your personal property, not the land it sits on. If you own the land, you don't need insurance for it in the same way. If you rent a lot, you're not insuring that land at all."
   - q: "What's the difference between ACV and replacement cost for a mobile home?"
@@ -28,7 +28,7 @@ faqs:
 
 Most people buying a mobile home don't think much about insurance until the bank requires it. Then they grab whatever policy is cheapest, sign it, and move on. That decision costs people real money when something goes wrong. Cheap policies often have high deductibles, narrow coverage, or exclusions that don't show up until a claim is filed.
 
-Mobile [home insurance](/mortgage-lender-insurance-requirements/) is not the same as standard homeowner's insurance. The coverage forms are different, the loss calculations work differently, and the risks the industry assigns to manufactured housing are genuinely distinct. You might be wondering whether your current policy actually covers what you think it does. That's the right question to be asking.
+Mobile [home insurance](/mortgage-lender-insurance-requirements/) is not the same as standard homeowner's insurance. The coverage forms are different, the loss calculations work differently, and the risks the industry assigns to manufactured housing are distinct. You might be wondering whether your current policy actually covers what you think it does. That's the right question to be asking.
 
 Here's what insurers don't advertise and what you should pin down before you renew.
 
@@ -81,7 +81,7 @@ The three scenarios below are illustrative composites, not individual case files
 
 **A water damage claim, Florida park** → Homeowner in a leased-lot park had replacement cost on the structure but had let their policy lapse for two months during a financial crunch → When an AC line leak caused $18,000 in flooring and subfloor damage, the claim was denied on the lapse. The park management, which required continuous coverage per the lease, initiated eviction proceedings simultaneously. A $180 lapse in premium triggered a cascade.
 
-**A successful total-loss claim, Ohio ice storm** → Homeowner had replacement cost coverage, had documented their belongings with a home inventory app (I'd recommend something like [Encircle](https://www.amazon.com/s?k=home+inventory+app) or even just a methodical video walkthrough stored offsite) → 2022 ice storm caused roof collapse, total loss declared. Settlement covered full replacement at $127,000 because they had replacement cost and solid documentation. Compare that to what ACV would have paid on a 12-year-old double-wide: probably $58,000 to $65,000.
+**A successful total-loss claim, Ohio ice storm** → Homeowner had replacement cost coverage, had documented their belongings with a home inventory app (something like [Encircle](https://www.amazon.com/s?k=home+inventory+app) or even just a methodical video walkthrough stored offsite works well) → 2022 ice storm caused roof collapse, total loss declared. Settlement covered full replacement at $127,000 because they had replacement cost and solid documentation. Compare that to what ACV would have paid on a 12-year-old double-wide: probably $58,000 to $65,000.
 
 ## Park Placement vs. Owned Land
 
@@ -89,9 +89,9 @@ If your home sits in a mobile home park on a leased lot, your insurance situatio
 
 Most park lease agreements require tenants to carry minimum liability coverage, often $100,000 or $300,000, and some require you to name the park ownership as an additional interested party. That's not inherently unreasonable, but if your policy doesn't reflect those requirements and you have a liability claim, you could be in violation of your lease.
 
-I'd tell anyone renting a lot: pull out your lease agreement and find the insurance section before you buy a policy. Bring those requirements to your agent. Don't let the agent write what's easiest without checking.
+Anyone renting should pull out the lease agreement and find the insurance section before buying a policy. Bring those requirements to the agent, and don't let the agent write what's easiest without checking.
 
-One thing park residents often overlook: your liability coverage should account for guests injured in common areas adjacent to your home, not just your interior. Whether the park's master policy covers those zones or whether your policy needs to is genuinely a gray area that depends on how the park's own coverage is structured. Ask your agent to address it specifically. If they can't, find an agent who can.
+One thing park residents often overlook: your liability coverage should account for guests injured in common areas adjacent to your home, not just your interior. Whether the park's master policy covers those zones or whether your policy needs to is a gray area that depends on how the park's own coverage is structured. Ask your agent to address it specifically. If they can't, find an agent who can.
 
 ## Before You Sign Anything
 

@@ -51,7 +51,7 @@ The right solution for jewelry worth more than a few hundred dollars is a [sched
 
 What you get in exchange is significant. Scheduled jewelry is typically covered on an "open perils" basis, meaning everything is covered unless specifically excluded. That includes mysterious disappearance. It also usually comes with no deductible, worldwide coverage (so your ring is covered in Paris, not just in your house), and coverage at the agreed or appraised value rather than whatever depreciated amount an adjuster might assign.
 
-The cost is genuinely not bad. Many carriers charge somewhere in the range of $1 to $2 per $100 of appraised value annually, though this varies meaningfully by location, the type of jewelry, and carrier. A $10,000 engagement ring might run you somewhere around $100 to $200 per year to schedule properly.
+The cost is not bad. Many carriers charge somewhere in the range of $1 to $2 per $100 of appraised value annually, though this varies meaningfully by location, the type of jewelry, and carrier. A $10,000 engagement ring might run somewhere around $100 to $200 per year to schedule properly.
 
 To get a piece scheduled, you'll need an appraisal, typically from a certified gemologist. The Gemological Institute of America (GIA) maintains a directory of credentialed appraisers if you need a starting point. Keep the appraisal document somewhere fireproof, like a document safe at home.
 
@@ -61,7 +61,7 @@ One thing to watch: appraisals are often set higher than what a piece would actu
 
 There's another route people don't always know about: standalone jewelry insurance policies from specialty insurers. Companies that operate specifically in the valuables space sometimes offer broader coverage, lower premiums for high-value pieces, or more flexible claims handling than your home carrier's endorsement would provide.
 
-The tradeoff is that you're adding a second policy to manage, a second renewal date, a second set of paperwork. For a single engagement ring or a modest collection, sticking with a scheduled endorsement on your homeowner policy is probably simpler. For a serious collector, someone with multiple pieces in the five-figure range, or a person who travels frequently with jewelry, a standalone policy might genuinely make sense.
+The tradeoff is that you're adding a second policy to manage, a second renewal date, a second set of paperwork. For a single engagement ring or a modest collection, sticking with a scheduled endorsement on your homeowner policy is probably simpler. For a serious collector, someone with multiple pieces in the five-figure range, or a person who travels frequently with jewelry, a standalone policy might make sense.
 
 The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) has consumer resources that can help you understand what questions to ask when comparing policies, and [your state's insurance department](https://www.naic.org/state_web_map.htm) can tell you whether a specialty insurer is licensed to operate in your state before you buy.
 

@@ -109,7 +109,7 @@ A canine liability policy is worth understanding. These are niche products, but 
 
 ---
 
-Your dog is part of your family, and nobody buys a policy thinking they'll ever need to use it this way. But dog bites are common, they're expensive, and the coverage gap between what people assume they have and what their policy actually says can be significant. Taking an hour to read your policy, talk to your agent, and ask the right questions is genuinely worth it. Not because you think something bad will happen, but because knowing you're actually covered lets you stop wondering and move on.
+Your dog is part of your family, and nobody buys a policy thinking they'll ever need to use it this way. But dog bites are common, they're expensive, and the coverage gap between what people assume they have and what their policy actually says can be significant. Taking an hour to read your policy, talk to your agent, and ask the right questions is worth it. Not because you think something bad will happen, but because knowing you're actually covered lets you stop wondering and move on.
 
 ## Sources & References
 

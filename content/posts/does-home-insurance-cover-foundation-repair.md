@@ -40,7 +40,7 @@ The Insurance Information Institute confirms that earth movement, including sett
 
 What this means practically: if your foundation is cracking because your house is 35 years old and the soil has been expanding and contracting through 35 summers, you're paying out of pocket. If the crack developed over two years and you just noticed it, still out of pocket. Insurers don't care that you just discovered the problem. They care when the problem started, and "gradual deterioration" is a denial in writing.
 
-Adjusters reviewing foundation-related claims report that denial letters almost always cite one of three exclusions: earth movement, settling/shrinkage/expansion, or lack of maintenance.  Sometimes all three. A policyholder who has paid premiums for 22 years may open that letter and feel genuinely betrayed. That frustration is understandable, because these exclusions are rarely explained clearly when a policy is sold.
+Adjusters reviewing foundation-related claims report that denial letters almost always cite one of three exclusions: earth movement, settling/shrinkage/expansion, or lack of maintenance. Sometimes all three. A policyholder who has paid premiums for 22 years may open that letter and feel betrayed. That frustration is understandable, because these exclusions are rarely explained clearly when a policy is sold.
 
 ## When Coverage Actually Applies
 
@@ -77,7 +77,7 @@ Pull your declarations page and your full policy document. You want the HO-3 for
 | "Ensuing loss" clause | Critical: some policies cover damage caused by a covered peril even if the initial cause is excluded |
 | "Fungi, wet rot, dry rot" exclusion | Often paired with water exclusions; can block claims where wood rot contributed to foundation movement |
 
-That "ensuing loss" clause is genuinely important and consistently overlooked. An ensuing loss clause can flip a denial into a paid claim. The logic: even if the underlying cause (earth movement) is excluded, if a covered peril causes additional damage, that second layer of damage may be covered. The outcome isn't guaranteed, but it's worth a conversation with a public adjuster or attorney before you accept a denial.
+That "ensuing loss" clause is important and consistently overlooked. An ensuing loss clause can flip a denial into a paid claim. The logic: even if the underlying cause (earth movement) is excluded, if a covered peril causes additional damage, that second layer of damage may be covered. The outcome isn't guaranteed, but it's worth a conversation with a public adjuster or attorney before accepting a denial.
 
 For example, if a homeowner experiences a severe drought year that causes soil shrinkage and foundation cracking, the standard earth movement exclusion would typically apply and the claim would be denied.  However, if the foundation movement cracked a gas line running through the slab, an ensuing loss argument may apply. The gas line damage and subsequent fire risk is a covered peril (fire/explosion) caused by the excluded earth movement. After engaging a public adjuster, an insurer might agree to cover the gas line repair and interior wall damage. The foundation repair itself would remain the homeowner's responsibility.
 

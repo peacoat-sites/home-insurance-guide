@@ -62,7 +62,7 @@ Maintenance exclusions often appear broad. A common point of confusion: many peo
 
 Insurers aren't trying to trick you, but they're also not in the business of covering deferred maintenance. Say your roof is 22 years old, your shingles are curling, and you've had a slow drip above your closet for a year that you patched with roof cement from the hardware store. An adjuster will see all of that. They look at the age of the damage, the condition of surrounding materials, and whether you took reasonable steps to prevent loss. If you've patched something yourself, keep photos and receipts, and have a licensed roofer look at it so the repair is on record.
 
-The practical takeaway: if you notice any roofing issue, no matter how small, document it immediately and address it promptly. A quick repair receipt from a licensed roofer is genuinely useful evidence that you've been maintaining the property. It also protects you in another way: if a covered storm later causes major damage, the adjuster can't claim the whole loss was pre-existing neglect.
+The practical takeaway: if you notice any roofing issue, no matter how small, document it immediately and address it promptly. A quick repair receipt from a licensed roofer is useful evidence that you've been maintaining the property. It also protects you in another way: if a covered storm later causes major damage, the adjuster can't claim the whole loss was pre-existing neglect.
 
 This is where a home inventory and documentation habit pays off in ways people don't expect. Keeping photos of your roof condition every year or two gives you a timestamped baseline. A waterproof document safe is worth having for warranty records, receipts, and photos of major home systems. *(Disclosure: this site may earn a commission from qualifying purchases.)*
 
@@ -107,7 +107,7 @@ Don't wait. Most policies have prompt reporting requirements, and delayed report
 Get this done alongside the insurer's adjuster visit, not after. You want your own documented assessment. An independent roofer's written report can be valuable if there's a dispute about what caused the damage versus what's pre-existing.
 
 **Step 6: Review the claim decision carefully.**
-If your claim is denied or underpaid, you have the right to request a detailed explanation in writing and to invoke the appraisal process outlined in your policy. The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) maintains consumer resources on the claims dispute process by state, which is a genuinely useful starting point if you feel the decision was unfair.
+If your claim is denied or underpaid, you have the right to request a detailed explanation in writing and to invoke the appraisal process outlined in your policy. The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) maintains consumer resources on the claims dispute process by state, which is a useful starting point if you feel the decision was unfair.
 
 A water leak detector near vulnerable areas like the attic access or below skylights can catch a leak early. That difference can be substantial: you're looking at a manageable repair versus a major structural claim. *(Disclosure: this site may earn a commission from qualifying purchases.)*
 
@@ -127,7 +127,7 @@ Some insurers have also moved toward "functional replacement cost" for roofs, wh
 | Actual Cash Value (ACV) | Depreciated value of what was damaged | Lower premium, potentially significant out-of-pocket gap |
 | Functional Replacement Cost | Cost of a basic functional equivalent | May not match original quality or aesthetics |
 
-Roof leaks sit in one of the most genuinely complicated corners of home insurance, where the line between "covered storm damage" and "uncovered wear and tear" can be frustratingly blurry. The clearest thing I can tell you is this: document your home's condition proactively, understand what caused the damage before you file, and don't accept a denial without reading the specific exclusion they're citing. A consultation with a licensed public adjuster or your state's insurance commissioner can be invaluable when a claim feels wrong. You don't have to accept the first answer you get, but you do need to understand the rules of the conversation.
+Roof leaks sit in one of the most complicated corners of home insurance, where the line between "covered storm damage" and "uncovered wear and tear" can be frustratingly blurry. The clearest takeaway is this: document your home's condition proactively, understand what caused the damage before you file, and don't accept a denial without reading the specific exclusion the insurer is citing. A consultation with a licensed public adjuster or your state's insurance commissioner can be invaluable when a claim feels wrong. You don't have to accept the first answer you get, but you do need to understand the rules of the conversation.
 
 ## Sources & References
 

@@ -31,7 +31,7 @@ Most people have no idea what their liability coverage does, what it won't touch
 
 ## What Liability Coverage Actually Is (and What It's Not)
 
-Personal liability coverage in a homeowner's policy protects you when you're found legally responsible for bodily injury or property damage to someone else. That icy steps scenario? If your neighbor sues you, your liability coverage pays for your legal defense and any judgment or settlement up to your policy limit. That part is real and genuinely valuable.
+Personal liability coverage in a homeowner's policy protects you when you're found legally responsible for bodily injury or property damage to someone else. That icy steps scenario? If your neighbor sues you, your liability coverage pays for your legal defense and any judgment or settlement up to your policy limit. That part is real and valuable.
 
 But the word "legally responsible" carries a lot of weight. Liability coverage isn't a medical bill payment system. It's protection against claims that you were negligent. The coverage responds to allegations of fault, not just misfortune. Your insurer will investigate, evaluate the claim, and decide whether to defend you, settle, or deny based on whether your negligence was actually involved.
 

@@ -107,7 +107,7 @@ Water damage gets murky. Sudden, accidental damage (burst pipe, failed appliance
 
 [Water leak detectors](https://www.amazon.com/s?k=water+leak+detector&tag=contentportfo-20) near appliances, water heaters, and under sinks won't lower your premium directly, but they catch leaks before they become claims, which keeps your rates stable over time. The site may earn a commission.
 
-For structural and wind resilience, the [Insurance Institute for Business and Home Safety (IBHS)](https://ibhs.org/) publishes free, evidence-based home fortification guides explaining which upgrades cut risk most effectively. These are genuinely useful.
+For structural and wind resilience, the [Insurance Institute for Business and Home Safety (IBHS)](https://ibhs.org/) publishes free, evidence-based home fortification guides explaining which upgrades cut risk most effectively. These are useful.
 
 ---
 

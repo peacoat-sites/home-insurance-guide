@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-When mold is discovered behind a washing machine or in other locations, homeowners sometimes find the damage isn't covered by their standard policy. A remediation quote can easily reach $4,000 or more, leaving homeowners without financial assistance. This frustration is completely legitimate, because the rules around mold coverage are genuinely confusing, written in policy language that seems designed to obscure rather than inform.
+When mold is discovered behind a washing machine or in other locations, homeowners sometimes find the damage isn't covered by their standard policy. A remediation quote can easily reach $4,000 or more, leaving homeowners without financial assistance. This frustration is completely legitimate, because the rules around mold coverage are confusing, written in policy language that seems designed to obscure rather than inform.
 
 Here's the core truth: home insurance *sometimes* covers mold removal, but only under a specific set of circumstances that most policyholders never think to ask about until it's too late.
 
@@ -70,7 +70,7 @@ What most people don't realize is that some insurers have started adding mold co
 
 ## The documentation problem
 
-I can't overstate how much documentation matters in a mold claim. Adjusters are looking for anything that lets them characterize the water problem as pre-existing or gradual. If you've mentioned a musty smell to anyone, if you had a handyman look at something in the same area six months ago, if your home inspection flagged elevated moisture readings, all of that becomes relevant.
+Documentation matters enormously in a mold claim. Adjusters are looking for anything that lets them characterize the water problem as pre-existing or gradual. If you've mentioned a musty smell to anyone, if you had a handyman look at something in the same area six months ago, if your home inspection flagged elevated moisture readings, all of that becomes relevant.
 
 The moment you discover water damage, photograph everything before touching it. Date-stamp the photos. Write down what happened and when. If it's a burst pipe, call a plumber immediately and keep the receipt showing emergency service.
 

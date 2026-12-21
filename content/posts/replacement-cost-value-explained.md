@@ -36,7 +36,7 @@ The key point to understand is that replacement cost value (RCV) is not what a h
 
 ## RCV vs. ACV: The Difference That Decides Your Claim
 
-Let me show you the split plainly, because most agents gloss over it at the sale.
+The split is laid out plainly below, because most agents gloss over it at the sale.
 
 **Actual Cash Value (ACV)** pays you what the destroyed item was worth at the moment it was destroyed, after depreciation. Say your 18-year-old roof had a useful life of maybe 25 years. Insurers will typically calculate it as having lost 72% of its value. If a new roof costs $22,000, an ACV policy might write you a check for around $6,160. The other $15,840 comes out of your pocket. (These percentages vary by insurer and state, so treat this as an example and ask your insurer how it calculates roof depreciation.)
 

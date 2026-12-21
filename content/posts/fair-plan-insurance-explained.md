@@ -40,7 +40,7 @@ They're not a government handout and they're not charity. They're state-mandated
 
 What the data makes clear is how dramatically FAIR plan enrollment has accelerated. In California, the plan saw its policy count roughly double between 2020 and 2024, hitting over 450,000 policies. Florida's Citizens Property Insurance, the state's equivalent program, is carrying over 1.2 million policies as of this year. These aren't niche programs anymore. They're becoming the default for entire ZIP codes.
 
-Here's the critical thing most policyholders miss: FAIR plans typically cover the structure. The dwelling. That's their core purpose. Personal property coverage, liability protection, loss of use (the money that pays your hotel while your home is being rebuilt)? Those often require separate endorsements, separate policies, or simply aren't available depending on your state's specific program. The National Association of Insurance Commissioners (NAIC) has good documentation on how each state's program differs at [naic.org](https://www.naic.org/), and the variation is genuinely striking.
+Here's the critical thing most policyholders miss: FAIR plans typically cover the structure. The dwelling. That's their core purpose. Personal property coverage, liability protection, loss of use (the money that pays your hotel while your home is being rebuilt)? Those often require separate endorsements, separate policies, or simply aren't available depending on your state's specific program. The National Association of Insurance Commissioners (NAIC) has good documentation on how each state's program differs at [naic.org](https://www.naic.org/), and the variation is striking.
 
 ## The Coverage Gaps That Will Absolutely Bite You
 
@@ -49,11 +49,11 @@ Here's the critical thing most policyholders miss: FAIR plans typically cover th
 | Without DIC | $620,000 | $600,000 | $85,000 | $44,800 (14 months × $3,200) | $129,800 | N/A |
 | With DIC | $620,000 | $600,000 | Covered | Covered | ~$4,200 (deductibles only) | $1,100/year |
 
-I want to be direct here because this is where real financial harm happens.
+This is where real financial harm happens.
 
 A typical private homeowner's policy bundles dwelling coverage, personal property, liability, and additional living expenses into one package. A FAIR plan almost never does this automatically. You usually get dwelling coverage and not much else unless you actively layer on what's called a "Difference in Conditions" (DIC) policy.
 
-A DIC policy is a supplemental product sold in the private market that fills the gaps a FAIR plan leaves. It typically covers personal property, liability, theft, and sometimes water damage (which many FAIR plans exclude). The combination of FAIR plan plus DIC is genuinely the right approach for most people stuck in the residual market, but plenty of agents don't explain this clearly, and plenty of homeowners end up paying for just the FAIR plan, assuming they're covered.
+A DIC policy is a supplemental product sold in the private market that fills the gaps a FAIR plan leaves. It typically covers personal property, liability, theft, and sometimes water damage (which many FAIR plans exclude). The combination of FAIR plan plus DIC is often the right approach for most people stuck in the residual market, but plenty of agents don't explain this clearly, and plenty of homeowners end up paying for just the FAIR plan, assuming they're covered.
 
 A couple of concrete scenarios illustrate the stakes:
 

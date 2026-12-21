@@ -10,7 +10,7 @@ slug: "loss-of-use-coverage-home-insurance"
 affiliate_disclosure: true
 faqs:
  - q: "Does loss of use coverage pay for a hotel if I voluntarily leave during renovations?"
-   a: "No. Loss of use requires that the displacement be caused by a covered peril that makes the home uninhabitable. Choosing to leave during an elective renovation, even a major one, doesn't trigger Coverage D. The home has to be genuinely unsafe or unlivable due to a covered damage event."
+   a: "No. Loss of use requires that the displacement be caused by a covered peril that makes the home uninhabitable. Choosing to leave during an elective renovation, even a major one, doesn't trigger Coverage D. The home has to be unsafe or unlivable due to a covered damage event."
  - q: "Will my insurer pay loss of use if I stay with family instead of a hotel?"
    a: "This depends on your policy language, but many insurers won't pay for hypothetical costs you didn't actually incur. Some policies do allow a reduced payment for 'fair rental value' of the space you occupy, but you'll need to ask your insurer directly. Don't assume you'll be reimbursed for staying with your parents."
  - q: "What if my repair takes longer than my policy's time limit?"

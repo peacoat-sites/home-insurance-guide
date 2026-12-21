@@ -72,7 +72,7 @@ Not every security-feeling device earns a discount. This is where confusion gets
 - Local-only alarms with zero central station connection
 - Systems that ping only your phone without a third party in the loop
 
-This doesn't mean DIY systems are pointless. They genuinely deter crime and help you respond faster. But if your goal is the insurance discount, a self-monitored Ring camera setup won't move the needle. Insurers want a licensed, responding party involved.
+This doesn't mean DIY systems are pointless. They deter crime and help you respond faster. But if your goal is the insurance discount, a self-monitored Ring camera setup won't move the needle. Insurers want a licensed, responding party involved.
 
 Here's something worth knowing: some newer insurers and InsurTech companies are starting to accept professional monitoring from DIY platforms like SimpliSafe's professional tier or ADT's self-setup options. The rules are shifting. Always call your insurer directly instead of assuming.
 
@@ -99,7 +99,7 @@ Monitoring companies change UL certification status sometimes. Your insurer may 
 
 Direct answer: the math doesn't always work out. Whether a monitored system makes financial sense depends on your premium, your discount rate, monitoring cost, and your actual risk profile.
 
-Here's a framework you can run yourself. I'm not quoting typical dollar figures because premiums vary wildly by location, home value, and insurer:
+Here's a framework that can be run independently. Typical dollar figures are not quoted because premiums vary wildly by location, home value, and insurer:
 
 | Factor | Questions to Answer |
 |---|---|

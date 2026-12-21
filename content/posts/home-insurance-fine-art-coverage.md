@@ -30,7 +30,7 @@ Claims for fine art get denied regularly. Not because the art was damaged. Becau
 
 Standard homeowner's policies often don't adequately cover valuable art, even if the language suggests broad coverage. The dollar limits are low. The exclusions hide in plain language. And if your $30,000 painting gets damaged, your insurer will spend more time arguing about whether it's "collectible property" or "artwork" than it takes to total it.
 
-I'm going to walk you through what actually happens when you try to insure art the regular way, then show you what works.
+What actually happens when art is insured the regular way is covered first, followed by what works.
 
 ## The Standard Policy Trap
 
@@ -68,7 +68,7 @@ As of July 2026, standalone fine art insurance is offered by specialists like Ch
 
 ## The Appraisal Game
 
-Here's where things get slippery, and I need to be blunt with you because this is where people lose money.
+Here's where things get slippery, and it pays to be blunt about it, because this is where people lose money.
 
 To schedule fine art, you need an appraisal. Your insurer will tell you it needs to be from a "qualified appraiser." That phrase means almost nothing. It's not a credential. It's not regulated by any federal standard. Essentially, anyone can call themselves a fine art appraiser.
 
@@ -86,7 +86,7 @@ Paintings and drawings are the standard. Museums insure them. Homeowners insure 
 
 Sculptures and three-dimensional art are trickier. The appraisal cost is higher because someone has to physically assess the work in three dimensions. Material matters. Bronze sculptures hold value differently than wood or stone. Coverage is the same once you're scheduled, but getting to that point is more work.
 
-Photographs are a mess. If it's a vintage photograph, a signed print by a known photographer, or an art-world photograph, most insurers will treat it like a painting. If it's a personal photograph or a modern inkjet print, they'll classify it as ordinary household property and apply the standard limits. The distinction is genuinely fuzzy, and it depends on the insurer's guidelines. One company treats all photographs as collectibles. Another only covers signed, numbered prints. You have to ask.
+Photographs are a mess. If it's a vintage photograph, a signed print by a known photographer, or an art-world photograph, most insurers will treat it like a painting. If it's a personal photograph or a modern inkjet print, they'll classify it as ordinary household property and apply the standard limits. The distinction is fuzzy, and it depends on the insurer's guidelines. One company treats all photographs as collectibles. Another only covers signed, numbered prints. It is necessary to ask.
 
 Textiles, prints, and mixed media get their own headaches. A textile appraiser costs more than a painting appraiser because the assessment is more labor-intensive. Insurance might be available, but some carriers will decline coverage on pieces that are fragile, historically significant, or unusually susceptible to environmental damage. A 200-year-old quilt might not be insurable under standard policies because the risk is too high.
 
@@ -106,7 +106,7 @@ For example, someone who inherits a collection of prints and temporarily stores 
 
 ## What Actually Gets Excluded
 
-I want to be specific here because this is where claims get denied.
+Specifics matter here because this is where claims get denied.
 
 Theft is usually covered if you have scheduled fine art, but not if it's sitting in your garage unattended or on display at an outdoor art fair. The insurer assumes you're being negligent. Breaking and entering? Covered. Leaving a door unlocked and something disappearing? Depends on the carrier and the policy language. Some will cover it. Some won't. Ask before you buy.
 
@@ -128,7 +128,7 @@ Once you have appraisals, call your current homeowners insurance agent. Tell the
 
 If they can schedule the pieces at a reasonable cost, do it. If they recommend a standalone policy, get quotes from at least two carriers. Compare the premiums, deductibles, coverage limits, and what's actually excluded.
 
-Let me show you how this worked in practice. Marcus had an art collection worth about $47,000, mostly paintings and a few sculptures. He called his homeowners insurer and asked about scheduling. They could do it, but the annual premium was $580, and the deductibles were $2,500 per claim. He got a quote from a standalone fine art carrier. Premium was $520 per year, $250 deductibles, and the coverage was broader (environmental damage included). He switched. Saved $60 a year, lowered his deductible, and actually got better protection. That's the outcome you're looking for.
+Here is how this worked in practice. Marcus had an art collection worth about $47,000, mostly paintings and a few sculptures. He called his homeowners insurer and asked about scheduling. They could do it, but the annual premium was $580, and the deductibles were $2,500 per claim. He got a quote from a standalone fine art carrier. Premium was $520 per year, $250 deductibles, and the coverage was broader (environmental damage included). He switched. Saved $60 a year, lowered his deductible, and actually got better protection. That's the outcome to aim for.
 
 ## Sources
 

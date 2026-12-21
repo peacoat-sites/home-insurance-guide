@@ -81,7 +81,7 @@ That changes the math on everything.
 
 If a fallen tree causes $9,500 in roof damage and your wind deductible is $8,000, your actual payout from the insurer is $1,500. After administrative hassle, documentation, and a potential rate increase at renewal, some policyholders in that situation decide not to file at all.
 
-I'm not telling you not to file. I'm telling you to do the math first. Know your deductible before you call. Check whether your policy has a separate wind or named-storm deductible, especially if you live in the Southeast, the Gulf Coast, or anywhere that sees regular hurricane or severe storm activity. Your state's insurance department (you can find your state's regulator through [the NAIC's state map](https://www.naic.org/state_web_map.htm)) can explain what deductibles are standard or regulated in your state.
+This is not an argument against filing. It is an argument for doing the math first. Know your deductible before you call. Check whether your policy has a separate wind or named-storm deductible, especially if you live in the Southeast, the Gulf Coast, or anywhere that sees regular hurricane or severe storm activity. Your state's insurance department (you can find your state's regulator through [the NAIC's state map](https://www.naic.org/state_web_map.htm)) can explain what deductibles are standard or regulated in your state.
 
 ## After a Tree Falls: What to Do in the Right Order
 
@@ -105,7 +105,7 @@ You're not required to use the contractors your insurer recommends. Get two or t
 **Step 6: Review the settlement offer carefully.**
 Before you sign anything, make sure the settlement covers complete restoration to pre-loss condition. If your roof was partially replaced and the remaining shingles no longer match, you may be entitled to a full roof replacement depending on your state and policy language. Push back if the offer seems low.
 
-If you don't already have a thorough home inventory, this is a good time to start one. Apps like Encircle or Itemtopia are genuinely useful for documenting what you own before disaster strikes. A document safe to store your policy paperwork is also worth having on hand.
+If you don't already have a thorough home inventory, this is a good time to start one. Apps like Encircle or Itemtopia are useful for documenting what you own before disaster strikes. A document safe to store your policy paperwork is also worth having on hand.
 
 ## Preventive Steps That Actually Reduce Your Risk (and Your Premiums)
 
@@ -123,7 +123,7 @@ Beyond that, here's what actually reduces your tree-related exposure:
 
 **Review your policy annually before renewal.** Coverage terms change. Tree removal caps, wind deductibles, and coverage extensions can all shift between policy years without a lot of fanfare. Set a calendar reminder to read the declarations page and any updated endorsements every year.
 
-Tree damage claims are genuinely manageable if you know the rules going in. The people who struggle most are rarely the ones with the worst damage. They are the ones caught off guard by deductibles they didn't know they had, removal caps they never read, and neighbor disputes they assumed would be simple. A little time spent understanding your policy now, before anything falls, is worth more than any amount of scrambling after the fact. Start with three checks: your wind or named-storm deductible, your tree removal cap, and whether you have written records about any hazardous tree next door. If anything in your current policy feels unclear, your state's insurance department has consumer advocates whose entire job is to help you get answers.
+Tree damage claims are manageable if you know the rules going in. The people who struggle most are rarely the ones with the worst damage. They are the ones caught off guard by deductibles they didn't know they had, removal caps they never read, and neighbor disputes they assumed would be simple. A little time spent understanding your policy now, before anything falls, is worth more than any amount of scrambling after the fact. Start with three checks: your wind or named-storm deductible, your tree removal cap, and whether you have written records about any hazardous tree next door. If anything in your current policy feels unclear, your state's insurance department has consumer advocates whose entire job is to help you get answers.
 
 ---
 

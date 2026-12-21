@@ -38,7 +38,7 @@ The situations that lead to vacancy are common. A job relocation that takes long
 
 Insurers aren't using these words loosely. The distinction has real financial consequences.
 
-An **unoccupied** home still contains furniture and [personal property](/homeowners-insurance-personal-property-coverage/). It looks lived-in; someone just isn't there right now. A **vacant** home is empty. No furniture, no personal effects, nothing except the structure itself. Insurers treat these differently because the risk profile genuinely differs: a furnished home signals that someone has reason to return, which tends to correlate with more frequent check-ins and maintenance. A vacant home, by contrast, is more attractive to squatters, copper thieves, and vandals, and problems like a slow plumbing leak can go undetected for weeks.
+An **unoccupied** home still contains furniture and [personal property](/homeowners-insurance-personal-property-coverage/). It looks lived-in; someone just isn't there right now. A **vacant** home is empty. No furniture, no personal effects, nothing except the structure itself. Insurers treat these differently because the risk profile differs: a furnished home signals that someone has reason to return, which tends to correlate with more frequent check-ins and maintenance. A vacant home, by contrast, is more attractive to squatters, copper thieves, and vandals, and problems like a slow plumbing leak can go undetected for weeks.
 
 The [Insurance Information Institute](https://www.iii.org/) notes that vacant properties face substantially elevated risk across fire, water damage, and liability compared to occupied homes. That's not marketing language. In practice, vacant property losses are almost always more severe than comparable losses in occupied homes, simply because nobody catches the problem early.
 
@@ -48,7 +48,7 @@ Your policy's definition of "vacant" may not match the dictionary's. Some polici
 
 The 30-to-60-day vacancy window isn't random. It reflects underwriter judgment about when a property's risk profile meaningfully shifts. After that window closes, most standard policies either void coverage entirely or reduce it to a named-perils shell that covers almost nothing useful.
 
-According to data tracked by the National Association of Insurance Commissioners (NAIC), vacancy-related claim denials are one of the more common sources of homeowner disputes. The [NAIC's consumer resources](https://www.naic.org/state_web_map.htm) by state can show you your state's complaint ratios by insurer, which is genuinely useful if you're shopping around.
+According to data tracked by the National Association of Insurance Commissioners (NAIC), vacancy-related claim denials are one of the more common sources of homeowner disputes. The [NAIC's consumer resources](https://www.naic.org/state_web_map.htm) by state can show you your state's complaint ratios by insurer, which is useful if you're shopping around.
 
 The specific exclusions that kick in fastest are usually:
 

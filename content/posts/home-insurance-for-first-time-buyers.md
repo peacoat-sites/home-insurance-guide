@@ -104,13 +104,13 @@ Your state's insurance department is a useful starting point for checking compla
 
 This isn't just about reducing premiums. It's about reducing the actual likelihood of filing a claim, which matters more to your long-term insurability than any discount.
 
-Install smoke detectors on every level and test them annually. A basic fire extinguisher in the kitchen is cheap and genuinely useful. Know where your main water shutoff is located before anything goes wrong. In a burst pipe emergency, 30 seconds of confusion can mean thousands more in damage.
+Install smoke detectors on every level and test them annually. A basic fire extinguisher in the kitchen is cheap and useful. Know where your main water shutoff is located before anything goes wrong. In a burst pipe emergency, 30 seconds of confusion can mean thousands more in damage.
 
 If your home is more than 20 years old, consider having the plumbing and electrical systems inspected before you buy. These are exactly the items that generate large claims, and they're also the items that can make a home uninsurable in some markets if they're old enough. Knob-and-tube wiring or galvanized pipes will get flagged. Better to know now.
 
 ---
 
-Buying your first home is genuinely exciting. Dealing with insurance paperwork probably isn't how you envisioned spending that time. But getting this right once, before anything goes wrong, is far easier than fighting a coverage dispute after a loss. Read your policy. Ask questions. Talk to a licensed independent insurance agent who can explain the trade-offs in your specific situation. If something in your policy language doesn't make sense, your state's insurance department can often clarify what's required and what's negotiable. You don't have to be an expert. You just have to know enough to ask the right questions.
+Buying your first home is exciting. Dealing with insurance paperwork probably isn't how you envisioned spending that time. But getting this right once, before anything goes wrong, is far easier than fighting a coverage dispute after a loss. Read your policy. Ask questions. Talk to a licensed independent insurance agent who can explain the trade-offs in your specific situation. If something in your policy language doesn't make sense, your state's insurance department can often clarify what's required and what's negotiable. You don't have to be an expert. You just have to know enough to ask the right questions.
 
 ## Sources & References
 

@@ -97,7 +97,7 @@ You have more options than a renewal notice suggests.
 
 **Step 2: Check your CLUE report.** Under the Fair Credit Reporting Act, you can request a free copy of your CLUE report from LexisNexis. Request it through LexisNexis's consumer disclosure process (details and frequency can change, so check their site), then verify the claims listed are actually yours and accurately described. Errors happen. A claim listed from a prior homeowner at your address, or a claim categorized wrong, can be disputed and corrected.
 
-**Step 3: Ask what would remove or reduce the surcharge.** Sometimes it's a home improvement. Sometimes it's a home inspection. Sometimes it's a mitigation measure like water leak sensors (genuinely useful, and some insurers will actually discount for them). Ask directly.
+**Step 3: Ask what would remove or reduce the surcharge.** Sometimes it's a home improvement. Sometimes it's a home inspection. Sometimes it's a mitigation measure like water leak sensors (useful, and some insurers will actually discount for them). Ask directly.
 
 **Step 4: Shop your policy.** Not all insurers surcharge the same factors at the same rates. If you filed one claim two years ago and your current insurer is adding 30% to your premium, another carrier might add 10% or nothing if you're otherwise clean ([MoneyGeek](https://www.moneygeek.com/insurance/homeowners/home-insurance-costs-after-a-claim/)). Get at least three quotes before renewing.
 

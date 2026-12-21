@@ -76,7 +76,7 @@ Some states also require insurers to re-run scores periodically, so credit impro
 
 ## How Much Can Credit Actually Affect Your Premium?
 
-I can't give you a universal number because it varies wildly by insurer, state, property, and scoring model. But I can tell you the spread is real.
+There is no universal number, because it varies widely by insurer, state, property, and scoring model. But the spread is real.
 
 Industry data consistently show the gap between lowest and highest credit tiers running from 20% to over 100% of the base rate. On a $1,500 annual premium, that's $300 to more than $1,500 extra just for having poor credit instead of excellent credit. Same house. Same coverage. Some studies found even wider swings.
 
@@ -102,7 +102,7 @@ Insurers don't itemize it. There's no line on your declarations page saying "cre
 
 ---
 
-Your credit score quietly shapes what you pay for home insurance, probably without your insurer bothering to tell you how much it matters. That's frustrating. But the levers exist: dispute errors, request re-ratings, document life events, shop competing carriers. The industry isn't monolithic about credit. Some carriers hit it harder than others. Figuring out which is which for your profile is genuinely worth a few hours of work.
+Your credit score quietly shapes what you pay for home insurance, probably without your insurer bothering to tell you how much it matters. That's frustrating. But the levers exist: dispute errors, request re-ratings, document life events, shop competing carriers. The industry isn't monolithic about credit. Some carriers hit it harder than others. Figuring out which is which for your profile is worth a few hours of work.
 
 ---
 

@@ -92,7 +92,7 @@ Current as of August 2026, the questions worth putting directly to your agent or
 
 Does my policy carry true guaranteed replacement cost, or extended replacement cost? Get the exact language from the declarations page, not the sales summary. What are the conditions that could void the guarantee? Ask for them in writing. When was my dwelling replacement cost estimate last updated, and by what method? If the answer is "our internal calculator," ask whether an independent appraisal would be accepted. What's the notification requirement for renovations?
 
-One small operational note: when you call to ask these questions, the customer service rep will often put you on hold to check. That pause is a signal. A genuinely clear policy shouldn't require research to explain.
+One small operational note: when you call to ask these questions, the customer service rep will often put you on hold to check. That pause is a signal. A clear policy shouldn't require research to explain.
 
 ## Sources
 

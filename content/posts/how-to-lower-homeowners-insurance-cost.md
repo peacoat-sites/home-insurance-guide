@@ -45,7 +45,7 @@ Before you can lower your premium, you need to know what's inflating it. Insurer
 
 Your home's location is one of the biggest. If you're in a high-risk ZIP code for wildfires, flooding, wind damage, or crime, you're paying for that geography whether you think about it or not. Your home's age and construction type matter too. Older homes with knob-and-tube wiring, galvanized pipes, or original roofing are statistically more likely to produce claims, and insurers price them accordingly.
 
-Then there's your claims history. Even a single claim from three to five years ago can keep your premium elevated. And your credit-based insurance score, which is legal in most states, plays a surprisingly large role. The National Association of Insurance Commissioners (NAIC) has published consumer guides explaining how these scoring models work, and reading one is genuinely eye-opening if you haven't already.
+Then there's your claims history. Even a single claim from three to five years ago can keep your premium elevated. And your credit-based insurance score, which is legal in most states, plays a surprisingly large role. The National Association of Insurance Commissioners (NAIC) has published consumer guides explaining how these scoring models work, and reading one is eye-opening if you haven't already.
 
 Finally, look at your coverage settings. Many homeowners are over-insured on dwelling coverage because their policy was written based on an outdated or inflated replacement cost estimate. Others are carrying low deductibles they'd never actually use, and paying a premium surcharge every single month for that theoretical comfort.
 
@@ -61,7 +61,7 @@ The standard advice is "raise your deductible and save money." True enough. But 
 
 **Step 3:** If raising to $2,500 saves you $400 per year, your break-even on that same $1,500 extra exposure is 3.75 years. Now the math gets interesting.
 
-**Step 4:** Only raise the deductible to an amount you could genuinely write a check for without financial stress. This is a real number, not an aspiration.
+**Step 4:** Only raise the deductible to an amount that could be paid by check without financial stress. This is a real number, not an aspiration.
 
 A common mistake is raising the deductible to save money and then filing a small claim anyway, forgetting how high the deductible now is. Say you raise your deductible to $2,500 and later file a $3,000 claim. You collect only $500, yet the claim still lands on your record and can raise your future premiums. Before you file, check your current deductible and compare it to the repair estimate. If the payout would be small, paying out of pocket is usually the better move.
 
@@ -127,7 +127,7 @@ Here's why. Filing a claim creates a record in the CLUE (Comprehensive Loss Unde
 
 The math on small claims is often terrible. A $1,800 water damage claim, after your $1,000 deductible, nets you $800 from the insurer. But if that claim raises your premium by $300 per year for three years, you've actually paid $900 for that $800 check. And you may lose your claims-free discount on top of that.
 
-Use your insurance for what it's actually for: large, catastrophic losses that would genuinely threaten your financial stability. For everything else, build a small household emergency fund and keep your claims record clean.
+Use your insurance for what it's actually for: large, catastrophic losses that would threaten your financial stability. For everything else, build a small household emergency fund and keep your claims record clean.
 
 The documentation side matters too. If you do need to file a significant claim, a detailed home inventory is the single most important thing you can have. Apps designed specifically for this make it straightforward to photograph and record your belongings room by room (the site may earn a commission). Store the results somewhere off-site or in a [fireproof document safe](https://www.amazon.com/s?k=fireproof+document+safe) so a house fire doesn't destroy the record you'd need to file the claim (the site may earn a commission).
 
