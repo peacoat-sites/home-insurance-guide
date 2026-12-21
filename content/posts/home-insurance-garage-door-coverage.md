@@ -42,7 +42,6 @@ Here's the best way to sort this out: start with the cause, not the object. Ask 
 | Flood damage | All components | Not covered | Requires separate flood policy |
 | Earthquake damage | All components | Not covered | Requires earthquake rider |
 | Power surge to smart opener | Opener and electronics | Covered only if | Equipment breakdown coverage included |
-As of June 2026, 
 Your homeowner's insurance covers your garage door as part of your home's structure, typically under what's called "Coverage A" or "dwelling coverage." The door, the tracks, the opener, the hardware, all of it is considered part of the physical structure of the house. So the coverage exists. The question is whether the *cause* of the damage is a covered peril.
 
 Standard homeowner's policies list covered perils, and most modern policies are "open peril" or "all-risk" on the dwelling, which sounds comprehensive but has significant exceptions. The perils that almost always cover garage door damage include fire, windstorm, hail, lightning, vandalism, and the weight of ice or snow. If a tornado took your door clean off the hinges, you're covered. If a hailstorm left the panels pockmarked, you're covered. If someone deliberately smashed it, vandalism coverage applies.

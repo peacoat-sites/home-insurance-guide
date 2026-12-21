@@ -30,7 +30,6 @@ lastmod: 2026-12-14T16:00:00Z
 The rest of this article explains why identical homes get different quotes, which coverage details matter most, and a step-by-step comparison process. It also covers commonly missed exclusions and endorsements, and the red flags that show a quote is too good to be true.
 
 ## Why Identical Homes Get Wildly Different Quotes
-As of June 2026, 
 Two houses on the same street can pull in quotes 40 percent apart or more. It's not luck. Insurers use proprietary algorithms that weight the same risk factors completely differently. Your credit-based insurance score, past claims, roof age, distance to the fire station, whether you own a trampoline, all get scored differently by each carrier.
 
 One company might hammer you hard for a water damage claim from five years ago. Another barely notices that same claim but charges you significantly more because your electrical panel is Federal Pacific or Zinsco. This is why three to five quotes from different carriers isn't optional. It's how you find where your specific risk profile actually lands favorably.

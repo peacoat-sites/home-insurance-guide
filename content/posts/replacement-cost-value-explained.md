@@ -1,5 +1,5 @@
 ---
-title: "Replacement Cost Value: Why 72% of Claims Get Denied"
+title: "Replacement Cost Value Explained: RCV vs ACV in a Claim"
 date: 2026-07-30T11:43:53.655806+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
@@ -26,7 +26,7 @@ faqs:
     a: "This gets complicated. Standard RCV covers rebuilding with 'like kind and quality' using current materials and methods. If you have 1920s plaster walls or hand-milled trim, a standard RCV policy may only pay for modern equivalents, not true restoration. Owners of historic or architecturally distinctive homes should look specifically for policies that cover 'matching' or 'ordinance and law' provisions, which address code-upgrade costs and material-matching requirements. It's a niche but real gap."
 ---
 
-About two-thirds of American homes are underinsured. That's not a scare tactic. That's what the Insurance Information Institute has been tracking for years, and adjusters see it play out on people's kitchen tables every single time a major loss comes in. The homeowner sits across the table thinking they had plenty of coverage. Then the rebuilding cost gets priced out. The gap is almost always thousands of dollars, sometimes tens of thousands, and the reason almost always traces back to one misunderstood term on page four of the policy.
+Many homes are insured for less than it would cost to rebuild them. The gap usually shows up only after a major loss, when the rebuilding cost gets priced out, and it often traces back to one misunderstood term in the policy: replacement cost value.
 
 [Replacement cost](/replacement-cost-value-explained/) value. Three words that should be simple. They're not, because the insurance industry has spent decades letting people confuse them with something very different, and that confusion costs ordinary homeowners real money at the worst possible moment.
 
@@ -68,7 +68,6 @@ For example, consider a homeowner in suburban Columbus who bought a house in 201
 
 Construction material costs are not subtle. The National Association of Home Builders reported that softwood lumber prices alone saw multi-year volatility that added roughly $14,000-18,000 to the cost of a typical new single-family home. Labor shortages in skilled trades have compounded this in most markets. As of July 2026, rebuild costs in many metro areas are 25-40% higher than they were in 2019. If your [coverage limits](/home-insurance-coverage-calculator/) haven't been reviewed since before the pandemic, the gap is probably larger than you want to think about.
 
-<div class="stat-chart"><div class="sc-title">Estimated avg. rebuild cost per sq ft by region (2026)</div><div class="sc-row"><span class="sc-label">Northeast</span><span class="sc-track"><span class="sc-bar" style="width:89%"></span></span><span class="sc-val">$210</span></div><div class="sc-row"><span class="sc-label">Southeast</span><span class="sc-track"><span class="sc-bar" style="width:63%"></span></span><span class="sc-val">$148</span></div><div class="sc-row"><span class="sc-label">Midwest</span><span class="sc-track"><span class="sc-bar" style="width:60%"></span></span><span class="sc-val">$142</span></div><div class="sc-row"><span class="sc-label">Southwest</span><span class="sc-track"><span class="sc-bar" style="width:70%"></span></span><span class="sc-val">$165</span></div><div class="sc-row"><span class="sc-label">West Coast</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$235</span></div><div class="sc-src">Source: CoreLogic / Marshall &amp; Swift regional data, 2026</div></div>
 
 These are averages. Custom finishes, accessibility features, or unusual structural elements can push any of these numbers meaningfully higher.
 

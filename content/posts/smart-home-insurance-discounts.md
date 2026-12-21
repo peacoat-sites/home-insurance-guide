@@ -61,7 +61,6 @@ Discount ranges vary by carrier and state, but here's a realistic composite pict
 
 That payback period column is worth close attention. Water sensors are almost always the fastest return, which aligns with what claims data consistently shows.
 
-<div class="stat-chart"><div class="sc-title">Typical smart home discount by device type (% off annual premium)</div><div class="sc-row"><span class="sc-label">Whole-home water shutoff</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">12%</span></div><div class="sc-row"><span class="sc-label">Monitored smoke/CO</span><span class="sc-track"><span class="sc-bar" style="width:58%"></span></span><span class="sc-val">7%</span></div><div class="sc-row"><span class="sc-label">Monitored security system</span><span class="sc-track"><span class="sc-bar" style="width:42%"></span></span><span class="sc-val">5%</span></div><div class="sc-row"><span class="sc-label">Leak sensors only</span><span class="sc-track"><span class="sc-bar" style="width:25%"></span></span><span class="sc-val">3%</span></div><div class="sc-row"><span class="sc-label">Smart thermostat</span><span class="sc-track"><span class="sc-bar" style="width:17%"></span></span><span class="sc-val">2%</span></div><div class="sc-src">Source: Insurance Information Institute and carrier rate filings, 2026</div></div>
 
 ## The stacking question (and the cap nobody mentions)
 

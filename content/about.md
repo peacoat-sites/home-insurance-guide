@@ -12,7 +12,8 @@ layout: "about-page"
 
 Home Insurance Clear explains homeowners insurance in plain language: what policies cover, how premiums are set, how to file a claim and how to compare insurers.
 
-## Who writes here
+## Who writes here
+
 
 Every article is published under one byline, the Home Insurance Clear Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
@@ -26,7 +27,7 @@ Your policy documents, not our articles, decide what is covered. Coverage, exclu
 
 ## Affiliate disclosure
 
-Some links on this site are affiliate links, including Amazon links. If you buy through them we may earn a commission at no extra cost to you.
+The site earns money from advertising. It does not currently use affiliate links.
 
 ## Contact
 

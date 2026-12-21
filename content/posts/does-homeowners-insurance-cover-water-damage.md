@@ -44,7 +44,6 @@ A quick way to sort a loss is to ask three questions:
 Sewer backup and drain overflow are excluded from most standard policies, but an endorsement can often be added. Mold from a sudden covered event is often covered up to a sublimit. Check the exact wording of your own policy or ask your agent, because coverage varies by carrier.
 
 ## Why "Sudden" Is the Most Important Word in Your Policy
-As of June 2026, 
 Here's the core principle that insurers build their water damage coverage around, and they're not exactly eager to explain it in the brochure. Standard homeowners policies, typically the HO-3 form that most people carry, cover water damage that is sudden and accidental. They do not cover damage that results from long-term neglect, gradual leakage, or anything the insurer can argue you should have caught and fixed.
 
 Adjusters are trained to look for evidence of pre-existing conditions when reviewing claims. A slow drip under the sink that finally rotted the cabinet floor? Denied. A washing machine supply hose that had been bulging for months before it blew? Potentially denied. A pipe that froze and burst during an unexpected cold snap? Almost certainly covered.

@@ -1,8 +1,8 @@
 ---
-title: "Best Homeowners Insurance in NC: 5 Top Providers Compared"
+title: "Best Homeowners Insurance in NC: How to Choose a Policy"
 date: 2026-11-23T21:46:41.135042+00:00
 draft: false
-description: "Find the best homeowners insurance in North Carolina. Compare coverage options, rates, and customer service from top-rated insurers."
+description: "How to choose homeowners insurance in North Carolina: coverage to check, wind and hurricane deductibles, and how to compare quotes."
 image: "/img/heroes/11593506.jpg"
 categories: ["State Guides"]
 tags: ["comparing quotes", "insurer ratings"]

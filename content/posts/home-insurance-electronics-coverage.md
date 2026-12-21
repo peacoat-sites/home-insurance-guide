@@ -41,7 +41,6 @@ People often face surprises when they don't understand how claims are reviewed. 
 </div>
 
 ## What Your Standard Policy Actually Covers (And What It Doesn't)
-As of June 2026, 
 Most people think their homeowner's policy covers electronics comprehensively. It doesn't.
 
 Your policy does cover them, technically. Under the personal property section of a standard HO-3, electronics fall under your general coverage bucket. A laptop destroyed in a kitchen fire? Covered. A thief grabbing your TV? Covered. So far so good.

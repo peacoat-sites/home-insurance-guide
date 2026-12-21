@@ -227,10 +227,9 @@
     // Dwelling = replacement cost (not market value)
     var dwelling=rc;
 
-    // Personal property: min(estimate, 50% dwelling); recommend 70% replacement
-    var propRec=Math.min(prop,dwelling*0.50);
-    var propNote='Based on your estimate. Consider replacement-value coverage (not actual cash value) for better protection.';
-    if(prop>dwelling*0.50){propNote='Capped at 50% of dwelling per standard policy limits. Consider a higher-value policy or separate floater.';}
+    var propRec=prop;
+    var propNote='Based on your inventory estimate. Choose replacement-cost coverage (not actual cash value) for better protection.';
+    if(prop>dwelling*0.50){propNote='Many policies set Coverage C at 50-70% of the dwelling limit by default. Your belongings are worth more than half your dwelling limit, so check your default and ask your insurer to raise the limit with an endorsement.';}
 
     // Liability: max(300k, networth rounded to nearest 100k)
     var liabRec=Math.max(300000,Math.ceil(networth/100000)*100000);

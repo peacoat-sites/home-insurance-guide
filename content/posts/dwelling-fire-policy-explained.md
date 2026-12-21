@@ -1,8 +1,8 @@
 ---
-title: "Dwelling Fire Policy: 2 Coverage Types That Matter"
+title: "Dwelling Fire Policy Explained: DP-1, DP-2 and DP-3 Forms"
 date: 2026-07-11T10:51:02.741331+00:00
 draft: false
-description: "A dwelling fire policy explained clearly: what it covers, 15+ key terms, 40 perils, and why $28,000 in damage claims can hinge on your form type."
+description: "A dwelling fire policy explained: the DP-1, DP-2 and DP-3 forms, what each covers, and when a landlord or vacant home needs one."
 image: "/img/heroes/32381697.jpg"
 categories: ["Property Types"]
 tags: ["policy forms", "coverage limits"]

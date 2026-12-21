@@ -1,9 +1,9 @@
 ---
 title: "Does Homeowners Insurance Cover Theft? What Gets Paid"
 date: 2026-07-18T10:53:32.828387+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "Yes, homeowners insurance covers theft, but sub-limits, depreciation and exclusions often shrink the payout. See what is protected and how to file a claim."
+description: "Yes, homeowners insurance covers theft under Coverage C, but sub-limits, depreciation and your deductible can cut the payout. See what is excluded."
 image: "/img/heroes/9928589.jpg"
 categories: ["Coverage Basics"]
 tags: ["claims", "personal property", "coverage limits"]
@@ -24,6 +24,8 @@ faqs:
     a: "Yes. HO-4 renters policies include Coverage C personal property theft protection using the same structure as homeowners insurance, including the same sub-limits. The same advice applies: check whether you have ACV or RCV, and schedule high-value items separately."
   - q: "Will filing a theft claim raise my premiums?"
     a: "Almost certainly yes. A single claim can raise your premium 10% to 15% at renewal, and the claim stays in the CLUE (Comprehensive Loss Underwriting Exchange) database for seven years, visible to other insurers. For small losses close to your deductible, running the math before you file is worth your time."
+  - q: "Do I need a police report to claim theft on homeowners insurance?"
+    a: "Most insurers require a police report for a theft claim, so file it as soon as you discover the theft and keep the report number for the claim form. A late report can make the claim harder to prove."
 ---
 
 **Yes, homeowners insurance covers theft under personal property coverage (Coverage C), but the payout is often smaller than the loss.** Sub-limits typically cap jewelry at $1,500 and firearms at $2,500, and actual cash value policies subtract depreciation, so a 4-year-old laptop that cost $1,400 might pay only $350. Your deductible comes off the top as well.
@@ -39,6 +41,32 @@ Theft falls under Coverage C, the [personal property](/homeowners-insurance-pers
 That coverage also extends outside the home. Your stuff stolen from your car, a hotel room, or a storage unit is typically covered under Coverage C. (Storage units often carry a 10% sub-limit of your total Coverage C amount, so if you've got $100,000 in personal property coverage, only $10,000 applies to stuff in the unit. Check your declarations page.) The National Association of Insurance Commissioners [(NAIC)](https://www.naic.org/) confirms this basic structure is standard across most state-regulated policies, but the sub-limits vary significantly by carrier.
 
 What's not covered: theft by a household member or a long-term resident. If your roommate walks off with your TV, that's a civil matter, not a covered loss.
+
+## What theft does homeowners insurance cover, and what is excluded?
+
+Homeowners insurance covers theft of your belongings under personal property coverage (Coverage C), including items stolen away from home. The payout is your loss, limited by sub-limits and depreciation, minus your deductible.
+
+**Usually covered**
+
+- Belongings stolen in a break-in
+- Items stolen from your car, a hotel room, or a storage unit (storage units often carry a 10% sub-limit of your Coverage C amount)
+
+**Usually not covered**
+
+- Theft by a household member or long-term resident
+- Financial losses from identity theft
+- Business property above the typical $1,500 limit
+- Items that simply disappear with no evidence of theft
+- Theft by someone you invited in, if the policy excludes theft "by persons lawfully on the premises"
+
+**What shapes the payout**
+
+1. Category sub-limits, such as $1,500 for jewelry and $2,500 for firearms
+2. Actual cash value versus replacement cost settlement
+3. Your deductible, which comes off the top
+4. A police report and documentation of what was taken
+
+Check the "Loss Settlement" section of your declarations page to see which payout type applies. High-value items are best protected with a scheduled personal property endorsement.
 
 ## The Sub-Limit Trap
 
@@ -106,7 +134,6 @@ A few scenarios surprise policyholders:
 
 **Worked example 3:** $2,800 emerald necklace goes missing after a party. Homeowner can't determine if it was stolen or mislaid. No evidence of forced entry or known theft. Insurer denies claim under the "mysterious disappearance" exclusion. Had the item been on a scheduled rider, some riders cover mysterious disappearance where standard Coverage C doesn't.
 
-<div class="stat-chart"><div class="sc-title">Common theft sub-limits in standard HO-3 policies</div><div class="sc-row"><span class="sc-label">Jewelry &amp; Watches</span><span class="sc-track"><span class="sc-bar" style="width:60%"></span></span><span class="sc-val">$1,500</span></div><div class="sc-row"><span class="sc-label">Firearms</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$2,500</span></div><div class="sc-row"><span class="sc-label">Silverware</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">$2,500</span></div><div class="sc-row"><span class="sc-label">Cash &amp; Gift Cards</span><span class="sc-track"><span class="sc-bar" style="width:8%"></span></span><span class="sc-val">$200</span></div><div class="sc-row"><span class="sc-label">Securities &amp; Deeds</span><span class="sc-track"><span class="sc-bar" style="width:60%"></span></span><span class="sc-val">$1,500</span></div><div class="sc-src">Source: NAIC policy form guidelines and industry claim data, 2026</div></div>
 
 ## Sources
 

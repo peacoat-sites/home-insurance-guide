@@ -39,7 +39,6 @@ Here's what matters most in this conversation: the discount itself is rarely the
 | Personal property in transit | Coverage during PCS moves | Often excluded in standard policies |
 | Landlord/dwelling fire policy | Premium higher than standard homeowners | Required if renting out property |
 | Bundled military association plans | Variable (USAA, credit union options) | May include non-discount coverage advantages |
-As of June 2026, 
 There's no standard. That's where I have to start.
 
 Unlike auto insurance, where certain discounts follow fairly consistent patterns (good driver, multi-policy, that sort of thing), home insurance military discounts vary wildly. By state. By insurer. Sometimes even by which agent you reach on the phone.

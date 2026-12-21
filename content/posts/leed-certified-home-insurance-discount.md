@@ -51,7 +51,6 @@ The certification levels matter a lot here:
 
 No published, authoritative schedule of LEED discounts exists. Individual carriers set their own schedules, and some don't publish them at all. Higher certification levels generally earn more favorable treatment, but ask each carrier for its actual figures.
 
-<div class="stat-chart"><div class="sc-title">Typical LEED insurance discount by certification level</div><div class="sc-row"><span class="sc-label">Certified</span><span class="sc-track"><span class="sc-bar" style="width:29%"></span></span><span class="sc-val">7%</span></div><div class="sc-row"><span class="sc-label">Silver</span><span class="sc-track"><span class="sc-bar" style="width:50%"></span></span><span class="sc-val">12%</span></div><div class="sc-row"><span class="sc-label">Gold</span><span class="sc-track"><span class="sc-bar" style="width:75%"></span></span><span class="sc-val">18%</span></div><div class="sc-row"><span class="sc-label">Platinum</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">24%</span></div><div class="sc-src">Illustrative only. These values are not drawn from a published source; actual discounts vary by carrier.</div></div>
 
 ## The Part Nobody Tells You About Replacement Cost
 

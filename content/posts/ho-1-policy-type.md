@@ -68,7 +68,6 @@ This table compares what each basic form covers. As of August 2026, these are th
 
 HO-3 is the form that covers your house's structure on an "open perils" basis, meaning everything is covered unless specifically excluded. That's the meaningful leap from HO-2 to HO-3, and it's why HO-3 dominates the market. The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) reports that HO-3 policies account for the substantial majority of homeowner policies in force today in the U.S.
 
-<div class="stat-chart"><div class="sc-title">Perils covered by homeowner policy type</div><div class="sc-row"><span class="sc-label">HO-1</span><span class="sc-track"><span class="sc-bar" style="width:61%"></span></span><span class="sc-val">11 perils</span></div><div class="sc-row"><span class="sc-label">HO-2</span><span class="sc-track"><span class="sc-bar" style="width:89%"></span></span><span class="sc-val">16 perils</span></div><div class="sc-row"><span class="sc-label">HO-3 (structure)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">18 perils</span></div><div class="sc-src">Source: Insurance Information Institute (III), 2026</div></div>
 
 ## Why HO-1 Still Exists at All
 

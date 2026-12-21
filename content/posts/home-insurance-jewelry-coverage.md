@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most people have no idea their jewelry is barely covered by their home insurance policy. Not as a minor gap. As in, you could lose a $6,000 engagement ring in a house fire and walk away with maybe $1,500. Adjusters see this happen to claimants more times than they can count.
+Most people have no idea their jewelry is barely covered by their home insurance policy. Not as a minor gap. As in, you could lose a $6,000 engagement ring in a house fire and walk away with maybe $1,500.
 
 Here's why: standard homeowner policies include what's called "personal property" coverage, but almost all of them cap jewelry losses specifically. The standard sublimit runs $1,000 to $2,500 for theft (the exact figures vary by carrier and policy form). Fire or other "covered perils" might have a higher or different sublimit, but theft is where people get blindsided. And theft, including losing a stone out of a prong setting that's technically classified as "mysterious disappearance," is exactly how most jewelry claims come in.
 
@@ -38,7 +38,6 @@ Very few policyholders ever encounter this language until they are sitting acros
 | Standard HO-3 Base Policy | $1,500 (typical) | Named perils only | Standard deductible applies | No |
 | Scheduled Personal Property | Full appraised value | Open perils | None | Yes |
 | Standalone Jewelry Insurance | Varies by policy | Varies by policy | Varies by policy | Often yes |
-As of June 2026, 
 Your standard HO-3 policy (the most common homeowner form in the U.S.) treats jewelry as personal property subject to a sublimit. The Insurance Services Office, which drafts the model policy language most carriers adapt, sets that theft sublimit at $1,500. Your carrier might be higher or lower. The point is: there's a cap, it applies per occurrence, and it almost certainly won't cover the full value of anything more than a modest piece.
 
 Beyond the sublimit, there's the question of which perils are covered. HO-3 policies cover personal property on a "named perils" basis, meaning only the specific causes listed in the policy trigger a payout. Fire, lightning, theft, vandalism, yes. But "I set it on the bathroom counter and now it's gone"? That's mysterious disappearance, and it's typically excluded entirely on a base policy.

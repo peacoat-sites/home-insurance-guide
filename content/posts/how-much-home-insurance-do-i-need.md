@@ -44,7 +44,6 @@ Let's walk through this properly.
 | Coverage C (Personal Property) | 50-70% of Coverage A | Furniture, appliances, clothing, electronics | Subject to sub-limits on jewelry ($1,500-$2,500), firearms ($2,500), collectibles |
 | Coverage D (Loss of Use) | 20-30% of Coverage A | Hotel, rental housing, living expenses during rebuild | May be insufficient in high-cost markets; 14+ months typical rebuild time |
 | Coverage E (Liability) | Varies by policy | Bodily injury and property damage claims by third parties | Protects against lawsuit costs for injuries on your property |
-As of June 2026, 
 Your home's market value and its replacement cost are completely different numbers. Tens of thousands of dollars different, sometimes. Confusing them is the single most expensive mistake in home insurance.
 
 Market value includes land. The neighborhood's schools. Proximity to retail. None of that burns down. Replacement cost covers labor, materials, permits, debris removal, and everything required before the first nail gets driven. In cities where labor costs run high or after a major disaster hits, contractors get booked for months and lumber prices spike. Replacement cost easily outpaces market value.

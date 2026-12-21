@@ -40,7 +40,6 @@ Let me walk you through what actually happens.
 | Water Damage | Water entering through wind-created roof opening | Storm surge, river flooding, rainfall through yard, foundation seepage |
 | Hurricane Deductible | Triggered by named storm declaration (varies by state/insurer) | Typically 1-5% of home's insured value (e.g., $8,000-$20,000 on $400,000 home) |
 | Flood Damage | Requires separate flood insurance policy | NOT included in standard homeowners policy |
-As of June 2026, 
 Your standard HO-3 policy covers wind damage. That part is real. If a hurricane knocks a tree through your roof, that wind-driven damage is typically covered under the dwelling portion of your policy. Same with damaged siding, broken windows, and most structural damage you can trace back to wind.
 
 What it doesn't cover is water. And hurricanes are mostly water.

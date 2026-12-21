@@ -48,7 +48,7 @@ Let's start with the forces your insurer won't volunteer in the renewal letter.
 
 Now the stuff that actually is about your house and your history.
 
-A claims history is the most obvious one. File two claims in three years and your premium will reflect it, often for five years or more. Adjusters see this repeatedly: homeowners who call to report a problem and then decide not to file a claim can still sometimes see premium movement, because the inquiry itself was logged. Ask your insurer directly whether a "first notice of loss" that didn't result in a paid claim appears on your loss history. Request your CLUE report (that's the Comprehensive Loss Underwriting Exchange) annually at LexisNexis; it's free and it's what underwriters actually see.
+A claims history is the most obvious one. File two claims in three years and your premium will reflect it, often for five years or more. Even a call to report a problem that never becomes a claim can sometimes be logged, and some insurers may weigh it. Ask your insurer directly whether a "first notice of loss" that didn't result in a paid claim appears on your loss history. Request your CLUE report (that's the Comprehensive Loss Underwriting Exchange) annually at LexisNexis; it's free and it's what underwriters actually see.
 
 Credit score changes matter more than most people realize. In states that permit credit-based insurance scoring (which is most of them, with a handful of exceptions), a dip in your credit score can directly trigger a premium increase. Many homeowners are surprised to learn the connection exists.
 

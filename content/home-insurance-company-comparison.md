@@ -2,11 +2,12 @@
 title: "Best Home Insurance Companies: Side-by-Side Carrier Comparison"
 hide_title: true
 date: 2026-06-10
+lastmod: 2026-12-21
 slug: "best-home-insurance-companies"
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 categories: ["Insurance Carriers"]
-description: "USAA, Amica, Erie, State Farm and Chubb stand out for different homeowners. Compare them on financial strength, satisfaction, coverage and cost."
+description: "USAA, Amica, Erie, State Farm and Chubb stand out for different homeowners. Compare them on satisfaction, coverage and who each one suits."
 image: "https://images.pexels.com/photos/19744812/pexels-photo-19744812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
 faqs:
   - q: "What are the best and worst homeowners insurance companies?"
@@ -35,21 +36,21 @@ Standard HO-3 policies cover most perils, but gaps exist. Flood, earthquake, and
 
 ## How These Carriers Were Evaluated
 
-The comparison below draws on J.D. Power 2024 Home Insurance Study scores, AM Best financial strength ratings current as of 2024, and publicly available premium data from state insurance department filings and industry research. Average annual premiums are national averages for a typical policy, your rate will vary based on your state, home age, claims history, credit score, and coverage selections.
+Customer satisfaction comes from the [J.D. Power 2026 U.S. Home Insurance Study](https://www.jdpower.com/business/insurance/home-insurance-study) (fielded July 2025 to July 2026), which ranked Amica first among homeowners insurers (680 on its new scale), Erie second (678) and Chubb third (676). Financial strength ratings change, so check each carrier's current rating on [AM Best](https://web.ambest.com/) before you buy. We do not list average premiums here because they vary too much by state and home to compare fairly; use our [home insurance calculator](/home-insurance-calculator/) for a state benchmark instead. Checked December 2026.
 
 {{< datatable "insurance_carriers" >}}
 
 ## Key Takeaways
 
-**USAA** consistently earns the highest satisfaction scores in the industry, but is only available to active duty military, veterans, and their immediate families. If you qualify, it should be your first quote.
+**USAA** is only available to military members, veterans, and their eligible families, so J.D. Power does not rank it alongside other carriers. If you qualify, it is worth getting a quote.
 
 **Erie Insurance** offers some of the most competitive pricing in the mid-Atlantic and Midwest, with guaranteed replacement cost included as a standard feature rather than an add-on, a meaningful differentiator.
 
-**Amica Mutual** stands out for claims satisfaction and its dividend policy option, which returns a portion of your premium at year-end. It is a mutual insurer, meaning policyholders are technically partial owners.
+**Amica Mutual** ranked first in J.D. Power's 2026 homeowners satisfaction study and stands out for claims satisfaction and its dividend policy option, which returns a portion of your premium at year-end. It is a mutual insurer, meaning policyholders are technically partial owners.
 
-**State Farm** is the largest home insurer in the country and a solid default choice for most homeowners, strong agents, solid claims, and dependable bundling discounts with auto insurance.
+**State Farm** is the largest home insurer in the country, with a large local agent network and bundling discounts with auto insurance. In some high-risk states it has limited new homeowners policies, so confirm it is writing new business where you live.
 
-**Chubb** serves the high-value home market with extended replacement cost limits up to 150%, concierge claims service, and risk consulting. Premium prices reflect the premium service.
+**Chubb** ranked third in J.D. Power's 2026 homeowners study and serves the high-value home market with extended replacement cost limits up to 150%, concierge claims service, and risk consulting. Premium prices reflect the premium service.
 
 ## Tips for Getting the Best Rate
 

@@ -48,7 +48,6 @@ Adjusters typically look at the age of the roof, the condition of surrounding ma
 Even when a leak is covered, the payout depends on the policy. Roofs insured at actual cash value are paid after depreciation, so the check can be well below the cost of a new roof.
 
 ## What Home Insurance Actually Covers (and Why "Roof Leak" Isn't a Complete Answer)
-As of June 2026, 
 Homeowner's insurance policies don't cover *damage types*. They cover *causes*. This is called a "peril," and it's the single most important concept to understand when a roof leak is involved.
 
 Standard homeowner's policies (the HO-3 form is the most common in the U.S.) cover your home against sudden and accidental losses from named or open perils, depending on the form. A tree branch punching through your roof during a storm? Covered. Water that slowly seeped in for two years because a flashing seal deteriorated? Almost certainly not covered.

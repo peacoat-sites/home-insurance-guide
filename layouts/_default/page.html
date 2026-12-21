@@ -14,7 +14,7 @@
   <header class="dw-sheet-head">
     <div class="dw-art-tb">
       <span class="dw-tbc"><small>Sheet</small>{{ if $isTool }}Tool{{ else if $legal }}Office{{ else }}Reference{{ end }}</span>
-      {{ with .Params.author }}<span class="dw-tbc"><small>Drawn by</small><a href="/{{ $.Params.author_slug | default (urlize .) }}/" rel="author">{{ . }}</a></span>{{ end }}
+      {{ with .Params.author }}<span class="dw-tbc"><small>Written by</small><a href="/{{ $.Params.author_slug | default (urlize .) }}/" rel="author">{{ . }}</a></span>{{ end }}
       <span class="dw-tbc"><small>Revised</small>{{ .Lastmod.Format "Jan 2, 2006" }}</span>
     </div>
     {{ if not $ownH1 }}

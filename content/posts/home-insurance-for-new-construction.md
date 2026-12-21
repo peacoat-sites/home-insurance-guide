@@ -46,7 +46,6 @@ New builds come with a specific set of risks that standard homeowner policies ha
 
 According to the National Association of Insurance Commissioners, standard homeowners policies do not cover flooding (requiring separate flood insurance), earthquakes, or wear-and-tear damage. The Insurance Institute for Business & Home Safety reports that 90% of homeowners underestimate their coverage gaps. New construction homes face additional exclusions: foundation settling, construction defects, and gradual water intrusion typically fall outside standard coverage. In fact, builder's warranty and homeowners insurance operate independently, the former covers workmanship defects for 1-10 years, while insurance covers sudden, accidental damage. Homeowners who assume one policy handles everything often face denied claims worth thousands.
 
-As of June 2026, 
 Compare a 1985 ranch to a brand-new custom build, and they're not in the same risk category at all.
 
 Older homes have known failure points. New construction homes have unknown ones. Every trade that touched your house, from the framers to the HVAC subcontractor to the tile guys, left behind work that hasn't been stress-tested yet. Some of it will fail. Insurance companies know this, and they've written their exclusions accordingly.

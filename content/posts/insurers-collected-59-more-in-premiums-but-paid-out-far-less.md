@@ -2,7 +2,7 @@
 title: "Insurers Collected 59% More in Premiums But Paid Out Far Less"
 date: 2026-11-19T18:43:20.004645+00:00
 draft: false
-description: "Insurers collected 59% more in premiums while significantly reducing payouts. Discover how insurance companies are increasing profits and what it means for poli"
+description: "A November 2026 advocacy report says home insurance premiums rose 59% while payouts rose 28%. What it found, and what a loss ratio does and does not show."
 image: "/img/heroes/16695380.jpg"
 categories: ["trending"]
 tags: ["premiums", "claims", "insurance market"]
@@ -14,13 +14,15 @@ slug: "insurers-collected-59-more-in-premiums-but-paid-out-far-less"
 affiliate_disclosure: true
 ---
 
-A bombshell report dropped today, November 19, 2026, and if you've been grinding your teeth over your homeowner's insurance bill for the past few years, you're going to want to read it closely. Americans for Financial Reform, Public Citizen, and the Revolving Door Project released "Home Insurers Are Ripping People Off Amid the Climate Crisis," and the numbers inside it are hard to look away from. [Home insurance premium](/how-to-lower-homeowners-insurance-cost/) revenue climbed 59% between 2021 and 2025, jumping from $114 billion to $181 billion. Claims payouts? Those rose just 28%. The industry spent years telling regulators, state lawmakers, and policyholders that rates had to go up because climate-driven losses were spiraling out of control. The data in this report tells a very different story.
+A report released November 19, 2026 looks at how home insurance premiums and claim payments have moved since 2021. Americans for Financial Reform, Public Citizen, and the Revolving Door Project released "Home Insurers Are Ripping People Off Amid the Climate Crisis," The groups behind it are consumer and policy advocacy organizations, so it argues one side of a debate. [Home insurance premium](/how-to-lower-homeowners-insurance-cost/) revenue climbed 59% between 2021 and 2025, jumping from $114 billion to $181 billion. Claims payouts? Those rose just 28%. Insurers have told regulators that rates had to rise because of climate-driven losses, rebuilding costs and reinsurance prices. The report disputes that explanation.
 
-The report calculates that insurers pocketed roughly $113 billion in excess underwriting profit over that four-year stretch. That's not investment income, not overhead, not reserves against future catastrophes. That's the gap between what came in through your front door and what went out to pay claims. In 2021, insurers paid about 69 cents in claims for every premium dollar collected. By 2025, that figure had dropped to 55 cents. The historical baseline from the 1990s sat between 74 and 80 cents. So insurers aren't just outperforming their worst years. They're operating in territory that has no real precedent in modern American home insurance.
+The report estimates roughly $113 billion in what it calls excess underwriting profit over that four-year stretch, based on the gap between premiums collected and claims paid. In 2021, insurers paid about 69 cents in claims for every premium dollar collected. By 2025, that figure had dropped to 55 cents. The historical baseline from the 1990s sat between 74 and 80 cents.
 
-The first half of 2026 made it worse. The [loss ratio](/home-insurance-loss-ratio/) fell further, to just 48 cents per premium dollar. Insurers were keeping more than half of everything homeowners paid. That's the number that shifts this from a bad trend to an active policy question.
+The report puts the first half of 2026 [loss ratio](/home-insurance-loss-ratio/) at 48 cents per premium dollar.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Home insurance premiums rose 59% from 2021–2025; claims payouts rose only 28%.</li><li>Insurers paid just 55 cents per premium dollar in claims in 2025, down from 69 cents in 2021.</li><li>In H1 2026, the loss ratio dropped to 48 cents, meaning insurers kept over half of every premium dollar.</li><li>Florida premiums rose 64% to $18.7B while payouts fell 67%, the widest gap of any state studied.</li><li>About 30% of claims from 2021–2025 were closed with zero payment to the policyholder.</li></ul></div>
+One caution when reading these figures: a loss ratio is not a profit margin. The rest of each premium dollar also pays for agent commissions, claims handling, taxes, overhead and reinsurance, which is why analysts look at the combined ratio (losses plus expenses) to judge underwriting profit. A low loss ratio in a year with few catastrophes can also be followed by a high one after a major hurricane or wildfire season. The report's figures are still worth knowing, but they are one side's analysis, not a final verdict.
+
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Home insurance premiums rose 59% from 2021–2025; claims payouts rose only 28%.</li><li>Insurers paid just 55 cents per premium dollar in claims in 2025, down from 69 cents in 2021.</li><li>The report puts the H1 2026 loss ratio at 48 cents; a loss ratio excludes expenses, so it is not the same as profit.</li><li>Florida premiums rose 64% to $18.7B while payouts fell 67%, the widest gap of any state studied.</li><li>About 30% of claims from 2021–2025 were closed with zero payment to the policyholder.</li></ul></div>
 
 ## The State-Level Numbers Are Even Harder to Explain
 
@@ -60,9 +62,9 @@ Consulting with a licensed public adjuster or an insurance attorney before accep
 
 The report explicitly calls for greater regulatory oversight, including public rate filings with supporting loss data, more aggressive review of rate increase requests, and stronger consumer protections around claim denials. Those are policy recommendations, and reasonable people can debate the right mechanisms. What's harder to debate is the underlying data.
 
-Premiums went up 59%. Payouts went up 28%. Loss ratios fell from 69 cents to 55 cents to 48 cents. And 30% of claims were closed with nothing paid. That sequence of numbers, if it holds up to scrutiny, represents a significant transfer of wealth from homeowners to insurers during a period when many of those same homeowners were told the increases were unavoidable.
+According to the report, premiums rose 59%, payouts rose 28%, loss ratios fell from 69 cents to 48 cents, and about 30% of claims closed with nothing paid. Whether that adds up to overpricing depends on expenses, reinsurance costs and future catastrophe losses that the report does not fully account for.
 
-The industry will respond, and their response will likely center on investment losses, reserve requirements, reinsurance costs, and the long tail of catastrophic exposure. Those are legitimate factors in pricing. But the burden of proof has shifted today. The numbers in this report are specific, and the questions they raise deserve equally specific answers.
+The industry will respond, and their response will likely center on investment losses, reserve requirements, reinsurance costs, and the long tail of catastrophic exposure. Those are legitimate factors in pricing. State insurance departments review rate filings, so the most useful next step for a homeowner is to check your own state regulator's rate decisions and complaint data.
 
 ## Sources
 

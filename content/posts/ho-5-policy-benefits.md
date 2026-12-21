@@ -68,9 +68,7 @@ The premium difference between an HO-3 and HO-5 is real but not dramatic. Indust
 
 Whether that math works in your favor depends heavily on what you own. If your personal property is mostly furniture, standard appliances, and clothing, the gap between forms matters less. If you own high-end electronics, instruments, art, jewelry, or collections of any kind, the HO-5 difference can pay for itself on a single claim.
 
-<div class="stat-chart"><div class="sc-title">HO-3 vs. HO-5: Personal property coverage breadth by loss type</div><div class="sc-row"><span class="sc-label">Theft</span><span class="sc-track"><span class="sc-bar" style="width:95%"></span></span><span class="sc-val">90 % of cla</span></div><div class="sc-row"><span class="sc-label">Fire/Smoke</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">95 % of cla</span></div><div class="sc-row"><span class="sc-label">Mysterious disappearance</span><span class="sc-track"><span class="sc-bar" style="width:16%"></span></span><span class="sc-val">15 % of cla</span></div><div class="sc-row"><span class="sc-label">Accidental breakage (fragile)</span><span class="sc-track"><span class="sc-bar" style="width:21%"></span></span><span class="sc-val">20 % of cla</span></div><div class="sc-row"><span class="sc-label">Unknown cause</span><span class="sc-track"><span class="sc-bar" style="width:26%"></span></span><span class="sc-val">25 % of cla</span></div><div class="sc-src">Source: Insurance Information Institute and industry claims data</div></div>
 
-(The chart above reflects approximate HO-3 named perils [personal property coverage](/homeowners-insurance-personal-property-coverage/) rates by loss type. HO-5 open perils coverage would approach 85-95% across all categories shown, minus applicable exclusions.)
 
 | Coverage Feature | HO-3 | HO-5 |
 |---|---|---|

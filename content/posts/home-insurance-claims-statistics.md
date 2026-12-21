@@ -39,7 +39,6 @@ So let's talk about what the numbers actually say, what they mean for your walle
 | Fire and lightning | Less frequent | $70,000+ | Most expensive per incident |
 | Flood damage | Excluded | N/A | Requires separate National Flood Insurance Program policy |
 | Maintenance-related damage | Common denial reason | N/A | Typically denied; not a covered peril |
-As of June 2026, 
 Roughly one in twenty insured homes has a claim in any given year. That's the figure the Insurance Information Institute (III) has tracked consistently, and it sounds reassuring until you do the math: with around 90 million insured homes in the U.S., that's somewhere in the neighborhood of 4 to 5 million claims annually. A lot of broken pipes. A lot of hail-dented roofs. A lot of people sitting in a damaged kitchen trying to remember their policy number.
 
 Wind and hail damage is the single largest category, accounting for roughly 40% of all homeowner claims. Water damage from interior sources, things like burst pipes or a failed water heater, runs a close second. What most people don't realize is that flooding is almost never covered under a standard homeowner policy. It's a completely separate product, typically through the National Flood Insurance Program. Many homeowners are surprised to learn that standard policies don't cover flooding and may initially dispute this limitation.
