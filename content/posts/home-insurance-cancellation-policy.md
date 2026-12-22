@@ -58,7 +58,7 @@ Check your state's insurance department website for exact figures. The National 
 
 Here's something many homeowners [first time](/home-insurance-for-first-time-buyers/) find out only after a notice arrives: the stated reason for cancellation isn't always the whole story.
 
-A carrier might cite "underwriting guidelines" as the nonrenewal reason when the real driver is a portfolio-level decision to reduce exposure in a coastal county or wildfire zone. That's legal. It's also frustrating, because "underwriting guidelines" is a phrase that gives you almost nothing to push back against.
+A carrier might cite "underwriting guidelines" as the nonrenewal reason when the real driver is a portfolio-level decision to reduce exposure in a coastal county or [wildfire zone](/home-insurance-wildfire-risk/). That's legal. It's also frustrating, because "underwriting guidelines" is a phrase that gives you almost nothing to push back against.
 
 One thing to watch for: if a nonrenewal notice arrives and no claims have been filed, the property hasn't changed, and payments have been on time for years, ask the insurer specifically which underwriting guideline changed. Put that request in writing. Sometimes the response is a meaningful answer. Sometimes it is a form letter, which indicates this is a geographic or business decision, not a personal one about the policyholder's risk.
 

@@ -130,7 +130,7 @@ The [National Association of Insurance Commissioners (NAIC)](https://www.naic.or
 
 If you live in California, Colorado, Oregon, Texas, or any other state where wildfires are a growing risk, you need to understand that this is an area where the insurance market has shifted dramatically. Several major insurers have stopped writing new policies or pulled out of high-risk zip codes entirely in recent years. This isn't a minor inconvenience. It changes the options available to you.
 
-If you're in a designated high-risk zone, your standard HO-3 may still cover wildfire, but your renewal premium may have spiked, or you may have received a non-renewal notice. In that situation, your state's FAIR Plan (Fair Access to Insurance Requirements) may be your backup option. FAIR Plans aren't great policies. They tend to provide narrower coverage at higher cost, often without the liability and personal property breadth of a standard policy. But they're real coverage when private market options evaporate.
+If you're in a designated high-risk zone, your standard HO-3 may [still cover wildfire](/home-insurance-wildfire-risk/), but your renewal premium may have spiked, or you may have received a non-renewal notice. In that situation, your state's FAIR Plan (Fair Access to Insurance Requirements) may be your backup option. FAIR Plans aren't great policies. They tend to provide narrower coverage at higher cost, often without the liability and personal property breadth of a standard policy. But they're real coverage when private market options evaporate.
 
 If you've received a non-renewal, contact your state's insurance department before your policy lapses. There are timelines and consumer protections you need to be aware of, and acting fast gives you more options.
 

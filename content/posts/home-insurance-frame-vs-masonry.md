@@ -68,7 +68,7 @@ Exact figures vary by state, insurer, and property profile, so treat the table b
 
 ## Wind, Hail, and the Hurricane Exception
 
-The fire story is clean. Wind is messier. In coastal regions, the Gulf Coast, South Florida, the Carolinas, masonry construction's rigidity becomes a liability. Brick and concrete block walls crack under lateral wind loads. Wood-frame construction has more flex, and engineered wood framing with modern hurricane straps and impact windows can outperform a solid block home in wind-driven rain events.
+The fire story is clean. Wind is messier. In coastal regions, the Gulf Coast, South Florida, [the Carolinas](/best-homeowners-insurance-in-nc/), masonry construction's rigidity becomes a liability. Brick and concrete block walls crack under lateral wind loads. Wood-frame construction has more flex, and engineered wood framing with modern hurricane straps and impact windows can outperform a solid block home in wind-driven rain events.
 
 Because of this, the relationship between construction type and wind premium varies by region and insurer, and masonry does not always earn a lower price in high-wind areas. Florida wind mitigation forms do credit concrete block walls, so block construction often still helps on the wind side there. The [NAIC](https://www.naic.org/) publishes consumer guides that touch on regional construction risk factors, and your state's insurance department often has wind mitigation resources specific to local building codes. If you're in a hurricane-prone area, the wind mitigation inspection (typically $150–$200 from a licensed inspector) is worth getting regardless of construction type. It documents your home's features and can directly reduce your wind premium.
 

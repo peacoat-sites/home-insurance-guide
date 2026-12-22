@@ -28,13 +28,13 @@ lastmod: 2026-11-16T16:00:00Z
 
 Most homeowners have never heard of a FAIR plan until the moment they desperately need one. By then, it's usually too late to understand what they're actually getting.
 
-The scale of the problem only becomes clear when you look at outcomes on the consumer side.  A common and devastating misunderstanding is that a FAIR plan covers personal belongings after a wildfire when it typically does not. She lost everything. Her policy covered the structure. That was it.
+A common and costly misunderstanding is that a FAIR plan works like a normal home policy. It usually covers fewer causes of damage, and cover for belongings, theft or liability may cost extra or not be offered at all.
 
 This article explains what FAIR plans actually are, where they fall short, and what is worth knowing before ending up in one.
 
 ## What a FAIR Plan Actually Is (Not What You Assume)
 
-FAIR stands for Fair Access to Insurance Requirements. These plans exist in most states as a last-resort insurance pool, created when private insurers refuse to cover a property because they consider it too high-risk. Think homes in wildfire zones, coastal properties in hurricane corridors, or older urban housing stock with outdated electrical systems.
+FAIR stands for Fair Access to Insurance Requirements. These plans exist in most states as a last-resort insurance pool, created when private insurers refuse to cover a property because they consider it too high-risk. Think homes in [wildfire zones](/home-insurance-wildfire-risk/), coastal properties in hurricane corridors, or older urban housing stock with outdated electrical systems.
 
 They're not a government handout and they're not charity. They're state-mandated risk pools, typically funded by assessments on private insurers doing business in the state. The insurer of last resort concept goes back to the urban riots of the late 1960s, when private companies started pulling out of inner-city neighborhoods entirely. Today, as of June 2026, the reasons for landing on a FAIR plan are almost entirely climate-driven: wildfire exposure in the West, hurricane risk in Florida and the Gulf Coast, flooding proximity almost everywhere.
 
