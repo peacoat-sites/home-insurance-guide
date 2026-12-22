@@ -2,7 +2,7 @@
 title: "Dwelling Fire Policy Explained: DP-1, DP-2 and DP-3 Forms"
 date: 2026-07-11T10:51:02.741331+00:00
 draft: false
-description: "A dwelling fire policy explained: the DP-1, DP-2 and DP-3 forms, what each covers, and when a landlord or vacant home needs one."
+description: "Dwelling fire insurance covers the structure of rentals and vacant homes. DP-1 covers 3 named perils, DP-2 covers 18, and DP-3 is open-peril."
 image: "/img/heroes/32381697.jpg"
 categories: ["Property Types"]
 tags: ["policy forms", "coverage limits"]
@@ -23,6 +23,8 @@ faqs:
     a: "No. Flood is excluded under all DP forms. If your rental is in a flood zone (check FEMA's flood map service), you need a separate National Flood Insurance Program (NFIP) policy or a private flood policy. Some landlords in inland areas skip this and regret it after a heavy rain event backs up into the basement."
   - q: "Does a DP policy cover me if a tenant sues me for a habitability issue?"
     a: "Only if your policy includes a liability endorsement and only if the claim falls within the covered liability triggers. Disputes over habitability, mold, or failure to maintain the property can create liability exposure that some DP liability endorsements exclude. Read the exclusions section carefully or ask your agent to walk you through it specifically."
+  - q: "Does dwelling fire insurance include liability coverage?"
+    a: "Not automatically. Many DP policies have no liability coverage unless you add it as an endorsement, so check the declarations page for a listed limit. If there isn't one, ask your agent about adding it or buying a separate landlord liability policy."
 ---
 
 Most landlords buying a dwelling fire policy have no idea that the "fire" in the name is largely a historical accident. Today these policies cover far more than fire, and in some cases far less than a standard homeowner policy in ways that will absolutely blindside you at claim time.
@@ -36,6 +38,26 @@ A dwelling fire policy, often called a "DP policy," is a property insurance cont
 The Insurance Information Institute notes that DP policies are among the most misunderstood products in personal lines insurance, largely because the market has three distinct forms (DP-1, DP-2, DP-3) that sound similar but behave very differently at claim time. Your state's insurance department (find yours through the [NAIC's state map](https://www.naic.org/state_web_map.htm)) can tell you which forms are approved in your state and what minimum coverage standards apply.
 
 The "fire" name comes from the 1943 New York Standard Fire Policy, which was the baseline contract that most states adopted. That form was eventually modernized into the ISO dwelling program we use today, but the name stuck even as coverage expanded.
+
+## What does dwelling fire insurance cover?
+
+Dwelling fire insurance covers the physical structure of a home that doesn't fit a standard homeowner policy, such as a rental, vacant home, or home under renovation. How much it covers depends on the form: DP-1 covers 3 named perils, DP-2 covers 18, and DP-3 covers the structure against anything not specifically excluded.
+
+**Generally covered, depending on the form:**
+
+- **DP-1:** fire, lightning, and internal explosion, with optional add-ons such as windstorm, hail, smoke, and vandalism.
+- **DP-2:** 18 named perils, including sudden and accidental water discharge, but not flood.
+- **DP-3:** open-peril coverage on the dwelling, with named-peril coverage on contents.
+
+**Generally not covered, or only with an add-on:**
+
+- **Liability:** not automatic. It is often an endorsement you have to request.
+- **Lost rent:** fair rental value is not included by default on DP-1, is optional on DP-2, and is often included on DP-3. It pays only when a covered loss makes the home uninhabitable.
+- **Tenant belongings:** these need the tenant's own renter's insurance.
+- **Tenant nonpayment or eviction:** this is a landlord-tenant dispute, not a covered loss.
+- **Vacancy:** many policies suspend certain coverages after 30 to 60 consecutive days of vacancy.
+
+Confirm the form number, the loss settlement basis (ACV or replacement cost), and the listed endorsements on your declarations page.
 
 ## The Three Forms, Without the Sales Pitch
 

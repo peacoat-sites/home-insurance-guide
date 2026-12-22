@@ -2,7 +2,7 @@
 title: "Homeowners Insurance Coverage: What Your Policy Includes"
 date: 2026-05-24T10:26:21.169295+00:00
 draft: false
-description: "Discover what homeowners insurance covers, including dwelling protection, personal property, liability, and additional living expenses, so you can choose the ri"
+description: "Damage from backing into a garage door may be covered by homeowners dwelling coverage unless excluded. See how attached and detached garages differ."
 image: "/img/heroes/11489908.jpg"
 categories: ["Coverage Basics"]
 tags: ["policy forms", "personal property", "liability"]
@@ -19,11 +19,13 @@ faqs:
    a: "Only incidentally, and often not enough. Standard policies may cover a small amount of business equipment, but they exclude business liability entirely. If a client visits your home office and is injured, your homeowners liability won't cover it. If you run any business from home, talk to your agent about a home business endorsement or a separate business owner's policy."
  - q: "Does homeowners insurance cover dog bites?"
    a: "Usually yes, under liability coverage. Dog bites are actually one of the most common homeowners liability claims. However, many insurers exclude specific 'dangerous' breeds or charge higher premiums. If you own a breed on an insurer's exclusion list, your liability coverage may not apply to a bite claim. Read your policy's animal liability language carefully, and if your breed is excluded, shop accordingly."
+ - q: "Is a detached garage covered by homeowners insurance?"
+   a: "Yes, a detached garage is typically covered under other structures coverage (Coverage B), usually set at 10% of the dwelling limit. On a home insured for $400,000, that means about $40,000, which can be too low for a substantial structure."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 ---
 Most homeowners find out what their policy doesn't cover right after something breaks. A burst pipe in January? Covered. A slow leak hidden behind drywall for six months that turned into mold? Not a chance. Understanding what your policy actually covers before disaster hits is one of the smartest financial moves you can make.
 
@@ -55,6 +57,19 @@ A standard homeowners policy, technically an [HO-3](/homeowners-insurance-named-
 **Medical payments (Coverage F)** is small no-fault coverage that pays minor medical bills for guests injured on your property, whether you were negligent or not. Think of it as a goodwill payment that keeps minor incidents from becoming lawsuits.
 
 ---
+
+## Does homeowners insurance cover backing into a garage door?
+
+Possibly, yes. A garage door is part of the structure, and dwelling coverage on an HO-3 is written on an open perils basis, so damage is covered unless the policy excludes the cause. Policy wording varies, so confirm with the insurer first.
+
+Which coverage applies depends on where the garage sits:
+
+- **Attached garage:** The door is part of the house, so it falls under dwelling coverage (Coverage A).
+- **Detached garage:** It falls under other structures coverage (Coverage B), typically 10% of the dwelling limit. On a home insured for $400,000, that is $40,000.
+
+Before filing, compare the repair estimate with the policy deductible. A small repair may cost less than the deductible, which makes a claim pointless. Check the declarations page for the deductible and the dwelling limit, and ask the agent whether this type of accident is covered under the specific policy.
+
+Home insurance does not pay for damage to the car. That falls under the collision coverage on an auto policy. If a visitor or delivery driver hit the door, their auto liability insurance is usually the first place to claim.
 
 ## What Perils Are Actually Covered
 

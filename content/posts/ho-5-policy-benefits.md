@@ -1,9 +1,9 @@
 ---
 title: "HO5 Policy Benefits: Open Perils Coverage Explained"
 date: 2026-07-23T11:43:52.085553+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 draft: false
-description: "An HO5 policy covers your belongings on an open perils basis, shifting the burden of proof to the insurer. See HO-3 vs. HO-5 costs and who needs one."
+description: "HO-5 insurance is the broadest standard homeowner form, covering home and belongings on an open perils basis for about 10-15% more than an HO-3."
 image: "/img/heroes/323781.jpg"
 categories: ["Coverage Basics"]
 tags: ["policy forms", "personal property", "premiums"]
@@ -24,6 +24,8 @@ faqs:
     a: "Yes. Sub-limits on jewelry, furs, cash, silverware, and firearms are standard even in HO-5 policies. A $3,500 engagement ring is subject to a typical $1,500 jewelry sub-limit regardless of your policy form. High-value items should be separately scheduled (also called 'floated') for their appraised value."
   - q: "Can I get an HO-5 on any home?"
     a: "Not always. Some insurers restrict HO-5 availability to newer homes (typically under 30-40 years old), well-maintained properties, or homes below certain replacement cost thresholds. Older homes with outdated electrical or plumbing may be limited to HO-3 or a dwelling policy. Ask your agent directly before assuming you qualify."
+  - q: "What is the main difference between an HO-3 and an HO-5?"
+    a: "Both cover the dwelling on an open perils basis, but only the HO-5 covers personal property that way too. The HO-3 uses named perils for contents, so the policyholder has to show the loss came from a listed cause."
 ---
 
 Most homeowners have no idea that their policy covers [personal property](/home-insurance-fine-art-coverage/) losses very differently depending on whether they chose the standard form or the open perils version. The gap between those two approaches, over the life of a homeownership, can easily run into tens of thousands of dollars in denied or reduced claims. Yet fewer than one in five policyholders can explain what form their policy uses. They typically find out at the worst possible moment.
@@ -33,6 +35,21 @@ If you're reading this because you're shopping for coverage, or because you just
 The HO-5 is the broadest standard homeowner policy form available. It applies open perils coverage to both your dwelling AND your personal property. That second part is where the real difference lives, and the reason is explained below.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>HO-5 covers personal property on an open perils basis, the only standard form to do so.</li><li>Under open perils, the insurer must prove a loss is excluded; under named perils, you must prove it's covered.</li><li>HO-5 typically costs 10-15% more than an HO-3, but denial rates on personal property claims are measurably lower.</li><li>Replacement cost value (RCV) on contents is standard in most HO-5 policies, not an add-on.</li><li>High-value items (jewelry, art, electronics) benefit most from HO-5's broader coverage trigger.</li></ul></div>
+
+## What is HO-5 insurance?
+
+HO-5 insurance is the broadest standard homeowner policy form. It covers both the dwelling and your personal property on an open perils basis, meaning a loss is covered unless the policy specifically excludes the cause.
+
+Key points at a glance:
+
+- **What it covers:** Dwelling, other structures and personal property all fall under open perils. The HO-3 limits personal property to named perils.
+- **Who proves what:** With an HO-5, the insurer must point to a specific exclusion to deny a contents claim. With a named perils form, the policyholder must show the loss came from a listed peril.
+- **Typical cost:** Roughly 10-15% more than an HO-3. On a $1,600 a year policy, that is about $160 to $240 extra annually.
+- **Contents valuation:** Replacement cost value is standard in most HO-5 policies, while many HO-3 policies default to actual cash value. Confirm this on the declarations page.
+- **What it still excludes:** Flood, earthquake, intentional acts, normal wear and tear, mechanical breakdown and government action. Some insurers also exclude mold, pet damage or power failure.
+- **Limits that remain:** Sub-limits still apply to jewelry, furs, cash, firearms and silverware, so high-value pieces should be scheduled separately.
+
+An HO-5 suits owners of high-value contents such as electronics, instruments, art, jewelry or collections. It is not designed for rental homes, which need a different form such as a DP-3.
 
 ## The Burden of Proof Shift Nobody Talks About
 
