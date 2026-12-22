@@ -61,6 +61,8 @@ The [Insurance Information Institute (III)](https://www.iii.org/) notes that old
 
 When an underwriter looks at an older home, they're really asking four questions. Get ahead of these before your insurer does.
 
+![A Victorian house with its old wiring, pipes, roof and furnace highlighted in red](/img/heroes/z2-homeowners-insurance-for-older-homes.jpg)
+
 **Electrical systems.** Knob-and-tube wiring (common in homes built before 1950) and aluminum wiring (common in homes built from the mid-1960s to mid-1970s) are two of the biggest red flags in the industry. Many insurers will refuse to write a policy, or will exclude fire coverage caused by those systems. Fuse boxes, rather than circuit breakers, are another concern. If your home has any of these, expect direct questions on your application and potentially a requirement to upgrade before coverage binds.
 
 **Plumbing.** Original galvanized steel pipes corrode from the inside out. Polybutylene pipes, used widely from 1978 to 1995, have a well-documented failure history and are frequently excluded from coverage. Cast iron drain lines crack and collapse. If you don't know what your pipes are made of, hire a plumber to inspect them before you buy the home.

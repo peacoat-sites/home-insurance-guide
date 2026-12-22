@@ -52,6 +52,8 @@ It does happen. Rarely, but it happens, and knowing the exact scenarios matters.
 
 For example, if a homeowner discovers a burst supply line under her slab after noticing significant floor tilt over a weekend, calling a plumber first and obtaining a written report documenting acute pipe failure can make a critical difference.   In such a scenario, filing with a structural engineer letter linking the water event to differential settlement may result in the insurer paying for slab lifting, pier installation, and plumbing repair under the water damage provision. Waiting months before filing the same claim would almost certainly result in denial as gradual damage.
 
+![A house foundation in cross section with a crack and a support jack beneath it](/img/heroes/z2-does-home-insurance-cover-foundation-repair.jpg)
+
 **Fire or explosion.** If fire damage compromises a structural element that then affects the foundation, that typically falls under fire coverage. Rare, but clean coverage when it happens.
 
 **Vehicle or aircraft impact.** A car drives into your garage and damages a load-bearing wall that transfers stress to the foundation. Covered under most policies. Bizarre, but it's in the forms.

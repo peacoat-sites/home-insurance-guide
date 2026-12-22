@@ -44,6 +44,8 @@ The burden of proof in a named perils situation sits entirely with you, the home
 
 Open perils (sometimes called "all-risk," though that term oversells it) works the other way around. Your insurer has to prove your damage falls into an exclusion in order to deny the claim. Common exclusions in open-perils policies include flood, earthquake, normal wear and tear, intentional damage, government action, and power failure. The list exists, but the presumption of coverage is yours.
 
+![Two houses, one under a wide umbrella and one under a smaller umbrella with holes](/img/heroes/z2-homeowners-insurance-named-perils-vs-open-perils.jpg)
+
 This is why the form on your declarations page matters: if you have a standard HO-3 policy, your house itself is protected under open perils. Damage to the structure, unless it falls into a specific exclusion, is covered. But here's what many people don't realize: in an HO-3, your personal belongings are still covered under named perils. Your furniture, clothes, electronics, and a $2,400 camera bought last fall (a hypothetical example) all fall under that list. Named. Perils. Only. To check your own policy, find the personal property section and see whether it lists specific causes of loss or says it covers risks of direct physical loss.
 
 So your roof gets the good coverage. Your stuff gets the old coverage. That asymmetry is a deliberate product design, not an accident, and it's caught a lot of people off guard.

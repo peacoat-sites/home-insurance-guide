@@ -46,6 +46,8 @@ What's not covered: theft by a household member or a long-term resident. If your
 
 Homeowners insurance covers theft of your belongings under personal property coverage (Coverage C), including items stolen away from home. The payout is your loss, limited by sub-limits and depreciation, minus your deductible.
 
+![A door standing ajar beside a small table with an open jewelry box](/img/heroes/z2-does-home-insurance-cover-theft.jpg)
+
 **Usually covered**
 
 - Belongings stolen in a break-in

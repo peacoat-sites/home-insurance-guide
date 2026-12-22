@@ -52,6 +52,8 @@ Homeowner's insurance policies don't cover *damage types*. They cover *causes*. 
 
 Standard homeowner's policies (the HO-3 form is the most common in the U.S.) cover your home against sudden and accidental losses from named or open perils, depending on the form. A tree branch punching through your roof during a storm? Covered. Water that slowly seeped in for two years because a flashing seal deteriorated? Almost certainly not covered.
 
+![A roof section with a missing shingle and water drops falling into an attic bucket](/img/heroes/z2-does-home-insurance-cover-roof-leaks.jpg)
+
 The [Insurance Information Institute](https://www.iii.org/) makes this distinction clearly: insurance is designed to protect against unexpected events, not gradual deterioration. Insurers lean hard on this language when reviewing claims, and adjusters are trained to document the age and condition of a roof thoroughly. Expect photos, notes on staining and rot, and questions about when you first noticed the problem, so keep your own dated records ready.
 
 So before you file, the real question is: *why* is your roof leaking?

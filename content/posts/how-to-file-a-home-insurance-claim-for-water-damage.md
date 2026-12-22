@@ -46,6 +46,8 @@ One thing most people don't know: when you call to report, you're not just openi
 
 This is where most homeowners get their first nasty surprise. Standard homeowner policies cover sudden and accidental water damage from internal sources. Burst pipe: covered. Washing machine supply line that failed without warning: covered. That same washing machine's door seal that's been slowly weeping water into your subfloor for eight months: not covered. Gradual damage is excluded almost universally.
 
+![A burst pipe under a kitchen sink spraying water into a bucket, a clipboard on the floor](/img/heroes/z2-how-to-file-a-home-insurance-claim-for-water-damage.jpg)
+
 Flooding from outside your home? Not covered under a standard HO-3 policy at all. You need a separate flood policy, either through the National Flood Insurance Program (NFIP) or a private carrier. This distinction is critical. For example, someone with comprehensive HO-3 coverage but no separate flood policy would receive nothing for flood damage to their foundation, no matter how thorough their standard coverage otherwise is.
 
 Sewer and drain backup is another exclusion that catches people cold. Water backing up through a floor drain or toilet from an overwhelmed municipal sewer isn't a "burst pipe." It's a sewer backup, and it's excluded from most standard policies unless you've purchased a specific endorsement, usually $40 to $100 per year depending on your carrier and location. That endorsement is almost always worth it.

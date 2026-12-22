@@ -49,6 +49,8 @@ The quotes also rest on different assumptions about what your house is worth to 
 
 This is where most consumers go wrong. They compare premium totals. They should be comparing coverage architecture.
 
+![Three blank sheets of paper lying side by side, each with a small line drawn house at the top, a pencil below them](/img/heroes/z2-home-insurance-quotes-comparison.jpg)
+
 Look at these core components side by side before you can meaningfully compare anything:
 
 **Dwelling Coverage (Coverage A):** What your home's structure is insured for. Should reflect rebuilding cost, not market value. Ask each insurer how they calculated this and whether the policy includes [extended replacement cost provisions](/home-insurance-extended-replacement-cost/), which typically offer 25 to 50 percent above your Coverage A limit if construction costs spike after a disaster.

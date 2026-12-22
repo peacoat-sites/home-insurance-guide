@@ -2,6 +2,7 @@
  "files": {
   "data/house_parts.json": "9ed154e1d5045f4a28c1b69d733ef757a8d6da66",
   "layouts/404.html": "0e8fbb912451bff5baa8c2aa54fd879427f4a779",
+  "layouts/_default/_markup/render-image.html": "12abf774eb914652ddbaacf0f33e11fe9ceed966",
   "layouts/_default/_markup/render-link.html": "04d6903314e71cba3b831208b54887d667577c8a",
   "layouts/_default/about-page.html": "a66bb6d190fba083f768a13008d5180ef3d377d2",
   "layouts/_default/author-page.html": "39f6dae7946b13ed48c880d6a5a57cbbba538986",

@@ -48,6 +48,8 @@ Here's the core principle that insurers build their water damage coverage around
 
 Adjusters are trained to look for evidence of pre-existing conditions when reviewing claims. A slow drip under the sink that finally rotted the cabinet floor? Denied. A washing machine supply hose that had been bulging for months before it blew? Potentially denied. A pipe that froze and burst during an unexpected cold snap? Almost certainly covered.
 
+![A two story house drawn in cross section showing the rooms inside, a leaking pipe on the upper floor and water pooling on the ground floor](/img/heroes/z2-does-homeowners-insurance-cover-water-damage.jpg)
+
 The legal and practical line sits between "you couldn't have known" and "you should have known." Insurers will argue the latter whenever the evidence supports it, and water damage, by its nature, often leaves a trail of older staining, mold, or deteriorated materials that tells a story about time.
 
 This doesn't mean you're helpless. It means you need to understand exactly what falls into which category before you file, before you renovate, and honestly, before you buy your next policy.

@@ -47,6 +47,8 @@ Coverage C is typically set at 50% to 70% of your dwelling coverage. So if your 
 
 This is the single biggest coverage decision most people never consciously make, and it is where claim payouts most often fall short of expectations. Check your declarations page or ask your insurer which basis applies to your personal property.
 
+![A cutaway drawing of a living room with sofas, a lamp, a television and a bicycle](/img/heroes/z2-homeowners-insurance-personal-property-coverage.jpg)
+
 Actual cash value (ACV) applies depreciation. Your insurer calculates what your item was worth at the time of the loss, not what it costs to replace today. A laptop you bought four years ago for $1,200 might have an ACV of $300. A living room set you've owned for eight years might depreciate down to almost nothing. The math rarely feels fair when you're receiving the check.
 
 Replacement cost value (RCV) means the insurer pays what it would cost to buy an equivalent item new at today's prices. That same laptop might be covered at $1,100 or $1,200. The living room set might pay out $2,800. The premium difference between ACV and RCV is usually modest, often 10% to 15% more per year, and in most loss scenarios it pays for itself quickly.

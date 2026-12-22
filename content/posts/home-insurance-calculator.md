@@ -55,6 +55,8 @@ For a state-by-state table, see [average home insurance cost by state](/average-
 
 Calculating home insurance takes two steps: estimate what it would cost to rebuild your home, then match that dwelling coverage amount to a benchmark premium and adjust for your own risk factors. The result is a sanity check, not a quote.
 
+![A cutaway house beside a large calculator with blank keys](/img/heroes/z2-home-insurance-calculator.jpg)
+
 1. **Estimate the rebuild cost.** Use finished square footage, ZIP code, construction type, roof type and finish quality. This is replacement cost, not market value, your Zillow estimate or the purchase price.
 2. **Find the benchmark premium for that coverage.** With a $1,000 deductible and good credit, $300,000 of dwelling coverage averages $1,975 a year ($165 a month), and $500,000 averages $3,005 a year ($250 a month).
 3. **Adjust for your situation.** A home built in 2025 averages $1,425 a year against $2,490 for one built in 1984. One prior claim adds about 10%, and poor credit adds about 72% in states that allow insurers to use credit. A higher deductible lowers the premium, but savings from a $500 to $1,000 increase tend to be in the single digits.
