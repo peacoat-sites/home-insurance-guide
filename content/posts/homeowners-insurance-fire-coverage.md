@@ -56,7 +56,7 @@ Coverage has limits, though. Fire claims can be denied or reduced for intentiona
 
 Standard homeowners insurance does cover fire and smoke damage, and it does so across multiple parts of your policy simultaneously. Understanding which parts matter will change how you read your own coverage.
 
-A standard [HO-3 policy](/homeowners-insurance-named-perils-vs-open-perils/), which is what most American homeowners carry, covers fire under at least four separate coverage categories.
+A standard [HO-3 policy](/ho-3-policy-explained/), which is what most American homeowners carry, covers fire under at least four separate coverage categories.
 
 **Dwelling coverage (Coverage A)** pays to repair or rebuild your home's physical structure, including walls, roof, flooring, built-in appliances, and attached structures like a garage. If your kitchen catches fire and the damage spreads through the ceiling into the upstairs bathroom, all of it falls under Coverage A.
 

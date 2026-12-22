@@ -60,7 +60,7 @@ Below the basics, you'll find the coverage amounts broken out by category. This 
 
 When you compare policies, don't just look at the premium. Look at every deductible listed on the declarations page, because there's often more than one.
 
-Your standard deductible applies to most claims. But in many states, especially along the Gulf Coast, Atlantic seaboard, and in tornado-prone areas, there's a separate wind or hurricane deductible. It's usually expressed as a percentage of your dwelling coverage, not a flat dollar amount. A 2% hurricane deductible on a $400,000 home means you're paying the first $8,000 of any hurricane claim out of pocket. That number should be on your declarations page, and if you live in a high-risk area, it absolutely warrants a conversation with your agent before you sign.
+Your standard deductible applies to most claims. But in many states, especially along the Gulf Coast, Atlantic seaboard, and in tornado-prone areas, there's a separate wind or hurricane deductible. It's usually expressed as a percentage of your dwelling coverage, not a flat dollar amount. A 2% hurricane deductible on a $400,000 home means you're paying the first $8,000 of any [hurricane claim](/homeowners-insurance-hurricane-coverage/) out of pocket. That number should be on your declarations page, and if you live in a high-risk area, it absolutely warrants a conversation with your agent before you sign.
 
 The [Insurance Information Institute](https://www.iii.org/) has a solid breakdown of how percentage deductibles work if you want to run the numbers for your own coverage.
 

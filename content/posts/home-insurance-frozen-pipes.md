@@ -1,9 +1,8 @@
 ---
 title: "Does Homeowners Insurance Cover Frozen Pipes?"
 date: 2026-07-07T12:18:41.108003+00:00
-draft: true
-description: "Learn how home insurance covers frozen pipe damage, what claims are typically denied, and how to protect your home before winter strikes."
-image: "/img/heroes/36495158.jpg"
+description: "Homeowners insurance usually covers burst pipe damage if you kept the home heated. See what can block a claim and what to do first."
+image: "/img/heroes/z-home-insurance-frozen-pipes.jpg"
 categories: ["Claims"]
 tags: ["plumbing damage", "water damage", "claims"]
 author: "Home Insurance Clear Editorial Team"
@@ -13,102 +12,134 @@ author_bio: "Home Insurance Clear Editorial Team is the single byline for every 
 slug: "home-insurance-frozen-pipes"
 affiliate_disclosure: true
 faqs:
-  - q: "Does homeowners insurance cover frozen pipe damage if I was away on vacation?"
-    a: "Generally yes, if you took reasonable precautions like maintaining adequate heat and having someone check the home. If the home was left completely unheated or vacant beyond your policy's vacancy threshold (often 30-60 days), coverage may be reduced or denied. Check your specific policy language and call your insurer before any long trip."
-  - q: "Will my insurance cover the cost of replacing the frozen pipe itself?"
-    a: "Usually no, or only partially. Most standard policies cover the resulting water damage to your home's structure and contents, but the pipe repair itself may be excluded or limited. Some policies do include it; you'll need to look at your policy's water damage section specifically."
-  - q: "Does filing a frozen pipe claim raise my rates?"
-    a: "It can. A single water damage claim can increase your premium at renewal, and some insurers treat multiple claims within a few years as a significant risk signal. Whether to file depends heavily on how much the damage exceeds your deductible. For borderline amounts, get a repair estimate first before committing to a claim."
-  - q: "What if I didn't know my pipe was slowly leaking before it fully burst?"
-    a: "This is where claims get complicated. If there's evidence the pipe had been leaking slowly over weeks or months (staining, mold, soft drywall near the pipe), some insurers will argue this was a maintenance issue rather than a sudden loss and deny or reduce the claim. Document when you first noticed the problem and be clear in your claim report that the loss was unexpected."
-  - q: "Is there any coverage if the damage happened in a detached garage or outbuilding?"
-    a: "It depends on whether your policy extends to 'other structures' and whether that structure had any heat source. Detached garages are often covered under an Other Structures provision, but the same preventable-damage exclusions apply. An unheated garage with no insulation bursting a pipe in January is a tough claim. Check whether your Other Structures limit (typically 10% of dwelling coverage) is adequate for what you'd lose."
-lastmod: 2026-11-16T16:00:00Z
+  - q: "Does flood insurance cover a burst pipe?"
+    a: "No. The Texas Department of Insurance says flood insurance doesn't pay for damage caused by burst pipes, so look to your homeowners or renters policy."
+  - q: "Does renters insurance cover frozen pipe damage?"
+    a: "It may. Ask your agent whether your renters policy covers sudden and accidental water damage, and what it expects you to do to protect pipes in cold weather."
+  - q: "Is mold from a burst pipe covered?"
+    a: "Many homeowners policies offer limited mold coverage when the mold results from a covered loss, such as a sudden pipe burst. Dry and repair the area properly, and ask your agent what your limit is."
+  - q: "Do I have to wait for the adjuster before cleaning up?"
+    a: "No, an adjuster doesn't need to see the spill before you act to limit the damage. The adjuster will want to inspect damaged items, so photograph and list them."
+lastmod: 2026-12-22T22:00:00Z
+draft: false
 ---
+Yes, homeowners insurance usually covers sudden water damage when a pipe freezes and bursts. The main catch is that you need to have taken reasonable steps to prevent it, especially keeping the home heated, and an empty house may not be covered at all.
 
-Every winter, frozen pipes are one of the most common sources of homeowners claims, and the calls that follow tend to sound alike. Homeowners come home to inches of standing water in the kitchen or a ceiling that buckled overnight, and they ask one question: "This is covered, right?"
+If water is leaking now, skip to the first-hour steps below.
 
-Sometimes yes. Sometimes no. And the difference usually came down to something buried in their policy that nobody had ever explained to them.
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Sudden water damage from a frozen, burst pipe is usually covered if you took steps to keep the pipes from freezing.</li><li>A home left empty for 30 to 60 days in a row may trigger a vacancy clause that limits or excludes coverage.</li><li>If a pipe bursts, shut off the water, photograph the damage, limit further harm, and call your insurer quickly.</li><li>Keep receipts for temporary repairs and extra living costs, and make a list of everything that was damaged.</li></ul></div>
 
-That's what this article is actually about. Not the pipes themselves. The coverage.
+## When a frozen pipe claim is usually covered
 
-## What Your Policy Is (and Isn't) Doing for You
+[Triple-I](https://www.iii.org/article/surviving-severe-cold-weather), an insurance industry group, says standard homeowners policies cover most kinds of freeze damage, including pipes that freeze and burst. The common HO-3 policy covers [accidental discharge of water from a plumbing system](https://www.iii.org/article/am-i-covered).
 
-| Scenario | Coverage Status | Key Factor |
-| --- | --- | --- |
-| Pipe freezes and bursts during normal occupancy | Generally covered | Sudden and accidental damage |
-| Home left unoccupied 30-60 days in winter | May be covered | Depends on policy language and precautions taken |
-| Home left unoccupied 61+ days | Likely not covered | Vacancy exclusion typically applies |
-| Homeowner maintained adequate heat and precautions | Better coverage prospects | Documentation of prevention measures |
-| Homeowner failed to prevent freezing conditions | Likely denied | Breach of duty to maintain reasonable care |
+Washington's insurance regulator says policies usually cover [burst and frozen pipes as long as you heat your home properly](https://www.insurance.wa.gov/insurance-resources/home-insurance/how-home-insurance-works/leaks-water-damage-and-mold), and that you should report the damage quickly and follow your insurer's recommendations for fixing the leak.
 
-Most standard homeowners policies cover sudden and accidental [water damage from frozen pipes](/does-homeowners-insurance-cover-water-damage/). If a pipe freezes and bursts while you're living normally in your home, your insurer will generally pay to repair the pipe, dry out the structure, replace damaged flooring or drywall, and in some cases cover damaged personal property.
+Your own policy form matters. Some older policies provide less coverage than an HO-3 and may not cover water damage. Look for freezing, plumbing discharge and vacancy in your policy wording, including the exclusions.
 
-That word "sudden" is doing a lot of work in that sentence.
+## When a claim can be refused
 
-What most people don't realize is that insurers aren't paying for damage that developed slowly or that you could have prevented. This is where many denied claims land, and it's not always obvious where the line falls. An adjuster reviewing your claim will look for evidence of whether the damage was truly sudden or whether conditions existed that you should have addressed. Before winter, ask yourself whether an adjuster could find a slow leak, a cold unheated space, or a thermostat left too low and call it a condition you should have fixed.
+The [Texas Department of Insurance](https://www.tdi.texas.gov/tips/winter-safety.html) warns that home and renters policies might not pay for frozen pipe damage if you didn't take steps to protect the pipes, such as keeping the heater on.
 
-The specific exclusion language varies by carrier, but most policies include something like: coverage does not apply if the home was left unoccupied without adequate heat, or if the homeowner failed to take reasonable steps to prevent freezing. That's intentionally vague, which gives adjusters room to maneuver. Claims may be denied if a thermostat is set too low during vacancy (50°F may not prevent freezing in exterior walls with poor insulation), but approved if the homeowner arranges regular check-ins, such as a neighbor visiting every two days.
+Other problems can also limit or block payment:
 
-The distinguishing factor is almost always documentation of your precautions.
+- **Slow leaks.** Most homeowners policies don't cover gradual leaks that have gone on for a long time, even hidden ones.
+- **An empty home.** A vacancy clause may apply (see below).
+- **Flooding or backups.** Most policies don't cover flood damage or water that backs up through sewers and drains. [Sewer backup coverage](/home-insurance-sewer-backup-coverage/) is generally sold as an add-on.
 
-## The "Vacant Home" Trap
+If your insurer turns you down, ask for the reason in writing and the exact policy wording it relied on. Then see [what to do if your claim is denied](/what-to-do-if-home-insurance-denies-your-claim/).
 
-Here's where people get into real trouble. If you leave your home for an extended period, especially in winter, your standard policy may not have you covered the way you think.
+## What a policy pays for, and what to check
 
-Most policies define "vacancy" as 30 to 60 consecutive days without an occupant. After that threshold, many insurers apply a vacancy exclusion that either reduces or eliminates coverage for frozen pipe damage entirely. You'd need a separate vacancy endorsement or a standalone vacant home policy to maintain protection. These exist, but they cost extra and most people don't think to ask about them until it's too late.
+The water damage and the broken pipe are separate questions. Coverage for sudden water damage doesn't tell you whether your insurer will pay to repair or replace the failed section of pipe, so ask.
 
-Vacancy thresholds in exclusion language are strict: a home vacant for just one day over the stated limit can result in a denied claim, even if the homeowner was unaware of the exclusion.
+| Cost or damage | How it's usually treated | What to do |
+|---|---|---|
+| Water damage from a sudden burst | Usually covered if the home was properly heated | Report it quickly |
+| The broken pipe itself | Depends on your policy wording | Ask your agent or adjuster |
+| Mold | Often limited, and only when it comes from a covered loss | Check your mold limit |
+| Living elsewhere during repairs | May be reimbursed as additional living expenses | Check your limit and save receipts |
+| Gradual leak | Usually not covered | Ask a plumber to document the cause |
 
-The cost of missing that line can be steep. Say your policy's vacancy limit is 60 days and you return on day 61 to a burst pipe and $40,000 in damage (a hypothetical figure). That one extra day could be the difference between a paid claim and a denial. Check your policy's exact vacancy wording and count the days carefully before any long trip.
+Your deductible and coverage limits can affect the check, so look them up before you assume an amount. You can read more about [how water damage coverage works](/does-homeowners-insurance-cover-water-damage/).
 
-If you have a winter home, a rental property that sits empty between tenants, or you're planning any trip longer than a month, call your insurer before you leave and ask explicitly: "Is my frozen pipe coverage affected by how long the home is unoccupied?" Get the answer in writing if you can.
+## How vacant or empty homes can lose coverage
 
-## What the Claim Process Actually Looks Like
+Triple-I reported in 2025 that most homeowners policies have a [vacancy clause](https://www.iii.org/blog/when-no-ones-home-understanding-roleof-vacancy-insurance) that limits or excludes coverage when a property is unoccupied, typically for 30 to 60 days in a row. This can catch owners who are selling, moving, renovating or handling an inherited house.
 
-Let's say a pipe does burst. Here's what tends to produce the best outcome:
+The same 2025 article put the cost of repairing burst pipe damage at $10,000 to $70,000 or more, depending largely on how long it goes unnoticed.
 
-**Stop the water first.** Know where your main shutoff is before you ever need it. Every minute matters when it comes to limiting the spread of damage.
+Before you leave a home empty, ask your insurer how it defines "vacant" and "unoccupied," and when the clock starts. You may need a vacancy endorsement or a [separate policy for an empty home](/unoccupied-home-insurance/). These tend to cost more than standard coverage, and they typically still require you to maintain the property. Failing to heat it in winter could void coverage.
 
-**Document everything immediately.** Photos and video before any cleanup. This is non-negotiable. Claims may be reduced or complicated if homeowners clean up before calling their insurer. Adjusters need to see the extent of the damage as it was.
+## What to do in the first hour after a pipe bursts
 
-**Call your insurer the same day.** Most policies have a requirement to report claims "promptly." Delaying can create unnecessary complications.
+1. **Shut off the water** at the main shutoff valve.
+2. **Stay safe around electricity.** If water is near outlets, appliances or the electrical panel, stay out of it and call an electrician or your utility.
+3. **Take quick photos and video** of the leak and the damage, if you can do it safely.
+4. **Limit the damage.** Mop up water, and move carpet or furniture that could be damaged further by seepage.
+5. **Call a plumber** to stop the leak and make temporary repairs.
+6. **Call your agent or insurer** as soon as you can. Ask what they want you to do next and whether there are deadlines for your claim.
 
-**Keep all receipts.** Emergency plumber visits, hotel stays if you have to leave the home, restoration company invoices. Your policy may have Additional Living Expenses coverage that reimburses you while repairs happen.
+Don't hold off on protecting your property while you wait for an adjuster.
 
-For example, when a homeowner discovers a burst pipe, shuts off the water, documents the damage with video before calling anyone, and then calls the insurer, the claims process can proceed smoothly. A well-documented claim can cover pipe repair, drywall replacement, and a damaged water heater, with payment issued within three weeks.
+## How to thaw a frozen pipe safely
 
-Compare that to a similar situation where the homeowner called a restoration company first, who ripped out the damaged materials before any adjuster visit. That claim took four months to resolve and ended up at $11,000 because the insurer couldn't independently verify the original scope of damage.
+A faucet that only trickles is a sign of a frozen pipe. The [American Red Cross](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html) says to check along exterior walls and where water service enters through the foundation.
 
-## The Deductible Reality Nobody Likes to Talk About
+Act right away. The Texas Department of Insurance advises shutting off the water when pipes freeze, so a broken pipe doesn't leak as it thaws. If you suspect a crack, leave the water off and call a plumber.
 
-As of July 2026, the average deductible on homeowner policies has crept upward as insurers respond to rising claim costs, particularly in cold-weather states. Many policies now carry $1,000 to $2,500 deductibles as standard, and some carriers in high-risk areas have pushed homeowners toward higher deductibles to keep premiums manageable.
+The Red Cross gives these thawing steps:
 
-What this means in practice: a lot of frozen pipe claims fall uncomfortably close to the deductible threshold. For example, say the total damage comes to $2,200 and you have a $2,000 deductible. The claim is technically covered, but you would receive only $200, which is practically not worth filing given the potential premium impact going forward.
+1. Keep the affected faucet open. Running water helps melt the ice.
+2. Warm the frozen section with a hair dryer, an electric heating pad, towels soaked in hot water, or a space heater kept away from anything flammable.
+3. Keep applying heat until full water pressure returns.
+4. Check your other faucets for more frozen pipes.
 
-My honest take: don't file a claim for damage that's only modestly above your deductible. Pay it out of pocket if you can. The long-term cost of a claim on your record can exceed the short-term payout. This is especially true if you've had a claim in the last few years already.
+Never use a blowtorch, kerosene or propane heater, charcoal stove or any open flame. Keep electric devices away from water. Call a licensed plumber if you can't find or reach the frozen spot, or can't thaw it.
 
-For claims well above your deductible, say $8,000 or more, file confidently and document thoroughly.
+## What temperature to keep and how to prevent freezing
 
-## Prevention That Actually Changes Your Risk
+Recommendations differ, partly because they address different situations.
 
-The [IBHS home fortification guides](https://ibhs.org/) have specific cold-weather recommendations worth bookmarking, and they're free. From a claims perspective, these steps actually make a difference when it comes time to evaluate whether someone took "reasonable precautions":
+| Source | Temperature advice | Situation |
+|---|---|---|
+| Triple-I cold weather tips | At least 65°F | Severe, extended cold |
+| Red Cross | No lower than 55°F | You're away during cold weather |
+| Triple-I vacancy article (2025) | At least 55°F | Unoccupied home in winter |
 
-Keep your thermostat at 55°F minimum when you're away, even in an interior you think is well-insulated. Open cabinet doors under sinks on exterior walls during extreme cold so warmer air can circulate. Know which pipes run through unconditioned spaces like garages, crawl spaces, or uninsulated attics, because those are your highest-risk pipes and often the first to go.
+The Red Cross also advises keeping the same thermostat setting day and night in cold weather. A 55°F setting is no guarantee of coverage, so ask your insurer what it requires.
 
-Water leak sensors have become genuinely affordable and useful. Devices like the Govee WiFi Water Sensor (around $20 to $25 per unit, [available on Amazon](https://www.amazon.com/s?k=wifi+water+leak+sensor), and yes, the site may earn a commission on that link) alert your phone the moment moisture is detected. That kind of early warning can turn a $30,000 claim into a $400 plumber visit. I'd put them near the water heater, under sinks, and near any pipe that runs through an unheated space.
+Before a freeze:
 
-A home inventory app, like the [National Association of Insurance Commissioners' free myHOME app](https://www.naic.org/), also belongs in your toolkit. If you do have a major loss, being able to document your contents quickly and credibly speeds up the claims process significantly and protects against underpayment.
+- Insulate pipes in unheated spaces such as garages, attics, basements and crawl spaces.
+- Disconnect and drain outdoor hoses, and drain your sprinkler system.
+- Keep garage doors closed, especially if water lines run through the garage.
 
----
+During a freeze, open sink cabinets to let warm air reach the pipes, keeping household chemicals away from children. Let vulnerable faucets drip, following any local water limits.
+
+If you're traveling, leave the heat on and have someone check the house. Texas regulators also advise shutting off the water. For a long absence, Triple-I suggests having a professional drain the water system.
+
+## What to photograph and save for your claim
+
+Start a single folder for your claim and collect:
+
+- Photos and video of the burst area, each damaged room and damaged belongings
+- A written list of damaged items
+- Receipts for temporary repairs, supplies and plumber visits
+- Receipts for lodging and other added living costs if you have to leave home
+- Proof the home was heated, such as utility bills or smart thermostat history
+- Notes on when you found the leak, what you did and who you spoke with
+
+If the home was empty, also save any record of visits by neighbors, family or a property manager. The [home insurance claim checklist](/home-insurance-claim-checklist/) can help you keep track as the claim moves along.
 
 ## Sources
 
-- [Insurance Information Institute (III)](https://www.iii.org/): Industry data on frozen pipe claims frequency and average costs
-- [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer guidance on homeowner policy terms and claims processes
-- [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): Research-backed prevention standards for cold-weather residential risk
-- [American Red Cross](https://www.redcross.org/): Winter home safety protocols including pipe freezing prevention
-- [U.S. Census Bureau American Housing Survey](https://www.census.gov/programs-surveys/ahs.html): Data on U.S. housing stock and housing characteristics
+- [Triple-I, surviving severe cold weather](https://www.iii.org/article/surviving-severe-cold-weather)
+- [Triple-I, common homeowners coverage questions](https://www.iii.org/article/am-i-covered)
+- [Washington State Insurance Commissioner, leaks, water damage and mold](https://www.insurance.wa.gov/insurance-resources/home-insurance/how-home-insurance-works/leaks-water-damage-and-mold)
+- [Texas Department of Insurance, winter storm safety](https://www.tdi.texas.gov/tips/winter-safety.html)
+- [Triple-I, vacancy insurance](https://www.iii.org/blog/when-no-ones-home-understanding-roleof-vacancy-insurance)
+- [American Red Cross, frozen pipes](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html)
 
 ---
 

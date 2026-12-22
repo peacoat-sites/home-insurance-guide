@@ -34,7 +34,7 @@ That's what this article is about. Not the fluffy version you get from a policy 
 
 ## What an Endorsement Actually Is (and Isn't)
 
-Your base homeowner policy, almost always an [HO-3 form](/homeowners-insurance-named-perils-vs-open-perils/) or its rough equivalents, covers a fairly specific set of perils for your dwelling and provides broader "open peril" coverage for personal property. It's a framework. Endorsements, sometimes called riders or floaters depending on the insurer, are additions to that framework. They modify, expand, or occasionally restrict your base coverage.
+Your base homeowner policy, almost always an [HO-3 form](/ho-3-policy-explained/) or its rough equivalents, covers a fairly specific set of perils for your dwelling and provides broader "open peril" coverage for personal property. It's a framework. Endorsements, sometimes called riders or floaters depending on the insurer, are additions to that framework. They modify, expand, or occasionally restrict your base coverage.
 
 Here's the simplest way to think about the terminology: an endorsement isn't a separate policy. It attaches to your existing policy, shares the same policy number, and renews when your policy renews. Some endorsements add a flat coverage amount. Some reduce your deductible for a specific type of loss. Some change the way losses are valued. They're surgical adjustments to a document that was written to cover the average household, not yours. If you're unsure what is already attached to your policy, check the declarations page, which lists each endorsement by form number.
 

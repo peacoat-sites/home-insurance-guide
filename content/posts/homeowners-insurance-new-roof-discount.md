@@ -38,7 +38,7 @@ Roofs fail in costly ways: wind damage, hail damage, water intrusion from cracke
 
 ## What the numbers actually look like
 
-The Insurance Information Institute notes that [roof age](/homeowners-insurance-new-roof-discount/) and condition are among the top factors insurers use to price homeowner policies. But the discount range varies widely by carrier and by state.
+The Insurance Information Institute notes that [roof age](/homeowners-insurance-roof-age-restrictions/) and condition are among the top factors insurers use to price homeowner policies. But the discount range varies widely by carrier and by state.
 
 Discount ranges vary by carrier and state, and the table below is a rough illustration of relative size only, not sourced rate data. Ranges are estimates and actual discounts depend on your insurer's filed rates.
 

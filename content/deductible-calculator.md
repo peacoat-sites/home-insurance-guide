@@ -55,7 +55,7 @@ This creates a practical rule many insurance professionals recommend: never file
 
 ## Roof Deductibles: A Common Surprise
 
-If you live in a state prone to hail, hurricanes, or high winds, check your policy's declarations page carefully. Many policies include a **separate percentage-based deductible** for roof, windstorm, and hail damage, entirely different from your standard deductible.
+If you live in a state prone to hail, [hurricanes](/homeowners-insurance-hurricane-coverage/), or high winds, check your policy's declarations page carefully. Many policies include a **separate percentage-based deductible** for roof, windstorm, and hail damage, entirely different from your standard deductible.
 
 A 1% wind/hail deductible on a home insured for $300,000 means you pay the first $3,000 on any storm-related roof claim, even if your regular deductible is $500. In hurricane-prone areas, named-storm deductibles of 2–5% are common.
 

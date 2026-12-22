@@ -1,110 +1,142 @@
 ---
-title: "Florida Home Insurance: What Coverage You Actually Need"
+title: "Home Insurance in Florida: Rules, Deductibles and Citizens"
 date: 2026-05-18T04:00:10.696760+00:00
-draft: true
-description: "Discover everything you need to know about home insurance in Florida, including coverage options, average costs, and tips to find the best policy for your needs"
+description: "Florida home insurance rules on hurricane deductibles, roof age, flood coverage, claim deadlines, nonrenewal notice and Citizens."
 image: "/img/heroes/15334541.jpg"
 categories: ["State Guides"]
-tags: ["hurricane", "flood insurance", "state regulation"]
+tags: ["state regulation", "hurricane", "roof damage"]
 slug: "home-insurance-in-florida"
 affiliate_disclosure: true
 faqs:
- - q: "Is it legal for my insurance company to cancel or non-renew my Florida homeowner policy?"
-   a: "Yes, and it happens regularly. Florida law does require advance notice, typically at least 45 days for non-renewal and 90 days if the insurer is exiting the state entirely. But the insurer's right to non-renew is fairly broad. If your roof is old, if your home is in a high-risk coastal zone, or if the company is simply reducing its Florida exposure, they can decline to renew your policy when the term ends. Don't wait for the cancellation letter to start shopping for alternatives."
- - q: "My insurer is only offering actual cash value for my roof. Is that standard in Florida now?"
-   a: "It's become increasingly common, yes. After years of roof claim litigation, many Florida insurers revised their policies to limit roof coverage for older roofs. Whether this applies to your policy depends on your specific carrier, your roof's age, and the policy form. If you're on an ACV roof endorsement, understand what that means financially before the next storm season."
- - q: "What happens if I can't find homeowner insurance in Florida at all?"
-   a: "Citizens Property Insurance Corporation is your fallback option if you've been denied coverage by the private market. You'll need documentation showing you've been rejected or quoted premiums above Citizens' rates. Working with an independent insurance agent who writes both Citizens and private market coverage can help you navigate this."
- - q: "Do I need to buy flood insurance even if I'm not in a flood zone?"
-   a: "Yes, and I say this without hesitation. Flood zone maps are updated periodically and can be wrong. More importantly, flooding in Florida routinely happens outside designated high-risk zones. If you're in an 'X' zone and believe you're safe, consider that FEMA data shows roughly 25% of flood claims come from low-to-moderate risk areas. Flood insurance outside high-risk zones is often more affordable than people expect."
- - q: "What is a 'takeout' offer and should I accept it?"
-   a: "A takeout offer means a private insurer wants to assume your Citizens policy. You're not required to accept, but declining means you stay with Citizens. Before deciding, compare the new policy's coverage terms side by side with your Citizens policy, not just the premium. Pay particular attention to the hurricane deductible, roof coverage terms, and any exclusions that weren't in your Citizens policy. Florida's insurance market is genuinely hard right now, and I won't pretend otherwise. But homeowners who understand their policy, document their property, make smart coverage decisions, and stay"
+  - q: "Is homeowners insurance required in Florida?"
+    a: "State law doesn't require it. A mortgage lender may require it, including flood coverage if the home is in a special flood zone."
+  - q: "Can I buy coverage when a hurricane is approaching?"
+    a: "Florida's consumer toolkit says you can't get new or additional coverage once a tropical storm or hurricane watch or warning has been issued for any area of the state. Buy or change your policy well ahead of hurricane season, which runs June 1 through November 30."
+  - q: "Does a Florida condo policy cover special assessments?"
+    a: "An HO-6 unit owner policy must provide at least $2,000 of loss assessment coverage, with a deductible of no more than $250 for that claim. The assessment has to stem from a cause of loss your own policy covers."
+  - q: "Are my belongings insured at replacement cost?"
+    a: "Not automatically. Replacement cost for personal property is an option for an added premium, and without it belongings are usually valued at actual cash value, which subtracts depreciation."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T22:00:00Z
+draft: false
 ---
-If you've recently opened a homeowner insurance renewal notice in Florida and felt your stomach drop, you're not imagining things. Florida homeowners pay an average premium roughly three times the national average. In some coastal counties, insurers have simply stopped writing new policies altogether. Several major carriers have exited the state entirely in the last few years.
+Home insurance in Florida usually has a separate hurricane deductible that can leave you paying thousands of dollars before coverage starts, and most policies don't cover flood. State law also sets specific rules on roof age, claim deadlines and nonrenewal notices, so check those along with the price.
 
-So if you're sitting there wondering whether you're overpaying, underinsured, or about to lose your current policy, those are exactly the right questions to be asking.
+For price context, [NerdWallet's May 2026 analysis](/average-home-insurance-cost-by-state/) put the median quoted rate in Florida at $2,845 a year, compared with $2,490 nationally. The sample was a 40-year-old with good credit, a 1984 home, $400,000 of dwelling coverage and a $1,000 deductible. Your quote may be very different, especially near the coast.
 
-## Why Florida Is Its Own Insurance Universe
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Check the dollar amount of your hurricane deductible on your declarations page before storm season.</li><li>Most homeowners policies exclude flood, so price a separate flood policy.</li><li>Florida generally gives you 1 year from the date of loss to report a new property claim, and your policy may require faster notice.</li><li>A roof that's 15 or older can be inspected before an insurer requires you to replace it to get or renew coverage.</li></ul></div>
 
-Florida isn't just a difficult insurance market. It's a fundamentally different one.
+## Florida's key numbers at a glance
 
-The combination of hurricane exposure, flooding risk, litigation history, and reinsurance costs has created a market that operates by its own rules. Properties in Florida typically have more exclusions, higher deductibles, and more conditional language than comparable homes in Ohio or Colorado. That's not arbitrary. It reflects real risk that gets priced into every line of every policy.
+| Rule | Number | Florida statute |
+|---|---|---|
+| Hurricane deductible choices insurers generally offer | $500, 2%, 5%, 10%, with exceptions | [627.701](https://www.flsenate.gov/Laws/Statutes/2026/627.701) |
+| Roof age protected from age-only refusal | Under 15 years | [627.7011](https://www.flsenate.gov/Laws/Statutes/2026/627.7011) |
+| Notice of a new or reopened claim | 1 year from date of loss | [627.70132](https://www.flsenate.gov/Laws/Statutes/2026/627.70132) |
+| Notice of a supplemental claim | 18 months from date of loss | 627.70132 |
+| Insurer acknowledges claim communications | 7 calendar days, with exceptions | [627.70131](https://www.flsenate.gov/Laws/Statutes/2026/627.70131) |
+| Insurer pays or denies a claim | 60 days, with exceptions | 627.70131 |
+| Notice of nonrenewal | Usually 120 days | [627.4133](https://www.flsenate.gov/Laws/Statutes/2026/627.4133) |
 
-The Florida insurance market has been destabilized repeatedly by catastrophic hurricane seasons, roof damage litigation abuse (which the state legislature has worked to address in recent reforms), and the rising cost of reinsurance, which is essentially the insurance that insurers buy for themselves. When reinsurance costs spike after a major hurricane season, your renewal premium goes up even if your house was never touched.
+## How much your hurricane deductible could cost
 
-One thing many homeowners don't realize: Florida has a state-backed insurer of last resort called Citizens Property Insurance Corporation. It exists to cover homeowners who can't find coverage in the private market. But Citizens isn't a bargain, and it comes with its own limitations and assessments.
+The hurricane deductible applies to damage from a storm the [National Weather Service has declared a hurricane](https://myfloridacfo.com/division/ica/shoppingforinsurance/tips). Other damage usually falls under your "all other perils" deductible.
 
-## What a Standard Florida Homeowner Policy Actually Covers (and Doesn't)
+Percentages are based on your dwelling limit, which is the amount your house is insured for. They aren't based on the size of the damage. Here's an example for a $300,000 dwelling limit:
 
-A standard Florida homeowner policy, typically written on an HO-3 form, covers your dwelling structure, other structures on the property, personal property, loss of use (meaning temporary housing if your home becomes uninhabitable), liability, and medical payments to others. That sounds comprehensive.
+| Hurricane deductible | You pay up to |
+|---|---|
+| 2% | $6,000 |
+| 5% | $15,000 |
+| 10% | $30,000 |
 
-But the exclusions are where Florida policies diverge sharply from what people expect.
+Insurers don't have to offer the $500 option on homes with dwelling limits of $250,000 or more. Other exceptions apply to some lower and much higher limits. Your declarations page must show the deductible in dollars, and you can test other amounts with a [deductible calculator](/home-insurance-deductible-calculator/).
 
-**Flood is not covered.** This is the single most dangerous assumption homeowners make. Standard homeowner insurance does not cover flood damage, period. In Florida, where even a moderate rainstorm can overwhelm drainage systems and where storm surge can inundate neighborhoods miles from the beach, this gap can be catastrophic. Flood coverage must be purchased separately, usually through the National Flood Insurance Program (NFIP) or a private flood insurer. The NFIP has coverage limits of $250,000 for structure and $100,000 for contents, which may not be enough if you own a higher-value home.
+The hurricane deductible works on a calendar-year basis for policies with the same insurer or insurer group. After one hurricane claim, a later storm that year gets the greater of what's left of the hurricane deductible or your all-other-perils deductible. Keep receipts and report smaller losses as your insurer requires, so they can count.
 
-**Sinkholes are a separate issue.** Florida law requires insurers to offer sinkhole coverage as an add-on, but it's not automatically included in most policies. Given that Florida sits on a limestone base that is genuinely vulnerable to sinkhole activity, this is worth asking your agent about directly.
+## What the roof rules mean for you
 
-**Hurricane deductibles aren't like regular deductibles.** This one catches people off guard every single time. In Florida, your hurricane deductible is typically a percentage of your home's insured value, not a flat dollar amount. A 2% hurricane deductible on a $400,000 home means you're paying $8,000 out of pocket before your insurer covers a cent of hurricane damage. Some policies go as high as 5%. Read the declarations page carefully and do the actual math.
+An insurer [can't refuse to issue or renew](https://www.flsenate.gov/Laws/Statutes/2026/627.7011) a homeowners policy solely because of age if the roof is less than 15 years old.
 
-**Roof age and condition matter enormously.** Many Florida insurers now limit coverage for roofs over a certain age, or they'll only pay actual cash value (depreciated value) rather than replacement cost for an older roof. A policy that shifts to actual cash value for any roof over 15 years old can result in a check that covers less than half of a new roof's cost. Ask specifically: does my policy pay replacement cost or actual cash value for the roof?
+If it's 15 or older, the insurer must let you get an inspection, at your expense, before requiring replacement as a condition of coverage. If an authorized inspector finds at least 5 years of useful life left, age alone can't be the reason for refusal. Other underwriting problems still can be. These rules don't apply to mobile home policies.
 
-## Citizens Insurance: The Safety Net That Comes With Strings
+A separate roof deductible is optional. Insurers must give a premium credit if you have one, and [you can reject it](https://myfloridacfo.com/division/ica/shoppingforinsurance/tips). It doesn't apply to hurricane damage, a total loss, or damage from a tree or other hazard that punctures the roof deck.
 
-If you've been depopulated, received a takeout offer, or are considering Citizens for the first time, here's what you need to understand.
+Also ask how your roof is valued. Replacement cost doesn't subtract for wear, while actual cash value does. Florida's Department of Financial Services notes that Fannie Mae and Freddie Mac [will allow actual cash value coverage on roofs](https://www.myfloridacfo.com/division/ica/propertyinsurancechanges), which could mean a much smaller check for an older roof.
 
-Citizens Property Insurance Corporation was designed as a last resort, not a first choice. Florida law requires that if a private insurer offers you coverage within 20% of what Citizens charges, you're ineligible for Citizens. That eligibility threshold matters because Citizens rates have been increasing as the state works to bring them closer to actuarially sound levels.
+## Why flood needs separate attention
 
-Here's the string people often miss: Citizens policyholders can be assessed if Citizens doesn't have enough funds to pay claims after a major storm. That assessment can apply to your policy for multiple years. It's rare, but it's real, and it's in the policy language.
+Most homeowners policies [exclude rising water](https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/english---homeowners-insurance-toolkit.pdf), even when a hurricane causes it. You can buy flood coverage through the National Flood Insurance Program or a private insurer. Read more about [flood coverage](/home-insurance-flood-coverage/) before you choose.
 
-Citizens also has coverage limits. As of recent policy years, Citizens won't insure homes valued above $700,000 in most areas (the threshold differs slightly for coastal properties). If your home's replacement cost exceeds that, you'll need to find private market coverage or use a combination approach.
+Citizens Property Insurance Corporation has its own [flood insurance requirement](https://www.citizensfla.com/flood) for personal residential policies that include wind coverage:
 
-If you receive a "takeout" letter saying a private insurer wants to assume your Citizens policy, don't automatically decline it. Compare the coverage carefully, not just the premium. Sometimes the private policy is actually better structured. Sometimes it's not. The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) offers consumer resources that can help you understand what to compare.
+- Homes in a special flood hazard area must carry flood insurance.
+- Outside those areas, it's required in 2026 for dwelling limits of $400,000 or more.
+- Starting January 1, 2027, the requirement covers those homes at any value.
 
-## How to Actually Read Your Policy Before It's Too Late
+Condo unit owner policies, tenant contents policies and policies that exclude wind or hail are exempt.
 
-Most people don't open their policy until after a loss. I understand why. It's dense, it's technical, and nothing about it feels urgent when the sky is blue. But in Florida, where a storm can shift from a named storm to a direct hit in 48 hours, not knowing your policy terms before you file a claim puts you at a real disadvantage.
+Windstorm is a separate issue. Homeowners policies generally include it unless you sign to exclude it, but homes in the Wind-Pool Area may need a separate windstorm policy.
 
-Here's a practical step-by-step approach to reviewing your policy now, while you still have time to make changes.
+## How long you and your insurer have on a claim
 
-**Step 1: Find your declarations page.** This is the summary page, usually one to two pages long, that lists your coverage amounts, deductibles, and any endorsements. Pull it up right now.
+Report damage right away. State law bars a new or reopened claim unless notice is given under your policy's terms within 1 year of the loss. A supplemental claim, for additional damage from the same event, gets 18 months. For weather losses, the clock starts at hurricane landfall or the date the National Oceanic and Atmospheric Administration verifies the event. Military deployment to a combat zone or support post can pause these limits.
 
-**Step 2: Write down your hurricane deductible percentage and calculate the dollar amount.** Take your dwelling coverage amount and multiply it by your hurricane deductible percentage. That number is your worst-case out-of-pocket exposure before coverage kicks in for a named storm.
+After you file, a residential insurer generally must:
 
-**Step 3: Check your roof coverage terms.** Look for language about actual cash value, cosmetic damage exclusions, or age-related limitations. If you're not sure what you're reading, call your agent and ask directly: "If I need a full roof replacement after a hurricane, will my policy pay replacement cost or actual cash value, and is there any limitation based on my roof's age?"
+1. Acknowledge your communication within 7 calendar days.
+2. Begin any reasonably necessary investigation within 7 days after receiving your proof of loss.
+3. Complete any physical inspection within 30 days after receiving it.
+4. Send you a detailed estimate, if one is made, within 7 days after it's created.
+5. Pay or deny all or part of the claim within 60 days of notice, with a written explanation.
 
-**Step 4: Confirm you have separate flood coverage.** If you're not sure, you don't. Flood coverage would be a separate policy with a separate premium and a separate declarations page.
+Some events can pause or extend these timelines. Answer information requests within 10 days, since delays can pause the insurer's clock. A [claim checklist](/home-insurance-claim-checklist/) can help you track dates and documents. For disputes, the state offers [residential mediation](https://myfloridacfo.com/division/ica/fullcoverage/homeowners) and a consumer helpline at 1-877-693-5236.
 
-**Step 5: Create a home inventory.** This is critical for personal property claims. A video walkthrough stored in the cloud works well. There are also dedicated home inventory apps that let you catalog items by room and attach photos and receipts. Keeping a copy of your inventory, and your policy documents, in a fireproof document safe [(like this one on Amazon, and yes, we may earn a small commission)](https://www.amazon.com/s?k=fireproof+document+safe) means you'll have access to them even if the home is damaged.
+## How much notice you get before losing coverage
 
-**Step 6: Check your loss of use coverage.** This is the amount your policy will pay for temporary housing, meals, and related expenses if your home is uninhabitable. Make sure it's enough to cover realistic hotel or rental costs in your area for several months.
+Your insurer usually must give 120 days' written notice, with the reason, before it nonrenews or cancels a home policy. Nonpayment gets only 10 days. Cancellations in the first 60 days and certain other cases have shorter notice or different rules. Renewal premiums require 45 days' notice.
 
-## Practical Ways to Lower Your Premium Without Gutting Your Coverage
+There's also protection after damage. An authorized insurer generally can't drop a home with unrepaired covered damage, subject to time limits and exceptions such as nonpayment. See more on [cancellation and nonrenewal](/home-insurance-cancellation-policy/).
 
-Florida premiums are high, but there are legitimate ways to reduce them that don't involve removing coverage you'd actually need.
+## Who can get a Citizens policy
 
-Wind mitigation inspections are one of the most powerful tools available to Florida homeowners. If your home has features that reduce wind damage risk, hip roofs, hurricane straps, impact-resistant windows, reinforced garage doors, a certified wind mitigation inspector can document those features. Insurers are required by Florida law to offer discounts based on those findings. The inspection itself typically costs between $150 and $300 and can pay for itself many times over in premium savings.
+Citizens is the state's [insurer of last resort](https://www.citizensfla.com/who-we-are). It serves eligible property owners who are entitled to buy coverage in the private market but can't find it. The property must meet eligibility requirements, so ask a local agent to check the current ones.
 
-Raising your non-hurricane deductible (the deductible that applies to other covered perils) can also reduce your premium without meaningfully increasing your storm exposure, since the hurricane deductible is already calculated separately.
+Before that, you can try the Florida Market Assistance Plan at 800-524-9023, which refers shoppers to agents. An agent may also offer a surplus lines policy. Florida regulators don't approve those rates or policy forms, so read one closely.
 
-Bundling home and auto with the same insurer sometimes produces discounts, though the savings vary widely.
+## How mitigation can lower your costs
 
-If you haven't had a 4-point inspection (which evaluates your roof, electrical, plumbing, and HVAC systems) in the last few years, consider getting one. Some insurers require it for older homes, but it can also reveal deferred maintenance issues that would cause a claim denial if left unaddressed.
+Florida insurers must offer discounts for improvements that make homes more resistant to storm damage, such as certain roof features and shutters. Ask about a wind mitigation inspection and which results would change your premium.
 
-Installing water leak sensors [(like these on Amazon, we may earn a commission)](https://www.amazon.com/s?k=water+leak-sensor) can sometimes earn you a discount and can genuinely prevent a claim that would raise your rates for years. A burst pipe or slow leak under a sink causes more Florida homeowner claims than most people realize.
+The My Safe Florida Home program has offered inspections and grants, with [priority rules based on income and age](https://www.myfloridacfo.com/division/ica/propertyinsurancechanges). Check current funding and eligibility before planning work. There's also a sales tax refund of up to $500 for qualifying impact-resistant doors and windows bought from July 2026 through June 2029, for homesteaded, site-built homes valued at $700,000 or less.
 
-Connecting with your [state's insurance department](https://www.naic.org/state_web_map.htm) through their consumer services division can also be valuable if you feel a rate increase is unjustified or a claim was handled improperly. Florida's Office of Insurance Regulation has a complaint process, and documented complaints do matter.
+## What to check when you shop
 
-## Sources & References
+1. Compare the hurricane, all-other-perils and any roof deductible in dollars.
+2. Confirm whether the house, roof and belongings are paid at replacement cost or actual cash value.
+3. Check ordinance or law coverage, which helps with code-related costs. Policies are generally deemed to include 25% of the dwelling limit unless it's refused in writing, and a 50% option may be available.
+4. Get a flood quote.
+5. Ask about sinkhole coverage, and how it differs from catastrophic ground cover collapse.
+6. Review limits on cash, jewelry, guns and antiques.
+7. Ask for every discount you qualify for.
+8. Avoid a gap between your old and new policies.
 
-- [Insurance Information Institute, Facts + Statistics: Homeowners Insurance](https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance), supports Florida premium comparisons to national average
-- [NAIC, Homeowners Insurance](https://content.naic.org/cipr-topics/homeowners-insurance), background on homeowners insurance market and regulation
+## Sources
 
-*Photo: [Eric Prouzet](https://www.pexels.com/@eric-prouzet-225470) via Pexels*
+- [Florida Statutes 627.701, deductibles (2026)](https://www.flsenate.gov/Laws/Statutes/2026/627.701)
+- [Florida Statutes 627.7011, replacement cost and roof age (2026)](https://www.flsenate.gov/Laws/Statutes/2026/627.7011)
+- [Florida Statutes 627.70132, notice of claim (2026)](https://www.flsenate.gov/Laws/Statutes/2026/627.70132)
+- [Florida Statutes 627.70131, insurer claim deadlines (2026)](https://www.flsenate.gov/Laws/Statutes/2026/627.70131)
+- [Florida Statutes 627.4133, cancellation and nonrenewal notice (2026)](https://www.flsenate.gov/Laws/Statutes/2026/627.4133)
+- [Florida Department of Financial Services, insurance shopping tips](https://myfloridacfo.com/division/ica/shoppingforinsurance/tips)
+- [Florida Department of Financial Services, property insurance law changes](https://www.myfloridacfo.com/division/ica/propertyinsurancechanges)
+- [Florida Department of Financial Services, homeowners insurance toolkit (PDF)](https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/english---homeowners-insurance-toolkit.pdf)
+- [Citizens Property Insurance, flood insurance requirement](https://www.citizensfla.com/flood)
+- [Florida Department of Financial Services, homeowners insurance](https://myfloridacfo.com/division/ica/fullcoverage/homeowners)
+- [Citizens Property Insurance, who we are](https://www.citizensfla.com/who-we-are)
 
 ---
 

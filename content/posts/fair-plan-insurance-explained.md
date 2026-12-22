@@ -36,9 +36,9 @@ This article explains what FAIR plans actually are, where they fall short, and w
 
 FAIR stands for Fair Access to Insurance Requirements. These plans exist in most states as a last-resort insurance pool, created when private insurers refuse to cover a property because they consider it too high-risk. Think homes in [wildfire zones](/home-insurance-wildfire-risk/), coastal properties in hurricane corridors, or older urban housing stock with outdated electrical systems.
 
-They're not a government handout and they're not charity. They're state-mandated risk pools, typically funded by assessments on private insurers doing business in the state. The insurer of last resort concept goes back to the urban riots of the late 1960s, when private companies started pulling out of inner-city neighborhoods entirely. Today, as of June 2026, the reasons for landing on a FAIR plan are almost entirely climate-driven: wildfire exposure in the West, hurricane risk in Florida and the Gulf Coast, flooding proximity almost everywhere.
+They're not a government handout and they're not charity. They're state-mandated risk pools, typically funded by assessments on private insurers doing business in the state. The insurer of last resort concept goes back to the urban riots of the late 1960s, when private companies started pulling out of inner-city neighborhoods entirely. Today, as of June 2026, the reasons for landing on a FAIR plan are almost entirely climate-driven: wildfire exposure in the West, hurricane risk in [Florida](/home-insurance-in-florida/) and the Gulf Coast, flooding proximity almost everywhere.
 
-What the data makes clear is how dramatically FAIR plan enrollment has accelerated. In California, the plan saw its policy count roughly double between 2020 and 2024, hitting over 450,000 policies. Florida's Citizens Property Insurance, the state's equivalent program, is carrying over 1.2 million policies as of this year. These aren't niche programs anymore. They're becoming the default for entire ZIP codes.
+What the data makes clear is how dramatically FAIR plan enrollment has accelerated. In [California](/home-insurance-in-california/), the plan saw its policy count roughly double between 2020 and 2024, hitting over 450,000 policies. Florida's Citizens Property Insurance, the state's equivalent program, is carrying over 1.2 million policies as of this year. These aren't niche programs anymore. They're becoming the default for entire ZIP codes.
 
 Here's the critical thing most policyholders miss: FAIR plans typically cover the structure. The dwelling. That's their core purpose. Personal property coverage, liability protection, loss of use (the money that pays your hotel while your home is being rebuilt)? Those often require separate endorsements, separate policies, or simply aren't available depending on your state's specific program. The National Association of Insurance Commissioners (NAIC) has good documentation on how each state's program differs at [naic.org](https://www.naic.org/), and the variation is striking.
 
@@ -76,7 +76,7 @@ Once you're in a FAIR plan, the questions to ask are:
 What exactly does this policy cover? Get the declarations page and read it. Don't assume.
 Is personal property included or is that a separate endorsement?
 Is liability included?
-What perils are covered? Many FAIR plans cover fire and a named subset of perils, not "open perils" like a standard HO-3 policy.
+What perils are covered? Many FAIR plans cover fire and a named subset of perils, not "open perils" like a [standard HO-3 policy](/ho-3-policy-explained/).
 What's the process if the insurer of last resort becomes insolvent? (Florida's Citizens situation has made this a real question worth asking.)
 
 ## What They Don't Tell You About Pricing

@@ -43,7 +43,7 @@ Most homeowners think their house is fully covered the moment they sign the dott
 | Sewer backup | | ✓ |
 | Normal wear and tear | | ✓ |
 
-Dwelling coverage, listed as Coverage A on a standard [HO-3 policy](/homeowners-insurance-named-perils-vs-open-perils/), pays to repair or rebuild the physical structure of your home when it's damaged by a covered peril. That includes the walls, roof, floors, built-in appliances, attached garage, and permanently installed fixtures like cabinets and countertops. A tree crashes through your roof during a windstorm. That's what dwelling coverage is for.
+Dwelling coverage, listed as Coverage A on a standard [HO-3 policy](/ho-3-policy-explained/), pays to repair or rebuild the physical structure of your home when it's damaged by a covered peril. That includes the walls, roof, floors, built-in appliances, attached garage, and permanently installed fixtures like cabinets and countertops. A tree crashes through your roof during a windstorm. That's what dwelling coverage is for.
 
 But the boundaries matter. Dwelling coverage doesn't touch your belongings inside the house, that's [personal property coverage](/homeowners-insurance-personal-property-coverage/), which is separate. Detached structures like a freestanding garage or shed don't qualify either; those fall under Coverage B, other structures, typically set at 10% of your dwelling limit by default. And the land your house sits on? Not covered, even though land value gets factored into your home's market price.
 

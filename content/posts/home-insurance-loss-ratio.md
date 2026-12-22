@@ -40,7 +40,7 @@ Loss ratio sits at the center of how insurers think about whether a line of busi
 
 What counts as "healthy" depends on who you ask, but industry targets for homeowner lines typically hover around 60-65% in non-catastrophe years. That left room to cover operating costs, agent commissions, and still book a profit. The Insurance Information Institute (III) has published data showing that homeowner loss ratios have been climbing since the early 2020s, driven by inflation in building materials, a surge in severe weather events, and litigation trends in certain states. As of 2026, the picture hasn't improved much.
 
-What does a high loss ratio mean for you specifically? When a carrier's book of business in, say, coastal Georgia runs a 95% loss ratio for two consecutive years, they have three options: raise rates, tighten underwriting (meaning they decline more applicants or add exclusions), or exit the market. We've watched all three play out in real time in Florida, Louisiana, and parts of California over the past few years. This isn't abstract. People got non-renewal letters.
+What does a high loss ratio mean for you specifically? When a carrier's book of business in, say, coastal Georgia runs a 95% loss ratio for two consecutive years, they have three options: raise rates, tighten underwriting (meaning they decline more applicants or add exclusions), or exit the market. We've watched all three play out in real time in [Florida](/home-insurance-in-florida/), Louisiana, and parts of California over the past few years. This isn't abstract. People got non-renewal letters.
 
 ## The Range That Should Make You Ask Questions
 

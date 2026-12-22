@@ -35,7 +35,7 @@ No, a standard homeowners policy does not cover flood damage. Flood is normally 
 
 The key test is where the water comes from:
 
-- **Usually covered:** water from a burst pipe inside the house, or rain that gets in after a covered peril such as roof damage.
+- **Usually covered:** water from a [burst pipe](/home-insurance-frozen-pipes/) inside the house, or rain that gets in after a covered peril such as roof damage.
 - **Usually excluded:** water that enters from outside, flowing over land and through the foundation or doors, including storm surge and heavy rain runoff.
 
 Flood damage is concentrated and catastrophic, which is why insurers historically could not price it sustainably and why the NFIP was created in 1968.

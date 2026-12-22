@@ -27,7 +27,7 @@ faqs:
 ---
 **An insurer that wants to drop you will usually wait for the policy to expire and decline to renew it, because canceling mid-term is tightly limited.** Under the standard homeowners form, once a policy is 60 days old the insurer can cancel only for unpaid premium, a material misrepresentation, or a substantial change in the risk. Nonrenewal needs no such reason in the form itself, which is why state notice rules matter so much.
 
-Texas now publishes the reasons insurers give, so this page starts with what those notices say.
+[Texas](/home-insurance-in-texas/) now publishes the reasons insurers give, so this page starts with what those notices say.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>In Texas, 20% of recent homeowner nonrenewal notices cited the condition of the property and only 0.5% cited claims history.</li><li>About 14% said the insurer was leaving the market, which no repair or appeal would change.</li><li>More than 4 in 10 gave only a catch-all reason, so ask for the specific one in writing.</li><li>Notice of nonrenewal ranges from 30 days in the standard form to 120 days in Florida.</li><li>Buy the replacement policy before you argue about the old one.</li></ul></div>
 
@@ -76,7 +76,7 @@ The standard [HO-3 form](https://www.munichre.com/content/dam/munichre/mram/cont
 
 *Read from the linked state pages in December 2026. Each state has exceptions, so check the page or call the department about your own notice.*
 
-California adds one more protection. After a declared state of emergency, an insurer [cannot drop a home in or next to the fire perimeter](https://www.insurance.ca.gov/0250-insurers/0300-insurers/0200-bulletins/bulletin-notices-commiss-opinion/upload/2026-Notice-Significant-California-Laws-Pertaining-to-Residential-Property-Insurance-Policies-Declared-State-of-Emergency.pdf) for one year just because a wildfire happened there. The rule goes by ZIP code, so check yours if a [wildfire](/home-insurance-wildfire-risk/) burned nearby. For every other state, the [NAIC directory](https://content.naic.org/state-insurance-departments) links to the insurance department.
+[California](/home-insurance-in-california/) adds one more protection. After a declared state of emergency, an insurer [cannot drop a home in or next to the fire perimeter](https://www.insurance.ca.gov/0250-insurers/0300-insurers/0200-bulletins/bulletin-notices-commiss-opinion/upload/2026-Notice-Significant-California-Laws-Pertaining-to-Residential-Property-Insurance-Policies-Declared-State-of-Emergency.pdf) for one year just because a wildfire happened there. The rule goes by ZIP code, so check yours if a [wildfire](/home-insurance-wildfire-risk/) burned nearby. For every other state, the [NAIC directory](https://content.naic.org/state-insurance-departments) links to the insurance department.
 
 ## What to Do, by Reason
 
@@ -109,7 +109,7 @@ Under the standard form you get a pro rata refund when a policy is canceled. On 
 
 New insurers often pull a C.L.U.E. report, which lists [up to seven years of home claims](https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/companies-list/comprehensive-loss-underwriting-exchange/). You can request one free copy every 12 months. Read it before you apply, since claims history was cited in 13.6% of the Texas declined applications above.
 
-Then look over the outside of the house the way an aerial photo would show it: roof stains and missing shingles, limbs over the roof, and debris in the yard. Your [declarations page](/insurance-policy-declarations-page/) shows whether the insurer has the right roof age and occupancy. If this is your first policy, the guide to [insurance for first-time buyers](/home-insurance-for-first-time-buyers/) covers what insurers ask before they say yes.
+Then look over the outside of the house the way an aerial photo would show it: roof stains and missing shingles, limbs over the roof, and debris in the yard. Your [declarations page](/insurance-policy-declarations-page/) shows whether the insurer has the right [roof age](/homeowners-insurance-roof-age-restrictions/) and occupancy. If this is your first policy, the guide to [insurance for first-time buyers](/home-insurance-for-first-time-buyers/) covers what insurers ask before they say yes.
 
 ## Sources
 

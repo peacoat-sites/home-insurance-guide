@@ -33,7 +33,7 @@ The distinction is easy to miss, and it often surfaces at claim time. Picture a 
 
 ## What a Dwelling Fire Policy Actually Is
 
-A dwelling fire policy, often called a "DP policy," is a property insurance contract designed for homes that don't qualify for or don't need a full HO-3 homeowner policy. That typically means rental properties, vacant homes, homes under renovation, older structures that standard carriers won't touch, and secondary residences where the owner isn't present most of the time.
+A dwelling fire policy, often called a "DP policy," is a property insurance contract designed for homes that don't qualify for or don't need a full [HO-3](/ho-3-policy-explained/) homeowner policy. That typically means rental properties, vacant homes, homes under renovation, older structures that standard carriers won't touch, and secondary residences where the owner isn't present most of the time.
 
 The Insurance Information Institute notes that DP policies are among the most misunderstood products in personal lines insurance, largely because the market has three distinct forms (DP-1, DP-2, DP-3) that sound similar but behave very differently at claim time. Your state's insurance department (find yours through the [NAIC's state map](https://www.naic.org/state_web_map.htm)) can tell you which forms are approved in your state and what minimum coverage standards apply.
 

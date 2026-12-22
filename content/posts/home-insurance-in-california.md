@@ -1,109 +1,139 @@
 ---
-title: "California Home Insurance: What Actually Covers Your House"
+title: "Home Insurance in California: Finding Coverage and Keeping It"
 date: 2026-05-28T05:44:22.032303+00:00
-draft: true
-description: "House insurance in California is changing fast. See how the FAIR Plan works, how to read wildfire coverage and when to add a DIC policy."
-image: "/img/heroes/37175977.jpg"
+description: "Nonrenewed or shopping in California? Check the wildfire moratorium, FAIR Plan limits, hardening discounts and earthquake coverage first."
+image: "/img/heroes/z-home-insurance-in-california.jpg"
 categories: ["State Guides"]
-tags: ["wildfire", "insurance market", "state regulation"]
+tags: ["state regulation", "wildfire", "earthquake"]
 slug: "home-insurance-in-california"
 affiliate_disclosure: true
 faqs:
- - q: "Can my insurer drop me just because I live in a wildfire risk area?"
-   a: "Yes, but with restrictions. California law requires insurers to give you at least 75 days notice of a non-renewal. After a declared state of emergency in your area, there are additional protections that temporarily prohibit non-renewals for affected homeowners. That protection is not permanent, though, so don't assume it lasts indefinitely. Check with the California Department of Insurance for current emergency protections in your county."
- - q: "What is 'defensible space' and does my insurance company care about it?"
-   a: "Defensible space refers to the buffer you create between your home and the surrounding vegetation. California law requires homeowners to maintain 100 feet of defensible space in most areas. More and more insurers are requiring proof of defensible space compliance as a condition of coverage or renewal. Some are sending inspectors or using aerial imagery to verify it. If you're in a brush-adjacent area, this is not optional."
- - q: "My agent says my home is 'fully covered.' How do I verify that?"
-   a: "Don't take it on faith. Ask your agent three specific questions: What is my dwelling coverage limit, and was it updated in the last 12 months? Does my policy include extended or guaranteed replacement cost? What is my ALE limit, and is there a time cap on it? If your agent can't answer those questions directly, ask to see the endorsements page of your policy. The marketing language in a summary document is not the same as what's in the actual policy."
- - q: "I got dropped and I can't find affordable coverage. What do I do?"
-   a: "Start with the FAIR Plan plus a DIC policy. Contact a surplus lines broker, not just a standard captive agent, because surplus lines insurers operate outside the standard market and have more flexibility on risk selection. Also check whether your home qualifies for any insurer currently writing in California, some have resumed limited writing for homes that meet wildfire hardening standards. The California Department of Insurance's website lists admitted carriers and has updated resources for homeowners in your situation."
- - q: "Does homeowner's insurance in California cover earthquakes?"
-   a: "No. Earthquake coverage is specifically excluded from standard homeowner's policies in California. It's available as a separate policy, often through the California Earthquake Authority (CEA) or private insurers. Given that California has both significant wildfire and seismic risk, this is a gap that matters. The CEA offers several tiers of earthquake coverage, including more affordable basic policies that cover your dwelling but not personal property. Worth a real conversation with your agent."
+  - q: "Can a broker charge a fee for placing a FAIR Plan policy?"
+    a: "No broker fee is allowed on a FAIR Plan submission. A broker may charge a fee for placing other coverage, such as a companion policy, if the legal requirements are met, including your agreement in advance."
+  - q: "Should my dwelling limit match my home's market value?"
+    a: "No. The dwelling limit should reflect what it would cost to rebuild, including labor and materials, and homeowners insurance generally doesn't cover the value of the land."
+  - q: "Does a landlord's insurance cover a renter's belongings in California?"
+    a: "No, your landlord doesn't provide insurance for your personal property. A renters policy can cover your belongings, loss of use, personal liability and medical payments to others."
+  - q: "What if neither a regular insurer nor the FAIR Plan works for me?"
+    a: "You can ask an agent or broker whether coverage is available from a surplus lines insurer, also called the non-admitted market. Read the policy terms closely before you buy."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T22:00:00Z
+draft: false
 ---
-You just got a non-renewal notice in the mail. Your insurer, the one you've had for eleven years, is dropping you. Not because you filed too many claims. Not because you missed a payment. Because your zip code is now on an internal risk model that penciled out the wrong way. This is happening to California homeowners by the tens of thousands right now, and if it hasn't happened to you personally, there's a good chance it's happened to someone on your street.
+You can still insure a California home, but in areas with higher wildfire risk you may have to shop harder, harden your property or use the state's last-resort FAIR Plan. If you've received a nonrenewal notice, check whether a wildfire moratorium protects you and start looking for replacement coverage now.
 
-California's home insurance market is in a genuine crisis. Major carriers have paused or ended new homeowner policies in the state. Wildfire risk maps have expanded dramatically. And homeowners who thought they were protected are discovering, often at the worst possible moment, that they weren't.
+For a price benchmark, NerdWallet's May 2026 analysis found a [median quoted rate of $1,820 a year in California](/average-home-insurance-cost-by-state/), compared with $2,490 nationally. That's for a 40-year-old with good credit, a 1984 home, $400,000 in dwelling coverage and a $1,000 deductible. Your quote could be very different.
 
-This article won't sugarcoat any of that. But it will give you a clear picture of what you're actually dealing with, what your options are, and how to make sure that if the worst happens, your policy actually does what you paid for.
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>If you get a nonrenewal notice, check your ZIP code against the wildfire moratorium and start shopping right away.</li><li>The FAIR Plan is a last-resort fire policy, so many owners need a difference in conditions policy alongside it.</li><li>Safer from Wildfires steps qualify you for insurance discounts, so ask each insurer how much each one saves.</li><li>Homeowners policies usually exclude earthquake and flood damage, which calls for separate coverage.</li></ul></div>
 
-## Why California's Insurance Market Broke (And What It Means for You Right Now)
+## What to do if your insurer won't renew you
 
-Insurers priced risk based on historical data, and the historical data stopped being useful. Wildfire behavior in California changed dramatically over the last decade, driven by hotter temperatures, prolonged drought, and the expansion of homes into what's called the wildland-urban interface, the zone where neighborhoods meet fire-prone land. Reinsurance costs exploded. And California's regulatory structure, which requires insurers to get rate increases approved before they can charge them, made it hard for carriers to adjust fast enough to stay profitable.
+Take these steps in order, keeping copies of every notice and reply.
 
-So they left. Or they stopped writing new policies. Or they quietly started non-renewing existing customers in high-risk areas.
+1. Find the date your coverage ends and the reason given. The guide to [cancellation and nonrenewal rules](/home-insurance-cancellation-policy/) explains the terms, and the Department of Insurance can tell you what notice you're owed.
+2. Check your ZIP code against the wildfire moratorium, described below.
+3. [Ask your insurer what you could do](https://www.insurance.ca.gov/01-consumers/105-type/5-residential/Top10Tips_FindingResidentialIns.cfm) to reduce your risk and keep your coverage.
+4. Do what you can to reduce fire risk, then shop. Don't let talks with your current insurer delay the search.
+5. Contact several agents and brokers who represent different insurers. The department also has a company contact list, a Home Insurance Finder and premium and coverage comparison tools.
+6. If you can't find a regular policy, look at the FAIR Plan with a companion policy, or ask about surplus lines insurers.
 
-What most people don't realize is that this isn't just a problem for homes in fire-prone foothills. Insurance companies sometimes drop coverage in suburban neighborhoods where a zip code overlaps with a fire risk zone, even when a specific street has minimal exposure. The risk models are blunt instruments.
+If you think the nonrenewal was unfair, you can file a complaint with the department. You can also call it toll free at 1-800-927-4357.
 
-The practical consequence for you: finding coverage is harder, slower, and more expensive than it was even three years ago. If you're shopping right now, plan for sticker shock. If you're renewing, read every piece of mail your insurer sends, because a non-renewal notice has a response deadline, usually 60 days, and missing it leaves you scrambling.
+## How the one-year wildfire moratorium protects you
 
-## The FAIR Plan: What It Is, What It Covers, and What It Doesn't
+After the Governor declares a wildfire state of emergency, insurers [can't cancel or nonrenew residential policies for wildfire risk](https://www.insurance.ca.gov/01-consumers/140-catastrophes/MandatoryOneYearMoratoriumNonRenewals.cfm) in covered ZIP codes for one year. The covered areas are within or next to the fire perimeter.
 
-If private insurers won't cover you, California's insurer of last resort is the California FAIR Plan. You've probably heard the name. Here's what you actually need to know.
+The protection applies to residential policyholders there who had less than a total loss, including no damage at all. People with a total loss have additional protections, so ask your insurer or the department what applies to you.
 
-The FAIR Plan is not a full homeowner's policy. This is where people get into serious trouble. It's a fire insurance policy. It covers fire, lightning, internal explosion, and, depending on the coverage tier you choose, some additional perils. It does not automatically include liability coverage. It does not include theft. It may not include water damage from a burst pipe. It won't cover your personal belongings the way a standard HO-3 policy does.
+To check your address:
 
-The solution most agents recommend is pairing a FAIR Plan policy with a "Difference in Conditions" (DIC) policy from a surplus lines insurer. The DIC policy wraps around the FAIR Plan and fills in the gaps, covering liability, theft, water damage, and other perils not included in the FAIR Plan. Together, they function more like a traditional homeowner's policy. But this two-policy setup is typically more expensive and more administratively annoying than a single policy. You're managing two renewal dates, two sets of documentation, and two claims processes if something goes wrong.
+1. Open the department's moratorium page linked above.
+2. Find the fire near you and open the Commissioner's Bulletin.
+3. Look for your ZIP code, and count one year from the date of the Governor's declaration.
 
-Coverage limits on the FAIR Plan have increased significantly in recent years. As of recent changes, dwelling coverage limits were raised to $3 million, which addressed one of the biggest prior complaints. But still check whether that's sufficient for your actual rebuild cost, especially if you're in a high-value market.
+The 2026 list includes the Gann Fire (declared August 6), the Dove Fire (November 9) and the Mile Post 18 Fire (November 25). Older entries may have run out. For example, one year from the January 7, 2025 declaration covering the Palisades and Eaton fires has passed.
 
-## Wildfire Coverage: Reading Your Policy Before You Need It
+If your ZIP code is protected and you got a wildfire-related notice anyway, ask your insurer to reinstate the policy. If it refuses, file a Request for Assistance with the department.
 
-Here's where I get a little intense, because this matters. Pull out your current policy or log into your insurer's portal and find the declarations page. Look at these three numbers: your dwelling coverage limit (Coverage A), your other structures limit (Coverage B), and your personal property limit (Coverage C). Then find your extended replacement cost provision, if you have one.
+## What the FAIR Plan covers
 
-In California's construction market, rebuild costs have surged. Labor is expensive. Materials are expensive. After a major wildfire, demand for contractors spikes and costs go higher still. A policy written three years ago at what seemed like a generous dwelling limit may be significantly underinsured today.
+The [California FAIR Plan](https://www.insurance.ca.gov/01-consumers/200-wrr/California-FAIR-Plan.cfm) is a private association, run by insurance companies, for people who can't get coverage from a regular insurer. It isn't taxpayer-run.
 
-Extended replacement cost coverage is the provision that allows your insurer to pay above your Coverage A limit, usually by 25% to 50%, if actual rebuild costs exceed what was projected. Not every policy includes this. Some include it only if you take certain steps to maintain the accuracy of your home's insured value. Read your policy. If you have questions, call your agent and ask specifically: "Does my policy include extended replacement cost coverage, and are there conditions I need to meet to access it?"
+Its policy is limited to [fire or lightning, internal explosion and smoke](https://www.insurance.ca.gov/01-consumers/105-type/5-residential/Top10Tips_FindingResidentialIns.cfm). The most it will write on a residential property is $3 million for all coverages combined. If rebuilding your home and replacing your belongings would cost more, ask a broker how to cover the gap.
 
-Guaranteed replacement cost is a higher-tier provision that covers full rebuild costs regardless of the policy limit. It's harder to find in California right now, but worth asking about if you're comparison shopping.
+A difference in conditions (DIC) policy is a second policy that [adds coverage the FAIR Plan leaves out](https://www.cfpnet.com/), aiming to match a comprehensive homeowners policy. DIC forms can differ, so compare what each one includes.
 
-One more thing to check: your Additional Living Expenses (ALE) coverage, also called Coverage D. If you have to evacuate or your home becomes uninhabitable after a covered loss, ALE covers your temporary housing, meals above your normal food costs, storage, and similar expenses. Rebuilding a home can take well over a year, during which temporary housing, meals, and storage costs add up quickly. Your ALE limit matters.
+| Coverage | Standard homeowners policy | FAIR Plan alone | FAIR Plan plus DIC |
+|---|---|---|---|
+| Fire, lightning and smoke | Usually | Yes | Yes |
+| Theft | Usually | No | Usually added; check |
+| Water damage | Some types; seepage and leaks usually excluded | No | Often added; check limits |
+| Personal liability | Yes | No | Usually added; check |
+| Extra living expenses | Yes, as loss of use | Not in the limited fire policy | Usually added; check |
+| Earthquake | Usually excluded | Separate coverage | Separate coverage |
+| Flood | Usually excluded | Separate coverage | Separate coverage |
 
-## Practical Steps to Protect Yourself Right Now
+The department has described a broader FAIR Plan homeowners option as in progress. Ask your broker whether it's available now.
 
-You can't control the insurance market. You can control how prepared you are.
+You can apply through a licensed agent or broker registered with the FAIR Plan, or call the plan at 800-339-4099. Use of the plan has grown: it reported [698,307 home and commercial policies in force](https://www.cfpnet.com/key-statistics-data/) as of September 2026, up 8% in a year. For more background, see [how FAIR Plans work](/fair-plan-insurance-explained/).
 
-**1. Get a home inventory done.** This is the single most common reason claims are underpaid, not fraud, not bad faith, but simply that the homeowner couldn't document what they owned. Use an app like Encircle or the NAIC's free home inventory tool. Walk through every room, film everything, open the closets. Store the backup somewhere offsite or in a fireproof document safe.
+## Which wildfire upgrades can lower your premium
 
-**2. Get your home's rebuild cost reassessed.** Ask your agent to run an updated replacement cost estimate. You can also hire an independent appraiser to do this. If your Coverage A hasn't been updated in more than two years, it's likely out of date.
+Under [Safer from Wildfires](https://www.insurance.ca.gov/01-consumers/200-wrr/Safer-from-Wildfires.cfm), each listed action qualifies you for an insurance discount. The amount can vary, so ask for it in dollars.
 
-**3. Make your home harder to insure... in a good way.** The Insurance Institute for Business and Home Safety (IBHS) publishes detailed [home fortification guides](https://ibhs.org/) that specifically address wildfire resilience: ember-resistant vents, Class A roof materials, defensible space clearing, and more. Several California insurers now offer discounts for homes that meet certain hardening standards. Some require it as a condition of coverage. This isn't a small project, but even partial improvements can affect both your insurability and your premium.
+* A Class A fire-rated roof (wood shakes don't qualify)
+* A 5-foot ember-resistant zone around the home, including fencing
+* Ember- and fire-resistant vents
+* At least 6 inches of noncombustible material at the base of exterior walls
+* Enclosed eaves
+* Multi-paned windows or added shutters
+* Cleared vegetation and debris under decks
+* Combustible sheds and outbuildings moved at least 30 feet away
+* Compliance with defensible space laws
+* Community programs, such as Firewise USA or a Fire Risk Reduction Community
 
-**4. Add water and smoke detection.** Water leak sensors near your water heater, under sinks, and near your washing machine can prevent claims that would otherwise affect your claims history. Same logic applies to interconnected smoke detectors. Fewer claims means better renewal outcomes.
+FAIR Plan residential customers can also get a discount on the wildfire portion of their premium for hardening their homes.
 
-**5. Know your rights as a California policyholder.** Your state's insurance department is a real resource, not just a bureaucratic website. The California Department of Insurance has consumer hotlines, complaint filing processes, and updated guidance on the current market. Find your state's department at the [NAIC's state web map](https://www.naic.org/state_web_map.htm). If you believe your non-renewal or claim denial was improper, filing a complaint there is often more effective than people expect.
+## Earthquake and flood need separate coverage
 
-## Comparison: Standard Policy vs. FAIR Plan + DIC
+Homeowners policies usually exclude both. When an insurer writes your homeowners coverage, it's [legally required to offer you earthquake coverage](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/res-ins-guide.cfm) for an extra premium. It may come from your insurer, another company or the California Earthquake Authority (CEA).
 
-| Feature | Standard HO-3 Policy | FAIR Plan + DIC Combo |
-|---|---|---|
-| Dwelling (fire) coverage | Yes | Yes (FAIR Plan) |
-| Liability coverage | Yes | Via DIC only |
-| Theft coverage | Yes | Via DIC only |
-| Water damage (sudden) | Yes | Via DIC only |
-| Personal property | Yes | Via DIC only |
-| ALE / Loss of use | Yes | Depends on DIC policy |
-| Single policy admin | Yes | No (two policies) |
-| Availability in high-risk zones | Limited | More accessible |
-| Cost | Lower to moderate | Often higher overall |
+CEA policies are sold to customers of participating home insurers. Their [dwelling deductibles run from 5% to 25%](https://www.earthquakeauthority.com/california-earthquake-insurance-policies/homeowners). Homes with more than $1 million in dwelling coverage, and some pre-1980 homes without a verified retrofit, are limited to 15% or higher.
 
-This table is a general framework. Your specific DIC policy terms will vary, and not all DIC policies cover the same perils. Read the coverage carefully before assuming the combo equals a standard policy.
+Ask what your deductible would be in dollars. Older homes with a proper seismic retrofit may get up to 25% off the CEA premium. See more on [earthquake coverage](/home-insurance-earthquake-coverage/), and compare [flood insurance costs](/flood-insurance-by-state/) if water is a risk where you live.
 
----
+## Where the state's insurance strategy stands
 
-You didn't sign up for a market in crisis when you bought your home. But you're in one, and the people who come out of it okay are the ones who treated their insurance as something worth understanding, not just something worth having. Read the policy. Update the coverage. Document your belongings before you need to prove they existed. And if you receive any notice from your insurer, open it the day it arrives. In California's current environment, that envelope could be the most important piece of mail in your mailbox.
+The Insurance Commissioner announced the [Sustainable Insurance Strategy](https://www.insurance.ca.gov/01-consumers/180-climate-change/SustainableInsuranceStrategy.cfm) on September 21, 2023. It calls for insurers to write in underserved wildfire areas at no less than 85% of their statewide market share.
 
-## Sources & References
+It also includes forward-looking catastrophe models and California-specific reinsurance costs in rates. The department announced related regulatory action in December 2024.
 
-- [California Department of Insurance, Wildfire & Insurance](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/wildfire.cfm), Official state guidance on wildfire coverage and consumer protections
-- [Insurance Information Institute, Wildfire Facts](https://www.iii.org/fact-statistic/facts-statistics-wildfires), Industry data on wildfire trends and insurance impacts
-- [NAIC, State of the Homeowners Market](https://content.naic.org/cipr-topics/homeowners-insurance), Regulatory overview of homeowners insurance market conditions
+These steps don't guarantee you an offer. Ask agents which insurers are writing in your ZIP code today, and whether your wildfire upgrades give you any priority for moving off the FAIR Plan.
 
-*Photo: [D Goug](https://www.pexels.com/@d-goug-211350543) via Pexels*
+## What to check before you buy
+
+* **Rebuilding cost:** Test your dwelling limit with a [replacement cost calculator](/home-replacement-cost-calculator/) and local contractor prices. If an insurer or broker gives you a replacement cost estimate and you buy that coverage, you're entitled to a copy.
+* **Settlement type:** Actual cash value deducts for wear on partial losses. Replacement cost policies vary, so ask how far above the limit yours will pay.
+* **Building codes:** Ask whether the policy pays for required code upgrades.
+* **Belongings:** Check the contents limit and the lower caps on items such as jewelry, firearms and art.
+* **Annual increases:** Ask about inflation guard and review limits at each renewal.
+* **Broker fees:** Get any fee disclosed and agreed in writing, and ask whether it's refundable.
+* **No gap:** Don't let your old policy end before the new coverage, including any DIC policy, is in force.
+
+## Sources
+
+- [California Department of Insurance, tips for finding residential insurance](https://www.insurance.ca.gov/01-consumers/105-type/5-residential/Top10Tips_FindingResidentialIns.cfm)
+- [California Department of Insurance, wildfire nonrenewal moratorium](https://www.insurance.ca.gov/01-consumers/140-catastrophes/MandatoryOneYearMoratoriumNonRenewals.cfm)
+- [California Department of Insurance, California FAIR Plan](https://www.insurance.ca.gov/01-consumers/200-wrr/California-FAIR-Plan.cfm)
+- [California FAIR Plan](https://www.cfpnet.com/)
+- [California FAIR Plan, key statistics](https://www.cfpnet.com/key-statistics-data/)
+- [California Department of Insurance, Safer from Wildfires](https://www.insurance.ca.gov/01-consumers/200-wrr/Safer-from-Wildfires.cfm)
+- [California Department of Insurance, residential insurance guide](https://www.insurance.ca.gov/01-consumers/105-type/95-guides/03-res/res-ins-guide.cfm)
+- [California Earthquake Authority, homeowners policies](https://www.earthquakeauthority.com/california-earthquake-insurance-policies/homeowners)
+- [California Department of Insurance, Sustainable Insurance Strategy](https://www.insurance.ca.gov/01-consumers/180-climate-change/SustainableInsuranceStrategy.cfm)
 
 ---
 

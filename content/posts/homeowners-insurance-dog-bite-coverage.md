@@ -81,7 +81,7 @@ You don't have to wait for a claim to happen to figure out where you stand. Here
 
 **Step 2: Call your insurer and ask directly.** Tell them your dog's breed, weight, and any bite history. Ask whether there are any exclusions or restrictions on your coverage related to your pet. Document the conversation: get a name, date, and if possible, follow up with an email summarizing what was said.
 
-**Step 3: Consider increasing your liability limit.** If someone is seriously injured and requires surgery or long-term treatment, a $100,000 limit can be exhausted quickly. Talk to your agent about umbrella policies, which typically add $1 million or more in liability coverage at a relatively low annual cost.
+**Step 3: Consider increasing your liability limit.** If someone is seriously injured and requires surgery or long-term treatment, a $100,000 limit can be exhausted quickly. Talk to your agent about [umbrella policies](/home-insurance-umbrella-policy/), which typically add $1 million or more in liability coverage at a relatively low annual cost.
 
 **Step 4: Look into canine liability insurance if you're excluded.** Specialty companies offer standalone dog liability policies. They're not cheap, but they exist specifically for this situation. A quick search for "canine liability insurance" will surface options.
 

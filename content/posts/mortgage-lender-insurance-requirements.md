@@ -37,7 +37,7 @@ Here's the key point if this is new to you: lenders don't require insurance to p
 | --- | --- | --- |
 | Dwelling coverage at replacement cost | Protects lender's collateral | Must cover rebuild cost, not market value or purchase price |
 | Named as loss payee | Ensures funds used for repairs | Insurance check made out to both you and lender |
-| Continuous coverage with no gaps | Maintains protection throughout loan | Lapse triggers force-placed insurance (2-3x market cost) |
+| Continuous coverage with no gaps | Maintains protection throughout loan | A lapse can lead to force-placed insurance, which usually costs more |
 | Minimum deductible limits | Ensures borrower can file claims | Typically capped at $1,000-$5,000 |
 | Flood insurance (FEMA zones) | Required in high-risk areas | Separate policy through NFIP or private carrier |
 | Windstorm insurance (coastal states) | Required in hurricane-prone regions | Separate policy in some high-risk areas |
@@ -51,7 +51,7 @@ The big ones:
 
 **Named as loss payee.** Your lender will require that they be listed on the policy as a "loss payee" or "mortgagee." This means if your house burns down and you file a claim, the insurance check gets made out to both you and the lender. They have a legal interest in that money being used to rebuild the collateral, not pay off your credit cards.
 
-**Continuous coverage with no gaps.** Lenders require proof of insurance at closing and continued proof every year after. Let your policy lapse, and your servicer has the right to purchase what's called "[force-placed insurance](/mortgage-lender-insurance-requirements/)" on your behalf. This is worth understanding, because force-placed policies are dramatically more expensive than market-rate coverage, often two to three times the cost, and they cover only the structure (not your belongings, not your liability). The Insurance Information Institute has documented this clearly. Force-placed insurance protects the lender. Full stop.
+**Continuous coverage with no gaps.** Lenders require proof of insurance at closing and continued proof every year after. Let your policy lapse, and your servicer has the right to purchase what's called "[force-placed insurance](/lender-placed-insurance/)" on your behalf. This is worth understanding, because force-placed policies are dramatically more expensive than market-rate coverage, often two to three times the cost, and they cover only the structure (not your belongings, not your liability). The Insurance Information Institute has documented this clearly. Force-placed insurance protects the lender. Full stop.
 
 **Minimum deductible limits.** Some lenders cap how high your deductible can be, typically somewhere around $1,000 to $5,000, though this varies. They want to know you can actually afford to file a claim and start repairs without the property sitting damaged.
 

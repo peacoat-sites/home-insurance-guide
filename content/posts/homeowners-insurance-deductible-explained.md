@@ -83,7 +83,7 @@ There's no universal right answer, but there's a framework that beats guessing.
 
 **Step 3: Get the actual premium difference in writing.** Ask your agent for quotes at $1,000, $2,500, and $5,000 flat deductibles. Look at the annual savings, then calculate how many years of savings equal one deductible payment at each level.
 
-**Step 4: Look at your claims history and risk profile.** If you live in a hail corridor in Texas or Kansas, your probability of filing a windstorm claim within ten years is meaningfully higher than someone in the Pacific Northwest. Regional risk is real.
+**Step 4: Look at your claims history and risk profile.** If you live in a hail corridor in [Texas](/home-insurance-in-texas/) or Kansas, your probability of filing a windstorm claim within ten years is meaningfully higher than someone in the Pacific Northwest. Regional risk is real.
 
 **Step 5: Read the percentage deductible calculation method.** Some policies calculate the percentage based on [Coverage A (dwelling) limit](/home-insurance-dwelling-coverage/). Others use the total policy limit including personal property. Know which one applies before assuming your exposure.
 

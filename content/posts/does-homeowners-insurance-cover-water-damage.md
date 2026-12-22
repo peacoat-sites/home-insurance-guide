@@ -27,7 +27,7 @@ author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-21T16:00:00Z
 ---
-**Homeowners insurance covers water damage only when it is sudden and accidental.** A standard HO-3 policy typically pays for burst pipes, sudden appliance failures, and roof leaks caused by a covered peril such as hail or wind. It does not cover flooding from outside the home, sewer backup without an endorsement, or gradual leaks the insurer attributes to poor maintenance.
+**Homeowners insurance covers water damage only when it is sudden and accidental.** A standard HO-3 policy typically pays for [burst pipes](/home-insurance-frozen-pipes/), sudden appliance failures, and roof leaks caused by a covered peril such as hail or wind. It does not cover flooding from outside the home, sewer backup without an endorsement, or gradual leaks the insurer attributes to poor maintenance.
 
 The rest of this article explains what standard policies cover, how large the flood coverage gap is, how adjusters judge whether damage was sudden, and which steps strengthen a claim. A covered versus not covered comparison table is included at the end.
 
@@ -94,7 +94,7 @@ About 20 percent of NFIP flood claims come from homes outside high-risk flood zo
 
 The NFIP has coverage limits: $250,000 for the structure and $100,000 for contents. If your home is worth more than that, or you have significant personal property, you'd need to look at excess flood coverage from private insurers. Premiums vary dramatically based on elevation, proximity to water, and your flood zone designation, so the only way to know your actual cost is to get a quote.
 
-One thing worth knowing: there's typically a 30-day waiting period before NFIP coverage kicks in. You can't buy it when a hurricane is in the Gulf and expect it to cover the storm surge. This is a feature of the program designed to prevent adverse selection, and it catches people off guard every hurricane season.
+One thing worth knowing: there's typically a 30-day waiting period before NFIP coverage kicks in. You can't buy it when a hurricane is in the Gulf and expect it to cover the storm surge. This is a feature of the program designed to prevent adverse selection, and it catches people off guard every [hurricane season](/homeowners-insurance-hurricane-coverage/).
 
 ## How a Claim Actually Gets Evaluated (From Inside the Process)
 

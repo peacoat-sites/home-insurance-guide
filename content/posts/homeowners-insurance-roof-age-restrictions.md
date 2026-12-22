@@ -1,11 +1,10 @@
 ---
-title: "When Your Roof's Age Makes Insurance Impossible"
+title: "How Old Can a Roof Be for Homeowners Insurance?"
 date: 2026-06-22T15:13:37.082404+00:00
-draft: true
-description: "Learn how roof age affects your homeowners insurance coverage, eligibility, and premiums. Find out what restrictions insurers impose and how to protect your hom"
+description: "No single roof age limit applies to every home. See what changes as a roof ages, how Florida's 15-year rule works and what to do next."
 image: "/img/heroes/19089540.jpg"
 categories: ["Cost Factors"]
-tags: ["roof damage", "premiums"]
+tags: ["roof damage", "replacement cost", "state regulation"]
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -13,83 +12,141 @@ author_bio: "Home Insurance Clear Editorial Team is the single byline for every 
 slug: "homeowners-insurance-roof-age-restrictions"
 affiliate_disclosure: true
 faqs:
- - q: "Can an insurance company drop you because your roof is too old?"
-   a: "Yes. Insurers can non-renew your policy if they determine your roof presents unacceptable risk, and roof age is a documented basis for non-renewal in virtually every state. You'll typically receive a notice 30 to 60 days before the policy ends, and you'll need to either replace the roof or find another carrier in that window."
- - q: "Does a new roof lower my homeowners insurance premium?"
-   a: "In most cases, yes, and sometimes significantly. Replacing an aging asphalt shingle roof with a new standard roof typically generates some savings; upgrading to a Class 4 impact-resistant shingle or metal can generate discounts of 20% or more depending on your insurer and your location. Always confirm the discount before you install, since not every carrier treats materials the same way."
- - q: "What's the difference between replacement cost and actual cash value for roofs?"
-   a: "Replacement cost coverage pays to replace your damaged roof with a new comparable roof. Actual cash value pays what your roof was worth at the time of the loss, factoring in depreciation. On an older roof, the ACV payout can be a fraction of what a replacement actually costs, leaving you to cover the difference out of pocket."
- - q: "At what roof age do insurers typically start restricting coverage?"
-   a: "The most common threshold for asphalt shingles is 15 to 20 years, though this varies significantly by insurer, region, and material. Some carriers in high-storm markets have moved the cutoff down to 10 years for standard shingles. Metal roofs and Class 4 impact-resistant shingles are generally given longer leash."
- - q: "If I buy a house with an old roof, when will my insurer find out?"
-   a: "Most insurers conduct a post-binding inspection within 30 to 60 days of writing a new policy. Aerial imagery from vendors like EagleView or Nearmap also lets underwriters assess roof condition and approximate age remotely, often without ever sending a human inspector. Trying to obscure the roof's age or condition is both ineffective and a quick path to a coverage dispute."
-lastmod: 2026-11-16T16:00:00Z
+  - q: "Will homeowners insurance replace a roof just because it's old?"
+    a: "No. Texas regulators note that an insurer won't pay for a new roof only because it's old or worn out. A claim usually involves damage, such as from a storm or a fallen tree."
+  - q: "Does a partial roof replacement reset the roof's age in Florida?"
+    a: "Not by itself. Florida's age rule uses the last date the entire roof was built or replaced, or, if partial replacements later added up to the whole roof, the date of the first of those partial jobs."
+  - q: "Do Florida's roof age protections cover mobile homes?"
+    a: "No. The statute section containing the roof age rule says it doesn't apply to mobile home policies. Ask your agent what roof rules your mobile home insurer uses."
+  - q: "Can a new roof lower your premium?"
+    a: "It might. Texas regulators say some insurers give discounts for roofing materials that are less likely to be damaged by wind, hail or fire, so ask which products qualify before you buy."
+lastmod: 2026-12-22T22:00:00Z
+draft: false
 ---
+There's no one roof age at which every home becomes uninsurable. Insurers generally set their own rules, and some states limit them. Florida, for example, restricts insurers from turning you down based only on roof age.
 
-Your roof is the first place an insurer looks when they're deciding whether to cover your house at all. Not your electrical panel, not your foundation. The roof. And most homeowners don't realize how dramatically roof age affects not just their premium, but their ability to get covered in the first place.
+Your next step is to find out how old your roof is, what condition it's in and how your current policy would pay for it.
 
-Here's what the marketing materials don't say: many insurers today won't write a new policy on a home with a roof older than 20 years. Some draw the line at 15. A few have pushed it down to 10 in high-hail or high-wind markets like Texas, Colorado, and parts of Florida. You won't see this in the brochure. You'll see it in the inspection report that comes back two weeks after you've moved in.
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Insurers weigh roof age and condition, so ask yours what its cutoff is and when coverage changes.</li><li>In Florida, age alone can't be the reason to refuse or nonrenew a home policy if the roof is under 15 years old.</li><li>An older roof may be covered at actual cash value, which can leave you paying much more after a loss.</li><li>Before renewal, gather your roof's install date, permit, photos and any inspection report.</li></ul></div>
 
-## How Roof Age Restrictions Actually Work
+## What happens to your coverage as a roof ages
 
-| Roof Coverage Type | Claim Payout Scenario | Typical Homeowner Cost |
-| --- | --- | --- |
-| Replacement Cost Value (RCV) | Storm destroys 17-year-old roof | Full replacement ($15,000-$25,000) |
-| Actual Cash Value (ACV) | Storm destroys 17-year-old roof | $4,000-$6,000 (after depreciation) |
-| ACV Gap | Homeowner responsibility | $9,000-$21,000 out-of-pocket |
-Insurers use a few different approaches, and confusing them is expensive.
+Roof age is a typical part of underwriting, which is how an insurer decides whether to take on a home, according to [Florida's homeowners insurance toolkit](https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/english---homeowners-insurance-toolkit.pdf). Condition matters too.
 
-The first is a hard eligibility cutoff. Your roof hits a certain age, they won't write the policy. Full stop. This is most common with asphalt shingle roofs, which are everywhere and degrade in predictable ways. If you're shopping for coverage on a home with a 22-year-old three-tab shingle roof, a meaningful portion of the standard market is already closed to you before you make a single call.
+The [Texas Department of Insurance roof guide](https://www.tdi.texas.gov/tips/replacing-your-roof.html) says an insurer will inspect your roof when you apply. Based on what it sees, it may charge you more or refuse to insure you.
 
-The second approach is a coverage downgrade. The insurer will cover you, but they'll switch your roof from replacement cost value (RCV) to actual cash value (ACV). That's the one that really stings. With RCV, if a storm destroys your roof, you get a new roof. With ACV, you get what the roof was worth the day before the storm, minus depreciation. On a 17-year-old roof, that could mean you're handed $4,000 to $6,000 while a new roof installation runs $15,000 to $25,000 depending on pitch, size, and materials. You cover the gap yourself.
+An older or worn roof can affect your policy in several ways:
 
-The third approach, less common but worth knowing, is a required inspection before binding. Some insurers will accept older roofs but send an inspector first. That inspector's report can trigger a cancellation notice, a surcharge, or an ultimatum: replace the roof within 30 to 60 days or we're non-renewing you. This can blindside homeowners who expected a routine renewal.
+- **Whether you're offered coverage.** If the roof is in poor condition, a company might not cover it at all.
+- **How a loss is paid.** Some companies switch aging roofs from replacement cost to actual cash value.
+- **What you pay out of pocket.** Your policy may have a separate deductible for wind and hail, or for the roof itself.
 
-## Why This Has Gotten Stricter
+In Texas, your company should tell you when it changes your coverage. Wherever you live, read your renewal packet and [declarations page](/insurance-policy-declarations-page/) for new roof terms.
 
-It wasn't always this aggressive. Not long ago, a 25-year-old roof wasn't automatically disqualifying with many carriers. What changed was a string of severe hail and wind seasons, followed by a wave of inflated roofing claims, many of them driven by aggressive storm-chasing contractors who knew how to work the system. Insurers took heavy losses in states like Texas and Colorado, and they responded by tightening underwriting. Aggressively. If your roof is past 15 years old, assume the rules have changed since the last time you shopped, and ask any carrier for its current roof age limits in writing.
+## How much less actual cash value can pay
 
-Today the pressure is compounding. Reinsurance costs (what your insurer pays to insure itself) have climbed sharply, and carriers are passing that through by shrinking their appetite for older, higher-risk roofs. This isn't speculation. The Insurance Institute for Business & Home Safety has documented how roof condition and installation quality directly correlate with claim severity, and insurers have access to that same data.
+Replacement cost coverage pays to repair or replace at current prices. Actual cash value subtracts depreciation, which is the value lost to age and wear. The guide to [replacement cost and actual cash value](/replacement-cost-value-explained/) explains both.
 
-The result is a market where older roofs carry a genuine penalty that didn't exist a decade ago.
+Here's an example from the [Texas Department of Insurance](https://www.tdi.texas.gov/pubs/consumer/cb025.html). A storm means a 10-year-old roof has to be fully replaced. A new one costs $10,000, its actual cash value is $7,000 and the deductible is $2,000.
 
-## What You Should Actually Do Before Buying or Renewing
+| Example only | Replacement cost | Actual cash value |
+|---|---|---|
+| Cost of new roof | $10,000 | $10,000 |
+| Amount the claim is based on | $10,000 | $7,000 |
+| Deductible | $2,000 | $2,000 |
+| Insurer pays | $8,000 | $5,000 |
+| You pay | $2,000 | $5,000 |
 
-If you're buying a home, get the roof age confirmed in writing, not just verbally from the seller. Pull permits if you can. Your county assessor's office or building department often has records of permitted roof replacements, and that documentation matters when you're arguing with an underwriter.
+Your numbers will depend on your roof and policy. Ask your insurer how it figures depreciation.
 
-Before you close, ask your intended insurer two specific questions: does this roof age affect my eligibility for replacement cost coverage, and do you require an inspection before binding? "Yes" to either one should immediately change your calculus on what you're willing to pay for the house.
+With replacement cost coverage, you may not get the full amount at once. In Texas, the insurer pays part first and sends the rest after you've started repairs.
 
-If you're renewing on a home you already own, don't wait for the insurer to bring it up. Your roof ages whether you're paying attention or not. Pull out your policy and find the roof coverage section. If it says ACV for roofing, that's already happened to you.
+If you have a mortgage, know that [Fannie Mae and Freddie Mac will allow actual cash value coverage on roofs](https://www.myfloridacfo.com/division/ica/propertyinsurancechanges), while the rest of the home must stay on replacement cost. Ask your mortgage servicer what your loan requires before you accept the change.
 
-One practical move: do a [home inventory](https://www.amazon.com/s?k=home+inventory+app&tag=contentportfo-20) of the whole property, including photos of your roof from the ground and any documentation of prior repairs. (The site may earn a commission on links.) It won't reverse an ACV downgrade, but having dated documentation of your roof's condition before a claim is genuinely useful when an adjuster tries to apply heavier depreciation than is warranted.
+## How Florida limits roof age rules
 
-## Roof Material Matters More Than Most People Realize
+[Florida law](https://www.flsenate.gov/Laws/Statutes/2026/627.7011) has specific protections for homeowners policies issued or renewed on or after July 1, 2022.
 
-I'll make a claim that sounds counterintuitive: upgrading to a better roof material is one of the highest-return home improvement investments available, and I say that specifically because of its insurance implications, not the resale angle.
+| Roof situation in Florida | What the law says |
+|---|---|
+| Less than 15 years old | An insurer can't refuse to issue or renew solely because of roof age |
+| At least 15 years old | You must be allowed to get an inspection, at your expense, before the insurer requires replacement as a condition of coverage |
+| At least 15 years old, with 5 or more years of useful life left | An insurer can't refuse to issue or renew solely because of roof age |
 
-Metal roofs and Class 4 impact-resistant shingles carry significantly better treatment from underwriters. In many markets, they qualify for premium discounts of 20% to 30%. More importantly, they reset the age clock with more favorable underwriting terms. A metal roof properly installed can be insurable at replacement cost value for 40 years in most markets. Compare that to a standard three-tab asphalt shingle, which starts attracting underwriting scrutiny around year 15.
+The inspector must be approved by your insurer and qualified under the law. Options include licensed home inspectors, certified building code inspectors, engineers, architects and certain contractors, including roofing contractors. Confirm approval before you pay for the visit.
 
-The IBHS [home fortification guides](https://ibhs.org/) make a strong case for impact-resistant roofing in hail-prone and wind-prone regions, specifically because of how much better these materials perform in real storm conditions. The insurance discounts exist because the loss data backs it up.
+These rules don't guarantee you a policy. An insurer can still decline or nonrenew for other lawful reasons, including underwriting standards for replacement cost coverage.
 
-If you're looking at a roof replacement anyway, ask your insurer which materials would change your coverage terms or premium before you sign with a contractor. That one conversation can shift your choice of shingle grade, and it's free information.
+### Florida's separate roof deductible
 
-## When Your Insurer Won't Budge
+Florida also allows a [separate roof deductible](https://www.flsenate.gov/Laws/Statutes/2026/627.701). It can't exceed 2% of your dwelling limit or 50% of the roof replacement cost, whichever is less. The policy must give a premium credit or discount for it, and you must be offered a way to reject it by signing an approved form.
 
-If you're stuck with an older roof and a carrier threatening non-renewal, you're not necessarily out of options, but your options are more limited and more expensive.
+This roof deductible doesn't apply to:
 
-State-backed FAIR plans exist in most states as insurers of last resort. They'll cover older roofs that the standard market won't touch, but the coverage terms are usually narrower and the premiums are higher. It's not a good long-term solution. It's a bridge.
+- A total loss of the primary structure caused by a covered peril
+- Roof damage from a hurricane
+- A tree fall or other hazard that punctures the roof deck
+- A roof loss that requires repairing less than 50% of the roof
 
-Some regional carriers and surplus lines insurers specialize in properties that don't fit standard underwriting criteria. Your state's insurance department (you can find yours through the [NAIC's state map](https://www.naic.org/state_web_map.htm)) can tell you which carriers are licensed in your state and point you toward the department's consumer complaint resources if you think a non-renewal was handled improperly.
+When the roof deductible applies, no other deductible can be added to the same loss. See [how deductibles work](/homeowners-insurance-deductible-explained/) before choosing.
 
-The most direct fix, and sometimes the most economical one when you factor in everything, is replacing the roof. A new roof resets your insurability, often dramatically reduces your premium, and removes the annual anxiety of wondering what the next renewal letter says.
+## What Texas homeowners should check
+
+The Texas guidance cited above doesn't give an age cutoff, so ask each insurer for its own. Also ask these questions when you buy or renew:
+
+- Is my roof covered at replacement cost or actual cash value?
+- At what age or condition would that change?
+- Is the wind and hail deductible different from my other deductible?
+
+For help, you can call the Texas Department of Insurance at 800-252-3439.
+
+If you live somewhere other than Texas or Florida, contact your state insurance department and ask whether it limits the use of roof age.
+
+## What to do before your insurer raises the issue
+
+1. **Find the installation date.** Look for invoices, contracts, warranty papers or home sale records.
+2. **Check the permit history.** Your local building department can tell you what records it has.
+3. **Photograph the roof.** Take dated photos from a safe spot on the ground. Leave close-up checks to a professional.
+4. **Schedule an inspection.** Texas regulators suggest hiring a roof inspector every few years to catch problems early.
+5. **Handle maintenance.** Trim overhanging limbs, clean gutters, check for missing or damaged shingles after storms and look for loose chimney bricks.
+6. **Send records to your agent.** Ask whether they change your options, and do it well ahead of your renewal date.
+
+Maintenance also matters because wear and damage are treated differently. Learn more about [when insurance covers roof leaks](/does-home-insurance-cover-roof-leaks/).
+
+## What to do if you're refused because of your roof
+
+Ask for the reason in writing. Find out whether the problem is age, condition or both, and what would change the decision.
+
+In Florida, check the age the insurer used. If the roof is at least 15 years old, ask about an approved inspection. If you think the rule wasn't followed, call the state's [Insurance Consumer Helpline](https://myfloridacfo.com/division/ica/fullcoverage/homeowners) at 1-877-693-5236. The same page lists the Florida Market Assistance Plan, a free referral service, at 800-524-9023.
+
+Elsewhere, get quotes from other insurers and ask an agent what's available for your roof's age. A [FAIR Plan](/fair-plan-insurance-explained/) may be another option to ask about, depending on your state.
+
+You may also be offered a surplus lines policy. In Florida, regulators don't approve those rates or policy forms, and the coverage and deductibles often differ from standard policies. Read one closely before buying.
+
+## Questions to ask before replacing your roof
+
+Ask your insurer or agent:
+
+- Will a new roof restore replacement cost coverage?
+- Would repairs or an inspection be enough to keep my policy?
+- Which materials earn a [new roof discount](/homeowners-insurance-new-roof-discount/)?
+- What documents do you need when the work is done?
+- By what date do you need them?
+
+Ask your contractor whether a permit is required, who will get it and whether the whole roof surface is being replaced.
+
+Read the cancellation terms before signing. In Florida, a homeowner has a [10-day cancellation window](https://www.myfloridacfo.com/division/ica/propertyinsurancechanges) for a residential roofing contract signed within 180 days of an event behind a declared state of emergency, if the home is in the covered area. The window closes at the official start date if that comes first.
+
+## Sources
+
+- [Florida Department of Financial Services, homeowners insurance toolkit (PDF)](https://myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/english---homeowners-insurance-toolkit.pdf)
+- [Texas Department of Insurance, replacing your roof](https://www.tdi.texas.gov/tips/replacing-your-roof.html)
+- [Texas Department of Insurance, home insurance guide](https://www.tdi.texas.gov/pubs/consumer/cb025.html)
+- [Florida Department of Financial Services, property insurance law changes](https://www.myfloridacfo.com/division/ica/propertyinsurancechanges)
+- [Florida Statutes 627.7011, replacement cost and roof age (2026)](https://www.flsenate.gov/Laws/Statutes/2026/627.7011)
+- [Florida Statutes 627.701, deductibles (2026)](https://www.flsenate.gov/Laws/Statutes/2026/627.701)
+- [Florida Department of Financial Services, homeowners insurance](https://myfloridacfo.com/division/ica/fullcoverage/homeowners)
 
 ---
 
 *This article is for general informational purposes only and does not constitute insurance advice. Coverage details, exclusions, and costs vary significantly by insurer, policy type, and location. Always review your policy documents and consult a licensed insurance professional for advice specific to your situation.*
-
----
-
-## Sources
-
-- [home fortification guides](https://ibhs.org/)
-- [NAIC's state map](https://www.naic.org/state_web_map.htm)

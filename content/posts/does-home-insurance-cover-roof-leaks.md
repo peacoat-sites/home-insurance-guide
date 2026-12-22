@@ -43,14 +43,14 @@ A roof leak is covered when a sudden, accidental event caused it, such as wind, 
 | Old roof with curling shingles and a drip that was patched but never properly repaired | Claim vulnerable to denial as deferred maintenance |
 | Covered leak that later causes mold | Mold often excluded or capped at a low sublimit |
 
-Adjusters typically look at the age of the roof, the condition of surrounding materials, staining and rot, when the problem was first noticed, and whether reasonable steps were taken to prevent loss. Dated photos and repair receipts from a licensed roofer help show the damage was sudden rather than ongoing.
+Adjusters typically look at the [age of the roof](/homeowners-insurance-roof-age-restrictions/), the condition of surrounding materials, staining and rot, when the problem was first noticed, and whether reasonable steps were taken to prevent loss. Dated photos and repair receipts from a licensed roofer help show the damage was sudden rather than ongoing.
 
 Even when a leak is covered, the payout depends on the policy. Roofs insured at actual cash value are paid after depreciation, so the check can be well below the cost of a new roof.
 
 ## What Home Insurance Actually Covers (and Why "Roof Leak" Isn't a Complete Answer)
 Homeowner's insurance policies don't cover *damage types*. They cover *causes*. This is called a "peril," and it's the single most important concept to understand when a roof leak is involved.
 
-Standard homeowner's policies (the HO-3 form is the most common in the U.S.) cover your home against sudden and accidental losses from named or open perils, depending on the form. A tree branch punching through your roof during a storm? Covered. Water that slowly seeped in for two years because a flashing seal deteriorated? Almost certainly not covered.
+Standard homeowner's policies (the [HO-3 form](/ho-3-policy-explained/) is the most common in the U.S.) cover your home against sudden and accidental losses from named or open perils, depending on the form. A tree branch punching through your roof during a storm? Covered. Water that slowly seeped in for two years because a flashing seal deteriorated? Almost certainly not covered.
 
 ![A roof section with a missing shingle and water drops falling into an attic bucket](/img/heroes/z2-does-home-insurance-cover-roof-leaks.jpg)
 

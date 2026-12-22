@@ -1,12 +1,10 @@
 ---
-title: "Does Home Insurance Cover Airbnb Rentals? What Hosts Need"
+title: "Does Home Insurance Cover Airbnb Rentals?"
 date: 2026-08-05T11:49:03.791582+00:00
-lastmod: 2026-11-16T16:00:00Z
-draft: true
-description: "Will your home insurance go up if you host on Airbnb? See what your homeowner's policy excludes, what AirCover is, and which coverage options to compare."
+description: "Many Airbnb hosts need extra insurance. See what AirCover leaves out, which policies to ask about and what to tell your insurer first."
 image: "/img/heroes/30767893.jpg"
 categories: ["Property Types"]
-tags: ["policy changes", "liability", "premiums"]
+tags: ["landlord insurance", "liability"]
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -14,100 +12,123 @@ author_bio: "Home Insurance Clear Editorial Team is the single byline for every 
 slug: "home-insurance-coverage-for-airbnb-rentals"
 affiliate_disclosure: true
 faqs:
-  - q: "Does Airbnb's AirCover replace the need for homeowner's insurance?"
-    a: "No. AirCover is a host guarantee program, not an insurance policy. It covers physical damage caused by guests but provides zero liability protection if a guest is injured on your property. You need a separate policy for liability coverage."
-  - q: "Will my standard homeowner's policy cover a guest injury during an Airbnb rental?"
-    a: "Almost certainly not. Most standard HO-3 policies exclude liability claims arising from business activities, and collecting rental income typically triggers that exclusion. Confirm with your insurer before hosting a single night."
-  - q: "How much does dedicated short-term rental insurance cost?"
-    a: "Expect $1,500 to $3,500 per year for a standalone STR policy in 2026, depending on your state, home value, and how many nights you rent. High-risk states like Florida run toward the top of that range. An STR endorsement on an existing HO-3 is cheaper at $200 to $600 added annually, but comes with stricter night limits."
-  - q: "What happens if I don't disclose my Airbnb activity to my insurer?"
-    a: "Your insurer can deny claims and, in some cases, rescind your policy entirely if they determine you concealed a material fact (rental activity) at application or renewal. Non-disclosure is a bad gamble that costs you coverage exactly when you need it."
-  - q: "Does my homeowner's insurance cover damage to guests' belongings?"
-    a: "No. Your policy covers your property. Guests' belongings are their own responsibility; that's what their renters or travel insurance covers. AirCover also explicitly excludes coverage for guest-owned items."
+  - q: "Do I have to sign up for AirCover for Hosts?"
+    a: "No. Airbnb says it's included at no charge when you list a property and host stays booked on Airbnb, though its terms and exclusions apply."
+  - q: "Will AirCover pay for hurricane or earthquake damage to my home?"
+    a: "Airbnb's host damage protection doesn't cover acts of nature, including hurricanes and earthquakes. Check your own policy, since standard homeowners policies usually exclude earthquake and flood damage."
+  - q: "Can I rent out only my pool or storage shed on my existing policy?"
+    a: "The Texas Department of Insurance says you probably need specific coverage for that. Ask your insurer before renting out either one."
+  - q: "Am I covered if I damage a place where I'm staying as a guest?"
+    a: "The Texas Department of Insurance says your homeowners, renters or personal liability insurance might provide limited coverage. Ask your insurer how your own policy would respond."
+lastmod: 2026-12-22T22:00:00Z
+draft: false
 ---
+Many Airbnb hosts do need additional coverage, especially if they rent regularly. A standard homeowners policy [may not cover losses that happen while your home is rented](https://www.iii.org/article/coverage-for-renting-out-your-home), although some insurers allow short-term rentals if you tell them first.
 
-Roughly 44% of Airbnb hosts in the United States don't realize their standard homeowner's policy won't cover a guest injury. This gap in coverage often comes as a shock when hosts learn that a guest accident won't be protected under their existing insurance.
+Call your insurer or agent before you accept a booking. What you'll need depends on your policy, how often you host and what you rent out.
 
-The problem isn't that hosts are careless. It's that the insurance industry has never been great at advertising its own exclusions. Your standard HO-3 policy was written for owner-occupied dwellings. The moment you hand keys to a paying stranger, the legal and actuarial math changes. Insurers know this. They're just not obligated to remind you at renewal.
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Tell your insurer you plan to host before you accept your first booking.</li><li>Airbnb says AirCover for Hosts isn't a substitute for your personal insurance.</li><li>Occasional hosting may need only approval or an endorsement, while regular hosting can require a business policy.</li><li>Report guest damage quickly, because Airbnb's reimbursement process has a 14-day deadline.</li></ul></div>
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Standard HO-3 homeowner policies typically exclude or sharply limit coverage during paid short-term rentals.</li><li>Airbnb's AirCover provides up to $3 million in host damage protection, but it is NOT liability insurance and has significant exclusions.</li><li>A dedicated short-term rental (STR) endorsement or standalone policy costs roughly $1,500 to $3,000 per year depending on location and home value.</li><li>Cash and jewelry left in the home during a rental are almost never covered under any Airbnb-related policy.</li><li>You need to talk to your existing insurer before your first booking, not after your first claim.</li></ul></div>
+## Why your homeowners policy may not cover Airbnb guests
 
-## What Your Homeowner's Policy Actually Does (and Doesn't) Cover
+Your policy was likely written for a home you live in, and paying guests change the risk. The Texas Department of Insurance says [most homeowners insurance won't cover damage to a rental property, or limits what it pays](https://www.tdi.texas.gov/tips/home-sharing.html). It also warns that a homeowners policy probably won't cover the costs if someone gets hurt while you're renting out your home or rooms.
 
-Most HO-3 policies contain a "business pursuits" exclusion. If you're collecting rental income, many insurers treat that as a business activity, which voids coverage for losses tied to that activity. The exclusion isn't buried in fine print; it's usually in Section I, under "Perils Insured Against" or the exclusions rider. Adjusters typically locate this exclusion quickly when a claim involves a rental address.
+Business activity is another problem. According to the Insurance Information Institute (Triple-I), renting your primary home to various guests on a regular basis counts as a business, and standard homeowners policies don't cover business activities conducted in the home.
 
-What this means in practice: if a guest accidentally starts a kitchen fire, your insurer may deny the structure claim on the grounds that the home was operating as a rental at the time. Your personal [liability coverage](/home-insurance-liability-coverage/), which typically runs $100,000 to $300,000 on a standard policy, almost certainly won't respond to a guest's slip-and-fall lawsuit either.
+So the [liability coverage](/home-insurance-liability-coverage/) you rely on when a neighbor slips on your steps may not respond when a paying guest does.
 
-Some insurers have softened their positions on occasional rentals, particularly for hosts renting fewer than 30 days per year. A few carriers offer an STR endorsement that bolts onto your existing HO-3 for an additional $200 to $600 annually. But "occasional" is doing real work in that sentence. If you're renting 90 nights a year, no reasonable person should rely on a policy designed for someone who Airbnbs their beach house twice in August.
+## How often you rent changes what you may need
 
-One thing that catches hosts off guard: your [personal property coverage](/homeowners-insurance-personal-property-coverage/) almost always has a sublimit, sometimes as low as $500, for property stolen from a residence while it's rented to others. Laptop, camera, a watch left in a drawer. Gone from your perspective long before an adjuster even opens a file.
+| Your situation | What to ask about |
+|---|---|
+| An occasional week or a few weekends in your primary home | Written approval from your insurer, or a short-term rental endorsement (an add-on to your policy) |
+| Regular short stays for various guests in your primary home | A business policy, such as a hotel or bed and breakfast policy |
+| A lease of about six months or a year | A landlord or rental dwelling policy |
+| A vacation home or investment property you rent regularly | A landlord or rental dwelling policy, and whether it allows short stays |
 
-## AirCover: What Airbnb Is Selling You and What It Actually Is
+These are starting points from Triple-I, and insurers draw the lines differently. Ask yours how many nights or bookings it treats as occasional.
 
-Airbnb rebranded its host protections under the "AirCover" label in 2022, and the marketing works. "$3 million in damage protection" sounds like serious coverage. And honestly, compared to where things stood five years ago, it is an improvement. But it is not insurance. It's a host guarantee program, which means Airbnb controls the claims process, Airbnb decides what qualifies, and Airbnb can change the terms without regulatory oversight.
+A landlord policy generally covers the structure against covered events such as fire, wind and hail, along with your liability. Most also cover lost rental income for a limited time while covered damage is repaired. Triple-I says these policies generally cost about 25% more than a standard homeowners policy, though its estimate isn't dated.
 
-AirCover covers physical damage to your home and belongings caused by guests. It does NOT cover:
+Don't assume a landlord policy fits Airbnb stays. The Texas Department of Insurance says landlord insurance is mainly for traditional long-term leases and may not be appropriate for short-term rentals. If you're insuring a property you don't live in, see more about [rental property insurance](/home-insurance-for-investment-property/).
 
-- Injuries to guests on your property (no liability protection)
-- Damage from pets brought by guests, unless you specifically allowed pets
-- Loss of cash, securities, or collectibles
-- Damage to shared or common areas (if you're in a condo, the HOA likely matters more here)
-- Consequential losses like lost future bookings while repairs happen
+## What Airbnb says AirCover for Hosts includes
 
-That liability gap is the one that should concern you most. A guest falls down your stairs, breaks a wrist, and hires an attorney. AirCover won't touch it. According to the National Association of Insurance Commissioners (NAIC), liability claims from rental properties have been rising year over year as short-term rental volume grows. A single premises liability lawsuit can run well past $500,000 in legal fees and settlement before a verdict is even reached.
+Airbnb says [AirCover for Hosts](https://www.airbnb.com/aircover-for-hosts) is included for free. Its two main financial protections work differently.
 
-Plenty of hosts assume AirCover is "basically like insurance." It isn't. It's closer to a warranty with Airbnb as the judge. File the claim through proper channels anyway, because it does pay out for guest damage, but don't let it replace a real policy. A quick test: if a guest's injury or lawsuit would leave you with no one to defend you, you are relying on AirCover for something it does not do.
+**Host damage protection** provides [up to $3 million for certain damage guests cause](https://www.airbnb.com/help/article/279) to your home and belongings if the guest doesn't pay. It can also cover some extra cleaning, pet damage and income lost when you have to cancel Airbnb bookings because of guest damage. Airbnb states that this protection **isn't insurance**.
 
-## Your Actual Coverage Options, Ranked
+It doesn't cover:
 
-Here's where I'll commit to an opinion: most active Airbnb hosts renting more than 30 nights a year need either a dedicated STR policy or a landlord policy with an STR endorsement. The "check with your insurer and hope" approach works right up until it doesn't.
+- Normal wear and tear
+- Lost currency
+- Acts of nature, such as hurricanes and earthquakes
+- Injuries to guests or others, or damage to their property
+- Normal checkout cleaning, such as laundry and trash removal
 
-| Coverage Option | Best For | Avg. Annual Cost | Liability Included? | Key Limitation |
-|---|---|---|---|---|
-| Standard HO-3 alone | Owner-occupied, zero rentals | $1,200–$2,400 | Yes (personal) | Likely excludes rental losses |
-| HO-3 + STR endorsement | Occasional hosts (<30 nights/yr) | +$200–$600 added to base | Sometimes | May cap rental nights |
-| Landlord/DP-3 policy | Hosts renting frequently or long-term | $1,400–$2,800 | Yes (premises) | Doesn't cover your personal property well |
-| Dedicated STR policy (e.g., Proper Insurance, Foremost) | Active hosts, 30+ nights/yr | $1,500–$3,500 | Yes, up to $1M–$2M | Higher upfront cost |
-| AirCover only | Never sufficient as sole protection | $0 (Airbnb provides) | No | Not insurance, no liability |
+**Host liability insurance** provides [$1 million in coverage if you're found legally responsible](https://www.airbnb.com/help/article/937) for a guest or someone else getting hurt, or for their property being damaged or stolen. It doesn't cover intentional acts or damage to your own place and belongings.
 
-*Costs vary significantly by state, home value, and occupancy rate. Get actual quotes. These figures reflect typical 2026 market ranges based on industry data.*
+Both have other limits and exclusions. Airbnb also says [AirCover isn't a substitute for personal insurance](https://www.airbnb.com/help/article/3142). Terms can change and vary by location, so read the current ones before you host.
 
-Dedicated STR carriers like Proper Insurance have built policies specifically for platforms like Airbnb and Vrbo. They cover the structure, your personal property, loss of rental income, and liability, all in one form. When you compare quotes, look at the liability limit first. Many dedicated policies offer $1 million to $2 million, and some let you raise the limit for an added premium, so ask what the step from $1 million to $2 million costs. That's real coverage for a realistic risk.
+## Where the gaps can be
 
+| Event | Your standard home policy | AirCover for Hosts |
+|---|---|---|
+| Guest damages your furniture and won't pay | May be excluded or limited during a rental | Damage protection may reimburse you |
+| Guest is hurt and you're legally responsible | Probably not covered in many cases | Liability insurance may apply |
+| Hurricane damages your home during a stay | Depends on your policy and whether it allows the rental | Damage protection excludes it |
+| Flood or earthquake | [Usually excluded](https://www.iii.org/article/am-i-covered) | Damage protection excludes acts of nature |
+| Normal wear and tear | Check your policy | Excluded from damage protection |
+| You lose bookings while repairing storm damage | Check for rental income coverage | Damage protection's lost income benefit is for guest damage |
+| Booking made outside Airbnb | May be excluded or limited | Don't count on AirCover, which is tied to Airbnb stays |
 
-Florida's number reflects both hurricane exposure and elevated liability litigation. If you're hosting in Kissimmee or Panama City Beach, a $3,200 annual policy on a home generating $40,000 in rental income is not a hard math problem.
+## Tell your insurer before you host
 
-## Three Scenarios That Show Why This Matters
+If you skip this step, you could find out after a loss that your policy doesn't cover what happened. You might then be paying for repairs, legal defense or a guest's medical bills yourself, to the extent AirCover doesn't apply.
 
-**Host rents a spare bedroom 15 nights per year, has standard HO-3, files a guest-damage claim** → Insurer investigates, determines rental activity, invokes business pursuits exclusion → Claim denied; host pays $6,400 in water damage repairs out of pocket.
+Ask these questions and get the answers in writing:
 
-**Host in Nashville rents primary home for 80 nights, buys dedicated STR policy for $1,950/year, guest slips on wet porch** → Guest files premises liability claim for $85,000 → STR insurer defends and settles; host pays $0 out of pocket beyond the deductible.
+1. Does my policy allow short-term rentals of a room or the whole home?
+2. How many nights or bookings can I have each year?
+3. Do I need an endorsement, a landlord or dwelling policy, or a business policy?
+4. Are guest injuries covered, and up to what limit?
+5. Is guest damage or theft covered for my home and belongings?
+6. Does coverage change when I'm away during a stay?
+7. Is lost rental income covered after a fire or storm?
+8. How does my policy work alongside AirCover for Hosts?
+9. Are pools, detached buildings or storage rentals covered?
+10. Could hosting affect my current coverage, price or renewal?
 
-**Host relies on AirCover, guest damages $2,200 worth of furniture** → Files AirCover claim with photos and receipts → AirCover pays $1,850 after depreciation and exclusions → Host covers the gap. Not a disaster, but not whole either.
+Then check your [declarations page](/insurance-policy-declarations-page/) to confirm any endorsement was added. Some home-sharing sites and apps also sell coverage, so compare its terms with what your insurer offers.
 
-## The Conversation You Need to Have Before Your First Booking
+## If you rent your home or own a condo
 
-Call your homeowner's insurer. Not email. Call. Ask specifically: "Does my policy exclude or limit coverage when the property is used as a short-term rental for compensation?" Write down the representative's name and the date. Then ask if they offer an STR endorsement, and what the restrictions are.
+Renters can't assume their policy covers hosting. Some insurers allow a short-term rental if the renters policyholder gives notice, while others require an endorsement. Check your lease and get your landlord's permission in writing if it's required.
 
-If they say you're covered without any endorsement and no questions about rental frequency, I'd be skeptical enough to get that in writing. Insurers sometimes give inaccurate verbal guidance, and at claims time, what matters is the policy language, not what a service rep told you in May.
+Condo owners have two sets of rules to check. Ask your association whether short-term rentals are allowed and what its insurance covers. Then ask your agent what your own [condo policy](/homeowners-insurance-for-condos/) covers when paying guests are there, including any improvements you've made to the unit.
 
-The Insurance Institute for Business & Home Safety (IBHS) also recommends upgrading physical security before any rental period: deadbolts on interior doors with valuables, smart locks with rotating codes between guests, and working smoke and CO detectors on every floor. Some STR insurers will lower your premium if you document these installations, so it's worth asking your agent about available discounts.
+## What to do if a guest causes damage
 
-A [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor+home&tag=contentportfo-20) placed under sinks and near water heaters is worth every dollar when you have a stranger in your home for a week. Guests aren't always careful. (The site may earn a commission on that link.)
+Move quickly, because Airbnb's deadlines are short.
 
-As of August 2026, the short-term rental insurance market has matured enough that you have real options. Dedicated policies exist. Endorsements are available from major carriers. There's no excuse left for running a rental business under a personal lines policy and hoping nothing happens.
+1. Take photos or videos of the damage.
+2. Gather repair or cleaning estimates and receipts.
+3. File a reimbursement request in Airbnb's Resolution Center within 14 days of the responsible guest's checkout.
+4. Give the guest 24 hours to respond. If they don't respond, decline or pay only part, you can take the request to host damage protection.
+
+If you want Airbnb Support involved, submit your documentation within 14 days of the damage or loss. For injuries or damage to a guest's property, use Airbnb's liability intake form.
+
+Also ask your insurer how soon you must report a loss under your own policy. A [claim checklist](/home-insurance-claim-checklist/) can help you keep your records together.
 
 ## Sources
 
-- [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Regulatory guidance on short-term rental coverage gaps and homeowner policy exclusions
-- [Insurance Information Institute (III)](https://www.iii.org/): Annual data on homeowner insurance claim trends and liability exposure
-- [Proper Insurance](https://www.proper.insure/): Short-term rental insurance for Airbnb hosts and STR owners, with policy and coverage information.
-- [IBHS (Insurance Institute for Business & Home Safety)](https://ibhs.org/): Home fortification and loss-prevention guidance applicable to rental properties
-- [Airbnb AirCover for Hosts](https://www.airbnb.com/help/article/3142): Airbnb Help Center page on the host protection program, its scope and coverage
-
----
-
-*Photo: [Jonathan Borba](https://www.pexels.com/@jonathanborba) via Pexels*
+- [Triple-I, coverage for renting out your home](https://www.iii.org/article/coverage-for-renting-out-your-home)
+- [Texas Department of Insurance, renting out your home](https://www.tdi.texas.gov/tips/home-sharing.html)
+- [Airbnb, AirCover for Hosts](https://www.airbnb.com/aircover-for-hosts)
+- [Airbnb Help Center, host damage protection](https://www.airbnb.com/help/article/279)
+- [Airbnb Help Center, host liability insurance](https://www.airbnb.com/help/article/937)
+- [Airbnb Help Center, AirCover for Hosts](https://www.airbnb.com/help/article/3142)
+- [Triple-I, common homeowners coverage questions](https://www.iii.org/article/am-i-covered)
 
 ---
 

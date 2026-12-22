@@ -54,7 +54,7 @@ A broken wrist with surgery, physical therapy, and six weeks of lost income from
 
 Here's what your insurer doesn't advertise: once the judgment exceeds your policy limit, you're personally responsible for the rest. Your savings, your car, sometimes your wages. The insurer pays its limit and walks away. You're still in the room with a plaintiff's attorney.
 
-The fix is usually one of two things. You can increase your base liability limit to $300,000 or $500,000, which typically costs very little in additional premium. Or you can buy an umbrella policy, which sits on top of your home and auto policies and provides an additional $1 million or more in liability protection. For most homeowners, adding a $1 million umbrella runs between $150 and $300 per year. That's not a guarantee, but it's the general range you'll encounter when shopping. Check with your state's insurance department (find yours at [NAIC's state web map](https://www.naic.org/state_web_map.htm)) if you want to understand exactly what coverage options insurers are required to offer in your state.
+The fix is usually one of two things. You can increase your base liability limit to $300,000 or $500,000, which typically costs very little in additional premium. Or you can buy an [umbrella policy](/home-insurance-umbrella-policy/), which sits on top of your home and auto policies and provides an additional $1 million or more in liability protection. For most homeowners, adding a $1 million umbrella runs between $150 and $300 per year. That's not a guarantee, but it's the general range you'll encounter when shopping. Check with your state's insurance department (find yours at [NAIC's state web map](https://www.naic.org/state_web_map.htm)) if you want to understand exactly what coverage options insurers are required to offer in your state.
 
 ## What Liability Coverage Excludes (The Part Nobody Reads)
 
@@ -80,7 +80,7 @@ Don't wait for a claim to find out where your gaps are.
 
 **Step 2: Read the exclusions section.** It's usually titled "Section II Exclusions" in standard HO-3 policies. Read every item. If you have a dog, a pool, a trampoline, a home business, or frequent guests for any organized activity, pay close attention to each one.
 
-**Step 3: Call your agent with specific questions.** Don't ask "am I covered?" That's too broad. Ask: "If my dog bites a child, does my policy cover the liability claim? Is my breed excluded?" Ask about home business activity. Ask about any rental activity if you Airbnb a room. Get answers in writing if anything seems uncertain.
+**Step 3: Call your agent with specific questions.** Don't ask "am I covered?" That's too broad. Ask: "If my dog bites a child, does my policy cover the liability claim? Is my breed excluded?" Ask about home business activity. Ask about any rental activity if you [Airbnb a room](/home-insurance-coverage-for-airbnb-rentals/). Get answers in writing if anything seems uncertain.
 
 **Step 4: Inventory your exposure.** Think about what on your property creates risk. A pool or hot tub is the most significant liability exposure most homeowners have. Trampolines, zip lines, swing sets, and even large shade trees over a neighbor's property are worth considering. Some insurers exclude trampolines entirely or require a safety net.
 

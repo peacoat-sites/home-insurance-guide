@@ -1,11 +1,10 @@
 ---
-title: "What Your HO-3 Policy Actually Covers"
+title: "HO-3 Policy: What It Covers and What It Leaves Out"
 date: 2026-06-15T15:33:56.013544+00:00
-draft: true
-description: "Learn what an HO-3 homeowners insurance policy covers, including dwelling, personal property, and liability protections explained simply."
-image: "/img/heroes/357514.jpg"
+description: "An HO-3 policy usually covers your house for any cause not excluded, but your belongings only for listed causes. Here's what that means."
+image: "/img/heroes/z-ho-3-policy-explained.jpg"
 categories: ["Coverage Basics"]
-tags: ["policy forms", "personal property", "liability"]
+tags: ["policy forms", "coverage limits", "personal property"]
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -13,95 +12,148 @@ author_bio: "Home Insurance Clear Editorial Team is the single byline for every 
 slug: "ho-3-policy-explained"
 affiliate_disclosure: true
 faqs:
- - q: "Is an HO-3 the same as 'full coverage' for my home?"
-   a: "Not exactly. The HO-3 is the most comprehensive standard policy type, but it still has significant exclusions, flood and earthquake being the biggest. 'Full coverage' isn't a defined insurance term, and assuming you have it without reading your exclusions is how people get hurt financially."
- - q: "Can I upgrade my HO-3 to cover more?"
-   a: "Yes, through endorsements. Common upgrades include replacement cost on personal property, scheduled coverage for jewelry or art, water backup coverage (for sump pump failures or sewer backups), and equipment breakdown coverage. Each one adds to your premium, but they address real gaps in the base policy."
- - q: "What's the difference between an HO-3 and an HO-5?"
-   a: "The HO-5 covers personal property on an open perils basis, the same way the HO-3 covers your dwelling. So your belongings get broader protection. HO-5 policies are typically more expensive and aren't available in every market, but they're worth asking about if you have a lot of high-value contents."
- - q: "My insurer offered me a much lower dwelling coverage limit. Should I take it?"
-   a: "Be cautious. Insurers sometimes suggest limits that satisfy mortgage requirements without actually covering a full rebuild. Get an independent replacement cost estimate or ask your agent to run a replacement cost calculator. Being underinsured on Coverage A is one of the most painful gaps after a major loss, because you pay the difference between the policy limit and the actual rebuild cost out of pocket. Recheck the limit at every renewal, and ask whether your policy includes extended replacement cost or guaranteed replacement cost, which can add a cushion if construction prices rise."
- - q: "Does the HO-3 cover my home-based business?"
-   a: "Generally, no. Business equipment has a very low sub-limit under standard policies, and business liability isn't covered at all. If you run any kind of business from home, even part-time, ask specifically about a home business endorsement or a separate business owner's policy."
-lastmod: 2026-07-08
+  - q: "Will my mortgage lender accept an HO-3?"
+    a: "Lenders will probably require an all-risk policy on the house, according to the Texas Department of Insurance, and an HO-3 covers the house that way. Ask your lender for its exact requirements, including any flood or wind coverage."
+  - q: "Does an HO-3 cover belongings away from home?"
+    a: "Usually, yes. An HO-3 generally covers your personal property anywhere in the world, subject to the covered causes, limits and deductible in your policy."
+  - q: "Are my college student's belongings covered?"
+    a: "A full-time student who is part of your household generally has some coverage in a dorm, typically 10 percent of your contents limit. Off-campus apartments may not be covered, so ask your insurer."
+  - q: "Do renters or condo owners need an HO-3?"
+    a: "No, they usually buy different forms. Renters typically use an HO-4, and condo or co-op owners typically use an HO-6."
+lastmod: 2026-12-22T22:00:00Z
+draft: false
 ---
-Most homeowners have an HO-3 policy and couldn't tell you what that means. Not because they're careless, but because no one ever explained it clearly. This article explains it clearly.
+An HO-3 is a homeowners policy that usually covers your house against any cause of damage except the ones it excludes. Your belongings get narrower protection, usually only against causes the policy names.
 
-The HO-3 is the standard homeowner policy sold across the United States. If you bought your home with a mortgage, your lender almost certainly required one. It's the industry default, which sounds like a compliment. Sometimes it is. Sometimes it just means you have exactly as much coverage as your insurer was legally required to offer, not a dollar more.
+It's the [most popular homeowners form](https://www.iii.org/article/are-there-different-types-of-policies), and regulators' data also describes it as the [most common package written](https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance). It gives broad protection for the structure, which is often a family's largest investment. Companies may use other names, such as "standard" or "deluxe," and Texas policies vary somewhat from those in other states.
 
-Here is the most important thing to understand when signing a first policy: ignore the number on the front page. What matters is *how* the policy covers your home versus your belongings, because the HO-3 treats them completely differently. That gap has real consequences when something actually breaks.
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>An HO-3 usually covers your house for any cause of damage the policy doesn't exclude.</li><li>Your belongings are usually covered only for causes the policy lists by name.</li><li>Flood, earthquake and sewer backup damage usually need separate or added coverage.</li><li>Check your declarations page and endorsements to confirm your form, limits and deductibles.</li></ul></div>
 
-<div class="value-module">
- <div class="vm-head">HO-3 Coverage: Structure vs. Personal Property</div>
- <div class="vm-body">
- <p class="vm-intro">This table shows how the same damage event can result in different coverage outcomes depending on whether it affects your dwelling (open perils) or your belongings (named perils).</p>
- <table><thead><tr><th>Damage Scenario</th><th>Dwelling Coverage (Open Perils)</th><th>Personal Property Coverage (Named Perils)</th><th>Why the Difference</th></tr></thead><tbody><tr><td>Tree falls on roof during storm</td><td>✓ Covered</td><td>✓ Covered (windstorm is named)</td><td>Windstorm appears on named perils list</td></tr><tr><td>Pipe bursts, floods basement</td><td>✓ Covered</td><td>✓ Covered (water damage from plumbing is named)</td><td>Sudden water discharge is a named peril</td></tr><tr><td>Freezer fails, food spoils</td><td>✓ Floor damage covered</td><td>✗ Food/appliance likely not covered</td><td>Mechanical breakdown and power failure aren't named perils</td></tr><tr><td>Mysterious water stain appears on ceiling</td><td>✓ Covered (unless excluded)</td><td>N/A</td><td>Open perils covers unknown causes; exclusions would need to apply</td></tr><tr><td>Theft of electronics</td><td>✓ Forced entry damage covered</td><td>✓ Covered</td><td>Theft is a named peril</td></tr><tr><td>Your dog destroys the couch</td><td>✓ Damaged flooring covered</td><td>✗ Couch not covered</td><td>Pet damage to belongings isn't a named peril</td></tr><tr><td>Earthquake cracks foundation and breaks dishes</td><td>✗ Not covered (standard exclusion)</td><td>✗ Not covered</td><td>Earthquake is excluded from dwelling coverage and not a named peril</td></tr></tbody></table>
- <p class="vm-note">General information for comparison, confirm specifics for your situation.</p>
- </div>
-</div>
+## Your house and belongings are covered differently
 
-## Open Perils vs. Named Perils: The Core Distinction
+For the house, an HO-3 is an [open perils policy](/homeowners-insurance-named-perils-vs-open-perils/). A "peril" is a cause of damage, such as fire or hail. Wisconsin's insurance regulator explains that an HO-3 covers the [dwelling and detached structures against any peril not excluded](https://oci.wi.gov/Documents/Consumers/PI-015.pdf), while personal property is covered for a set list.
 
-Your home itself, the structure, the attached garage, the built-in cabinets, is covered on what's called an "open perils" or "all-risk" basis. This means the policy covers *any* cause of damage unless it's explicitly excluded. Fire, wind, a falling tree limb, a car driving through your living room wall. All covered, because nothing in the policy rules them out.
+Here's an example. Say something that's neither excluded nor on the list damages both a wall and a sofa. The wall damage would usually be covered, but the sofa damage wouldn't.
 
-Your personal property (furniture, clothing, electronics, appliances) works the opposite way. It's covered on a "named perils" basis. The policy lists exactly what it will pay for: fire, theft, vandalism, windstorm, and roughly a dozen other events. If something damages your stuff and that cause isn't on the list, you don't have a claim.
+So when you file a claim, check two things. For the house, look for an exclusion that applies. For belongings, find the cause on the list of covered perils.
 
-This situation comes up regularly for homeowners. A homeowner's chest freezer fails while they're vacationing. They come home to $800 in ruined food and a waterlogged basement. The floor gets covered under dwelling coverage. The food? Almost certainly not, because power outage isn't a named peril for personal property. Same with the freezer itself, mechanical breakdown isn't on the list.
+## The listed perils for belongings
 
-This isn't exactly a flaw in the HO-3. It's a design choice. But you should walk into your policy knowing it.
+In the Wisconsin guide, HO-3 belongings are covered for these perils:
 
-## What the HO-3 Actually Covers (And What It Doesn't)
+- Fire or lightning
+- Windstorm or hail
+- Explosion
+- Smoke
+- Theft
+- Vandalism and malicious mischief
+- Riot or civil commotion
+- Damage from vehicles and aircraft
+- Glass breakage
+- Removal of property endangered by a covered peril
+- Falling objects
+- Weight of ice, snow or sleet
+- Building collapse
+- Freezing of plumbing, heating, air conditioning or appliances
+- Accidental discharge of water or steam from those systems
+- Rupture or bursting of steam or hot water heating systems
 
-The policy breaks into several coverage components, each with its own limit and its own rules.
+Your policy may group or word these differently. Read the section often titled "Perils Insured Against," along with any limits attached to each one.
 
-**Dwelling coverage (Coverage A)** pays to repair or rebuild your home's structure. The number that matters here isn't your purchase price or current market value. It's *replacement cost*: what it would actually cost to rebuild from scratch at current labor and material prices. In 2026, with construction costs still elevated across most markets, a surprising number of homeowners are significantly underinsured without knowing it.
+## The six main parts of an HO-3
 
-**Other structures (Coverage B)** covers detached garages, fences, sheds. It's automatically set at 10% of your dwelling coverage. For most people that works fine. But if you have a detached workshop you've invested real money into, verify that 10% actually covers it.
+Each part has its own limit. These are common amounts, and yours may differ.
 
-**Personal property (Coverage C)** gets complicated fast. Most policies set this at 50% to 70% of your dwelling coverage, which feels substantial until you actually count everything you own. Jewelry, electronics, and collectibles often have sub-limits buried in the fine print, sometimes as low as $1,500 for jewelry theft. If you own anything valuable in those categories, you need a separate scheduled endorsement.
+| Coverage | What it pays for | Common limit |
+|---|---|---|
+| Dwelling | Damage to your house | Should match the cost to rebuild |
+| Other structures | Detached garage, shed and similar buildings | Usually 10% of dwelling limit |
+| Personal property | Furniture, clothing and other belongings | 50% to 70% of dwelling limit |
+| Loss of use (additional living expenses) | Extra housing costs when a covered loss forces you out | About 20% of dwelling limit |
+| Personal liability | Injury or property damage you're responsible for | Usually at least $100,000 |
+| Medical payments | Injuries to people outside your household, regardless of fault | Generally $1,000 per person |
 
-**[Loss of use (Coverage D)](/loss-of-use-coverage-home-insurance/)** pays additional living expenses if your home becomes unlivable after a covered loss. Hotel bills, restaurant meals beyond your usual spending, temporary rental costs. This one rescues people financially after major losses and hardly anyone thinks about it when buying the policy.
+For belongings, the Wisconsin guide puts the limit at usually 50% of the dwelling limit, while the Insurance Information Institute (Triple-I) gives a range of [50% to 70%](https://www.iii.org/article/how-much-homeowners-insurance-do-i-need). Loss of use limits vary widely, and some policies cap the time instead of the dollar amount.
 
-**Liability (Coverage E)** and **medical payments (Coverage F)** cover you if someone is injured on your property or you accidentally damage someone else's. Standard liability limits often max out at $100,000, which is too low for most homeowners today. Umbrella policies exist for this reason.
+Liability coverage also pays legal defense costs. Triple-I says homeowners are increasingly advised to consider $300,000 to $500,000.
 
-Now the exclusions: **flood** and **earthquake**. Neither is covered under any standard HO-3. Not partially, not at all. Zero coverage. These require completely separate policies, and the confusion costs homeowners serious money every year.
+### Limits to check on valuables and trees
 
-## Replacement Cost vs. Actual Cash Value
+Theft of jewelry is often capped at [$1,000 to $2,000](https://www.iii.org/article/am-i-covered). Silverware, furs and collectibles may have limits too. You can raise them with an endorsement (an add-on) or a floater that lists specific items.
 
-This is where claim disappointment most commonly occurs. It comes down to one word: depreciation.
+If a tree damages your roof in a storm, removal is generally covered only up to $500. A fallen tree that damages nothing may not be covered for removal at all.
 
-Replacement cost coverage pays what it costs to replace a damaged item with something equivalent today. Actual cash value (ACV) pays that minus depreciation. Your 8-year-old roof gets destroyed in a hailstorm. With ACV, the adjuster might pay you 40% of a new roof's cost because they calculated that a 20-year roof with 8 years of use has 60% depreciation built in. You cover the rest.
+## How an HO-3 pays for a loss
 
-Most HO-3 policies cover your home's structure at replacement cost. Contents are different. Some policies default to ACV unless you explicitly upgrade. Look at your declarations page for the phrase "replacement cost contents" or "RC contents." If it's not there, ask.
+An HO-3 usually pays for damage to the house at replacement cost, meaning no deduction for age and wear. Belongings are often paid at actual cash value, which subtracts depreciation, unless you buy [replacement cost coverage for personal property](/homeowners-insurance-personal-property-coverage/).
 
-The [IBHS home fortification guides](https://ibhs.org/) focus mainly on mitigation, but they explain how construction quality affects replacement cost calculations. Useful if you're questioning whether your Coverage A limit is realistic.
+Check your roof terms too, because some policies pay actual cash value. The Texas Department of Insurance gives [an example](https://www.tdi.texas.gov/tips/home-insurance-policies-replacement-cost-or-actual-cash-value.html) of a $10,000 roof replacement with a $4,000 deductible. Replacement cost coverage pays $6,000. Actual cash value coverage pays $3,000 if the roof is 10 years old.
 
-## How to Actually Read Your Policy
+Set your dwelling limit by the cost to rebuild, which can differ from your home's market price or mortgage balance. A [replacement cost calculator](/home-replacement-cost-calculator/) can give you a starting estimate to discuss with your agent or a local builder.
 
-Pull out your declarations page. That's the summary sheet, usually one or two pages, with your coverage limits, deductibles, and premium. It's not your full policy (which runs 40 pages) but it's what matters right now.
+## What an HO-3 usually leaves out
 
-Your declarations page shows you:
+| Exclusion | What to ask about |
+|---|---|
+| Flood and surface water | A separate [flood policy](/home-insurance-flood-coverage/) |
+| Earthquake and other earth movement | Earthquake coverage; ask how mudslides are handled |
+| Sewer or drain backup | [Sewer backup coverage](/home-insurance-sewer-backup-coverage/) |
+| Groundwater seeping into a basement | Waterproofing, since it's treated as maintenance |
+| Extra costs to meet building codes | Ordinance or law endorsement |
 
-- Coverage A limit (dwelling coverage)
-- Your deductible (and whether you have a separate, higher one for wind or hail)
-- Whether personal property coverage is replacement cost or ACV
-- Any endorsements you've added
+Policies also [usually don't cover](https://www.tdi.texas.gov/tips/all-risk-or-named-peril-home-insurance-policies.html) termites or wear and tear, and they usually don't pay to remove mold or repair foundations. Other common exclusions include neglect, power failure, war and nuclear hazard.
 
-Wind and hail deductibles are increasingly common in coastal and tornado-prone areas. They're often percentage-based instead of a flat dollar amount. A "2% deductible" on a $400,000 home means you pay the first $8,000 of any wind or hail claim. That catches people off guard.
+Water claims depend heavily on the source. Accidental discharge from a plumbing system is usually covered, while flooding and seepage aren't.
 
-The [NAIC](https://www.naic.org/) publishes a free homeowner insurance shopping guide that explains how to compare terms across insurers. It's dry but accurate, with a glossary that actually helps decode jargon.
+Wind can have special terms. Coastal homes may face restrictions or a separate hurricane deductible, and hail-prone areas may have a hail deductible. On the Texas coast, you might need a separate wind and hail policy.
 
-Each year at renewal, spend 15 minutes checking whether your dwelling limit still matches current rebuild costs. Do a basic home inventory (apps like [Encircle](https://www.amazon.com/s?k=home+inventory+app) work, or just back up photos to the cloud) and confirm your personal property limit still fits. Store those records outside your home, ideally in a fireproof safe like the [SentrySafe SFW123GDC](https://www.amazon.com/s?k=SentrySafe+fireproof+document+safe) or a secure cloud folder. (This site may earn a commission on product links.)
+## HO-3 compared with HO-2, HO-5 and HO-8
 
-One more thing: install a [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor+home) near your water heater and under sinks. Water damage is one of the most common homeowner claims, and catching a slow leak early keeps it from becoming a six-figure disaster.
+| Form | House | Belongings | Typical use |
+|---|---|---|---|
+| HO-2 | Listed perils | Listed perils | Narrower, basic coverage |
+| HO-3 | All perils except exclusions | Listed perils | Most common choice |
+| HO-5 | Broader, with fewer exclusions | Broader than HO-3 in many cases; check wording | Wider protection |
+| HO-8 | More limited | More limited | Older homes |
 
-## Sources & References
+Wisconsin's guide says HO-5 isn't often sold today, though many insurers offer similar policies. It also describes an endorsement, HO-15, that broadens an HO-3's coverage for belongings that aren't separately listed.
 
-- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), explains HO-3 open perils vs named perils structure
-- [NAIC, Homeowners Insurance Guide](https://content.naic.org/consumer/homeowners-insurance.htm), consumer guide to standard homeowners policy types
-- [CFPB, What is homeowners insurance?](https://www.consumerfinance.gov/ask-cfpb/what-is-homeowners-insurance-en-1539/), explains lender-required coverage basics
+HO-8 terms need a close look. Triple-I says these policies usually pay actual cash value, while the Wisconsin guide describes a form that includes a replacement cost clause.
 
-*Photo: [Pixabay](https://www.pexels.com/@pixabay) via Pexels*
+## How to tell which form you have
+
+1. Find your [declarations page](/insurance-policy-declarations-page/), the summary of your policy.
+2. Look for a form name or number, such as "HO-3" or "Special Form."
+3. Note each coverage limit, deductible and listed endorsement.
+4. Open the policy form and compare the wording for the house and for belongings.
+5. If the form has a company-specific name or number, ask your insurer which standard form it's closest to and how it differs.
+
+Don't rely on the form name alone. An endorsement can add or restrict coverage.
+
+## Questions to ask your agent
+
+- Is my house covered on an open perils basis?
+- Are my belongings paid at replacement cost or actual cash value?
+- How is my roof paid if it's damaged?
+- Is my dwelling limit enough to rebuild at current local costs?
+- Do I have extended replacement cost, and how far above the limit does it go?
+- Do I have ordinance or law coverage?
+- Do I have separate wind, hurricane or hail deductibles?
+- Can I add sewer backup or earthquake coverage?
+- What are my limits for jewelry, electronics and other valuables?
+- Is food spoilage covered after a power outage?
+
+Ask for the answers in writing, with the page or endorsement that supports each one.
+
+## Sources
+
+- [Triple-I, types of homeowners policies](https://www.iii.org/article/are-there-different-types-of-policies)
+- [Triple-I, homeowners and renters insurance statistics](https://www.iii.org/fact-statistic/facts-statistics-homeowners-and-renters-insurance)
+- [Wisconsin Office of the Commissioner of Insurance, consumer's guide to homeowners insurance (PDF)](https://oci.wi.gov/Documents/Consumers/PI-015.pdf)
+- [Triple-I, how much homeowners insurance you need](https://www.iii.org/article/how-much-homeowners-insurance-do-i-need)
+- [Triple-I, common homeowners coverage questions](https://www.iii.org/article/am-i-covered)
+- [Texas Department of Insurance, replacement cost or actual cash value](https://www.tdi.texas.gov/tips/home-insurance-policies-replacement-cost-or-actual-cash-value.html)
+- [Texas Department of Insurance, all-risk and named-peril policies](https://www.tdi.texas.gov/tips/all-risk-or-named-peril-home-insurance-policies.html)
 
 ---
 

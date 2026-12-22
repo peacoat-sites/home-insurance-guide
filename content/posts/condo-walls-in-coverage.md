@@ -48,7 +48,7 @@ Here is a hypothetical example of how improvements get missed. Say a Chicago hig
 
 Your HO-6 policy is doing a few different jobs at once, and most people only think about one of them.
 
-The property coverage part protects your unit's interior against covered perils: fire, water damage from a burst pipe, vandalism, and similar events. This includes your flooring, cabinets, countertops, built-in appliances, light fixtures, and any improvements you've made since you moved in. It also covers your [personal property](/homeowners-insurance-personal-property-coverage/), though that's a separate sublimit you should check. Clothing, furniture, electronics: those live under the personal property section, not the dwelling coverage.
+The property coverage part protects your unit's interior against covered perils: fire, water damage from a [burst pipe](/home-insurance-frozen-pipes/), vandalism, and similar events. This includes your flooring, cabinets, countertops, built-in appliances, light fixtures, and any improvements you've made since you moved in. It also covers your [personal property](/homeowners-insurance-personal-property-coverage/), though that's a separate sublimit you should check. Clothing, furniture, electronics: those live under the personal property section, not the dwelling coverage.
 
 Then there's liability. If someone slips in your unit, or if your washing machine floods the unit below yours, you need personal liability coverage. This is where Gerald's situation got complicated. He had some liability coverage, but the limit was $100,000, and between repair costs and the neighbor's temporary housing expenses, it wasn't enough.
 

@@ -38,7 +38,7 @@ Bundling is the discount everyone knows about, and it's real. Combine your home 
 
 Protective device discounts are almost as common. A UL-listed central station burglar alarm, professionally monitored, can knock 5-15% off your premium. Smoke detectors, sprinkler systems, and deadbolts factor in too, though usually for smaller reductions in the 1-5% range each. The detail most people miss: you need documentation. Your insurer will want a certificate from your alarm company, not just your word. The single most common reason a policyholder does not get the discount applied is forgetting to send in the certificate after installation.
 
-New roof? That's another significant one. An asphalt shingle roof installed within the last few years generally earns a discount. Impact-resistant roofing, like Class 4 shingles, can trigger discounts of 10-30% in hail-prone markets. In hail-prone states like Texas and Colorado, this upgrade often pays for itself in reduced premiums within four to seven years.
+New roof? That's another significant one. An asphalt shingle roof installed within the last few years generally earns a discount. Impact-resistant roofing, like Class 4 shingles, can trigger discounts of 10-30% in hail-prone markets. In hail-prone states like [Texas](/home-insurance-in-texas/) and Colorado, this upgrade often pays for itself in reduced premiums within four to seven years.
 
 ## The Ones Nobody Talks About
 

@@ -1,108 +1,162 @@
 ---
-title: "Texas Home Insurance: What You Really Need to Know"
+title: "Home Insurance in Texas: Coverage, Costs and Last-Resort Plans"
 date: 2026-05-22T10:24:28.593810+00:00
-draft: true
-description: "Protect your Texas home with the right insurance coverage. Compare top providers, costs, and policy options to find the best home insurance in Texas for your ne"
-image: "/img/heroes/33282813.jpg"
+description: "Texas home insurance explained: wind and hail deductibles, roof payouts, TWIA, the FAIR Plan, nonrenewal notice and where to compare policies."
+image: "/img/heroes/z-home-insurance-in-texas.jpg"
 categories: ["State Guides"]
-tags: ["wind and hail", "comparing quotes"]
+tags: ["state regulation", "wind and hail", "roof damage"]
 slug: "home-insurance-in-texas"
 affiliate_disclosure: true
 faqs:
- - q: "Is homeowners insurance required by law in Texas?"
-   a: "No, Texas doesn't legally require you to carry homeowners insurance. However, if you have a mortgage, your lender almost certainly requires it as a loan condition. If you let coverage lapse, the lender can 'force-place' insurance on your property, which is typically more expensive and covers only the structure (protecting the lender's collateral), not your personal belongings or liability."
- - q: "Why did my Texas home insurance premium jump so much this year?"
-   a: "The Texas market is under serious strain. Reinsurance costs (what insurers pay to insure themselves) have risen sharply after multiple billion-dollar weather events. Inflation drove up construction and materials costs, meaning replacement cost values increased. Some carriers have also repriced entire regions based on updated catastrophe modeling. The research here is mixed on whether Texas is in a full-blown 'insurance crisis' like Florida, but the pressure on premiums is real and not likely to reverse quickly."
- - q: "What's the difference between TWIA and a standard homeowner policy?"
-   a: "TWIA is a residual market insurer created by the state to cover windstorm and hail damage in 14 designated coastal counties. It doesn't cover fire, theft, liability, or water damage. If your private carrier excludes wind in coastal areas, you'd buy a TWIA policy specifically for wind/hail and a separate 'inland' policy for everything else. TWIA coverage limits and rates are set by the state."
- - q: "Does Texas homeowners insurance cover damage from a neighbor's tree falling on my house?"
-   a: "Generally, yes, if your policy covers the type of damage caused. If a neighbor's tree falls on your roof during a storm, your own homeowner policy typically covers the repair to your structure (minus your deductible), regardless of whether the neighbor was negligent. Whether you can recover that deductible from the neighbor depends on whether they were negligent (e.g., a known dead tree they ignored). This is a common source of neighbor disputes. Document everything."
- - q: "How much liability coverage do I actually need in Texas?"
-   a: "Standard policies typically include $100,000 in personal liability coverage. I'll be honest, that number hasn't kept pace with the cost of serious injuries or lawsuits. Many homeowners consider $300,000 to $500,000 as a more realistic floor, and if you have significant assets, a personal umbrella policy (usually sold separately) adds an additional layer of protection at a relatively low cost. Talk to a licensed agent about your specific situation before making that call."
+  - q: "Can a Texas insurer turn me down because my house is old?"
+    a: "Companies can't turn you down just because of your home's age or value, but they can charge you more. They can also consider its condition."
+  - q: "Can my credit score affect my Texas home insurance?"
+    a: "Yes, some companies use credit scores to set premiums. A company can't turn you down based only on your credit."
+  - q: "Do I need flood insurance if I'm outside a flood zone?"
+    a: "A lender requires it in designated flood zones, but floods can happen elsewhere too. More than half of the homes flooded by Hurricane Harvey were outside those zones."
+  - q: "Does a Texas home policy cover short-term rentals?"
+    a: "Most policies won't pay for damage or injuries that happen during short-term rentals. Ask your agent before you rent out your house, since you might need more coverage."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T22:00:00Z
+draft: false
 ---
-Many Texas homeowners assume their policy works like a neighbor's policy in Ohio or Colorado. It doesn't. Texas is one of the few states where insurers can use policy forms that aren't used anywhere else in the country, where the wind and hail deductible system is genuinely unlike anything you'll encounter in other markets, and where a growing number of carriers are quietly refusing to renew policies in entire ZIP codes without much explanation. If you're buying a home here, renewing a policy, or just wondering why your premium jumped 30% this year, you need to understand how this market actually works. Not the brochure version.
+Texas law doesn't require you to have home insurance, but [your lender will if you still owe money on the house](https://www.tdi.texas.gov/pubs/consumer/cb025.html). The biggest things to check in a Texas policy are how it handles wind and hail, how it pays for your roof, and whether you need separate coastal or flood coverage.
 
-## Why Texas Home Insurance Is Its Own Animal
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Texas law doesn't require home insurance, but your lender will if you still owe on the house.</li><li>Check your wind and hail deductible and whether your roof is paid at replacement cost or actual cash value.</li><li>Coastal homeowners may need a separate windstorm policy, and flood damage usually needs its own policy too.</li><li>If two insurers turn you down for home coverage, you can apply to the Texas FAIR Plan.</li></ul></div>
 
-Texas's higher insurance costs stem partly from weather, but that's only part of the picture. Texas operates under a "file and use" regulatory environment, which means insurers can introduce new rates and forms and immediately start selling them before the Texas Department of Insurance formally approves them. Compare that to states where every rate change requires prior approval, and you start to see why premiums here can shift faster and more dramatically than almost anywhere else.
+## Texas numbers to know
 
-Many Texans don't realize their policy might be written on a non-standard form. Texas has its own homeowners policy forms: the HO-A, HO-B, and HO-C. The differences between them matter. The HO-A is a named perils policy, meaning it only covers the specific causes of loss listed in the document. The HO-B covers open perils on the dwelling and named perils on personal property. The HO-C, closest to what most people outside Texas think of as a "standard" policy, covers open perils on both. Many buyers don't know which one they have until they file a claim and find out their loss wasn't listed. Check the form name on your declarations page now, and ask your agent to confirm it in writing if it isn't clear.
+| Item | Key number |
+|---|---|
+| Median quoted premium, Texas (May 2026) | $4,915 a year |
+| National median (May 2026) | $2,490 a year |
+| Notice before cancellation | 10 days |
+| Notice before nonrenewal, policy bought or renewed in 2024 | 60 days |
+| Turndowns needed for the FAIR Plan | 2 |
+| Turndowns needed for coastal windstorm coverage | At least 1 |
+| Time to file a windstorm association claim | 1 year from the storm |
+| State insurance help and complaint line | 800-252-3439 |
 
-The Texas market is also shaped by the Texas Windstorm Insurance Association (TWIA), a state-created insurer of last resort that provides wind and hail coverage to homeowners in coastal counties who can't get it from private carriers. If you live in Galveston, Corpus Christi, or anywhere along the Gulf Coast, there's a real chance your wind coverage comes from TWIA while your fire and theft coverage comes from a private insurer. Two policies. Two deductibles. Two claims processes if a hurricane hits.
+The premium figures come from NerdWallet's analysis, shown in the [average cost by state](/average-home-insurance-cost-by-state/) guide. They assume a 40-year-old homeowner with good credit, a 1984 home, $400,000 of dwelling coverage and a $1,000 deductible.
 
-## The Wind and Hail Deductible Problem
+On that basis, Texas is 97% above the national figure and ranks fifth most expensive out of 51. Your quote could be very different, especially near the coast.
 
-This is where Texas homeowners often get blindsided. Elsewhere in the country, you might have a single flat deductible, say $1,000 or $2,500, that applies to almost any covered claim. In Texas, especially in areas prone to severe weather, your policy almost certainly has a separate wind and hail deductible that works completely differently.
+## What a Texas home policy usually covers
 
-Instead of a flat dollar amount, this deductible is typically expressed as a percentage of your home's insured value. One percent, two percent, sometimes five percent. On a home insured for $400,000, a 2% wind and hail deductible means $8,000 comes out of your pocket before the insurer pays a dime on storm damage. If you've never had to file a hail claim, you might not even know that number is sitting in your policy.
+Most Texas home policies [include six types of coverage](https://www.tdi.texas.gov/pubs/consumer/cb025.html): your house, your belongings, other structures such as fences and detached garages, extra living expenses, personal liability and medical payments to others.
 
-The percentage varies by county, by how close you are to the coast, and by the specific carrier. Some policies apply this deductible only when a named storm (a hurricane with an official name) causes the damage. Others apply it to any wind or hail event regardless of severity. These aren't minor distinctions. Say a homeowner expects to pay a $1,000 flat deductible after a hailstorm, but the policy carries a 3% wind and hail deductible on a $400,000 dwelling. The bill is $12,000, not $1,000, because of a percentage deductible buried in the fine print. Read that section before a storm, not after.
+Fire, lightning, theft and sudden, accidental water releases are usually covered. Most policies don't cover flooding, earthquakes, continuous leaks, pests or wear and tear.
 
-Find your declarations page right now. Look for the line that says "wind" or "hurricane" deductible. Is it a dollar amount or a percentage? If it's a percentage, pull out a calculator and see what that actually costs you.
+Each coverage has a dollar limit. Most companies require you to insure the house for at least 80% of its replacement cost, and some require 100%. Your limits and deductibles are summarized on the [declarations page](/insurance-policy-declarations-page/).
 
-## Flood Is Not Covered. Full Stop.
+## How wind and hail coverage works
 
-Standard homeowner policies exclude flood damage. All of it. Not "most flood damage." Everything.
+Away from the coast, your homeowners policy [probably includes wind and hail](https://www.tdi.texas.gov/tips/what-is-windstorm-insurance.html). It may have a different deductible for those losses than for fire or theft.
 
-Texas has some of the most flood-prone geography in the country. Houston sits on clay soil that doesn't absorb water well, has limited natural drainage, and is crossed by multiple bayous that overflow regularly. When Hurricane Harvey dropped more than 60 inches of rain in 2017, tens of thousands of homeowners discovered too late that they had no flood coverage. Many of those homes weren't even in FEMA-designated high-risk flood zones. About 80% of Harvey flood victims didn't have flood insurance.
+A deductible can be a flat amount or a percentage. With a percentage, [work out the dollar figure](https://www.tdi.texas.gov/tips/deductibles.html) before you buy. For example, a 5% deductible on a home insured for $150,000 is $7,500. A $6,500 hail repair would fall below it, so the policy would pay nothing.
 
-The National Flood Insurance Program (NFIP) is the primary source of flood coverage for most homeowners, and private flood insurance options have expanded in recent years. If you're in or near a flood-prone area, the question isn't whether flood insurance is worth it. It's which program offers better terms for your specific property. The Insurance Information Institute at iii.org has a solid comparison of how NFIP and private flood policies stack up.
+A higher deductible generally lowers your premium, but choose one you can afford to pay after a storm. Home deductibles are applied to each claim, so two storms can mean paying twice.
 
-## What Your Policy Probably Doesn't Cover (That You Think It Does)
+## How your roof claim gets paid
 
-Beyond flood, there are several Texas-specific coverage gaps.
+It depends on your coverage. Replacement cost coverage pays based on current prices. Actual cash value coverage [subtracts depreciation](https://www.tdi.texas.gov/tips/home-insurance-policies-replacement-cost-or-actual-cash-value.html) for age and wear.
 
-**Foundation movement.** Texas homes, particularly in Central Texas and the DFW Metroplex, sit on highly expansive clay soils that shrink and swell dramatically with moisture changes. Foundation movement happens constantly. Standard homeowner policies almost universally exclude "settling, shrinking, bulging, or expansion" of foundations. This isn't a loophole; it's explicit policy language. Foundation repairs in Texas can run anywhere from several thousand to tens of thousands of dollars, and almost none of it is covered.
+Here is a state example for a $10,000 roof replacement after a covered storm, with a $4,000 deductible (2% of a $200,000 home).
 
-**Sewer backup and water line damage.** A burst pipe inside your home is usually covered. Water backing up through a drain or sewer line is not, unless you've specifically added a sewer backup endorsement. Damage from a broken water service line running from the street to your house may or may not be covered depending on where the break occurs and your specific policy. These endorsements are generally inexpensive and often worth adding.
+| Roof age | Replacement cost policy pays | Actual cash value policy pays |
+|---|---|---|
+| 5 years | $6,000 | $4,500 |
+| 10 years | $6,000 | $3,000 |
+| 20 years | $6,000 | $0 |
 
-**Mold.** After a wave of massive mold-related lawsuits in the early 2000s, many insurers significantly tightened mold coverage. Today, most policies cover mold only when it results directly from a covered water loss that was promptly addressed. Pre-existing mold, slow leaks, and humidity-related mold are typically excluded. Given Texas's humidity, this is a real exposure.
+Check your renewal papers every year. As roofs age, [some companies switch them to actual cash value](https://www.tdi.texas.gov/tips/replacing-your-roof.html), and a company might not cover a roof in poor condition at all. Your company should tell you when your coverage changes.
 
-**Short-term rental use.** If you rent your home on Airbnb or VRBO, even occasionally, your standard homeowner policy may not cover losses during rental periods. This is a growing issue. Talk to your agent before listing anything.
+With replacement cost coverage, a roof claim is paid in two checks. The second comes after you've started repairs. The guide to [replacement cost and actual cash value](/replacement-cost-value-explained/) explains the difference in more detail.
 
-## How to Actually Compare Texas Home Insurance Policies
+## When you need coastal windstorm coverage
 
-Here's how I'd approach buying or renewing coverage in Texas right now.
+If you live along the coast, your homeowners policy might not cover wind and hail. The Texas Windstorm Insurance Association (TWIA) sells that coverage through agents.
 
-**Step 1: Know your policy form.** Before comparing prices, find out whether you're being quoted an HO-A, HO-B, or HO-C equivalent. A lower premium on a named-perils HO-A isn't the same product as a higher premium on an open-perils policy.
+TWIA's [eligible area](https://www.twia.org/coverage-eligibility/) includes these 14 counties: Aransas, Brazoria, Calhoun, Cameron, Chambers, Galveston, Jefferson, Kenedy, Kleberg, Matagorda, Nueces, Refugio, San Patricio and Willacy. Parts of Harris County east of Highway 146 also qualify.
 
-**Step 2: Get the wind/hail deductible in writing, as a dollar amount.** Ask the agent to calculate what the percentage deductible represents in actual dollars on your coverage amount. Compare that number across quotes, not just the base premium.
+To get a policy, you generally need to meet these conditions:
 
-**Step 3: Check the replacement cost methodology.** Does the policy use Replacement Cost Value (RCV) or Actual Cash Value (ACV) for your dwelling and personal property? ACV applies depreciation, meaning older furniture or a 10-year-old roof gets paid out at a fraction of what replacement actually costs.
+- At least one insurer writing wind and hail coverage in the area has turned you down.
+- The property has a windstorm certificate showing it meets building codes, with limited exceptions.
+- The structure is in good repair, with no unrepaired damage or hazards.
+- You show proof of flood insurance if it's required. This applies to certain homes in V zones built or altered since September 1, 2009, where federal flood coverage is available.
 
-**Step 4: Ask specifically about the roof.** Many Texas insurers now apply ACV to roofs over a certain age, sometimes 10 or 15 years, even if the dwelling itself is covered at replacement cost. A hail claim on a 12-year-old roof under ACV settlement could leave you significantly short.
+Buy early. TWIA [won't sell a policy when there's a hurricane in the Gulf](https://www.tdi.texas.gov/tips/what-is-windstorm-insurance.html).
 
-**Step 5: Check the insurer's complaint ratio.** The Texas Department of Insurance publishes complaint data. A carrier with a persistently high complaint ratio relative to its market share is a red flag, especially for claims handling.
+## Flood damage needs separate coverage
 
-**Step 6: Document your home before you need to.** A home inventory app (many are free) or even a detailed video walkthrough stored in the cloud can dramatically speed up a personal property claim. A document safe [(like this one)](https://www.amazon.com/s?k=fireproof+document+safe) keeps your policy documents, photos, and receipts protected in a fire. This site may earn a small commission on purchases.
+Most home policies don't cover floods, and a windstorm policy shouldn't be treated as flood insurance. Ask your agent about a private flood policy or the National Flood Insurance Program (NFIP), or call 877-336-2627.
 
-## Practical Things That Can Actually Lower Your Premium
+Most flood policies have a [30-day waiting period](https://www.tdi.texas.gov/tips/flood-insurance-cost.html). The state lists flood coverage of up to $250,000 for a home, with separate coverage for belongings up to $100,000. See [flood insurance cost by state](/flood-insurance-by-state/) to help you budget.
 
-The IBHS home fortification research at ibhs.org has documented specific construction features that reduce storm damage, and many Texas insurers recognize these with discounts. Fortified roof designation, impact-resistant roofing, hurricane straps on rafters, and reinforced garage doors are all worth investigating if you're building or doing major repairs.
+## How to qualify for the Texas FAIR Plan
 
-Installing water leak sensors [(like these monitored options)](https://www.amazon.com/s?k=water+leak+sensor+home) can qualify you for discounts with some carriers and, more practically, can catch a slow leak before it becomes a mold or structural claim. A monitored alarm system, deadbolts, and updated electrical panels also typically generate credits.
+The [Texas FAIR Plan](https://www.tdi.texas.gov/tips/insurers-of-last-resort.html) is the state's home insurer of last resort. It covers owners of houses, townhouses, condos and manufactured homes, and it also sells renters insurance.
 
-Raising your deductible on the non-wind portion of your policy is another option, though given the size of wind/hail deductibles already, I'd think carefully before also taking on a high flat deductible.
+1. Shop with standard insurers first.
+2. Confirm that two companies have turned you down.
+3. Contact an agent to apply for a FAIR Plan policy.
 
----
+You won't qualify if a company has offered you a policy or renewal. Compare the plan's limits and covered risks with what you need. This [FAIR Plan explainer](/fair-plan-insurance-explained/) covers how these plans work.
 
-Texas home insurance isn't something you should buy on autopilot. The policy form, the deductible structure, the flood gap, the roof settlement method: these details determine whether your coverage actually works when you need it. Take an hour before your next renewal to sit down with your declarations page and actually read what you're paying for. If something is unclear, ask your agent to explain it in writing. The people who come out of major claims in decent shape are almost always the ones who understood their policy before the storm, not after.
+## Cancellation and nonrenewal notice rules
+
+Cancellation ends your policy before its end date, and the company [must give you 10 days' notice](https://www.tdi.texas.gov/tips/home-insurance-canceled-or-not-renewed.html). Reasons can include unpaid premiums, a fraudulent claim or a change that makes your home riskier.
+
+Nonrenewal means the company won't continue the policy after it ends. State guidance gives 60 days' notice for policies bought or renewed in 2024, and 30 days for 2023 or earlier. Call the state help line to confirm how this applies to your policy dates.
+
+A company might not renew because of the home's condition, 60 days or more of vacancy, or a decision to limit coverage in your area. Three or more claims unrelated to weather in three years can also lead to nonrenewal. State data on [why Texas insurers drop policies](/home-insurance-cancellation-policy/) shows which reasons come up most.
+
+For a cancellation, nonrenewal or declined application after January 1, 2026, the company must give you a written statement of why. Start shopping right away so your new policy begins before the old one ends.
+
+## Filing a storm claim and meeting deadlines
+
+File [as soon as you can](https://www.tdi.texas.gov/tips/after-hail-or-windstorms.html). Take photos and video, prevent further damage, save receipts and keep damaged items until your insurer says you can throw them out. A [claim checklist](/home-insurance-claim-checklist/) can help you stay organized.
+
+For a TWIA claim, you have one year from the storm to file. If TWIA accepts the claim and you dispute the amount, you have 60 days from the acceptance date to ask for an appraisal.
+
+For other insurers, check your policy's conditions section or ask the company for its filing and dispute deadlines.
+
+Be careful with contractors. It's illegal under Texas law to waive a homeowners deductible, and your insurer may ask for proof that you paid it. Don't pay in full up front.
+
+## How to compare policies and get help
+
+[HelpInsure.com](https://www.helpinsure.com/), run by the Texas Department of Insurance and the Office of Public Insurance Counsel, shows policies sold in your area with rates and coverage types. The results are for information only, so get a final quote and read the policy language.
+
+Compare these points side by side:
+
+- Dwelling limit and replacement cost terms
+- Wind and hail deductible in dollars
+- Roof settlement method
+- Exclusions and add-ons, such as sewer backup or foundation coverage
+- Discounts, such as for an impact-resistant roof or monitored alarm
+
+Your claims history can affect offers. You can get a free yearly copy of your CLUE claims report by calling LexisNexis at 866-312-8076.
+
+If you think a company treated you unfairly, you can file a complaint with the Texas Department of Insurance. Call 800-252-3439 for help.
+
+## Sources
+
+- [Texas Department of Insurance, home insurance guide](https://www.tdi.texas.gov/pubs/consumer/cb025.html)
+- [Texas Department of Insurance, windstorm insurance](https://www.tdi.texas.gov/tips/what-is-windstorm-insurance.html)
+- [Texas Department of Insurance, deductibles](https://www.tdi.texas.gov/tips/deductibles.html)
+- [Texas Department of Insurance, replacement cost or actual cash value](https://www.tdi.texas.gov/tips/home-insurance-policies-replacement-cost-or-actual-cash-value.html)
+- [Texas Department of Insurance, replacing your roof](https://www.tdi.texas.gov/tips/replacing-your-roof.html)
+- [Texas Windstorm Insurance Association, coverage eligibility](https://www.twia.org/coverage-eligibility/)
+- [Texas Department of Insurance, flood insurance](https://www.tdi.texas.gov/tips/flood-insurance-cost.html)
+- [Texas Department of Insurance, insurers of last resort](https://www.tdi.texas.gov/tips/insurers-of-last-resort.html)
+- [Texas Department of Insurance, cancellation and nonrenewal](https://www.tdi.texas.gov/tips/home-insurance-canceled-or-not-renewed.html)
+- [Texas Department of Insurance, after hail or windstorms](https://www.tdi.texas.gov/tips/after-hail-or-windstorms.html)
+- [HelpInsure.com, Texas policy comparison](https://www.helpinsure.com/)
 
 ---
 
 *This article is for general informational purposes only and does not constitute insurance advice. Coverage details, exclusions, and costs vary significantly by insurer, policy type, and location. Always review your policy documents and consult a licensed insurance professional for advice specific to your situation.*
-
----
-
-## Sources and References
-
-This guide draws on independent insurance authorities and regulators:
-
-- [Insurance Information Institute](https://www.iii.org/)
-- [National Association of Insurance Commissioners (NAIC)](https://content.naic.org/)
-- [Cornell Legal Information Institute: Insurance](https://www.law.cornell.edu/wex/insurance)

@@ -39,7 +39,7 @@ A standard HO-3 homeowners policy is written for owner-occupied residences. The 
 
 Here's the practical problem: many landlords don't realize their coverage is invalid until they file a claim. By then it's too late to fix it retroactively. Some insurers will cancel your policy outright when they discover the property is tenant-occupied. Others will void specific claims tied to rental activity. Either way, you're exposed.
 
-If you only rent occasionally, say you list your home on Airbnb during summer while you travel, you might qualify for a home-sharing endorsement. But if you're renting a property full-time and you don't live there, you need a [landlord insurance policy](/home-insurance-for-investment-property/), sometimes called a dwelling fire policy or DP-3. These are not the same thing as homeowners insurance. The distinction matters enormously.
+If you only rent occasionally, say you list your home on [Airbnb](/home-insurance-coverage-for-airbnb-rentals/) during summer while you travel, you might qualify for a home-sharing endorsement. But if you're renting a property full-time and you don't live there, you need a [landlord insurance policy](/home-insurance-for-investment-property/), sometimes called a dwelling fire policy or DP-3. These are not the same thing as homeowners insurance. The distinction matters enormously.
 
 ## What Landlord Insurance Actually Covers
 
@@ -49,7 +49,7 @@ Landlord insurance, specifically a DP-3 policy, is designed for non-owner-occupi
 
 **Other structures coverage:** Covers [detached garages, fences, and sheds](/home-insurance-fence-coverage/) on the property.
 
-**Liability coverage:** This protects you if a tenant or guest is injured on the property and sues you. Landlord liability cases can reach six figures quickly, so skimping here is a mistake. Most landlords should carry at least $300,000 in liability, and many advisors recommend $500,000 or more for multi-unit properties. A separate umbrella policy is worth exploring if you have multiple rental units.
+**Liability coverage:** This protects you if a tenant or guest is injured on the property and sues you. Landlord liability cases can reach six figures quickly, so skimping here is a mistake. Most landlords should carry at least $300,000 in liability, and many advisors recommend $500,000 or more for multi-unit properties. A separate [umbrella policy](/home-insurance-umbrella-policy/) is worth exploring if you have multiple rental units.
 
 **Loss of rental income:** Many landlords overlook this coverage until they need it. If a covered event, like a fire or major water damage, makes the unit uninhabitable, this coverage replaces the rent you would have collected during repairs. Typical policies cover 12 months of lost income. Check whether yours does.
 

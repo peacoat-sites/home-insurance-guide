@@ -26,7 +26,7 @@ faqs:
     a: "It depends on two things: whether the mold resulted from a covered sudden loss (the ice dam event) and whether your policy has a mold sublimit. Many HO-3 policies cap mold coverage at $5,000 to $10,000 and deny it entirely if the mold indicates long-term moisture rather than a single event. File fast, document everything, and dry out the space immediately to give yourself the best chance."
 ---
 
-Most homeowners assume a [burst pipe](/does-homeowners-insurance-cover-water-damage/) is the worst winter can do to their house. They're wrong. Ice dams quietly rack up more than **$1 billion in property damage across the U.S. every winter**, according to the Insurance Information Institute (III), and the coverage question is more complicated than most people realize until they're standing in a bedroom with a wet ceiling.
+Most homeowners assume a [burst pipe](/home-insurance-frozen-pipes/) is the worst winter can do to their house. They're wrong. Ice dams quietly rack up more than **$1 billion in property damage across the U.S. every winter**, according to the Insurance Information Institute (III), and the coverage question is more complicated than most people realize until they're standing in a bedroom with a wet ceiling.
 
 Here's the part that makes this topic tricky: ice dam damage sits in a coverage gray zone that insurers don't go out of their way to explain. Your policy might cover the interior [water damage](/does-homeowners-insurance-cover-water-damage/) but deny the roof repair. Or cover the emergency roof work but deny the insulation replacement. It's common for a homeowner to get a check for the drywall and nothing for the damaged attic, because those two items can fall under different policy provisions with different exclusions. Two claims. One storm. One house. Ask your adjuster to list which provision applies to each damaged item, so you can see where the gaps are.
 
@@ -75,7 +75,7 @@ For example, suppose a homeowner in Minnesota filed a claim in February 2025 for
 | "Dwelling extension" or "ordinance/law" coverage | Pays to bring repairs up to current building code | Relevant if your attic insulation needs upgrading after a claim |
 | ACV vs. Replacement Cost | Actual cash value deducts depreciation; replacement cost pays to rebuild/replace | A 15-year-old roof on ACV gets you far less than you expect |
 
-That last row deserves a moment. If you have an older roof and an ACV policy, an insurer can depreciate the roof's value to near zero and cut a check that won't come close to covering repair costs. Your state's insurance department website (findable through the NAIC's state directory) can tell you whether your state has consumer protections around this.
+That last row deserves a moment. If you have an [older roof](/homeowners-insurance-roof-age-restrictions/) and an ACV policy, an insurer can depreciate the roof's value to near zero and cut a check that won't come close to covering repair costs. Your state's insurance department website (findable through the NAIC's state directory) can tell you whether your state has consumer protections around this.
 
 ## How to Actually File and Win an Ice Dam Claim
 
