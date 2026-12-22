@@ -8,7 +8,7 @@ author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 categories: ["Insurance Carriers"]
 description: "USAA, Amica, Erie, State Farm and Chubb stand out for different homeowners. Compare them on satisfaction, coverage and who each one suits."
-image: "https://images.pexels.com/photos/19744812/pexels-photo-19744812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+image: "/img/heroes/3760067.jpg"
 faqs:
   - q: "What are the best and worst homeowners insurance companies?"
     a: "The best home insurance companies combine an AM Best rating of A or higher, strong J.D. Power satisfaction scores, good claims handling and useful coverage options. USAA, Amica, Erie, State Farm and Chubb stand out. Weak carriers show warning signs: a rating below A, a high complaint ratio compared with market share, or satisfaction scores below the industry average of about 820."

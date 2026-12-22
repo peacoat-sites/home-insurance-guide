@@ -191,6 +191,8 @@ small{font-size:inherit}
 .dw-doc{max-width:var(--dw-max);margin:0 auto;padding:44px 28px 40px;display:grid;grid-template-columns:minmax(0,var(--dw-read)) 300px;justify-content:space-between;gap:56px;align-items:start}
 .dw-doc.has-toc{grid-template-columns:220px minmax(0,var(--dw-read)) 280px}
 .dw-doc-main{min-width:0}
+.dw-art-photo{margin:0 0 24px;border:1.5px solid var(--dw-ink)}
+.dw-art-photo img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover}
 .dw-doc-toc{position:sticky;top:86px;max-height:calc(100vh - 110px);overflow:auto}
 .dw-toc{border-top:2px solid var(--dw-ink);padding-top:12px}
 .dw-toc h2,.dw-aside-sec h2{font:700 11px/1.2 var(--dw-sans);letter-spacing:.13em;text-transform:uppercase;color:var(--dw-grey);margin:0 0 8px}

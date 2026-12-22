@@ -10,6 +10,7 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
+image: "/img/heroes/15461302.jpg"
 ---
 Most homeowners think hard about their insurance policy exactly twice: when they buy it and when they file a claim. Everything in between? That's where things fall apart. A coverage gap you didn't know existed. A deductible that somehow doubled. A kitchen renovation that never made it onto the paperwork.
 

@@ -35,6 +35,7 @@
 <div class="dw-doc{{ if $hasToc }} has-toc{{ end }}">
   {{ if $hasToc }}<aside class="dw-doc-toc">{{ partial "toc.html" . }}</aside>{{ end }}
   <article class="dw-doc-main">
+    {{ with .Params.image }}<figure class="dw-art-photo"><img src="{{ . }}" alt="{{ $.Params.image_alt | default $.Title }}" width="940" height="400" fetchpriority="high" decoding="async"></figure>{{ end }}
     {{ partial "site-short.html" . }}
     <div class="dw-prose">
     {{- $parts := split .Content "</h2>" -}}
