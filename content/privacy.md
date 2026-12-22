@@ -8,7 +8,7 @@ description: "Privacy Policy for Home Insurance Clear"
 
 ## Privacy Policy
 
-*Last updated: May 27, 2026*
+*Last updated: December 22, 2026*
 
 This Privacy Policy describes how Home Insurance Clear ("we," "us," or "our") collects, uses, and shares information when you visit homeinsuranceclear.com (the "Site").
 
@@ -40,9 +40,7 @@ You can disable cookies in your browser settings. Disabling advertising cookies 
 
 **Google Analytics:** We use Google Analytics to understand site usage. It collects anonymized data via cookies. [Google's Privacy Policy](https://policies.google.com/privacy) | [Opt-out Add-on](https://tools.google.com/dlpage/gaoptout)
 
-**Google AdSense:** We display ads served by Google AdSense. Google uses the DoubleClick cookie to serve ads based on prior site visits. Opt out at [Google Ad Settings](https://www.google.com/settings/ads) or [NAI Opt-out](https://optout.networkadvertising.org/).
-
-**Amazon Associates:** We participate in the Amazon Associates Program. When you purchase through our links, we may earn a commission. [Amazon's Privacy Policy](https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ)
+**Google AdSense and other ad vendors:** Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this Site or other websites. Google's advertising cookies let Google and its partners show you ads based on those visits. You can turn off personalized ads in [Google Ads Settings](https://www.google.com/settings/ads), or opt out of many other vendors' personalized ads at [www.aboutads.info/choices](https://www.aboutads.info/choices/).
 
 ---
 
