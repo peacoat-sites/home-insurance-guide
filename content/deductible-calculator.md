@@ -78,4 +78,4 @@ A lower deductible makes more sense when:
 
 The calculator above models all of these scenarios, enter your numbers to see the full picture.
 
-*Content reviewed by Dana Holloway, Home Insurance Research Editor. This article provides general educational information only and is not a substitute for advice from a licensed insurance professional.*
+*This article provides general educational information only and is not a substitute for advice from a licensed insurance professional.*

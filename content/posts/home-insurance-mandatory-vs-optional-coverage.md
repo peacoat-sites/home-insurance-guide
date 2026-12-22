@@ -136,12 +136,6 @@ The gap between what you assume your policy covers and what it actually covers i
 
 ---
 
-## Sources
-
-- [Alena Darmel](https://www.pexels.com/@a-darmel)
-
----
-
 ## Sources and References
 
 This guide draws on independent insurance authorities and regulators:

@@ -110,7 +110,7 @@ Shopping for homeowners insurance with only price and brand reputation in mind i
 ## Sources & References
 
 - [NAIC, Consumer Information](https://content.naic.org/consumer.htm), complaint data and insurer lookup tools for consumers
-- [III, Homeowners Insurance Basics](https://www.iii.org/article/homeowners-insurance), coverage types, policy structure, and industry overview
+- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), coverage types, policy structure, and industry overview
 - [AM Best, Understanding Ratings](https://www.ambest.com/ratings/guide.html), explains financial strength ratings for insurers
 
 *Photo: [RDNE Stock project](https://www.pexels.com/@rdne) via Pexels*

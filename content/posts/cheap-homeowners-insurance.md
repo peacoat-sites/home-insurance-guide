@@ -109,7 +109,7 @@ Read the declarations page. Understand what ACV versus RCV means for your specif
 
 ## Sources & References
 
-- [Insurance Information Institute, Understanding Homeowners Insurance](https://www.iii.org/article/understanding-homeowners-insurance), explains coverage types, limits, and common policy gaps
+- [Insurance Information Institute, Understanding Homeowners Insurance](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), explains coverage types, limits, and common policy gaps
 - [NAIC, Homeowners Insurance Guide](https://content.naic.org/consumer/homeowners-insurance.htm), consumer guide on coverage adequacy and policy terms
 - [CFPB, What is homeowners insurance?](https://www.consumerfinance.gov/ask-cfpb/what-is-homeowners-insurance-en-1539/), federal overview of homeowners coverage basics
 

@@ -114,7 +114,7 @@ Buying your first home is exciting. Dealing with insurance paperwork probably is
 
 ## Sources & References
 
-- [III, Homeowners Insurance Basics](https://www.iii.org/article/homeowners-insurance-basics), Explains HO-3 policy structure, coverage types, and common exclusions
+- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), Explains HO-3 policy structure, coverage types, and common exclusions
 - [CFPB, What is homeowner's insurance](https://www.consumerfinance.gov/ask-cfpb/what-is-homeowners-insurance-en-162/), Explains basic coverage requirements and consumer protections
 
 *Photo: [Vitaly Gariev](https://www.pexels.com/@silverkblack) via Pexels*

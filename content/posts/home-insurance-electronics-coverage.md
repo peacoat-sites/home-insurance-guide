@@ -87,12 +87,6 @@ A water leak sensor placed near your entertainment center or home office costs $
 
 ---
 
-## Sources
-
-- [Robert So](https://www.pexels.com/@robertkso)
-
----
-
 ## Sources and References
 
 This guide draws on independent insurance authorities and regulators:

@@ -150,5 +150,5 @@ Roof leaks sit in one of the most complicated corners of home insurance, where t
 
 ## Sources & References
 
-- [Insurance Information Institute, Homeowners Insurance Basics](https://www.iii.org/article/homeowners-insurance-basics), explains peril-based coverage and what standard policies cover
-- [III, How to File a Home Insurance Claim](https://www.iii.org/article/how-file-home-insurance-claim), supports claims process and documentation guidance
+- [Insurance Information Institute, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), explains peril-based coverage and what standard policies cover
+- [III, How to File a Home Insurance Claim](https://www.iii.org/article/how-to-file-a-homeowners-claim), supports claims process and documentation guidance

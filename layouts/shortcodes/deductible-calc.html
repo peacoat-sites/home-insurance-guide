@@ -32,8 +32,8 @@
           style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:0;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
           <option value="0">Never</option>
           <option value="10" selected>Once every 10+ years</option>
-          <option value="7">Once every 5–10 years</option>
-          <option value="4">More often</option>
+          <option value="5">About once every 5 years</option>
+          <option value="3">About every 3 years</option>
         </select>
       </label>
     </div>
@@ -78,8 +78,8 @@
       <div id="dc-verdict" style="margin-top:16px;padding:14px 18px;border-radius:0;background:var(--surface2);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:.95rem"></div>
 
       <p style="margin:16px 0 0;font-size:12px;color:var(--stone)">
-        <strong>Important:</strong> Never file a claim for losses under $2,000 — rate increases from a claim often cost more than the payout over 3–5 years.
-        Also note: your roof deductible may differ from your standard deductible, often set at 1–2% of dwelling coverage for hail and wind damage in storm-prone areas.
+        <strong>Important:</strong> Think twice before filing a small claim. A rate increase that lasts several years can cost more than a small payout, so ask your agent first.
+        Also note: your roof deductible may differ from your standard deductible, often a percentage of dwelling coverage for hail and wind damage in storm-prone areas.
       </p>
     </div>
 
@@ -94,7 +94,15 @@
   function fmt(n){return '$'+Math.round(n).toLocaleString();}
   function fmtDec(n,d){return '$'+(Math.round(n*100)/100).toFixed(d||0).replace(/\B(?=(\d{3})+(?!\d))/g,',');}
 
-  // Estimate savings rate based on deductible change
+  // Share saved relative to a $500 deductible; interpolated so a higher deductible never saves less
+  var PTS=[[500,0],[1000,0.07],[2500,0.18],[5000,0.26],[10000,0.32]];
+  function lvl(d){
+    if(d<=PTS[0][0]) return 0;
+    for(var i=1;i<PTS.length;i++){ if(d<=PTS[i][0]){var a=PTS[i-1],b=PTS[i];return a[1]+(b[1]-a[1])*(d-a[0])/(b[0]-a[0]);} }
+    return PTS[PTS.length-1][1];
+  }
+  function dcRate(dc,dn){return 1-(1-lvl(dn))/(1-lvl(dc));}
+
   window.dcAutoEst=function(){
     var pc=parseFloat(document.getElementById('dc-prem-cur').value)||0;
     var dc=parseFloat(document.getElementById('dc-ded-cur').value)||0;
@@ -104,22 +112,11 @@
 
     if(!pc||!dc||!dn||dn<=dc){note.textContent='';dcUpdate();return;}
 
-    // Savings rate estimation
-    var rate=0;
-    var desc='';
-    if(dc<=500&&dn>=1000&&dn<2500){rate=0.07;desc='~7% savings ($500→$1,000 typical)';}
-    else if(dc<=1000&&dn>=2500&&dn<5000){rate=0.12;desc='~12% savings ($1,000→$2,500 typical)';}
-    else if(dc<=2500&&dn>=5000){rate=0.10;desc='~10% savings ($2,500→$5,000 typical)';}
-    else if(dc<dn){
-      // Generic: ~5% per $500 increase, capped at 15%
-      var steps=Math.floor((dn-dc)/500);
-      rate=Math.min(steps*0.05,0.15);
-      desc='~'+Math.round(rate*100)+'% estimated savings';
-    }
+    var rate=dcRate(dc,dn), desc='about '+Math.round(rate*100)+'% less';
 
     if(rate>0&&pc>0&&!pnEl.value){
       var est=Math.round(pc*(1-rate));
-      note.textContent='Auto-estimate: '+fmt(est)+' ('+desc+') — enter actual quote for precision';
+      note.textContent='Auto-estimate: '+fmt(est)+' ('+desc+'). This is a rough guess: enter your real quote.';
       // Only auto-fill if field is empty
       pnEl.placeholder=fmt(est);
     }
@@ -135,11 +132,7 @@
 
     // Try auto-estimate for new premium if not entered
     if(!pn&&pc&&dc&&dn&&dn>dc){
-      var rate=0;
-      if(dc<=500&&dn>=1000&&dn<2500){rate=0.07;}
-      else if(dc<=1000&&dn>=2500&&dn<5000){rate=0.12;}
-      else if(dc<=2500&&dn>=5000){rate=0.10;}
-      else{var steps=Math.floor((dn-dc)/500);rate=Math.min(steps*0.05,0.15);}
+      var rate=dcRate(dc,dn);
       pn=pc*(1-rate);
     }
 
@@ -166,7 +159,7 @@
     var yrs=10;
     var verdictClaims=freqYrs>0?Math.round(yrs/freqYrs):0;
 
-    [0,1,2].forEach(function(claims,i){
+    [0,1,2,3].forEach(function(claims,i){
       // Cost over 10 years = premiums + (claims * deductible paid)
       var costCur=pc*yrs+claims*dc;
       var costNew=pn*yrs+claims*dn;
@@ -188,14 +181,14 @@
     var costNewFreq=pn*yrs+(freqYrs>0?Math.round(yrs/freqYrs):0)*dn;
     var verdict='';
     if(freqYrs===0){
-      verdict='Since you never file claims, the <strong>higher deductible</strong> saves you <strong>'+fmt(annualSave*yrs)+'</strong> over 10 years with no downside.';
+      verdict='Since you never file claims, the <strong>higher deductible</strong> saves you <strong>'+fmt(annualSave*yrs)+'</strong> over 10 years as long as you can pay the larger deductible if something does happen.';
     } else if(costNewFreq<costCurFreq){
-      verdict='At your claim frequency (~'+Math.round(yrs/freqYrs)+' claim per 10 years), the <strong>higher deductible</strong> saves more over 10 years — by <strong>'+fmt(costCurFreq-costNewFreq)+'</strong>.';
+      verdict='At your claim frequency (~'+Math.round(yrs/freqYrs)+' claim'+(Math.round(yrs/freqYrs)===1?'':'s')+' per 10 years), the <strong>higher deductible</strong> saves more over 10 years, by <strong>'+fmt(costCurFreq-costNewFreq)+'</strong>.';
     } else {
-      verdict='At your claim frequency (~'+Math.round(yrs/freqYrs)+' claim per 10 years), the <strong>current (lower) deductible</strong> saves more over 10 years — by <strong>'+fmt(costNewFreq-costCurFreq)+'</strong>.';
+      verdict='At your claim frequency (~'+Math.round(yrs/freqYrs)+' claim'+(Math.round(yrs/freqYrs)===1?'':'s')+' per 10 years), the <strong>current (lower) deductible</strong> saves more over 10 years, by <strong>'+fmt(costNewFreq-costCurFreq)+'</strong>.';
     }
     if(breakEven!==Infinity&&breakEven<=3){
-      verdict+=' <em>Break-even in just '+breakEven.toFixed(1)+' years — a fast payback.</em>';
+      verdict+=' <em>Break-even in just '+breakEven.toFixed(1)+' years, a fast payback.</em>';
     }
     document.getElementById('dc-verdict').innerHTML=verdict;
   };

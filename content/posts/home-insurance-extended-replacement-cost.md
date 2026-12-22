@@ -75,13 +75,6 @@ One wrinkle: not all insurers still offer GRC. After massive wildfire and hurric
 
 ## Comparing Your Coverage Options
 
-| Coverage Type | What It Pays | Ceiling | Best For |
-|---|---|---|---|
-| Actual Cash Value (ACV) | Depreciated value of structure | Policy limit | Almost no one (high risk) |
-| Replacement Cost Value (RCV) | Cost to rebuild at current rates | Policy limit, no buffer | Budget-focused buyers with recent appraisal |
-| Extended Replacement Cost (ERC) | Current rebuild cost plus a percentage buffer | Policy limit x 1.25 to 1.75 | Most homeowners, especially in disaster-prone areas |
-| Guaranteed Replacement Cost (GRC) | Full rebuild cost regardless of amount | No ceiling | Ideal option where available |
-
 Here's how the three main dwelling coverage types stack up:
 
 | Coverage Type | What It Pays | Ceiling | Best For |

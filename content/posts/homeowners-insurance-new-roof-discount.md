@@ -109,7 +109,7 @@ If you want an extra layer of protection against water intrusion from a failing 
 - [Insurance Information Institute (III)](https://www.iii.org/): State-by-state homeowners insurance data, discount structures, and roof coverage guidance
 - [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): Fortification standards, material performance ratings, and roof installation quality research
 - [Colorado Division of Insurance](https://doi.colorado.gov/): State insurance regulator with consumer information on homeowners insurance
-- [UL 2218: Standard for Impact Resistance of Prepared Roof Covering Materials](https://standardscatalog.ul.com/standards/en/standard_2218): Testing and classification standard for impact-resistant roofing
+- UL 2218: Standard for Impact Resistance of Prepared Roof Covering Materials: Testing and classification standard for impact-resistant roofing
 - [National Association of Insurance Commissioners (NAIC)](https://content.naic.org): NAIC website for insurance regulators, with consumer information
 
 ---

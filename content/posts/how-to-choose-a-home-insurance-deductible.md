@@ -103,7 +103,7 @@ The deductible isn't a throwaway line item. It's the floor of your financial exp
 
 ## Sources & References
 
-- [III, Understanding Homeowners Insurance Deductibles](https://www.iii.org/article/understanding-your-homeowners-insurance-deductible), Explains deductible types and how they affect premiums
+- [III, Understanding Homeowners Insurance Deductibles](https://www.iii.org/article/understanding-your-insurance-deductibles), Explains deductible types and how they affect premiums
 - [CFPB, Shopping for Homeowners Insurance](https://www.consumerfinance.gov/owning-a-home/), Federal guidance on homeownership costs and insurance decisions
 
 *Photo: [Kampus Production](https://www.pexels.com/@kampus) via Pexels*

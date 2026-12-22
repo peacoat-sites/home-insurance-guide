@@ -120,12 +120,6 @@ Dwelling coverage is the most important number on your homeowner's policy, and i
 
 ---
 
-## Sources
-
-- [Felix Lauster](https://www.pexels.com/@felix-lauster-343083)
-
----
-
 ## Sources and References
 
 This guide draws on independent insurance authorities and regulators:

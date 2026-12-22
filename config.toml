@@ -44,9 +44,6 @@ logo_text_1 = "Home"
   hero_color_2 = "#1e3a8a"
   hero_color_3 = "#1d4ed8"
   hero_color_4 = "#0f172a"
-  monthly_readers = 55000
-  research_hours  = 410
-  satisfaction    = 96
   trust_extra     = "Sources linked in every guide"
   impact_verification = ""
   impact_tracking_id  = "" 
@@ -54,7 +51,6 @@ logo_text_1 = "Home"
   persona_name       = "Dana Holloway"
   persona_title      = "Home Insurance Research Editor"
   persona_bio        = "Dana Holloway is a pen name used for general pages on Home Insurance Clear. How articles are researched and checked is explained in our editorial standards."
-  persona_initials   = "DH"
   disclaimer         = "This site provides general information only and is not a substitute for advice from a licensed insurance professional. Policy terms, coverage limits, and state regulations vary widely."
 
 [taxonomies]

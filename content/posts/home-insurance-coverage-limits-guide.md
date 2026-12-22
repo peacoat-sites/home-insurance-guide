@@ -157,15 +157,6 @@ Getting your limits right isn't thrilling work. It doesn't feel urgent until sud
 
 ---
 
-
----
-
-## Sources
-
-- [Taylor Thompson](https://www.pexels.com/@taylor-thompson-865581658)
-
----
-
 ## Sources and References
 
 This guide draws on independent insurance authorities and regulators:

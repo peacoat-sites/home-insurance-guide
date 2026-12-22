@@ -89,7 +89,7 @@ One genuinely useful habit: keep a digital and physical copy of your current dec
 ## Sources & References
 
 - [CFPB, What is homeowners insurance?](https://www.consumerfinance.gov/ask-cfpb/what-is-homeowners-insurance-en-162/), Explains lender insurance requirements and escrow basics
-- [III, Homeowners insurance basics](https://www.iii.org/article/homeowners-insurance-basics), Covers policy components and mortgagee clause requirements
+- [III, Homeowners insurance basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), Covers policy components and mortgagee clause requirements
 
 *Photo: [Gustavo Fring](https://www.pexels.com/@gustavo-fring) via Pexels*
 

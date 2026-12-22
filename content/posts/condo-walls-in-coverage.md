@@ -99,6 +99,8 @@ Worked example two: A 1,100-square-foot condo in Seattle with a bare-walls HOA m
 
 Worked example three: A high-rise unit in Miami, bare-walls HOA policy, 750 square feet, no renovations. Owner's per-square-foot rebuild cost estimate: $110. Minimum dwelling coverage needed: roughly $82,500. Add loss assessment coverage of $25,000, and liability of at least $300,000. Total annual premium for a policy structured this way is typically $900 to $1,400 per year depending on building age, location, and deductible chosen.
 
+One last thing, and it is worth taking seriously: pull out your current HO-6 policy tonight, find the declarations page, and look at your dwelling coverage limit. Then walk through your unit and honestly estimate what it would cost to rebuild the interior from scratch. If those two numbers are close, great. If there's a gap, you know what to do. Most people are surprised by what they find, and not in a good way.
+
 ## Sources
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org): State insurance department contacts and consumer guidance on HO-6 policies.
@@ -106,8 +108,6 @@ Worked example three: A high-rise unit in Miami, bare-walls HOA policy, 750 squa
 - [III (Insurance Information Institute)](https://www.iii.org): Industry data on condo insurance coverage structures, loss assessment trends, and ACV vs. replacement cost analysis.
 
 ---
-
-One last thing, and it is worth taking seriously: pull out your current HO-6 policy tonight, find the declarations page, and look at your dwelling coverage limit. Then walk through your unit and honestly estimate what it would cost to rebuild the interior from scratch. If those two numbers are close, great. If there's a gap, you know what to do. Most people are surprised by what they find, and not in a good way.
 
 *Photo: [Krakograff Textures](https://www.pexels.com/@krakograff-textures-124842124) via Pexels*
 

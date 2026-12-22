@@ -131,5 +131,5 @@ Surcharges feel opaque because insurers have little reason to explain them clear
 
 ## Sources & References
 
-- [III, Homeowners Insurance Basics](https://www.iii.org/article/homeowners-insurance), covers what affects premiums and filing claims
+- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), covers what affects premiums and filing claims
 - [CFPB, Credit Reports and Scores](https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/), explains how credit affects insurance pricing

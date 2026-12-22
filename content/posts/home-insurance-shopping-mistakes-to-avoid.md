@@ -90,10 +90,6 @@ Read this part carefully. Ask specifically: "Are there any percentage-based dedu
 
 *This article is for general informational purposes only and does not constitute insurance advice. Coverage details, exclusions, and costs vary significantly by insurer, policy type, and location. Always review your policy documents and consult a licensed insurance professional for advice specific to your situation.*
 
-## Sources
-
-- [Kampus Production](https://www.pexels.com/@kampus)
-
 ---
 
 ## Sources and References

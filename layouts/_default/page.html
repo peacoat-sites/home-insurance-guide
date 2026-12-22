@@ -39,6 +39,6 @@
     {{- end }}
   </section>
   {{- end }}
-  {{ if not $legal }}<div class="dw-page-after">{{ partial "article-feedback.html" . }}</div>{{ end }}
+  {{ if not $legal }}<div class="dw-page-after">{{ partial "next-steps.html" . }}{{ partial "article-feedback.html" . }}</div>{{ end }}
 </div>
 {{ end }}

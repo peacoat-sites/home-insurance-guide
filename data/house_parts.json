@@ -5,10 +5,10 @@
     {"code": "A3", "part": "Foundation", "q": "Is foundation repair covered?", "a": "Usually not. Settling and earth movement are excluded; a sudden covered cause can apply.", "slug": "does-home-insurance-cover-foundation-repair"},
     {"code": "A4", "part": "Basement drain", "q": "Is sewer backup covered?", "a": "Not on a standard HO-3. It needs a water backup endorsement.", "slug": "home-insurance-sewer-backup-coverage"},
     {"code": "B1", "part": "Fence", "q": "Does insurance cover a fence?", "a": "Yes under other structures, for wind, fire or vandalism; not for rot or wear.", "slug": "home-insurance-fence-coverage"},
-    {"code": "B2", "part": "Detached garage", "q": "Is a detached garage covered?", "a": "Yes, under other structures, which often caps at 10% of your dwelling limit.", "slug": "homeowners-insurance-detached-garage-coverage"},
+    {"code": "B2", "part": "Detached garage", "q": "Is a detached garage covered?", "a": "Yes, under other structures, which often caps at 10% of your dwelling limit.", "slug": "home-insurance-fence-coverage"},
     {"code": "C1", "part": "Belongings", "q": "Does home insurance cover theft?", "a": "Yes, under personal property, but sub-limits and depreciation shrink payouts.", "slug": "does-home-insurance-cover-theft"},
     {"code": "C2", "part": "Tree", "q": "Who pays when a tree falls on the house?", "a": "Your own policy, usually. What matters is what the tree hit, not whose tree it was.", "slug": "home-insurance-tree-damage"},
-    {"code": "D", "part": "Living elsewhere", "q": "Who pays for a hotel after a covered loss?", "a": "Additional living expenses coverage, often capped near 20% of the dwelling limit.", "slug": "additional-living-expenses-coverage"},
+    {"code": "D", "part": "Living elsewhere", "q": "Who pays for a hotel after a covered loss?", "a": "Additional living expenses coverage, often capped near 20% of the dwelling limit.", "slug": "loss-of-use-coverage-home-insurance"},
     {"code": "E", "part": "Front step", "q": "Is a dog bite covered?", "a": "Usually under personal liability, subject to limits and breed exclusions.", "slug": "homeowners-insurance-dog-bite-coverage"}
   ]
 }

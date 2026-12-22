@@ -20,7 +20,7 @@ faqs:
  - q: "What's the single biggest mistake homeowners make with flood coverage?"
    a: "Waiting too long to buy it is a common mistake. People who live in flood-prone areas often know they should have coverage, keep meaning to get around to it, and then a weather event arrives. With a standard 30-day waiting period on NFIP policies, deciding to buy this week in response to a forecast storm often means you're already too late. Buy it on a day when nothing threatening is on the horizon and you won't be scrambling."
  - q: "Is flood damage normally covered in a homeowners insurance policy?"
-   a: "No. Flood damage is normally excluded from standard homeowners policies, and about 90% of them explicitly exclude it. Coverage requires a separate flood policy from the NFIP or a private insurer."
+   a: "No. Standard homeowners policies exclude flood damage. Coverage requires a separate flood policy from the NFIP or a private insurer."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -38,17 +38,13 @@ The key test is where the water comes from:
 - **Usually covered:** water from a burst pipe inside the house, or rain that gets in after a covered peril such as roof damage.
 - **Usually excluded:** water that enters from outside, flowing over land and through the foundation or doors, including storm surge and heavy rain runoff.
 
-The article notes that about 90% of homeowners policies explicitly exclude flood, and only 1 in 25 homeowners carry separate flood insurance. Flood damage is concentrated and catastrophic, which is why insurers historically could not price it sustainably and why the NFIP was created in 1968.
+Flood damage is concentrated and catastrophic, which is why insurers historically could not price it sustainably and why the NFIP was created in 1968.
 
 Flood coverage is also not limited to high-risk zones. About 40% of NFIP flood claims come from properties outside high-risk flood zones. A homeowners insurer should still be called after any water damage, because some portions of a claim may fall under a covered peril and the adjuster has to evaluate it.
 
 ## Why Standard Homeowners Insurance Doesn't Cover Floods
 
-**"My homeowners policy covers flood damage"**: Most homeowners assume their standard insurance policy protects against all water-related disasters. In reality, 90% of homeowners insurance policies explicitly exclude flood coverage. According to the National Flood Insurance Program (NFIP), only 1 in 25 homeowners carry separate flood insurance, despite the fact that floods are the most common and costly natural disaster in the U.S., causing an average of $3 billion in annual damages. This coverage gap exists because standard policies are designed for sudden, accidental events, not gradual water accumulation from rising water tables or heavy precipitation. If you live in a flood zone (even moderate risk areas), your standard homeowners policy leaves you financially exposed.
-
-**"My homeowners insurance covers all water damage"**: Most homeowners assume standard homeowners policies protect against flooding. In reality, the National Association of Insurance Commissioners reports that 90% of homeowners insurance policies explicitly exclude flood damage. The Insurance Information Institute found that only 4% of uninsured flood losses are covered by standard homeowners policies. Even more telling: after Hurricane Katrina, insurers paid out $16 billion in claims, but flood damage accounted for roughly $35 billion in losses, the gap highlights how frequently flood damage falls outside standard coverage. This isn't a loophole; it's by design. Floods are categorized as separate, uninsurable risks under standard homeowners policies, requiring a dedicated flood insurance policy through the National Flood Insurance Program (NFIP) or private insurers.
-
-Here's the blunt truth: virtually every standard homeowners insurance policy explicitly excludes flood damage. Not buried in fine print. It's usually spelled out clearly in the "perils excluded" section. But people still miss it because the policy *does* cover certain types of water damage, which creates genuine confusion. To see how many homes in your state actually carry flood coverage and what claims have paid, see our [flood insurance by state](/flood-insurance-by-state/) table built from FEMA data.
+Here's the blunt truth: a standard homeowners policy excludes flood damage. Not buried in fine print. It's usually spelled out clearly in the "perils excluded" section. But people still miss it because the policy *does* cover certain types of water damage, which creates genuine confusion. To see how many homes in your state actually carry flood coverage and what claims have paid, see our [flood insurance by state](/flood-insurance-by-state/) table built from FEMA data.
 
 The distinction matters. A pipe bursts inside your house and water ruins your floors? That's typically covered. Your roof fails and rain gets in? Often covered as water damage from a covered peril. But if water enters from the *outside*, flowing over land and through your foundation or doors, that's flood damage. Entirely different. Entirely excluded.
 
@@ -74,14 +70,6 @@ There are other meaningful gaps:
 Because NFIP caps are modest, homeowners with higher-value properties often need excess flood insurance from private carriers, which layers additional coverage above NFIP limits. If you're trying to understand how your overall coverage fits together, our [home insurance coverage limits guide](/home-insurance-coverage-calculator/) walks through what "enough" actually looks like for your specific home.
 
 ## The National Flood Insurance Program vs. Private Flood Insurance
-
-| Feature | NFIP | Private Flood Insurance |
-|---|---|---|
-| Building coverage limit | $250,000 | Often $500,000+ |
-| Contents coverage limit | $100,000 | Often higher |
-| Additional living expenses | Not covered | Often included |
-| Waiting period | 30 days (standard) | Often 10-14 days |
-| Basement contents | Excluded | Sometimes covered |
 
 The NFIP isn't your only option anymore. Private flood insurance has expanded significantly, and for some homeowners it's a better fit. Here's how they stack up:
 
@@ -115,7 +103,7 @@ Several scenarios increase your flood risk even if you're not in a designated fl
 - Your region has seen more frequent intense short-duration rainfall events
 - Your home sits at a lower grade than surrounding properties
 
-FEMA does offer lower-cost Preferred Risk Policies for properties in lower-risk zones, so the cost to protect yourself can be quite reasonable. Talking with your insurance agent about your specific FIRM zone designation is a smart first step.
+FEMA used to sell a cheaper Preferred Risk Policy for lower-risk zones. That ended with [Risk Rating 2.0](https://www.fema.gov/flood-insurance/risk-rating), which prices each home on its own flood risk instead of its zone. Homes farther from water or higher up usually still cost less to insure, so get a quote before assuming you can't afford it.
 
 If you've recently purchased a home and you're still sorting out what you actually need, our [home insurance for first time buyers](/home-insurance-for-first-time-buyers/) article covers how to read your declarations page and identify coverage gaps before they become expensive lessons.
 
@@ -125,7 +113,7 @@ Getting flood coverage isn't complicated. There's a sequence worth following.
 
 **Step 1: Look up your flood zone.** Visit FEMA's Flood Map Service Center (msc.fema.gov) and enter your address. This tells you your current FIRM designation and helps you understand your baseline risk level.
 
-**Step 2: Get your current elevation certificate if available.** An elevation certificate documents the elevation of your home relative to the Base Flood Elevation (BFE) in your area. It's often required for accurate NFIP quoting and can reduce your premium if your home is elevated above the BFE. Your local permitting office or a licensed surveyor can provide one.
+**Step 2: Dig out your elevation certificate if you have one.** It records your home's height compared with the expected flood level. You no longer need one to buy an NFIP policy, but it can lower your price, so give the agent a copy. A licensed surveyor can prepare one if you think your home sits higher than FEMA's data shows.
 
 **Step 3: Contact your current homeowners insurer.** Many insurers that write homeowners policies also sell NFIP-backed flood policies through the Write Your Own (WYO) program. Starting here is convenient and keeps your policies coordinated.
 
@@ -158,9 +146,6 @@ Flood coverage is one of those gaps that seems abstract right up until it isn't.
 ---
 
 *This article is for general informational purposes only and does not constitute insurance advice. Coverage details, exclusions, and costs vary significantly by insurer, policy type, and location. Always review your policy documents and consult a licensed insurance professional for advice specific to your situation.*
-
----
-
 
 ---
 

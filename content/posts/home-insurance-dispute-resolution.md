@@ -128,4 +128,3 @@ Document every attempt at contact with dates, names, and methods. Then file a co
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/)
 - [your state's insurance department](https://www.naic.org/state_web_map.htm)
-- [Vlada Karpovich](https://www.pexels.com/@vlada-karpovich)

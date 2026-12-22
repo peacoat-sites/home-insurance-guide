@@ -88,7 +88,7 @@ Your state's department of insurance is also a resource if you feel like you're 
 ## Sources & References
 
 - [CFPB, What is homeowner's insurance?](https://www.consumerfinance.gov/ask-cfpb/what-is-homeowners-insurance-why-do-i-need-it-en-162/), Explains lender insurance requirements for mortgage borrowers
-- [III, Homeowners Insurance Basics](https://www.iii.org/article/homeowners-insurance-basics), Covers replacement cost vs market value distinction
+- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), Covers replacement cost vs market value distinction
 
 *Photo: [MART PRODUCTION](https://www.pexels.com/@mart-production) via Pexels*
 

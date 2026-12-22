@@ -131,5 +131,5 @@ Tree damage claims are manageable if you know the rules going in. The people who
 
 ## Sources & References
 
-- [III, Homeowners Insurance Basics](https://www.iii.org/article/homeowners-insurance), Explains dwelling coverage and liability for tree damage claims
+- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), Explains dwelling coverage and liability for tree damage claims
 - [NAIC, Homeowners Insurance Guide](https://content.naic.org/consumer/homeowners-insurance.htm), Consumer guide on what standard homeowner policies cover

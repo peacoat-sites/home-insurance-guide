@@ -113,9 +113,9 @@ Your dog is part of your family, and nobody buys a policy thinking they'll ever 
 
 ## Sources & References
 
-- [Insurance Information Institute, Dog Bite Liability](https://www.iii.org/fact-statistic/facts-statistics-dog-bite-liability), Supports dog bite claim statistics and annual costs cited
+- [Insurance Information Institute, Dog Bite Liability](https://www.iii.org/article/spotlight-on-dog-bite-liability), Supports dog bite claim statistics and annual costs cited
 - [NAIC, Homeowners Insurance Guide](https://content.naic.org/consumer/homeowners-insurance.htm), Explains liability coverage structure in homeowners policies
-- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-covered-standard-homeowners-policy), Details standard policy sections including liability coverage
+- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), Details standard policy sections including liability coverage
 
 *Photo: [Ivan Babydov](https://www.pexels.com/@babydov) via Pexels*
 

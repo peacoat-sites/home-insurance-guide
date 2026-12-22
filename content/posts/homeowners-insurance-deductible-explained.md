@@ -59,13 +59,6 @@ These numbers show a real risk. If a percentage deductible is larger than the to
 
 ## The Peril-Specific Deductible Trap
 
-| Percentage Deductible | Your Out-of-Pocket |
-|-----------------------|--------------------|
-| 1% | $3,500 |
-| 2% | $7,000 |
-| 3% | $10,500 |
-| 5% | $17,500 |
-
 Your policy likely has more than one deductible. Maybe three or four, each triggered by a different cause of loss.
 
 Standard "all-other-perils" deductible: applies to most covered losses like fire, theft, and water damage from internal sources.
@@ -114,7 +107,7 @@ The deductible is the single number on your policy that most directly determines
 
 ## Sources & References
 
-- [III, Understanding homeowners insurance deductibles](https://www.iii.org/article/understanding-your-homeowners-insurance-deductible), Explains deductible types and how they work
+- [III, Understanding homeowners insurance deductibles](https://www.iii.org/article/understanding-your-insurance-deductibles), Explains deductible types and how they work
 - [NAIC, Homeowners Insurance Guide](https://content.naic.org/consumer/homeowners-insurance.htm), Consumer guide on policy basics and deductibles
 
 *Photo: [Leeloo The First](https://www.pexels.com/@leeloothefirst) via Pexels*

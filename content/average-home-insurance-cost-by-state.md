@@ -68,9 +68,9 @@ A few practical takeaways:
 
 Find your state and compare it with your own premium, keeping in mind the sample home has $400,000 of dwelling coverage. If your coverage is much higher or lower, adjust your expectations using the coverage rows above. If you're paying well above your state's figure for similar coverage, get quotes from at least three insurers; that is the most reliable way to find out whether you're overpaying. If you're below it, you're likely in good shape, but re-check every year or two because rates in many states are still moving. Our [insurer comparison](/best-home-insurance-companies/) is a good place to start a shortlist.
 
+*The percent-versus-national and rank columns are our calculations from the NerdWallet figures. All figures are averages or medians, not a quote; your cost depends on your home, location, coverage limits, deductible and claims history. This is general information, not financial or insurance advice.*
+
 ## Sources
 
 - [NerdWallet: The Average Home Insurance Cost in the U.S. for 2026](https://www.nerdwallet.com/insurance/homeowners/learn/average-homeowners-insurance-cost) (updated May 6, 2026). State figures, the national figure and the factor comparisons; methodology: median quoted rates across every ZIP code for a 40-year-old homeowner with good credit, a two-story home built in 1984, $400,000 dwelling coverage and a $1,000 deductible.
 - [NAIC Center for Insurance Policy and Research: Examining Homeowner Property Insurance Market Dynamics, 2018 to 2024](https://content.naic.org/resource-center/mcas-homeowners-insurance-report) (July 31, 2026). Average premium per policy, regional figures and inflation-adjusted changes.
-
-*The percent-versus-national and rank columns are our calculations from the NerdWallet figures. All figures are averages or medians, not a quote; your cost depends on your home, location, coverage limits, deductible and claims history. This is general information, not financial or insurance advice.*

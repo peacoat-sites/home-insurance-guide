@@ -71,8 +71,6 @@ Here's a general picture of what's driving average premium increases across diff
 
 These are ranges drawn from industry reporting, not guarantees for any specific policy. Your insurer's math is their own.
 
-Florida's number there is not a typo. Several major carriers have exited that market entirely.
-
 ## Three Real Scenarios
 
 It helps to walk through what this actually looks like in practice, because the abstract gets slippery fast.

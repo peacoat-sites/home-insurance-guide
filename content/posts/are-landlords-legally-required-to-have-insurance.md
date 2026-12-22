@@ -114,6 +114,8 @@ Almost no one with a mortgage. A debt-free owner of a low-value, small property 
 
 {{< ib "decide" />}}
 
+For anything affecting your specific property, an independent agent and a local real estate attorney can confirm what your state, city, and lender require.
+
 ## Sources
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): consumer information on insurance types, and links to each state's insurance department.
@@ -121,9 +123,6 @@ Almost no one with a mortgage. A debt-free owner of a low-value, small property 
 - [FEMA, National Flood Insurance Program (FloodSmart.gov)](https://www.floodsmart.gov/): how flood coverage works for landlords and tenants.
 - [Insurance Information Institute (Triple-I)](https://www.iii.org/): plain-language explanations of landlord, dwelling fire, and renters coverage.
 - [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/): guidance on force-placed insurance on mortgaged properties.
-
-For anything affecting your specific property, an independent agent and a local real estate attorney can confirm what your state, city, and lender require.
-
 
 ---
 

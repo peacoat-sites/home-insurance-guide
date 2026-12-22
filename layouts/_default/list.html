@@ -11,7 +11,7 @@
     <div class="dw-art-main">
       <nav class="dw-crumb" aria-label="Breadcrumb"><a href="/">Index</a><span aria-hidden="true">/</span><a href="/posts/">All answers</a></nav>
       <h1 class="dw-h1">{{ if $isTerm }}{{ $label }}{{ else if eq .Kind "taxonomy" }}{{ if eq .Data.Plural "tags" }}All tags{{ else }}All topics{{ end }}{{ else }}{{ .Title }}{{ end }}</h1>
-      {{ with .Description }}<p class="dw-lede">{{ . }}</p>{{ else }}{{ if $isTerm }}<p class="dw-lede">{{ len .Pages }} plain-English {{ cond (eq (len .Pages) 1) "answer" "answers" }} about {{ lower $label }}, newest first.</p>{{ end }}{{ end }}
+      {{ with .Description }}<p class="dw-lede">{{ . }}</p>{{ else }}{{ if $isTerm }}<p class="dw-lede">{{ len .Pages }} plain-English {{ cond (eq (len .Pages) 1) "answer" "answers" }} about {{ lower ($label | htmlUnescape) }}, newest first.</p>{{ end }}{{ end }}
     </div>
   </header>
 
@@ -37,7 +37,7 @@
     </section>
     {{ end }}
     <section class="dw-listblock" aria-labelledby="dw-all">
-      <h2 id="dw-all">{{ if $isTerm }}Every {{ lower $label }} answer{{ else }}Every answer{{ end }}</h2>
+      <h2 id="dw-all">{{ if $isTerm }}Every {{ lower ($label | htmlUnescape) }} answer{{ else }}Every answer{{ end }}</h2>
       <ol class="dw-rowlist">
         {{ range .Pages.ByPublishDate.Reverse }}
         <li data-path="{{ .RelPermalink }}">

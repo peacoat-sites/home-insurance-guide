@@ -23,7 +23,7 @@
     <section class="dw-listblock" id="t-{{ .name | anchorize }}" aria-labelledby="h-{{ .name | anchorize }}">
       <div class="dw-listblock-head">
         <h2 id="h-{{ .name | anchorize }}">{{ .label }}</h2>
-        <a href="/categories/{{ .name | anchorize }}/">All {{ .count }} {{ lower .label }} answers</a>
+        <a href="/categories/{{ .name | anchorize }}/">All {{ .count }} {{ lower (.label | htmlUnescape) }} answers</a>
       </div>
       <ol class="dw-rowlist dw-rowlist-compact">
         {{ range first 8 .pages.ByPublishDate.Reverse }}

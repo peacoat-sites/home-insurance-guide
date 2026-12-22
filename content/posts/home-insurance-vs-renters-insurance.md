@@ -117,7 +117,7 @@ Take this away: neither policy is optional once you have meaningful assets to pr
 ## Sources & References
 
 - [III, Renters Insurance](https://www.iii.org/article/renters-insurance), Explains what renters insurance covers vs landlord policies
-- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-covered-standard-homeowners-policy), Details HO-3 policy structure and dwelling coverage
+- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), Details HO-3 policy structure and dwelling coverage
 
 *Photo: [Vitaly Gariev](https://www.pexels.com/@silverkblack) via Pexels*
 

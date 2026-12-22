@@ -1,0 +1,81 @@
+{
+  "title": "Reasons for Texas homeowner nonrenewals",
+  "as_of": "Notices sent April to August 2026",
+  "source": "Texas Department of Insurance, HB 2067 reasons dataset",
+  "source_url": "https://data.texas.gov/d/3efz-d6qn",
+  "bars": {
+    "title": "Reasons on Texas homeowner nonrenewal notices, April to August 2026",
+    "items": [
+      {
+        "label": "Other (catch-all)",
+        "value": 44.7,
+        "display": "44.7%"
+      },
+      {
+        "label": "Leaving the market",
+        "value": 14.1,
+        "display": "14.1%"
+      },
+      {
+        "label": "Other condition",
+        "value": 12.5,
+        "display": "12.5%"
+      },
+      {
+        "label": "Agent not appointed",
+        "value": 8.6,
+        "display": "8.6%"
+      },
+      {
+        "label": "Roof",
+        "value": 5.2,
+        "display": "5.2%"
+      },
+      {
+        "label": "Increased hazard",
+        "value": 5.0,
+        "display": "5.0%"
+      },
+      {
+        "label": "Unpaid premium",
+        "value": 4.5,
+        "display": "4.5%"
+      },
+      {
+        "label": "Upkeep or vacancy",
+        "value": 3.5,
+        "display": "3.5%"
+      },
+      {
+        "label": "Homeowner asked",
+        "value": 3.3,
+        "display": "3.3%"
+      },
+      {
+        "label": "Wind or hail risk",
+        "value": 1.9,
+        "display": "1.9%"
+      },
+      {
+        "label": "Liability risk",
+        "value": 1.7,
+        "display": "1.7%"
+      },
+      {
+        "label": "Trees over house",
+        "value": 1.4,
+        "display": "1.4%"
+      },
+      {
+        "label": "Wildfire risk",
+        "value": 0.5,
+        "display": "0.5%"
+      },
+      {
+        "label": "Claims history",
+        "value": 0.5,
+        "display": "0.5%"
+      }
+    ]
+  }
+}

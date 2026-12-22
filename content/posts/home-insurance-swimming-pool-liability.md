@@ -88,7 +88,7 @@ The paperwork and phone calls feel like a hassle right now. That's understandabl
 ## Sources & References
 
 - [Insurance Information Institute, Umbrella liability insurance](https://www.iii.org/article/umbrella-liability-insurance), Supports liability limit recommendations for homeowners
-- [Insurance Information Institute, Homeowners insurance basics](https://www.iii.org/article/what-covered-standard-homeowners-policy), Explains Coverage E (liability) and Coverage F (medical payments)
+- [Insurance Information Institute, Homeowners insurance basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), Explains Coverage E (liability) and Coverage F (medical payments)
 
 *Photo: [Dominik Pajor](https://www.pexels.com/@dominik-pajor-2155116376) via Pexels*
 

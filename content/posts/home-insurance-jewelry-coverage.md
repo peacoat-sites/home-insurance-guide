@@ -96,9 +96,9 @@ Scheduled coverage is an endorsement added to your homeowner policy. You manage 
 
 ### What counts as "mysterious disappearance" in jewelry claims?
 
+Mysterious disappearance means the piece went missing with no known cause: a ring slipped off at the beach, an earring fell down a drain, a necklace clasp broke and the chain vanished. Your base policy doesn't cover this unless you've added scheduled coverage or a mysterious disappearance endorsement.
+
 ## Sources
 
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/)
 - [your state's insurance department](https://www.naic.org/state_web_map.htm)
-
-Mysterious disappearance means the piece went missing with no known cause: a ring slipped off at the beach, an earring fell down a drain, a necklace clasp broke and the chain vanished. Your base policy doesn't cover this unless you've added scheduled coverage or a mysterious disappearance endorsement.

@@ -135,7 +135,7 @@ Earthquake coverage is one of those decisions you have to make before you need i
 
 ## Sources & References
 
-- [III, Earthquake Insurance Overview](https://www.iii.org/article/earthquake-insurance-and-coverage), confirms standard policies exclude earthquakes, coverage statistics
+- [III, Earthquake Insurance Overview](https://www.iii.org/article/background-on-earthquake-insurance-and-risk), confirms standard policies exclude earthquakes, coverage statistics
 - [USGS, Earthquake Hazards Program](https://www.usgs.gov/programs/earthquake-hazards), supports seismic risk zone classifications and probability data
 - [CEA, California Earthquake Authority](https://www.earthquakeauthority.com/), supports state-run earthquake insurance options and coverage details
 

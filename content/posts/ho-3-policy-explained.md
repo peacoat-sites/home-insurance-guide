@@ -97,7 +97,7 @@ One more thing: install a [water leak sensor](https://www.amazon.com/s?k=water+l
 
 ## Sources & References
 
-- [III, Homeowners Insurance Basics](https://www.iii.org/article/homeowners-insurance-basics), explains HO-3 open perils vs named perils structure
+- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), explains HO-3 open perils vs named perils structure
 - [NAIC, Homeowners Insurance Guide](https://content.naic.org/consumer/homeowners-insurance.htm), consumer guide to standard homeowners policy types
 - [CFPB, What is homeowners insurance?](https://www.consumerfinance.gov/ask-cfpb/what-is-homeowners-insurance-en-1539/), explains lender-required coverage basics
 

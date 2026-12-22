@@ -137,7 +137,7 @@ Homeowners insurance is a contract, and contracts reward people who read them. Y
 
 ## Sources & References
 
-- [III, What does homeowners insurance cover](https://www.iii.org/article/what-covered-standard-homeowners-policy), Explains standard HO-3 coverages, exclusions, and sub-limits
+- [III, What does homeowners insurance cover](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), Explains standard HO-3 coverages, exclusions, and sub-limits
 - [NAIC, Homeowners Insurance Guide](https://content.naic.org/consumer/homeowners-insurance.htm), Consumer guide to dwelling, personal property, liability coverages
 
 *Photo: [Алесь Усцінаў](https://www.pexels.com/@alesustinau) via Pexels*

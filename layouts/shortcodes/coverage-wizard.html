@@ -68,7 +68,7 @@
           High-value items total ($)
           <input id="cw-highval" type="number" min="0" placeholder="jewelry, art, electronics, guns"
             style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:0;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
-          <span style="font-size:11px;color:var(--stone)">Standard policies limit these to $1,500–$5,000 — riders may be needed.</span>
+          <span style="font-size:11px;color:var(--stone)">Standard policies limit these to $1,500–$5,000; riders may be needed.</span>
         </label>
         <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">
           Business equipment at home?
@@ -157,13 +157,19 @@
         <tbody id="cw-tbody"></tbody>
       </table>
       <div id="cw-flood-alert" style="display:none;margin-top:16px;padding:14px 18px;border-radius:0;background:color-mix(in srgb,var(--dw-red) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--dw-red) 35%,transparent);font-size:.95rem">
-        <strong>Flood coverage required:</strong> Standard homeowners insurance does NOT cover flooding. You must purchase a separate policy through the National Flood Insurance Program (NFIP) — current average cost is <strong>$700–$900/year</strong>. Visit <a href="https://www.floodsmart.gov" target="_blank" rel="noopener" style="color:var(--dw-red)">floodsmart.gov</a> to find a policy.
+        <strong>Flood coverage is separate:</strong> Standard homeowners insurance does NOT cover flooding. You need a separate policy through the National Flood Insurance Program (NFIP) or a private insurer. Visit <a href="https://www.floodsmart.gov" target="_blank" rel="noopener" style="color:var(--dw-red)">floodsmart.gov</a> to find a policy.
+      </div>
+      <div id="cw-hurricane-alert" style="display:none;margin-top:12px;padding:14px 18px;border-radius:0;background:color-mix(in srgb,var(--dw-red) 8%,var(--surface));border:1px solid var(--dw-red);font-size:.95rem">
+        <strong>Hurricane zone:</strong> Look for a separate hurricane or named storm deductible on your declarations page. It is usually a percentage of dwelling coverage, not a flat amount. Some coastal policies leave wind out completely, which means a separate wind policy. Storm surge counts as flood.
+      </div>
+      <div id="cw-wildfire-alert" style="display:none;margin-top:12px;padding:14px 18px;border-radius:0;background:color-mix(in srgb,var(--dw-red) 8%,var(--surface));border:1px solid var(--dw-red);font-size:.95rem">
+        <strong>Wildfire area:</strong> Ask for extended or guaranteed replacement cost, because rebuilding prices jump after a large fire, and check that loss of use would cover a long rebuild. If insurers turn you down, your state may have a FAIR plan as a last resort.
       </div>
       <div id="cw-quake-alert" style="display:none;margin-top:12px;padding:14px 18px;border-radius:0;background:color-mix(in srgb,var(--dw-red) 8%,var(--surface));border:1px solid var(--dw-red);font-size:.95rem">
         <strong>Earthquake coverage:</strong> Standard policies exclude earthquake damage. Purchase a separate earthquake policy through your insurer or the CEA (California Earthquake Authority).
       </div>
       <div style="margin-top:16px;padding:14px 18px;border-radius:0;background:var(--surface2);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:.95rem">
-        <strong>Annual review reminder:</strong> Review your coverage every year — replacement costs have risen 25–40% since 2019. What was adequate coverage three years ago may leave you underinsured today.
+        <strong>Annual review reminder:</strong> Review your coverage every year. Replacement costs have risen 25–40% since 2019. What was adequate coverage three years ago may leave you underinsured today.
       </div>
       <div style="margin-top:16px;text-align:center">
         <button onclick="cwReset()" style="background:var(--surface2);color:var(--text);border:1px solid var(--border-strong);border-radius:0;padding:10px 22px;font-size:14px;font-weight:600;cursor:pointer">← Start Over</button>
@@ -216,13 +222,15 @@
   window.cwCalc=function(){
     // Gather inputs
     var rc=parseFloat(document.getElementById('cw-replace').value)||300000;
-    var prop=parseFloat(document.getElementById('cw-prop').value)||50000;
+    var prop=Math.max(0,parseFloat(document.getElementById('cw-prop').value)||0);
     var highval=parseFloat(document.getElementById('cw-highval').value)||0;
-    var networth=parseFloat(document.getElementById('cw-networth').value)||300000;
+    var networth=Math.max(0,parseFloat(document.getElementById('cw-networth').value)||0);
     var biteRisk=document.getElementById('cw-bite').value==='yes';
     var bizGuests=document.getElementById('cw-biz-guests').value==='yes';
     var flood=document.getElementById('cw-flood').checked;
     var quake=document.getElementById('cw-quake').checked;
+    var hurricane=document.getElementById('cw-hurricane').checked;
+    var wildfire=document.getElementById('cw-wildfire').checked;
 
     // Dwelling = replacement cost (not market value)
     var dwelling=rc;
@@ -258,7 +266,7 @@
       ['Dwelling (Structure)','<strong>'+fmt(dwelling)+'</strong>','Use replacement cost, NOT market value. Rebuild costs often exceed sale price.'],
       ['Personal Property',fmt(propRec),propNote],
       ['Liability',fmt(liabRec),liabNote],
-      ['Loss of Use (ALE)',fmt(lossOfUse),'20% of dwelling — standard. Covers hotel/rental costs if your home is uninhabitable.'],
+      ['Loss of Use (ALE)',fmt(lossOfUse),'20% of dwelling is a common default. Covers hotel/rental costs if your home is uninhabitable.'],
       ['Medical Payments',fmt(medPay),'Covers minor injuries to guests regardless of fault. Standard $5,000.'],
       ['High-Value Items ('+fmt(highval)+')',highval>3000?'Schedule separately':'Within limits',hvNote],
     ];
@@ -276,6 +284,8 @@
     });
 
     // Alerts
+    document.getElementById('cw-hurricane-alert').style.display=hurricane?'block':'none';
+    document.getElementById('cw-wildfire-alert').style.display=wildfire?'block':'none';
     document.getElementById('cw-flood-alert').style.display=flood?'block':'none';
     document.getElementById('cw-quake-alert').style.display=quake?'block':'none';
 

@@ -90,7 +90,7 @@ One practical thing before closing: do a home inventory now, while you're in mov
 ## Sources & References
 
 - [CFPB, What is homeowners insurance?](https://www.consumerfinance.gov/ask-cfpb/what-is-homeowners-insurance-en-162/), Explains lender insurance requirements at closing
-- [III, Homeowners insurance basics](https://www.iii.org/article/what-covered-standard-homeowners-policy), Covers dwelling coverage and policy components
+- [III, Homeowners insurance basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), Covers dwelling coverage and policy components
 - [HUD, Buying a home checklist](https://www.hud.gov/topics/buying_a_home), Official guidance on homebuying steps including insurance
 
 *This article is for general informational purposes only and does not constitute insurance advice. Coverage details, exclusions, and costs vary significantly by insurer, policy type, and location. Always review your policy documents and consult a licensed insurance professional for advice specific to your situation.*

@@ -38,19 +38,18 @@
     {{ with .Params.image }}<figure class="dw-art-photo"><img src="{{ . }}" alt="{{ $.Params.image_alt | default $.Title }}" width="940" height="400" fetchpriority="high" decoding="async"></figure>{{ end }}
     {{ partial "site-short.html" . }}
     <div class="dw-prose">
-    {{- $parts := split .Content "</h2>" -}}
+    {{- $content := partial "clean-content.html" . -}}
+    {{- $parts := split $content "<h2" -}}
     {{- if ge (len $parts) 3 -}}
-      {{- $last := sub (len $parts) 1 -}}
       {{- range $i, $p := $parts -}}
-        {{- $p | safeHTML -}}
-        {{- if lt $i $last -}}</h2>{{- end -}}
-        {{- if eq $i 0 -}}{{- partial "related-tool.html" $ -}}{{- end -}}
-        {{- if eq $i 1 -}}{{- partial "amazon-product-inline.html" $ -}}{{- end -}}
-        {{- if eq $i 2 -}}{{- partial "related-video.html" $ -}}{{- end -}}
-        {{- if eq $i 3 -}}{{- partial "ad-inarticle.html" $ -}}{{- end -}}
+        {{- (cond (gt $i 0) (print "<h2" $p) (string $p)) | safeHTML -}}
+        {{- if eq $i 1 -}}{{- partial "related-tool.html" $ -}}{{- end -}}
+        {{- if eq $i 2 -}}{{- partial "amazon-product-inline.html" $ -}}{{- end -}}
+        {{- if eq $i 3 -}}{{- partial "related-video.html" $ -}}{{- end -}}
+        {{- if eq $i 4 -}}{{- partial "ad-inarticle.html" $ -}}{{- end -}}
       {{- end -}}
     {{- else -}}
-      {{- .Content -}}
+      {{- $content -}}
       {{ partial "related-tool.html" . }}
     {{- end -}}
     </div>
@@ -65,7 +64,7 @@
       {{- range $i, $f := . }}
       <details name="faq"{{ if eq $i 0 }} open{{ end }}>
         <summary>{{ $f.q }}</summary>
-        <p>{{ $f.a }}</p>
+        <p>{{ partial "clean-text.html" $f.a }}</p>
       </details>
       {{- end }}
     </section>

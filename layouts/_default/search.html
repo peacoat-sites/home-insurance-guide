@@ -34,16 +34,26 @@
   var fuse=null,input=document.getElementById('dw-sq'),status=document.getElementById('dw-sstatus'),list=document.getElementById('dw-sresults'),browse=document.getElementById('dw-sbrowse');
   function esc(s){var t=document.createElement('textarea');t.innerHTML=String(s||'');var d=document.createElement('div');d.textContent=t.value;return d.innerHTML}
   var read=[];try{read=JSON.parse(localStorage.getItem('dw-read')||'[]')}catch(e){}
+  var all=[];
+  function find(q){
+    var w=q.toLowerCase().split(/\s+/).filter(Boolean),seen={};
+    var hits=all.filter(function(d){var h=(' '+d.title+' '+(d.categories||[]).join(' ')+' '+d.summary).toLowerCase();return w.every(function(x){return h.indexOf(' '+x)>-1})})
+      .map(function(d){var t=' '+d.title.toLowerCase();return{item:d,n:w.filter(function(x){return t.indexOf(' '+x)>-1}).length+(d.kind==='page'?.5:0)}})
+      .sort(function(a,b){return b.n-a.n});
+    hits.forEach(function(h){seen[h.item.url]=1});
+    return hits.concat(fuse.search(q).filter(function(r){return !seen[r.item.url]}));
+  }
   function run(q){
     q=(q||'').trim();
     if(!q){status.textContent='';list.innerHTML='';browse.hidden=false;return}
     if(!fuse){status.textContent='Loading the index…';return}
-    var r=fuse.search(q).slice(0,15);
+    var r=find(q).slice(0,15);
     browse.hidden=r.length>0;
     status.textContent=r.length?r.length+(r.length===1?' answer':' answers')+' for “'+q+'”':'No answers matched “'+q+'”. Try a shorter phrase, or browse a topic below.';
     list.innerHTML=r.map(function(x){var it=x.item,p=new URL(it.url,location.href).pathname;return '<li class="'+(read.indexOf(p)>-1?'is-read':'')+'"><time>'+esc(it.date)+'</time><div><a href="'+esc(it.url)+'">'+esc(it.title)+'</a><p>'+esc(it.summary)+'</p></div><svg class="dw-tick" viewBox="0 0 20 14" aria-hidden="true"><path d="M2 8l5 4L18 2"/></svg></li>'}).join('');
   }
   fetch('/index.json').then(function(r){return r.json()}).then(function(data){
+    all=data;
     fuse=new Fuse(data,{keys:[{name:'title',weight:3},{name:'categories',weight:1},{name:'summary',weight:1}],threshold:0.35,minMatchCharLength:2});
     var q=new URLSearchParams(location.search).get('q')||'';
     if(q){input.value=q}

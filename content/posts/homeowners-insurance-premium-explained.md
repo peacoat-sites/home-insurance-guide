@@ -122,15 +122,6 @@ Getting your homeowners premium right isn't about finding the cheapest policy. I
 
 ---
 
-
----
-
-## Sources
-
-- [Andrea Piacquadio](https://www.pexels.com/@olly)
-
----
-
 ## Sources and References
 
 This guide draws on independent insurance authorities and regulators:

@@ -74,4 +74,4 @@ Your coverage needs change over time. Common triggers that should prompt a cover
 
 As a baseline rule: review your policy limits annually, and always after any significant change to your home or financial situation. The annual reminder on replacement cost inflation, costs up 25–40% since 2019, is not a minor footnote. A home that cost $250,000 to rebuild in 2019 may cost $325,000 to $350,000 today.
 
-*Content reviewed by Dana Holloway, Home Insurance Research Editor. This article provides general educational information only and is not a substitute for advice from a licensed insurance professional. Policy terms, coverage limits, and state regulations vary widely.*
+*This article provides general educational information only and is not a substitute for advice from a licensed insurance professional. Policy terms, coverage limits, and state regulations vary widely.*

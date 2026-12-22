@@ -1,0 +1,31 @@
+{
+  "title": "Brick exteriors and concrete frames in new houses",
+  "as_of": "Houses completed in 2025",
+  "source": "U.S. Census Bureau, Characteristics of New Housing",
+  "source_url": "https://www.census.gov/construction/chars/current.html",
+  "bars": {
+    "title": "Brick exterior or concrete frame, new houses in 2025",
+    "items": [
+      {
+        "label": "U.S., brick",
+        "value": 16,
+        "display": "16%"
+      },
+      {
+        "label": "U.S., concrete",
+        "value": 5,
+        "display": "5%"
+      },
+      {
+        "label": "South, brick",
+        "value": 26,
+        "display": "26%"
+      },
+      {
+        "label": "South, concrete",
+        "value": 9,
+        "display": "9%"
+      }
+    ]
+  }
+}

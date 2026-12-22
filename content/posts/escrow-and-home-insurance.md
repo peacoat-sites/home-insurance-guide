@@ -95,7 +95,7 @@ The escrow system works well when nothing changes. Refinance. Switch insurers. M
 ## Sources & References
 
 - [CFPB, What is an escrow account?](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/), Explains escrow accounts, servicer responsibilities, and consumer rights
-- [III, Homeowners Insurance Basics](https://www.iii.org/article/homeowners-insurance-basics), Explains how homeowners insurance premiums and payments work
+- [III, Homeowners Insurance Basics](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance), Explains how homeowners insurance premiums and payments work
 
 *Photo: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) via Pexels*
 
