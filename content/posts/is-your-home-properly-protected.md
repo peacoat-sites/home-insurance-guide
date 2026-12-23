@@ -19,3 +19,9 @@ This 7-question quiz is a quick reality check on how actually protected your hom
 {{< quiz >}}
 
 Whatever score you land on, you're walking away with something useful: a real picture of what your coverage looks like today. That's the whole thing. If something felt off, there are beginner-friendly guides here to help you figure it out. When you're ready to actually change something, grab a licensed agent and have them walk through your policy with you word by word.
+
+## Further reading
+
+- [What Is Covered by Standard Homeowners Insurance? (Insurance Information Institute)](https://www.iii.org/article/what-is-covered-by-standard-homeowners-insurance)
+- [Am I Covered? Common Homeowners Coverage Questions (Insurance Information Institute)](https://www.iii.org/article/am-i-covered)
+- [How Much Homeowners Insurance Do I Need? (Insurance Information Institute)](https://www.iii.org/article/how-much-homeowners-insurance-do-i-need)
