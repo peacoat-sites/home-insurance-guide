@@ -1,0 +1,86 @@
+{
+ "steps": {
+  "title": "Handle a shower leak claim",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "6": "\"Water damage found\" with no plumber's opinion lets the adjuster default to long-term seepage.",
+   "5": "Late notice is a legitimate reason for an insurer to limit or deny."
+  }
+ },
+ "decide": {
+  "title": "Is your shower leak likely covered?",
+  "intro": "Answer two questions to see how insurers will likely treat your leak.",
+  "start": "timing",
+  "nodes": {
+   "timing": {
+    "q": "How did the leak happen?",
+    "hint": "Think about how long water was escaping.",
+    "options": [
+     {
+      "label": "Suddenly, like a burst supply line",
+      "next": "size"
+     },
+     {
+      "label": "Slowly, over weeks or months",
+      "next": "slow"
+     },
+     {
+      "label": "I'm not sure how long",
+      "next": "unsure"
+     }
+    ]
+   },
+   "size": {
+    "q": "Is the damage large or still spreading?",
+    "hint": "Compare the repair estimate with your deductible.",
+    "options": [
+     {
+      "label": "Yes, large or spreading",
+      "next": "file"
+     },
+     {
+      "label": "No, small and the deductible would swallow most of it",
+      "next": "maybe"
+     }
+    ]
+   },
+   "slow": {
+    "tone": "stop",
+    "tag": "Likely denied",
+    "title": "Expect a denial",
+    "text": "Long-term seepage is typically excluded, and if the leak dripped for months, expect a denial. Mold from slow seepage is usually excluded too.",
+    "cost": ""
+   },
+   "unsure": {
+    "tone": "warn",
+    "tag": "Get a report",
+    "title": "Get a plumber's written report",
+    "text": "Not knowing doesn't change the policy wording. A plumber's report on cause and timing can help your case, and a vague cause lets the adjuster default to long-term seepage.",
+    "cost": ""
+   },
+   "file": {
+    "tone": "stop",
+    "tag": "File the claim",
+    "title": "File promptly",
+    "text": "Don't skip reporting if the damage is large or still spreading. Late notice is a legitimate reason for an insurer to limit or deny.",
+    "cost": ""
+   },
+   "maybe": {
+    "tone": "ok",
+    "tag": "Maybe pay yourself",
+    "title": "Consider paying out of pocket",
+    "text": "If the deductible swallows most of the payout, many homeowners reasonably pay themselves. A claim also goes on your claims history.",
+    "cost": ""
+   }
+  }
+ }
+}
