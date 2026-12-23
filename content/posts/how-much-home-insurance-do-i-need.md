@@ -2,7 +2,7 @@
 title: "Calculate House Insurance: How Much Coverage You Need"
 date: 2026-05-30T10:57:52.818842+00:00
 draft: false
-description: "To calculate house insurance, start with your home's replacement cost, not market value, then add other structures, belongings, loss of use and liability."
+description: "Calculate house insurance: start with rebuild cost, then apply typical percentages for other structures, belongings and loss of use."
 image: "/img/heroes/6761677.jpg"
 categories: ["Coverage Basics"]
 tags: ["coverage limits", "replacement cost", "personal property"]
@@ -21,11 +21,13 @@ faqs:
    a: "Possibly. Standard policies have limited coverage for business equipment kept at home, often $2,500 or less. They generally don't cover business liability on your property. If you work from home, run a side business, or store inventory or business equipment, ask specifically about home office endorsements or whether a separate business owner's policy is appropriate."
  - q: "How do I calculate house insurance coverage?"
    a: "Start with Coverage A by getting a replacement cost estimate from an appraiser, your insurer's tool, or a contractor. Then compare detached structures with 10% of that limit, inventory your belongings for Coverage C, estimate rental costs over the rebuild timeline for Coverage D, and set liability at $300,000 minimum. Review the numbers annually."
+ - q: "How long should loss of use coverage last?"
+   a: "It should last through the realistic rebuild time, which can reach 14 months or more in a busy market. At $3,000 a month in rent, that means at least $42,000 for housing alone, before meals out, storage and laundry."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-23T00:00:00Z
 ---
 Most homeowners carry 20% too little insurance. That's not a rounding error. If your house costs $400,000 to rebuild and your policy covers $320,000, you're eating an $80,000 loss yourself after a total loss. When you're standing in the ash, that gap doesn't look smaller.
 
@@ -139,6 +141,28 @@ Your home insurance policy is a contract. Every word either protects you or it d
 *This article is for general informational purposes only and does not constitute insurance advice. Coverage details, exclusions, and costs vary significantly by insurer, policy type, and location. Always review your policy documents and consult a licensed insurance professional for advice specific to your situation.*
 
 ---
+
+## How to calculate house insurance with a worked example
+
+To calculate house insurance, start with the cost to rebuild the home, then work out the other coverages as percentages of that figure. Market value and purchase price are not the starting point.
+
+For a home that costs $400,000 to rebuild, the typical ranges work out like this:
+
+| Coverage | Rule of thumb | Result on a $400,000 dwelling limit |
+|---|---|---|
+| A (Dwelling) | Full replacement cost | $400,000 |
+| B (Other structures) | 10% of Coverage A | $40,000 |
+| C (Personal property) | 50-70% of Coverage A | $200,000 to $280,000 |
+| D (Loss of use) | 20-30% of Coverage A | $80,000 to $120,000 |
+| E (Liability) | $300,000 minimum generally recommended | $300,000 |
+
+Treat these as starting points, not final answers. Check each line against the actual home:
+
+- **Other structures:** a detached garage or large fence that costs more than the 10% figure means Coverage B needs a higher limit.
+- **Belongings:** a room-by-room inventory may land above or below the percentage, and jewelry, firearms and collectibles hit sub-limits.
+- **Loss of use:** multiply the monthly rent for a comparable home by a realistic rebuild timeline. At $3,000 a month over 14 months, housing alone is $42,000.
+
+Flood, earthquake and sewer backup are not included in a standard policy, so they sit outside this calculation. A licensed insurance professional can confirm the final limits.
 
 ## Sources
 
