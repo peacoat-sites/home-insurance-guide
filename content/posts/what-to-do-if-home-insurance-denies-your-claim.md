@@ -64,12 +64,6 @@ You're going to build a file that directly addresses the stated denial reason, p
 
 **Document everything.** Receipts, contractor estimates, photos with timestamps, weather reports from the date of the event (the National Weather Service archives are free and admissible), comparables for damaged personal property. The more specific the documentation, the harder it is to ignore.
 
-Here's what it looks like when this actually works:
-
-*Homeowner in suburban Atlanta had a roof claim denied. Insurer cited "long-term deterioration" as cause. → Homeowner hired a public adjuster for a flat fee of around $400 who submitted a 12-page report with hail impact measurements and a meteorological data attachment. → Insurer reversed the denial within 31 days and paid $18,200 for roof replacement.*
-
-That's not a guarantee. But it's not unusual either.
-
 ## The Formal Appeals Process
 
 Every insurer has an internal appeals process, and you should use it before going anywhere else. Write a formal appeal letter, reference your claim number, cite the specific policy language you believe supports coverage, and attach your supporting documentation. Send it certified mail. Keep the receipt.
@@ -96,9 +90,7 @@ Your state insurance department is the regulatory body that licenses your insure
 
 Filing is usually free and takes about thirty minutes online. You'll need your policy number, claim number, the denial letter, and a brief summary of your dispute. Be factual, not emotional. State specifically what you believe should be covered and why.
 
-*Policyholder in coastal South Carolina: water damage claim denied; insurer classified storm-driven rain as "flood" despite it entering through a wind-damaged roof opening. → Filed a department complaint, citing state case law on concurrent causation. → State department found the classification improper; insurer settled for $27,400 within 45 days of the complaint.*
-
-Not every complaint produces that result. But it puts real pressure on the insurer at essentially zero cost to you.
+Not every complaint changes the outcome. But it puts real pressure on the insurer at essentially zero cost to you.
 
 ## When to Call a Public Adjuster, and When to Call a Lawyer
 

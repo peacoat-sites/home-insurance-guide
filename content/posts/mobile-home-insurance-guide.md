@@ -73,15 +73,15 @@ As of July 2026, premiums vary widely depending on the state, the home's age and
 
 These are ranges drawn from industry experience, not guarantees. Your actual quote will depend on your specific home and location. The National Association of Insurance Commissioners publishes annual data on premium averages by state if you want to calibrate your own quote against a benchmark ([NAIC](https://www.naic.org/)).
 
-## Three Real Claim Scenarios
+## Three Claim Scenarios
 
-The three scenarios below are illustrative composites, not individual case files. The numbers are realistic examples meant to show how coverage choices change a payout.
+The three scenarios below are hypothetical. They're meant to show how coverage choices can change a claim.
 
-**A Texas windstorm claim** → Homeowner had a standard MH policy, assumed wind was covered, didn't purchase the separate Texas Windstorm Insurance Association policy → Total loss from a tornado resulted in $0 from the primary carrier on the dwelling; the homeowner received only $4,200 for personal property. They'd owned the home outright and had nothing to rebuild with.
+**A Texas windstorm claim** → For example, suppose a homeowner's standard MH policy excludes wind, and they assume it's covered and never buy separate windstorm coverage, such as a Texas Windstorm Insurance Association policy where eligible. If a windstorm then destroyed the home, the standard policy would not pay for wind damage to the dwelling.
 
-**A water damage claim, Florida park** → Homeowner in a leased-lot park had replacement cost on the structure but had let their policy lapse for two months during a financial crunch → When an AC line leak caused $18,000 in flooring and subfloor damage, the claim was denied on the lapse. The park management, which required continuous coverage per the lease, initiated eviction proceedings simultaneously. A $180 lapse in premium triggered a cascade.
+**A water damage claim in a leased-lot park** → For example, suppose a homeowner lets their policy lapse and an AC line leak then damages the flooring and subfloor. A loss during the lapse would generally not be covered, even with replacement cost on the old policy. If the park lease requires continuous coverage, the lapse could also put the homeowner in violation of the lease.
 
-**A successful total-loss claim, Ohio ice storm** → Homeowner had replacement cost coverage, had documented their belongings with a home inventory app (something like [Encircle](https://www.amazon.com/s?k=home+inventory+app) or even just a methodical video walkthrough stored offsite works well) → 2022 ice storm caused roof collapse, total loss declared. Settlement covered full replacement at $127,000 because they had replacement cost and solid documentation. Compare that to what ACV would have paid on a 12-year-old double-wide: probably $58,000 to $65,000.
+**A total-loss claim after an ice storm** → For example, suppose an ice storm collapses the roof and the home is declared a total loss. Replacement cost coverage would generally pay more than actual cash value, which subtracts depreciation. A home inventory would help document belongings, whether made with an app (something like [Encircle](https://www.amazon.com/s?k=home+inventory+app)) or as a methodical video walkthrough stored offsite.
 
 ## Park Placement vs. Owned Land
 

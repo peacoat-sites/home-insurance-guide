@@ -76,7 +76,7 @@ If you're uncertain about your SCRA rights, the DoD's Office of Legal Policy mai
 | Dwelling coverage | Replacement cost value (RCV) | Actual cash value (ACV) | ACV deducts depreciation; RCV rebuilds at today's costs |
 | Personal property | Replacement cost or scheduled items | ACV only | Household goods depreciate fast; ACV pays pennies on a 5-year-old TV |
 | Vacancy provision | Endorsement extending vacancy to 60-180 days | Standard 30-day vacancy clause | Deployments and unaccompanied tours last longer than 30 days |
-| Loss of use / Additional living expense | At least 20% of dwelling value | Less than 10% | PCS disruptions can extend temporary housing situations |
+| Loss of use / Additional living expense | Enough limit to cover temporary housing for a long move | Limit too low to cover an extended temporary stay | PCS disruptions can extend temporary housing situations |
 | Liability | $300,000 minimum; umbrella available | $100,000 | High-traffic households, frequent moves create exposure |
 | Flood coverage | Separate NFIP policy or private flood | Assuming HO-3 covers it | No standard homeowners policy covers flood |
 | Personal property in storage | Confirm off-premises % applies to storage | Blanket exclusion for storage units | PCS moves often require extended storage |

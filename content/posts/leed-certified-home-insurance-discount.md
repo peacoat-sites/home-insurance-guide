@@ -51,7 +51,6 @@ The certification levels matter a lot here:
 
 No published, authoritative schedule of LEED discounts exists. Individual carriers set their own schedules, and some don't publish them at all. Higher certification levels generally earn more favorable treatment, but ask each carrier for its actual figures.
 
-
 ## The Part Nobody Tells You About Replacement Cost
 
 This is where homeowners often get surprised, and not pleasantly. A LEED Platinum home in suburban Denver with $400,000 in [dwelling coverage](/home-insurance-dwelling-coverage/) might actually need $520,000 or more in replacement cost coverage to rebuild to equivalent LEED standards. Why? Because green materials cost more. FSC-certified lumber, low-VOC finishes, triple-pane windows, heat-recovery ventilation systems: none of this is Home Depot standard-aisle pricing.
@@ -59,10 +58,6 @@ This is where homeowners often get surprised, and not pleasantly. A LEED Platinu
 The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) has flagged green reconstruction cost as an emerging coverage gap, specifically because replacement cost calculators built into most policies use conventional material pricing as their benchmark. If your home burns down and you have standard replacement cost coverage, your payout may not cover what it costs to rebuild to your original LEED spec.
 
 The practical step: ask your insurer explicitly whether they offer "green rebuild" endorsements. Some do. These riders extend coverage to account for green-material cost premiums, sometimes up to 25% above standard replacement cost. They add maybe $80-$150 per year to your premium. Worth it.
-
-**A worked example:**
-
-Home in Austin, Texas. LEED Gold certification. $480,000 replacement cost coverage at standard rates. After a kitchen fire, rebuild estimate comes in at $612,000 because the original reclaimed-wood cabinetry, low-VOC finishes, and Energy Star-certified HVAC have to be replaced in-kind. Without a green rebuild endorsement, the homeowner is out $132,000 out of pocket. With the endorsement (which cost her $112 extra per year), she's covered to $600,000. That's a decision worth spending twenty minutes on the phone about.
 
 ## How a Home Gets LEED Certified
 
@@ -84,9 +79,7 @@ Here's what you need to do, step by step:
 
 **5. Shop at least three carriers.** Green discount programs vary wildly. One carrier might offer 8%; another might offer 22% for the same certification level. The [III's consumer resources](https://www.iii.org/) list insurers with specialty green programs, which is a decent starting point.
 
-**Another worked example:**
-
-Hypothetical example: a homeowner in Portland, Oregon has a LEED Silver home, and the current insurer offers no discount. After gathering USGBC documentation, the homeowner shops two other carriers. One offers a discount of 11%, which would save about $290 a year on a $2,640 premium. The other offers a larger discount plus a green rebuild endorsement. The numbers are illustrative only, but the lesson is that comparing carriers with documentation in hand can pay off for about an hour or two of effort.
+For example, suppose a homeowner in Portland, Oregon has a LEED Silver home, and the current insurer offers no discount. After gathering USGBC documentation, the homeowner shops two other carriers. One offers a discount of 11%, which would save about $290 a year on a $2,640 premium. The other offers a larger discount plus a green rebuild endorsement. The numbers are illustrative only, but the lesson is that comparing carriers with documentation in hand can pay off for about an hour or two of effort.
 
 ## What Insurers Won't Advertise
 

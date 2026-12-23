@@ -40,7 +40,7 @@ Loss ratio sits at the center of how insurers think about whether a line of busi
 
 What counts as "healthy" depends on who you ask, but industry targets for homeowner lines typically hover around 60-65% in non-catastrophe years. That left room to cover operating costs, agent commissions, and still book a profit. The Insurance Information Institute (III) has published data showing that homeowner loss ratios have been climbing since the early 2020s, driven by inflation in building materials, a surge in severe weather events, and litigation trends in certain states. As of 2026, the picture hasn't improved much.
 
-What does a high loss ratio mean for you specifically? When a carrier's book of business in, say, coastal Georgia runs a 95% loss ratio for two consecutive years, they have three options: raise rates, tighten underwriting (meaning they decline more applicants or add exclusions), or exit the market. We've watched all three play out in real time in [Florida](/home-insurance-in-florida/), Louisiana, and parts of California over the past few years. This isn't abstract. People got non-renewal letters.
+What does a high loss ratio mean for you specifically? When a carrier's book of business in, say, coastal Georgia runs a 95% loss ratio for two consecutive years, they have three options: raise rates, tighten underwriting (meaning they decline more applicants or add exclusions), or exit the market. All three have played out in [Florida](/home-insurance-in-florida/), Louisiana, and parts of California over the past few years. This isn't abstract. People got non-renewal letters.
 
 ## The Range That Should Make You Ask Questions
 
@@ -63,7 +63,7 @@ This is the part that frustrates people most, even once they understand the mech
 
 Your individual risk is only part of what determines your rate. Insurers pool risk by geography, property type, and coverage tier. If your carrier is getting crushed by wildfire claims in one region or hail claims in another, they may spread that cost across the entire portfolio. You can be a 15-year customer with zero claims and still see a 19% rate increase because your carrier's statewide homeowner loss ratio crossed 80%.
 
-Worked example: A homeowner in suburban Columbus, Ohio, no claims in 11 years, gets a renewal notice with a 17% premium increase in early 2025. She calls her agent expecting an explanation tied to her property. It wasn't. Her carrier had taken significant losses from a severe hail season across the Midwest, and the regional loss ratio for their homeowner book had climbed to 84%. Her "reward" for being a good customer was sharing the correction cost with everyone else in the pool.
+For example, suppose a homeowner with no claims gets a renewal notice with a 17% premium increase. The cause might have nothing to do with their property: if severe hail across the region pushed the carrier's homeowner loss ratio to 84%, the homeowner could end up sharing the correction cost with everyone else in the pool.
 
 This is legal. It's standard practice. It's also something most insurers won't explain unprompted.
 
@@ -73,7 +73,7 @@ Loss ratio often gets conflated with combined ratio, and that conflation matters
 
 Insurers can sustain a combined ratio above 100% for a while if their investment portfolio is performing well. That's one reason investment returns matter to your coverage stability in ways that seem counterintuitive. When interest rates were near zero through much of the 2010s, insurers had less cushion from investments, which put more pressure on underwriting profitability, which put more pressure on rates. Now that rates have normalized, the math shifted again, though building cost inflation has eaten much of that gain back.
 
-Worked example: Carrier X reports a 2025 combined ratio of 108%. Investment income brings their actual operating result to roughly breakeven. They don't exit the market, but they file for a 14% rate increase in three states. Policyholders in those states see the increase; almost none of them know the combined ratio was the trigger.
+For example, suppose a carrier has a combined ratio of 108% and investment income brings its operating result to roughly breakeven. It might stay in the market but file for a rate increase, and policyholders who see the higher premium may never know the combined ratio was the trigger.
 
 ## How to Use Loss Ratio Data Before You Buy
 

@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most homeowners think their house is fully covered the moment they sign the dotted line. A common scenario: a fire destroys the kitchen, and the homeowner discovers their dwelling coverage limit was set four years ago based on a rough online estimate, construction costs have jumped 40% since then, and there's now a $90,000 gap between what the insurer will pay and what it actually costs to rebuild. Dwelling coverage is the spine of your homeowner's policy, and most people don't truly understand how it works until something goes wrong.
+Many homeowners think their house is fully covered the moment they sign the dotted line. For example, suppose a fire destroys a home whose dwelling coverage limit was set years ago from a rough online estimate, and construction costs have risen since then. The homeowner could face a gap between what the insurer will pay and what it actually costs to rebuild. Dwelling coverage is the spine of your homeowner's policy, and many people don't truly understand how it works until something goes wrong.
 
 ## What Dwelling Coverage Actually Covers (And What It Doesn't)
 

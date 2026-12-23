@@ -46,7 +46,7 @@ Here's the critical thing most policyholders miss: FAIR plans typically cover th
 
 | Scenario | Property Value | Dwelling Coverage | Personal Property Loss | Additional Living Expenses | Total Uninsured Loss | DIC Policy Cost |
 | --- | --- | --- | --- | --- | --- | --- |
-| Without DIC | $620,000 | $600,000 | $85,000 | $44,800 (14 months × $3,200) | $129,800 | N/A |
+| Hypothetical: without DIC | $620,000 | $600,000 | $85,000 | $44,800 (14 months × $3,200) | $129,800 | N/A |
 | With DIC | $620,000 | $600,000 | Covered | Covered | ~$4,200 (deductibles only) | $1,100/year |
 
 This is where real financial harm happens.
@@ -55,13 +55,9 @@ A typical private homeowner's policy bundles dwelling coverage, personal propert
 
 A DIC policy is a supplemental product sold in the private market that fills the gaps a FAIR plan leaves. It typically covers personal property, liability, theft, and sometimes water damage (which many FAIR plans exclude). The combination of FAIR plan plus DIC is often the right approach for most people stuck in the residual market, but plenty of agents don't explain this clearly, and plenty of homeowners end up paying for just the FAIR plan, assuming they're covered.
 
-A couple of concrete scenarios illustrate the stakes:
+For example, suppose a wildfire destroys a home insured only through a FAIR plan, and the owner loses $85,000 in belongings and pays $3,200 a month for temporary housing during a 14-month rebuild. Without coverage for those costs, the owner would be $129,800 short ($85,000 plus $44,800), not counting any dwelling shortfall. A DIC policy could cover much of that, subject to its limits, deductibles and exclusions.
 
-Homeowner in a California wildfire zone, home valued at $620,000, gets placed in the California FAIR Plan with $600,000 in dwelling coverage. No DIC policy. Wildfire destroys the home. Dwelling coverage pays out. Personal belongings worth roughly $85,000 are uncompensated. No additional living expense coverage means $3,200 a month in temporary housing comes entirely out of pocket for 14 months of rebuilding. Total uninsured loss: over $130,000.
-
-Same situation, but the agent walked them through a DIC policy at an additional $1,100 per year. DIC covers personal property and additional living expenses. Same fire. Total out-of-pocket: approximately $4,200 (deductibles and minor uncovered items). That $1,100 annual premium made an enormous difference.
-
-A Florida coastal homeowner insured through Citizens Property Insurance assumed their policy covered flooding because "it's flood-prone around here." It didn't. Citizens doesn't cover flood. That requires a separate NFIP or private flood policy. When Tropical Storm Debby pushed water into the first floor in 2024, the Citizens claim was denied for flood damage entirely. This is a mistake that adjusters and consumer advocates report seeing repeatedly.
+Flood is another gap to watch. Citizens Property Insurance, Florida's insurer of last resort, doesn't cover flood damage, even for homes in flood-prone coastal areas. That requires a separate NFIP or private flood policy.
 
 ## How to Know If You're Actually Stuck with a FAIR Plan
 

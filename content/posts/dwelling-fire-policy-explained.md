@@ -94,17 +94,17 @@ The **fair rental value** provision, when it is included, typically covers lost 
 
 According to the [Insurance Information Institute](https://www.iii.org/), fire and lightning together account for roughly 23% of homeowner and dwelling insurance losses by dollar value, despite representing a smaller fraction of total claims by count. Water damage and freezing claims are more frequent but tend to be smaller individually. This matters when you're choosing a form, because if your rental is in a cold climate with older plumbing, a DP-1 that doesn't cover burst pipes is a real gamble.
 
-The National Fire Protection Association (NFPA) reported that one- and two-family dwellings account for the majority of residential structure fire losses in the U.S. annually. And the ISO (Insurance Services Office) dwelling program data consistently shows that landlord properties have higher average claim severity than owner-occupied homes, partly because unoccupied or tenant-occupied homes sometimes go longer before damage is discovered.
+The National Fire Protection Association (NFPA) reported that one- and two-family dwellings account for the majority of residential structure fire losses in the U.S. annually. Landlord properties can also face costlier claims than owner-occupied homes, partly because unoccupied or tenant-occupied homes sometimes go longer before damage is discovered.
 
 That fire figure ($84,200 average) is why ACV vs. RCV matters so much. On an $84,000 claim, a 30% depreciation haircut is $25,200 you're absorbing yourself.
 
-## Three Real-World Scenarios
+## Three Hypothetical Scenarios
 
-**Scenario 1:** Landlord in Memphis, Tennessee owns a 1978 single-family rental and buys a DP-1 primarily to keep premiums low. Tenant reports a kitchen fire. The 12-year-old cabinets and 8-year-old flooring are badly damaged. Claim is covered under fire peril, but ACV settlement applies. Depreciation calculated at $19,400. Landlord receives $31,600 instead of the $51,000 replacement cost. Has to finance the remaining renovation. → Lesson: ACV on an older property is a hidden cost that compounds.
+**Scenario 1:** For example, suppose a landlord insures an older rental with a DP-1 to keep premiums low, and a kitchen fire damages the cabinets and flooring. If replacement would cost $51,000 and depreciation comes to $19,400, an ACV settlement would pay $31,600 before any deductible, leaving the landlord to fund the rest. → Lesson: ACV on an older property can be a large hidden cost.
 
-**Scenario 2:** Landlord in Minneapolis buys a DP-2 with RCV on the dwelling and adds the fair rental value endorsement. Polar vortex hits, pipes burst in an unheated basement. Claim filed under sudden and accidental discharge peril (which DP-2 covers). Adjuster confirms loss is covered. Dwelling uninhabitable for 6 weeks, rental income of $1,400/month covered during repair period. Total payout: $23,700 for repairs plus $2,100 in lost rent. → Lesson: The endorsements you add in November feel expensive until February.
+**Scenario 2:** Suppose a landlord in a cold climate has a DP-2 with RCV on the dwelling and fair rental value coverage, and pipes in an unheated basement burst during a deep freeze. If the claim is covered under the sudden and accidental discharge peril, the policy could pay for repairs, and the rental value coverage could replace lost rent while the home is uninhabitable. → Lesson: Check these coverages before winter arrives.
 
-**Scenario 3:** Landlord owns a vacant home under renovation in Phoenix, AZ. Bought a DP-3 but didn't notify the carrier the property had been unoccupied more than 60 days. Vandalism occurs. Carrier invokes vacancy clause. Claim denied for vandalism, though fire would still have been covered under the base form. → Lesson: Vacant home endorsements exist, cost roughly $150–$400 extra annually, and are worth every dollar if the home might sit empty.
+**Scenario 3:** Suppose a landlord has a DP-3 on a home under renovation that has sat unoccupied for more than 60 days without the carrier being told, and vandals strike. If the policy's vacancy clause applies, the carrier could deny the vandalism claim, even though fire might still be covered under the base form. → Lesson: Vacant home endorsements exist, cost roughly $150–$400 extra annually, and are worth considering if the home might sit empty.
 
 ## How to Actually Read Your Declarations Page
 

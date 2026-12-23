@@ -36,7 +36,7 @@ What actually happens when art is insured the regular way is covered first, foll
 
 Open your homeowner's policy right now. Find the section on "special limits of liability" or "sublimits." Scroll until you hit artwork or paintings or collectibles. Most standard policies cap fine art at somewhere between $1,500 and $2,500, total. Not per piece. Total.
 
- The most instructive cases are not the ones denied outright. They are the approved ones where someone had a $15,000 painting and the policy paid out $2,000 because that was the limit. The homeowner thought they were covered. They were covered the way a band-aid covers a gunshot wound.
+For example, suppose you own a $15,000 painting and your policy limits fine art to $2,000. Even if your claim is approved, the payout for that painting would be no more than $2,000. You might think you're covered, but only the way a band-aid covers a gunshot wound.
 
 Here's what else lives in that fine print: most standard homeowners policies exclude coverage for paintings, sculptures, and prints unless they're explicitly listed and scheduled on your policy. And even then, there are carve-outs. Damage from changes in temperature or humidity? That's usually not covered. Fading from light exposure? Depends on the peril, but often excluded. Damage during restoration or repair? Depends.
 
@@ -58,7 +58,7 @@ Here's what that actually looks like: You own a $12,000 contemporary painting. Y
 
 The advantage here is clarity. No ambiguity about limits. No dispute about valuation if something happens. The insurer already knows what the painting is worth because you told them upfront.
 
-A scenario that shows the difference: Mary has two paintings in her home, one worth $5,000 and one worth $18,000. She didn't schedule either one. Both suffer water damage in a basement flood. The standard policy caps her fine art loss at $2,000 total. She gets a check for $2,000 and a lesson in reading her policy. Had she scheduled both pieces, she would've received $5,000 + $18,000 minus her deductible. That's a $21,000 difference.
+For example, suppose you have two unscheduled paintings, one worth $5,000 and one worth $18,000, and your policy caps fine art at $2,000 total. If a covered loss destroys both, the most you could collect for them is $2,000. If both had been scheduled at those values, the coverage would be $5,000 + $18,000, or $23,000, a $21,000 difference before any deductible.
 
 Most insurers will add scheduled fine art to your existing homeowners policy if the total value is below a certain threshold, usually $25,000 to $50,000 depending on the company. Once you cross that line, they'll typically push you toward a standalone fine art policy, which actually offers better coverage anyway.
 
@@ -102,8 +102,6 @@ If you loan a painting to a museum or gallery for an exhibition, some standalone
 
 Storage is where things get weird. If you have art in a climate-controlled storage unit, your homeowners policy doesn't cover it. A standalone fine art policy might, depending on the terms and the storage facility. The insurer will want to know that the facility has proper climate control, security, and insurance. Not every storage place will qualify. You can't just shove a $30,000 painting into Public Storage and expect coverage.
 
-For example, someone who inherits a collection of prints and temporarily stores them in a climate-controlled but modestly secured storage facility may find there is no coverage. Coverage is typically unavailable under those conditions. Moving the collection to a dedicated fine art storage facility made coverage available. The difference was the security system and climate monitoring. The storage facility had to demonstrate its process to the insurer. Worth the extra cost, because now the art was actually protected.
-
 ## What Actually Gets Excluded
 
 Specifics matter here because this is where claims get denied.
@@ -118,7 +116,7 @@ Restoration and conservation work is a trap. If a painting is damaged and you ha
 
 Damage from your own display is usually excluded. You hang a painting over a radiator and the heat damages it? Not covered. You place a sculpture in direct sunlight and the UV fading is gradual but permanent? Not covered. You're expected to use reasonable care in how you display and maintain the art.
 
-## How to Make This Work: A Real Walkthrough
+## How to Make This Work: A Walkthrough
 
 Start with an inventory. Photograph each piece. Write down the artist's name, the medium (oil, acrylic, sculpture, print), the dimensions, and where you bought it or how much you paid. If you don't have receipts or purchase history, that's okay for now. You're gathering information.
 
@@ -127,8 +125,6 @@ Get appraisals for anything over $3,000. Anything under that can often stay on y
 Once you have appraisals, call your current homeowners insurance agent. Tell them you have fine art and ask two things: "Can you schedule these pieces on my current policy?" and "At what total value would you recommend a standalone fine art policy instead?" Get the answer in writing or in an email so you have it for reference.
 
 If they can schedule the pieces at a reasonable cost, do it. If they recommend a standalone policy, get quotes from at least two carriers. Compare the premiums, deductibles, coverage limits, and what's actually excluded.
-
-Here is how this worked in practice. Marcus had an art collection worth about $47,000, mostly paintings and a few sculptures. He called his homeowners insurer and asked about scheduling. They could do it, but the annual premium was $580, and the deductibles were $2,500 per claim. He got a quote from a standalone fine art carrier. Premium was $520 per year, $250 deductibles, and the coverage was broader (environmental damage included). He switched. Saved $60 a year, lowered his deductible, and actually got better protection. That's the outcome to aim for.
 
 ## Sources
 

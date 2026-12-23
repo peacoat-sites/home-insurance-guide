@@ -59,7 +59,7 @@ A standard HO-3 policy, which is what most homeowners carry, covers your home's 
 
 This is where things get real. Standard HO-3 policies have named exclusions, and some of them are enormous. Knowing them before you close beats discovering them during a claim.
 
-**Flood:** Not covered. Full stop. Homeowner's insurance does not cover flood damage from rising water, storm surge, or overland flooding, regardless of your insurer. Your lender will require a separate flood policy if you're in a FEMA-designated flood zone. If you're not in a mapped flood zone, many buyers skip it. Don't. Research your property's flood history and consider the National Flood Insurance Program or a private flood policy anyway. Roughly 20% of flood claims come from properties outside high-risk zones.
+**Flood:** Not covered. Full stop. Homeowner's insurance does not cover flood damage from rising water, storm surge, or overland flooding, regardless of your insurer. Your lender will require a separate flood policy if you're in a FEMA-designated flood zone. If you're not in a mapped flood zone, many buyers skip it. Don't. Research your property's flood history and consider the National Flood Insurance Program or a private flood policy anyway. Flood damage can also occur outside mapped high-risk zones, so the policy is worth considering even then.
 
 **Earthquake:** Also excluded from standard policies. If you're in a seismically active region, buy a separate earthquake endorsement or standalone policy.
 

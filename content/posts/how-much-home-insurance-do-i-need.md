@@ -98,7 +98,7 @@ Two critical details:
 
 Standard home insurance doesn't cover floods. Doesn't cover earthquakes. Both need separate policies. Neither is optional if you face those risks.
 
-Flood insurance comes through private carriers and the National Flood Insurance Program (NFIP). If you're in a FEMA flood zone, your lender mandates it. If you're not, you might still need it: roughly 20% of flood claims happen outside high-risk zones. Even one inch of water can cause costly damage.
+Flood insurance comes through private carriers and the National Flood Insurance Program (NFIP). If you're in a FEMA flood zone, your lender mandates it. If you're not, you might still need it, since many flood claims happen outside high-risk zones. Even one inch of water can cause costly damage.
 
 Earthquakes need their own endorsement or separate policy in most states. California, the Pacific Northwest, or anywhere near the New Madrid fault zone, this is real risk management, not optional.
 

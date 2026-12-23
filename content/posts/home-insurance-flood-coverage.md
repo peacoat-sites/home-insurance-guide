@@ -40,7 +40,7 @@ The key test is where the water comes from:
 
 Flood damage is concentrated and catastrophic, which is why insurers historically could not price it sustainably and why the NFIP was created in 1968.
 
-Flood coverage is also not limited to high-risk zones. About 40% of NFIP flood claims come from properties outside high-risk flood zones. A homeowners insurer should still be called after any water damage, because some portions of a claim may fall under a covered peril and the adjuster has to evaluate it.
+Flood coverage is also not limited to high-risk zones. Many flood claims come from properties outside high-risk flood zones. A homeowners insurer should still be called after any water damage, because some portions of a claim may fall under a covered peril and the adjuster has to evaluate it.
 
 ## Why Standard Homeowners Insurance Doesn't Cover Floods
 
@@ -94,7 +94,7 @@ The [Insurance Information Institute (III)](https://www.iii.org/) notes that pri
 
 FEMA designates flood zones on maps called Flood Insurance Rate Maps (FIRMs). If you're in a high-risk zone (labeled Zone AE, VE, or similar), and you have a federally backed mortgage, flood insurance isn't optional. Your lender requires it.
 
-But here's what catches most people off guard: about 40% of NFIP flood claims come from properties outside high-risk flood zones. Low-to-moderate risk areas still flood. Heavy rainfall, overwhelmed storm drains, and flash flooding don't respect zone boundaries.
+But here's what catches most people off guard: many NFIP flood claims come from properties outside high-risk flood zones. Low-to-moderate risk areas still flood. Heavy rainfall, overwhelmed storm drains, and flash flooding don't respect zone boundaries.
 
 Several scenarios increase your flood risk even if you're not in a designated floodplain:
 

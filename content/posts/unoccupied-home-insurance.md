@@ -48,7 +48,7 @@ Your policy's definition of "vacant" may not match the dictionary's. Some polici
 
 The 30-to-60-day vacancy window isn't random. It reflects underwriter judgment about when a property's risk profile meaningfully shifts. After that window closes, most standard policies either void coverage entirely or reduce it to a named-perils shell that covers almost nothing useful.
 
-According to data tracked by the National Association of Insurance Commissioners (NAIC), vacancy-related claim denials are one of the more common sources of homeowner disputes. The [NAIC's consumer resources](https://www.naic.org/state_web_map.htm) by state can show you your state's complaint ratios by insurer, which is useful if you're shopping around.
+Vacancy-related claim denials can lead to disputes between homeowners and insurers. The [NAIC's consumer resources](https://www.naic.org/state_web_map.htm) by state can show you your state's complaint ratios by insurer, which is useful if you're shopping around.
 
 The specific exclusions that kick in fastest are usually:
 
@@ -95,7 +95,7 @@ Here is the process to follow, step by step, because the shopping experience for
 
 **Step 5: Document the property's condition.** Take a timestamped video walkthrough before you leave. If you file a claim later, the insurer will want to know what pre-existed. This step is critical: pre-existing damage arguments have killed legitimate payouts in disputed claims. A [home inventory app](https://www.amazon.com/s?k=home+inventory+app&tag=contentportfo-20) won't help with the structure itself, but a document safe with printed timestamped photos will. *(The site may earn a commission from linked products.)*
 
-For example, a homeowner who lists a property for sale in January and cannot close until August faces a significant vacancy gap. If that homeowner contacts their carrier in February after five weeks of vacancy, they may be able to add a vacancy endorsement. A vacancy endorsement in a scenario like this might cost around $380 for six months. If a water heater then fails, the claim would be covered under that endorsement. A claim in that range could pay out approximately $8,700. The endorsement fee would be well worth it. More importantly, asking the right question before the gap opens, not after, is what makes the difference.
+For example, suppose you list your home for sale in January, move out, and don't expect to close until August. You would want to ask your carrier about a vacancy endorsement before the policy's vacancy window runs out, and confirm in writing what it would cover, such as damage from a failed water heater. Asking before the gap opens, not after, is what makes the difference.
 
 ## Reducing Your Risk (And Your Premium)
 
@@ -106,8 +106,6 @@ The factors that consistently lower premiums: regular property inspections (many
 Carriers review inspection checklists submitted by policyholders trying to qualify for lower rates. The ones that work are not elaborate. Dated photos of the main shutoffs, the electrical panel, and the entry doors are typically sufficient. A signed log showing someone physically walked the property every 30 days rounds out the documentation. That kind of documentation can shift a carrier's risk calculation meaningfully.
 
 Premium discounts for security measures vary by carrier. Some offer 5% for a monitored alarm; others don't. Ask each carrier specifically what credits they offer and what documentation they need. Don't assume.
-
-For example, consider a renovation project that runs four months over schedule. If the contractor pauses work for six weeks while waiting on materials, the insurer may treat that pause as a vacancy trigger. The insurer considered that pause a vacancy trigger. The homeowner hadn't hired anyone to do regular inspections. When a burst pipe caused $19,000 in damage, the carrier partially denied the claim, paying $11,200 based on a shared-fault argument around the inspection gap. A $150 monthly property management check-in would have cost $900 over six months and almost certainly would have caught the problem and preserved the full claim.
 
 ## Sources
 

@@ -44,13 +44,7 @@ Your insurance agent issues the binder, usually within a few hours of you comple
 
 The timeline that trips people up: don't wait until two days before closing to shop for [homeowners insurance](/mortgage-lender-insurance-requirements/). If the underwriter needs to inspect the property, order a CLUE report, or review a loss history, that process takes time. A property with a prior claim, an older roof, or a wood-burning stove can take a week or more to bind.
 
-My standing recommendation: start shopping 3 to 4 weeks before your closing date. That gives you room to get declined somewhere, find a better carrier, and still hit your deadline without begging.
-
-A concrete scenario that plays out more often than it should:
-
-Buyer in Phoenix, closing set for a Friday → Contacts first insurer on Wednesday afternoon → Carrier requires a wind inspection due to a prior hail claim on the property → Inspection can't be scheduled until the following week → Closing delayed five days → Buyer pays an extra $650 in rate lock extension fees.
-
-Starting 10 days earlier would have cost nothing. Starting too late cost $650 and a lot of stress.
+A good rule of thumb is to start shopping 3 to 4 weeks before your closing date. That gives you room to get declined somewhere, find a better carrier, and still hit your deadline without begging.
 
 ## The Binder's Expiration Problem
 

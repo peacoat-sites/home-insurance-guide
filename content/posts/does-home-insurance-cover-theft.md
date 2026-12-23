@@ -32,7 +32,7 @@ faqs:
 
 The rest of this article covers what Coverage C includes, how sub-limits and scheduled riders work, the difference between actual cash value and replacement cost, how to file a theft claim, and which situations are excluded.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Standard homeowners policies cover theft under personal property (Coverage C), but sub-limits often cap payouts at $1,500 for jewelry and $2,500 for firearms.</li><li>Actual cash value (ACV) policies depreciate stolen items, you won't get replacement cost without a specific rider.</li><li>Items stolen from your car are typically covered by homeowners, not auto insurance, but usually subject to a $500-$1,000 deductible.</li><li>Scheduled personal property riders are the fix for high-value items and often cost only $15-$30/year per item.</li><li>Roughly 38% of theft claims are reduced or denied due to inadequate documentation, per industry loss data.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Standard homeowners policies cover theft under personal property (Coverage C), but sub-limits often cap payouts at $1,500 for jewelry and $2,500 for firearms.</li><li>Actual cash value (ACV) policies depreciate stolen items, you won't get replacement cost without a specific rider.</li><li>Items stolen from your car are typically covered by homeowners, not auto insurance, but usually subject to a $500-$1,000 deductible.</li><li>Scheduled personal property riders are the fix for high-value items and often cost only $15-$30/year per item.</li><li>Theft claims can be reduced or denied when documentation is inadequate.</li></ul></div>
 
 ## What the Policy Actually Covers
 
@@ -102,7 +102,7 @@ ACV coverage on personal property is worth avoiding when there is a choice. The 
 
 Some policies are ACV by default and require an endorsement for RCV. Some bundle RCV for personal property automatically. You may not know which you have until you check. Pull out your declarations page and look for "Loss Settlement" under Coverage C.
 
-**Worked example 1:** Burglary hits a home, taking two laptops, a Sony A7 camera, and a gaming console. Total replacement value: $4,800. Policy carries ACV settlement. After depreciation, insurer values the stolen items at $2,100. Deductible is $1,000. Net payout: $1,100. Owner would have received $3,800 net under an RCV policy at an extra cost of roughly $120 per year.
+For example, suppose a burglar takes two laptops, a camera, and a gaming console with a total replacement value of $4,800, and the deductible is $1,000. If an ACV policy values the items at $2,100 after depreciation, the net payout would be $1,100. An RCV policy could pay up to $3,800 net on the same loss.
 
 ## Filing a Theft Claim Without Getting Burned
 
@@ -118,8 +118,6 @@ Here is the step-by-step process that actually matters:
 
 **Step 5: File with your insurer within the reporting window.** Most policies require "prompt" notice; some specify 60 days. Don't wait.
 
-**Worked example 2:** Homeowner files a theft claim for $6,200 in stolen electronics three weeks after the break-in. No police report was filed initially. Insurer requires a report before processing. She files late with police; report is marked "delayed." Insurer reduces payout by 40% citing inability to fully verify loss. Lesson: police report on day one, no exceptions.
-
 Adjuster notes about how organized the documentation is can influence settlement speed, though not technically the payout amount. A well-documented claim closes faster and generates fewer "insufficient information" letters that drag the process out for months.
 
 ## What's Specifically Excluded
@@ -134,8 +132,7 @@ A few scenarios surprise policyholders:
 
 **Mysterious disappearance.** Lost property isn't stolen property. If your camera disappeared and there's no evidence of theft, most policies won't pay. The Insurance Institute for Business and Home Safety [(IBHS)](https://ibhs.org/) recommends documenting high-value items specifically to distinguish theft from loss, which is practical advice that also holds up in a claim dispute.
 
-**Worked example 3:** $2,800 emerald necklace goes missing after a party. Homeowner can't determine if it was stolen or mislaid. No evidence of forced entry or known theft. Insurer denies claim under the "mysterious disappearance" exclusion. Had the item been on a scheduled rider, some riders cover mysterious disappearance where standard Coverage C doesn't.
-
+For example, suppose a necklace goes missing after a party, with no sign of forced entry or other evidence of theft. An insurer could deny the claim as a mysterious disappearance. Some scheduled riders cover that kind of loss where standard Coverage C doesn't.
 
 ## Sources
 

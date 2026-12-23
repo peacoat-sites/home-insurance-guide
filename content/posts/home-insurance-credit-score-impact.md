@@ -78,7 +78,7 @@ Some states also require insurers to re-run scores periodically, so credit impro
 
 There is no universal number, because it varies widely by insurer, state, property, and scoring model. But the spread is real.
 
-Industry data consistently show the gap between lowest and highest credit tiers running from 20% to over 100% of the base rate. On a $1,500 annual premium, that's $300 to more than $1,500 extra just for having poor credit instead of excellent credit. Same house. Same coverage. Some studies found even wider swings.
+The gap between the lowest and highest credit tiers can be large, and two households with the same house and the same coverage may pay noticeably different premiums based on credit alone.
 
 A single at-fault accident bumps premiums by 20-40%. Credit can move that needle as much as multiple claims would. Most people don't know this.
 

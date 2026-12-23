@@ -27,7 +27,7 @@ author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-22T16:00:00Z
 ---
-Most homeowners walk around convinced that if their house burns down, insurance will rebuild it. That assumption has wiped out entire families. It happens repeatedly: a home insured for $350,000, appraised two years prior. Wildfire tears through. Suddenly every contractor within 50 miles is booked, lumber prices spike 40%, and your $350,000 policy covers maybe $290,000 worth of today's construction costs. The gap? Your pocket. Extended replacement cost coverage was designed specifically to close that gap, and yet most people buying homeowners insurance have no idea it exists, let alone how it works.
+Many homeowners assume that if their house burns down, insurance will rebuild it. That assumption can be costly. For example, suppose a home is insured for $350,000, but after a wildfire, contractors are booked, material prices jump, and rebuilding would cost $410,000. The $60,000 gap would come out of the owner's pocket. Extended replacement cost coverage is designed to help close that kind of gap, yet many people buying homeowners insurance don't know it exists, let alone how it works.
 
 ## What Extended Replacement Cost Actually Means
 

@@ -89,7 +89,7 @@ What's typically **not** covered: flooding from external water sources, earthqua
 
 Three of the most common and expensive causes of home damage aren't in your standard policy.
 
-**Flood insurance** has to be bought separately, usually through the National Flood Insurance Program (NFIP) or a private insurer. In insurance language, "flood" means water that comes from outside your home and inundates the structure. Heavy rain overwhelming storm drains. Storm surge. Rivers overflowing. You might think you don't need it if you're not in a designated flood zone. But roughly 25% of NFIP claims come from outside high-risk zones. A few inches of water causes tens of thousands in damage.
+**Flood insurance** has to be bought separately, usually through the National Flood Insurance Program (NFIP) or a private insurer. In insurance language, "flood" means water that comes from outside your home and inundates the structure. Heavy rain overwhelming storm drains. Storm surge. Rivers overflowing. You might think you don't need it if you're not in a designated flood zone. But many flood claims come from outside high-risk zones. A few inches of water causes tens of thousands in damage.
 
 **Earthquake insurance** is a separate policy or endorsement. California treats it so seriously the California Earthquake Authority exists as a public option. But earthquakes happen in places people don't expect, including the New Madrid Seismic Zone running through the central US, and most homeowners there have no earthquake coverage.
 

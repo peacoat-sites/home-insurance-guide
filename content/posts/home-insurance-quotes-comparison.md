@@ -67,7 +67,7 @@ Look at these core components side by side before you can meaningfully compare a
 
 ## Step-by-Step: How to Actually Compare Quotes the Right Way
 
-Most people skip most of these steps. Do all of them and you'll beat 90 percent of buyers.
+Most people skip most of these steps. Do all of them and you'll be ahead of most buyers.
 
 **Step 1: Build your home inventory first.** Before requesting a single quote, document what you own. An app like Encircle or NAIC's resources walks you through this. You need it to set an accurate personal property limit. Without it you're guessing. Home inventory apps live on the App Store or Google Play; a [document safe](https://www.amazon.com/s?k=document+safe+fireproof) stores physical copies as backup. This site may earn a commission on purchases.
 

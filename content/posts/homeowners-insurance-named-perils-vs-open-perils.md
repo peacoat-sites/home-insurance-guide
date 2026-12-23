@@ -64,21 +64,17 @@ The HO-5 policy, which is less commonly offered and not available in every state
 
 Premiums vary enormously by location, home age, claims history, and carrier, so treat these as directional comparisons, not quotes. Your state insurance department (you can find yours via [the NAIC's state map](https://www.naic.org/state_web_map.htm)) can tell you which policy forms carriers are authorized to offer in your state.
 
-## Three Claims That Illustrate the Difference
+## Three Hypothetical Scenarios That Illustrate the Difference
 
 This is where the rubber meets the road.
 
 **Scenario 1:** Suppose a homeowner in Ohio has an HO-3. A burst pipe in January floods her finished basement, ruining flooring, a sectional sofa, and roughly $6,000 in holiday decorations stored in bins. The burst pipe is a sudden accidental discharge, so the structural damage (subfloor, walls, drywall) is covered under open perils. The sofa? Her policy's named perils list includes "accidental discharge of water from a plumbing system," so she's fine there too. But the decorations in those bins were in a separate storage room she had designated as business storage. Her adjuster could flag it. She could end up with maybe 40% of what she expected after applying sublimits for business property.
 
-Scenario → She didn't know her HO-3 had a $2,500 sublimit on business property. She got $2,500 on $4,000 in stored inventory. A rider would have cost her about $80/year.
+Suppose her HO-3 also had a $2,500 sublimit on business property and the stored inventory was worth $4,000. The most she could collect for that inventory would be $2,500, so it pays to check this limit and ask about a rider.
 
 **Scenario 2:** Suppose a homeowner in Arizona has an HO-2. A monsoon storm kicks a 40-pound palm frond through his kitchen window. Windstorm is on the named perils list, so he's covered for the window and interior damage. Total claim: $3,847, paid out. But a week later he notices the stucco on the north wall has cracked in a pattern consistent with the storm's pressure differential. His adjuster says there's no way to prove the storm caused it versus pre-existing settling. Claim denied on that portion. Under an open-perils policy, the burden would have been on the insurer to prove the storm didn't cause it. That distinction is worth knowing.
 
-Scenario → Named perils, homeowner had to prove causation → $1,200 in stucco repair denied. Under HO-3, likely covered.
-
-**Scenario 3:** A homeowner upgrades to HO-5 specifically because she runs an indoor photography studio and has expensive equipment at home. Eighteen months later, she knocks a $3,200 lens off a shelf herself. Under her previous HO-3, that's not covered under any named peril. Accidental breakage by the homeowner isn't on the list. Under her HO-5 with open perils on personal property, it's covered because there's no exclusion for it.
-
-Scenario → Upgrade cost her ~$190/year extra → Single claim recovered $3,200 after her $500 deductible.
+**Scenario 3:** For example, suppose a homeowner upgrades to HO-5 specifically because she runs an indoor photography studio and has expensive equipment at home. Later, she knocks a $3,200 lens off a shelf herself. Under her previous HO-3, that would not be covered because accidental breakage by the homeowner isn't on the named perils list. Under her HO-5 with open perils on personal property, it would be covered if no exclusion or limit applied to it.
 
 ## The Part Nobody Tells You About Filing
 

@@ -68,7 +68,6 @@ This table compares what each basic form covers. As of August 2026, these are th
 
 HO-3 is the form that covers your house's structure on an "open perils" basis, meaning everything is covered unless specifically excluded. That's the meaningful leap from HO-2 to HO-3, and it's why HO-3 dominates the market. The [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/) reports that HO-3 policies account for the substantial majority of homeowner policies in force today in the U.S.
 
-
 ## Why HO-1 Still Exists at All
 
 This is where it gets interesting. The HO-1 wasn't killed off because it stopped working legally. It persists because there are situations where it's the only product a carrier is willing to issue. Think vacant homes awaiting sale, deeply distressed properties in high-risk zip codes, or owners who've had multiple claims and can't qualify for standard underwriting. In those situations, an HO-1 from a surplus lines carrier (or a regional company still writing them) is often the only thing standing between a homeowner and zero coverage.
@@ -87,9 +86,9 @@ Here are three hypothetical worked examples. The figures are illustrations, not 
 
 Homeowner with HO-1 in Ohio, ice storm causes roof collapse from snow load → Peril not covered → $18,200 repair bill paid out of pocket.
 
-Homeowner upgrades from HO-1 to HO-2 mid-term for an added $22/month → Dishwasher supply line fails four months later → $11,400 water damage claim paid in full after $1,000 deductible.
+For example, suppose a dishwasher supply line fails and causes $11,400 in water damage. An HO-1 would typically pay nothing for that, while an HO-2, which names sudden water discharge as a covered peril, would generally pay the loss minus the deductible.
 
-Patricia in Mississippi accepts HO-1 for one year while working on claim history → Gets re-quoted by two standard carriers 14 months later → Moves back to HO-3 at $180/year more than the HO-1 cost. Net cost of the gap year: manageable, but only because nothing happened.
+For example, suppose a homeowner in Mississippi accepts an HO-1 for one year while working on claim history → Gets re-quoted by two standard carriers 14 months later → Could move back to an HO-3 at, say, $180/year more than the HO-1 cost. The gap year would be manageable, but only if nothing happened during it.
 
 ## Sources
 

@@ -85,7 +85,7 @@ As of July 2026, close to a third of U.S. households include someone who works f
 
 Business liability is a harder problem. If a client visits your home and slips on your porch, a standard homeowners liability clause may not cover it, because the injury occurred in the course of a business activity. Your state's insurance department website (findable through the NAIC's state map) can point you toward licensed agents who specialize in home-based business endorsements or separate business owner's policies.
 
-**Worked example 3:** For example, consider a freelance video editor in Austin who carries a standard HO-3. Three cameras, two monitors, a NAS drive setup, and professional lighting: total replacement value around $18,000. Policy would cover $2,500. An endorsement specifically for in-home business equipment was available from her carrier for about $340 a year. In many cases, homeowners only discover this option exists when speaking with a licensed agent at renewal. The endorsement was added retroactively during renewal.
+**Worked example 3:** For example, suppose a freelance video editor carries a standard HO-3 and owns cameras, monitors, a NAS drive setup, and professional lighting with a total replacement value of $18,000. If the policy capped business equipment at $2,500, the remaining $15,500 would not be covered. An endorsement for in-home business equipment could help close that gap, so it is worth asking a licensed agent about one before a loss happens.
 
 ## Sources
 

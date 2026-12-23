@@ -71,9 +71,9 @@ Here's a general picture of what's driving average premium increases across diff
 
 These are ranges drawn from industry reporting, not guarantees for any specific policy. Your insurer's math is their own.
 
-## Three Real Scenarios
+## Three Example Scenarios
 
-It helps to walk through what this actually looks like in practice, because the abstract gets slippery fast.
+It helps to walk through what this can look like in practice, because the abstract gets slippery fast.
 
 **Scenario 1:** For example, consider a homeowner in suburban Denver with no claims, solid credit, and a house built in 2004 whose premium jumps $280 in one year. The insurer's catastrophe model may have updated, reclassifying the county as elevated hail risk after several consecutive damaging hail years, while the dwelling coverage limit was also auto-adjusted upward to reflect reconstruction cost inflation. Both factors could combine to drive the increase, and shopping three competitors might reveal one offering equivalent coverage for $190 less.
 

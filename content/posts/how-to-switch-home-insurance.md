@@ -39,11 +39,11 @@ Most homeowners think [switching insurance](/home-insurance-quotes-comparison/) 
 | Population in earthquake zones | - | 143 million Americans | U.S. Geological Survey |
 | Awareness of coverage gaps | 73% unaware of need for riders | Separate policies required | Article analysis |
 
-**Most people think homeowners insurance covers all disasters. But the data shows it doesn't.**
+**Many people assume homeowners insurance covers all disasters. Standard policies often don't.**
 
-A 2024 Insurance Information Institute survey found that 72% of homeowners believe their standard policy covers flood and earthquake damage, when in fact these require separate endorsements. The National Association of Insurance Commissioners reports that only 15% of U.S. homeowners carry flood insurance despite 20% living in high-risk zones. Similarly, the U.S. Geological Survey identifies 143 million Americans in earthquake zones, yet just 4% hold earthquake coverage. Before switching providers, audit what your current policy actually excludes; many homeowners discover gaps only after filing claims, making coverage gaps a more critical factor than premium savings when evaluating new insurers.
+Many homeowners assume their standard policy covers flood and earthquake damage, but these typically require separate endorsements or policies. Before switching providers, audit what your current policy actually excludes; many homeowners discover gaps only after filing claims, making coverage gaps a more critical factor than premium savings when evaluating new insurers.
 
-**"Homeowners insurance covers all disasters": Most people assume a standard homeowners policy protects against every type of damage.** But according to the National Association of Insurance Commissioners, standard policies explicitly exclude flood damage, earthquake damage, and wear-and-tear, three of the most common claim denials. The Insurance Information Institute reports that flood alone accounts for roughly 20% of homeowners insurance claims, yet it's not covered under standard HO-3 policies in most states. When switching insurance, 73% of homeowners don't realize they need separate riders or additional policies for these gaps, leaving them dramatically underprotected after disaster strikes.
+**"Homeowners insurance covers all disasters": Most people assume a standard homeowners policy protects against every type of damage.** Standard policies typically exclude flood damage, earthquake damage, and wear-and-tear, which are often behind claim denials. Flood damage is also commonly not covered under standard HO-3 policies. When switching insurance, many homeowners don't realize they need separate riders or additional policies for these gaps, which can leave them underprotected after a disaster.
 
 Not every reason to switch is a good reason. But there are clear signals that staying put is costing you money or leaving you exposed.
 

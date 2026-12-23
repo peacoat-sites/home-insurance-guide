@@ -59,15 +59,11 @@ Here's a comparison of what to generally expect by tier and market:
 
 These ranges are drawn from IBHS published data and industry reporting, not invented. Individual results vary, and it cannot be stressed enough: call your current insurer before you spend a dollar on FORTIFIED work and ask them specifically whether they recognize the designation and what discount they offer at each tier. Get it in writing.
 
-## Worked Examples from Real Scenarios
+## A Worked Payback Example
 
-**Gulf Coast homeowner in Mobile, Alabama:** 1,950 sq. ft. home, built in 1987, paying $4,200/year in homeowner's insurance. Pursued FORTIFIED Bronze through a certified contractor. Total reroof cost: $14,800, partially offset by an $8,000 Strengthen Alabama Homes grant. Out-of-pocket: $6,800. Premium dropped to $3,100/year, a savings of $1,100 annually. Payback period on out-of-pocket cost: roughly 6 years.
+For example, suppose a FORTIFIED upgrade would cost you $7,000 out of pocket after any grant. If the discount would save you $1,000 a year, the payback period would be 7 years. If it would save only $200 a year, payback would take 35 years.
 
-**New construction buyer in Baton Rouge:** Builder offered FORTIFIED Silver as an upgrade for $4,400 on a $285,000 home. Buyer's insurer offered a 19% premium discount. At a projected premium of $2,600 without FORTIFIED, the discount saves $494/year. Payback: under 9 years, with a certified home that may also command a higher resale price.
-
-**Texas homeowner in the DFW suburbs (hail-heavy market):** Pursued Bronze primarily for hail protection. Paid $11,200 for reroof to FORTIFIED Bronze standards with Class 4 shingles. Insurer offered only a 7% discount (roughly $210/year on a $3,000 premium) because Texas carrier participation in FORTIFIED recognition is still thin. Payback: 53 years. For this homeowner, the math didn't work on savings alone. The resilience value might still justify it, but it shouldn't be framed as a financial win in that market.
-
-That third scenario is the one people don't talk about enough. The FORTIFIED designation is only as valuable as your insurer's willingness to recognize it.
+That weak-discount case is the one people don't talk about enough. The resilience value might still justify the work, but the financial case for a FORTIFIED designation is only as strong as your insurer's willingness to recognize it.
 
 ## Finding a Contractor and Inspector (The Part Where People Stumble)
 

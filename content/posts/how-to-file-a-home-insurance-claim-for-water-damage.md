@@ -97,13 +97,13 @@ ACV pays what your damaged property is worth today, after depreciation. RCV pays
 
 The depreciation schedule adjusters use isn't public, but flooring, cabinetry, and roofing components are commonly depreciated heavily. Knowing this before the adjuster arrives means you can push back with your own contractor's current material costs.
 
-## Three Claim Outcomes Worth Learning From
+## Three Claim Scenarios Worth Learning From
 
-For example, suppose a homeowner in Phoenix has a water heater fail and release roughly 50 gallons into a finished garage. She photographs the damage before calling anyone, has a restoration company on-site within four hours, and meets the adjuster in person. Total settlement: $14,200. Paid in 11 days. That's how it can go when every step is clean.
+For example, suppose a water heater fails and floods a finished garage. The homeowner would be in a stronger position by photographing the damage right away, bringing in a restoration company quickly to limit further harm, and meeting the adjuster in person.
 
-A homeowner in suburban Chicago had a slow-seeping supply line under a bathroom vanity that finally caused the subfloor to fail. He filed a claim for $22,000 in repairs. The adjuster found staining consistent with months-long exposure. Claim denied entirely. Not even a partial payment. Gradual damage, full exclusion. The kicker: the repair cost was real, but the damage pattern told a story his policy couldn't cover.
+For example, suppose a supply line under a bathroom vanity seeps slowly until the subfloor fails. If the adjuster finds staining that points to months of exposure, the insurer could deny the claim under a gradual damage exclusion, even though the repair cost is real.
 
-One more. For example, suppose a homeowner files a water damage claim after a sudden pipe burst in the attic spreads through two bedrooms. The insurer's initial scope totals $8,400. The homeowner hires a public adjuster at a 12% fee. Final settlement: $21,700, with the public adjuster taking about $2,600. Net gain over going it alone: roughly $10,700. Not every claim works out that way, but on large structural losses with contents damage, a good public adjuster earns their cut.
+For example, suppose a pipe bursts in the attic, water spreads through two bedrooms, and the homeowner thinks the insurer's initial scope is too low. A public adjuster could review it for a percentage fee. With a 12% fee on the whole settlement, every $10,000 paid would mean $1,200 to the adjuster, so the settlement would need to rise by enough to cover that cost. A public adjuster is most worth considering for large structural losses with contents damage.
 
 ## Sources
 

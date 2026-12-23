@@ -79,7 +79,7 @@ Insurers offer a remarkable number of discounts. They just don't advertise them 
 
 **Water leak sensors.** This one surprises people. Water damage is one of the most common and expensive claim types for homeowners. Some insurers will apply a discount for whole-home leak detection systems, so ask yours what qualifies. A [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor+home) installed near appliances and under sinks is cheap protection and potentially discount-eligible (the site may earn a commission).
 
-**Retiree/senior discount.** Some insurers offer this because statistically, retired homeowners are home more often, which correlates with lower claim rates for certain loss types.
+**Retiree/senior discount.** Some insurers offer this, often on the idea that retired homeowners are home more often, which may relate to lower claim rates for certain loss types.
 
 **Claims-free discount.** If you haven't filed a claim in three to five years, ask explicitly whether you're receiving this discount.
 

@@ -28,7 +28,7 @@ faqs:
 
 **Home insurance discounts can noticeably lower your annual premium, but often only if you ask for them.** Insurers do not apply every discount automatically or send reminders, so nearly identical houses with the same carrier can carry very different premiums. The largest discounts are bundling home and auto (5-25%), a new or impact-resistant roof (10-30%), and a monitored alarm (5-15%).
 
-The rest of this article covers the common discounts, the lesser known ones, typical savings in a comparison table, three real-world examples, and the steps for getting discounts applied at renewal.
+The rest of this article covers the common discounts, the lesser known ones, typical savings in a comparison table, three examples, and the steps for getting discounts applied at renewal.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Bundling home and auto with the same carrier typically saves 5-25% annually, making it one of the largest single discounts available.</li><li>New or upgraded roof installations can reduce premiums by 10-30% depending on material and carrier.</li><li>Most carriers won't automatically apply every discount you qualify for, you have to ask.</li><li>Smart home devices (leak sensors, monitored alarms) now unlock discounts at most major carriers as of 2026.</li><li>Raising your deductible from $500 to $2,500 can cut premiums 10-20%, but only makes sense if you have the cash reserve.</li></ul></div>
 

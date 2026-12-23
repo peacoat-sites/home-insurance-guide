@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You filed a claim last spring after a burst pipe soaked your hardwood floors. The repair went smoothly, the check arrived, and you felt relieved the whole thing was behind you. Then your renewal notice showed up. Your premium jumped 18%. You called your agent, who explained it in vague terms about "risk recalculation," and suddenly you realized: filing that claim started a process you didn't fully understand, and you're still in the middle of it.
+For example, suppose a burst pipe soaks your hardwood floors and you file a claim. The repair goes smoothly and the check arrives, but your next renewal notice shows a higher premium. In a case like that, filing the claim may have started a process that is still affecting what you pay.
 
 That's the part nobody explains when you're signing your policy.
 

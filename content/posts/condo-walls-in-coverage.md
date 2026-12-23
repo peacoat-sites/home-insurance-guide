@@ -93,11 +93,11 @@ A rough framework, though your market will vary:
 4. Price out a basic per-square-foot rebuild cost in your market. In most U.S. metros as of this year, interior finishing costs for a mid-grade finish run roughly $75 to $130 per square foot, though coastal and high-cost-of-living markets push that higher.
 5. Set your dwelling limit to cover that full amount. Don't anchor on your purchase price.
 
-Worked example one: A 900-square-foot condo in Atlanta with original finishes, all-in HOA master policy. Owner needs to cover improvements only. Estimated rebuild value: $52,000. Adequate HO-6 dwelling limit: $55,000 to $65,000.
+For example, suppose a 900-square-foot condo has original finishes and an all-in HOA master policy, so the owner needs to cover improvements only. If those improvements would cost an estimated $52,000 to rebuild, an HO-6 dwelling limit of $55,000 to $65,000 would cover them with some cushion.
 
-Worked example two: A 1,100-square-foot condo in Seattle with a bare-walls HOA master policy, renovated kitchen and bathrooms, upgraded flooring throughout. Estimated full interior rebuild including original finishes plus improvements: $148,000. Owner's existing HO-6 dwelling limit: $80,000. Gap: $68,000. This owner has a real problem and doesn't know it.
+For example, suppose an 1,100-square-foot condo has a bare-walls HOA master policy, a renovated kitchen and bathrooms, and upgraded flooring throughout. If rebuilding the full interior would cost $148,000 and the HO-6 dwelling limit is $80,000, the gap would be $68,000, and the owner might not know it until a claim.
 
-Worked example three: A high-rise unit in Miami, bare-walls HOA policy, 750 square feet, no renovations. Owner's per-square-foot rebuild cost estimate: $110. Minimum dwelling coverage needed: roughly $82,500. Add loss assessment coverage of $25,000, and liability of at least $300,000. Total annual premium for a policy structured this way is typically $900 to $1,400 per year depending on building age, location, and deductible chosen.
+For example, suppose a 750-square-foot high-rise unit has a bare-walls HOA policy, no renovations, and an estimated rebuild cost of $110 per square foot. The minimum dwelling coverage would be roughly $82,500, to which the owner might add $25,000 of loss assessment coverage and at least $300,000 of liability. Total annual premium for a policy structured this way is typically $900 to $1,400, depending on building age, location, and the deductible chosen.
 
 One last thing, and it is worth taking seriously: pull out your current HO-6 policy tonight, find the declarations page, and look at your dwelling coverage limit. Then walk through your unit and honestly estimate what it would cost to rebuild the interior from scratch. If those two numbers are close, great. If there's a gap, you know what to do. Most people are surprised by what they find, and not in a good way.
 

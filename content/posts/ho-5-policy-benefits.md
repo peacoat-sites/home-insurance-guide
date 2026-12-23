@@ -69,19 +69,19 @@ Standard HO-5 exclusions include flood (always), earthquake (almost always), int
 
 What the HO-5 DOES cover that the HO-3 often misses on personal property: mysterious disappearance (a ring gone from the bathroom, no known cause), accidental breakage of fragile items in many policy versions, and losses where the cause simply can't be determined. That last one is more common than people realize. For example, a camera lens could be fine one day and cracked the next with no visible impact or known event. Under an HO-3, that claim could face denial. Under an HO-5, the insurer would need a specific exclusion to deny it.
 
-A few worked examples show how the distinction plays out:
+A few hypothetical examples show how the distinction plays out:
 
-**Scenario 1:** Antique floor lamp, $3,400 replacement value, knocked over by a house guest, broken beyond repair → Filed under HO-5 open perils → Covered at replacement cost, minus deductible, no fight about "accidental breakage" cause.
+**Scenario 1:** Suppose a house guest knocks over your antique floor lamp and breaks it beyond repair. Under HO-5 open perils, the loss would generally be covered at replacement cost, minus the deductible, unless a policy exclusion applies.
 
-**Scenario 2:** Same lamp, same claim, HO-3 named perils policy on contents → Adjuster asks: which named peril applies? "Accidental breakage" isn't on the standard HO-3 list → Claim denied.
+**Scenario 2:** Now suppose the same thing happens under an HO-3 with named perils on contents. The adjuster would ask which named peril applies, and since "accidental breakage" isn't on the standard HO-3 list, the claim would likely be denied.
 
-**Scenario 3:** $6,800 in jewelry stolen during a move (no signs of forced entry, off-premises theft) → HO-5 with standard theft coverage → Paid to sub-limit, typically $1,500 unless scheduled → This is where the HO-5's open perils nature doesn't save you; the sub-limit does its damage regardless. Always schedule high-value pieces separately.
+**Scenario 3:** Suppose $6,800 in jewelry is stolen away from home during a move, with no signs of forced entry. An HO-5 would typically pay only up to the jewelry theft sub-limit, often $1,500, unless the pieces are scheduled. The HO-5's open perils nature doesn't save you here, so always schedule high-value pieces separately.
 
 That last scenario catches people off guard. The HO-5 is broader, but it doesn't eliminate sub-limits on jewelry, furs, cash, firearms, or silverware. Those caps exist in HO-5 policies too, and they're identical to what you'd find in most HO-3 contracts.
 
 ## HO-3 vs. HO-5: Where the Money Actually Goes
 
-The premium difference between an HO-3 and HO-5 is real but not dramatic. Industry data and agent experience put it at roughly 10-15% annually for comparable coverage amounts. On a policy running $1,600 a year (close to the national average for owner-occupied homes, per III data), that's an extra $160 to $240 per year.
+The premium difference between an HO-3 and HO-5 is real but not dramatic. It is typically roughly 10-15% annually for comparable coverage amounts. On a policy running $1,600 a year (close to the national average for owner-occupied homes, per III data), that's an extra $160 to $240 per year.
 
 Whether that math works in your favor depends heavily on what you own. If your personal property is mostly furniture, standard appliances, and clothing, the gap between forms matters less. If you own high-end electronics, instruments, art, jewelry, or collections of any kind, the HO-5 difference can pay for itself on a single claim.
 

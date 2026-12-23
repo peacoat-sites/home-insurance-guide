@@ -53,7 +53,6 @@ Discount ranges vary by carrier and state, and the table below is a rough illust
 
 The Class 4 impact-resistant discount is where things get interesting. Texas has long required insurers to offer a discount for hail-resistant roofing, but rules differ widely elsewhere. In many states, including hail-prone ones like Colorado and Kansas, impact-resistant roof discounts are offered at the insurer's discretion or filed with the state rather than legally required. Some carriers in hail-prone states offer larger discounts for Class 4 installations, which can translate to hundreds of dollars annually for a mid-sized home. Check your state insurance department's rules and ask your insurer what applies where you live.
 
-
 Many homeowners who get a new roof never see their premium change at all. Not because the discount doesn't exist, but because they never told their insurer.
 
 ## The step nobody takes: actually claiming the discount
@@ -78,9 +77,7 @@ Many policies written today include a provision that covers your roof on an [Act
 
 A new roof almost always resets your coverage to full replacement cost. The coverage reset is often worth more over the policy's life than the premium discount itself.
 
-Scenario: A homeowner in suburban Dallas, 18-year-old roof, ACV endorsement in place. Hailstorm causes total loss. Roof replacement bid: $22,500. After depreciation, insurer pays $7,800. Homeowner is out $14,700 and furious.
-
-Same homeowner, same storm, but they replaced the roof the previous spring: new Class 4 shingles, full RCV coverage restored, and a lower premium. Claim pays full replacement cost, so the homeowner avoids the large out-of-pocket gap, plus keeps the yearly premium savings.
+For example, suppose a homeowner has an 18-year-old roof with an ACV endorsement, a hailstorm destroys it, and replacement would cost $22,500. If the insurer paid $7,800 after depreciation, the homeowner would owe the remaining $14,700. If that roof had instead been replaced before the storm and full RCV coverage restored, the claim could avoid that depreciation gap, though the deductible and other policy terms would still apply.
 
 This scenario is an illustration, not a guarantee: actual payouts depend on your policy terms, depreciation schedule and insurer.
 

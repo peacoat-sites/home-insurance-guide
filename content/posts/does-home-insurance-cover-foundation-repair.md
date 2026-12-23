@@ -105,8 +105,6 @@ That "ensuing loss" clause is important and consistently overlooked. An ensuing 
 
 For example, if a homeowner experiences a severe drought year that causes soil shrinkage and foundation cracking, the standard earth movement exclusion would typically apply and the claim would be denied.  However, if the foundation movement cracked a gas line running through the slab, an ensuing loss argument may apply. The gas line damage and subsequent fire risk is a covered peril (fire/explosion) caused by the excluded earth movement. After engaging a public adjuster, an insurer might agree to cover the gas line repair and interior wall damage. The foundation repair itself would remain the homeowner's responsibility.
 
-Not a perfect outcome. But $12,200 is better than zero.
-
 ## Before You File (or Before You Need To)
 
 Three things that make a real difference:

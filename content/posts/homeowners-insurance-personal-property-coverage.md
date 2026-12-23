@@ -25,7 +25,7 @@ author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Your basement floods after a pipe bursts overnight. Furniture ruined. Television gone. Kids' gaming equipment destroyed. You call your insurer confident you're covered, and the adjuster hits you with the number: $4,200. Your losses? You're looking at $12,000, maybe more. How'd this happen? You had actual cash value coverage, not replacement cost. Your five-year-old couch wasn't worth what a new one costs today.
+For example, suppose a pipe bursts overnight and ruins your furniture, television and gaming equipment. If your policy pays actual cash value for belongings, the payment reflects depreciation, so a five-year-old couch is not valued at what a new one costs today. Replacement cost coverage is based on the price of a comparable new item, subject to your policy's limits and deductible.
 
 This gap catches many policyholders off guard, because most people never check whether their policy pays actual cash value or replacement cost until a claim is already open. Look at your declarations page today and confirm which one applies to your belongings.
 

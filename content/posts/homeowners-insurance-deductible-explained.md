@@ -91,7 +91,7 @@ One practical tool that makes a difference: a complete home inventory. If you fi
 
 ## What Insurers Won't Proactively Tell You
 
-In fourteen years reviewing claims, certain patterns came up constantly. Almost none of them were things the policyholder had been warned about at point of sale.
+Some details that can change what you collect on a claim are easy to miss when you buy a policy.
 
 **Loss settlement method matters as much as the deductible.** If your policy pays actual cash value (ACV) rather than replacement cost value (RCV), your payout is reduced by depreciation before the deductible is even subtracted. On older roofing or appliances, this combination can result in a very small check or no check at all.
 

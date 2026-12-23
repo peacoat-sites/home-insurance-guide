@@ -62,8 +62,6 @@ Many homeowners assume their own account of events is the primary driver of whet
 
 Adjusters look for tide marks, staining patterns, and mold growth. If mold is present, that's a red flag for gradual damage, and most policies exclude mold remediation unless it directly results from a covered sudden loss. A policy might pay for water-damaged drywall but deny the mold treatment on the same wall if the mold indicates moisture sat there for two or more weeks. The gap between the storm and the claim filing matters enormously here.
 
-For example, suppose a homeowner in Minnesota filed a claim in February 2025 for ceiling and wall damage after a January cold snap. By the time she filed, there was visible mold in two rooms. The insurer paid $6,200 for structural drying and drywall replacement but denied $3,800 in mold remediation, citing the gradual damage clause. She appealed, provided weather records showing the ice dam formed in a 60-hour window, and eventually recovered $2,100 of the mold costs. It took four months. The lesson: file fast, and don't let mold develop before you report.
-
 ## Policy Language That Changes Everything
 
 | Policy Provision | What It Means | Your Risk |
@@ -96,8 +94,6 @@ Attic insulation and ventilation are the two legitimate long-term fixes. The Dep
 For the short term, roof de-icing cables (also called heat tape) can be installed along eaves for roughly $50 to $150 worth of materials for a standard home. They're not a permanent solution and they do add to your electric bill in cold months, but they can prevent dam formation during a bad week.
 
 A [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor&tag=contentportfo-20) placed in your attic near the eaves can catch early infiltration before it becomes a ceiling collapse. Worth the $30. (The site may earn a commission on that link.) A [home inventory app](https://www.amazon.com/s?k=home+inventory+app&tag=contentportfo-20) to document your belongings before any loss is equally worth the hour it takes to set up.
-
-Hypothetical scenario: suppose a homeowner in Wisconsin added $800 in blown-in attic insulation in fall 2023, bringing the attic to R-52. The following two winters, with comparable snowfall to the previous five years, produced zero ice dams. A neighbor, with the original R-19 insulation, filed a $14,000 claim last winter. That math is not subtle.
 
 ## Sources
 

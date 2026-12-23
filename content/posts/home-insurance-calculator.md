@@ -47,7 +47,7 @@ Dwelling coverage is the biggest lever you control. NerdWallet's national averag
 | $700,000 | $3,995 | $333 |
 | $800,000 | $4,445 | $370 |
 
-The same data shows a home built in 2025 averaging $1,425 a year against $2,490 for one built in 1984, one prior claim adding about 10%, and poor credit adding about 72% in states that allow insurers to use credit. Raising your deductible usually lowers the premium too, but by less than many people expect: studies of a $500 to $1,000 increase have found average savings in the single digits, with wide swings by state and insurer.
+The same data shows a home built in 2025 averaging $1,425 a year against $2,490 for one built in 1984, one prior claim adding about 10%, and poor credit adding about 72% in states that allow insurers to use credit. Raising your deductible usually lowers the premium too, but often by less than people expect, and the savings vary widely by state and insurer.
 
 For a state-by-state table, see [average home insurance cost by state](/average-home-insurance-cost-by-state/).
 

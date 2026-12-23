@@ -28,7 +28,7 @@ faqs:
 
 Most people assume the person selling them home insurance is working for them. That assumption can be costly, because the legal duty of the person across the desk often runs to the insurer, not to you.
 
-The confusion around agent roles plays out constantly in claims disputes. Someone might call in frustrated after a denial, convinced their agent had promised them coverage. Nine times out of ten, the problem started long before the claim, at the moment they bought the policy and didn't understand who, exactly, they were talking to.
+Confusion about agent roles can surface in claims disputes. Someone might call in frustrated after a denial, convinced their agent had promised them coverage. Often, the problem started long before the claim, at the moment they bought the policy and didn't understand who, exactly, they were talking to.
 
 The agent vs. broker distinction sounds like insider jargon. It's not. It's the difference between someone who's legally obligated to the insurance company and someone who's supposed to be working on your behalf. Those are not the same thing.
 
@@ -67,11 +67,11 @@ Here's a simple comparison. These aren't guarantees, and details will vary by st
 
 That last row matters more than people think. A broker places business with a carrier, but often can't bind the policy themselves. There can be a short window between when you think you have coverage and when the carrier actually confirms it. Always get written confirmation of your effective date.
 
-## A Few Real Scenarios
+## A Few Example Scenarios
 
-**Scenario 1:** Homeowner with a 1940s bungalow, knob-and-tube wiring, and original plaster walls. Went to a captive agent, got a policy. Filed a claim after a kitchen fire. Adjuster flagged the wiring as a known condition the carrier's underwriting guidelines excluded from electrical coverage. → Should have gone to a broker who could have found a carrier that either accepted the risk outright or required an endorsement. Loss: $34,000 out of pocket.
+**Scenario 1:** For example, suppose a homeowner has a 1940s bungalow with knob-and-tube wiring and original plaster walls, and buys a policy from a captive agent without discussing how the carrier's underwriting guidelines treat that wiring. A coverage problem might not surface until after a fire. → A broker could be the better choice here, since a broker can look for a carrier that either accepts the risk outright or covers it with an endorsement.
 
-**Scenario 2:** Homeowner with a newer construction, no unusual features, good credit score. Called an independent agent, got quotes from four carriers in 20 minutes, saved $340/year vs. the first quote. → For a standard risk, an independent agent was perfectly adequate and faster than going through a broker.
+**Scenario 2:** Suppose a homeowner has a newer home with no unusual features and a good credit score. An independent agent could gather quotes from several carriers for comparison. → For a standard risk like this, an independent agent may be perfectly adequate, without needing a broker.
 
 **Scenario 3:** Say a homeowner has a prior mold claim on record. Five standard agents either decline the home or quote $4,800/year. A broker places coverage through a surplus lines carrier at $2,970, with a $75 broker fee. (These figures are a hypothetical example.) That works out to $4,800 - $2,970 - $75 = $1,755 saved in the first year. → Sometimes the "extra step" of working with a broker pays for itself many times over.
 
