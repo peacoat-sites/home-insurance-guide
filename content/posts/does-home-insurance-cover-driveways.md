@@ -26,11 +26,11 @@ faqs:
     a: "If the repair costs less than your deductible, the insurer pays nothing and the claim can still appear in your history. Confirm with your agent if you're unsure."
 ---
 
-Yes, usually, but only for some causes of damage, and only up to a limit most people never check. A standard homeowners policy (the ISO HO-3 form most insurers base theirs on) treats a driveway as an "other structure" under Coverage B, and it pays for damage from named perils like fire, lightning, vandalism, and a vehicle hitting it. It generally won't pay for cracks from freezing, settling, tree roots, or plain age.
+Yes, usually, but only for some causes of damage, and only up to a limit most people never check. A standard homeowners policy (the ISO HO-3 form most insurers base theirs on) treats a driveway as an "other structure" under Coverage B, and it pays for sudden damage the policy doesn't exclude, such as fire, lightning, vandalism, or a vehicle hitting it. It generally won't pay for cracks from freezing, settling, tree roots, or plain age.
 
 That gap between "covered" and "covered for what actually happens to driveways" is where most denied claims live.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Driveways fall under Coverage B (other structures), typically set at about 10% of your dwelling limit.</li><li>Covered perils include fire, vandalism, and falling objects; freeze, settling, wear, and tree roots are usually excluded.</li><li>Flood, earth movement, and surface water damage need separate coverage, not your standard policy.</li><li>Check whether your policy lists driveways, walkways, or pavement as limited or excluded property.</li><li>A repair estimate under your deductible usually isn't worth filing.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Driveways fall under Coverage B (other structures), typically set at about 10% of your dwelling limit.</li><li>Fire, vandalism, and falling objects are normally covered; freeze, settling, wear, and tree roots are usually excluded.</li><li>Flood, earth movement, and surface water damage need separate coverage, not your standard policy.</li><li>Check whether your policy lists driveways, walkways, or pavement as limited or excluded property.</li><li>A repair estimate under your deductible usually isn't worth filing.</li></ul></div>
 
 ## Where the driveway sits in your policy
 
@@ -42,7 +42,7 @@ One wrinkle worth knowing: some policies treat paving differently from buildings
 
 ## What actually gets paid
 
-Under an HO-3, other structures are covered on a named-perils basis. That means the damage has to come from a cause the policy lists. The usual list includes fire or lightning, windstorm or hail, explosion, riot, aircraft, vehicles, smoke, vandalism, theft, falling objects, and weight of ice, snow, or sleet.
+Under the [standard HO-3 form](https://www.munichre.com/content/dam/munichre/mram/content-pieces/pdfs/binding-autorities-clauses/high-value-homes/HO-00-03-05-11-Homeowners-3_Special-form.pdf), your house and your other structures are both insured against direct physical loss unless the policy excludes the cause. This is called [open perils](/homeowners-insurance-named-perils-vs-open-perils/). Only your belongings are limited to a list of named causes. For a driveway, that makes the exclusions the part to read, and two of them name pavement directly: one for freezing, thawing, and the pressure or weight of water or ice, and one for settling, shrinking, bulging, or expansion, including the cracks that follow.
 
 The practical result looks like this:
 
@@ -52,8 +52,8 @@ The practical result looks like this:
 | Vandalism | Yes | Needs a police report in most cases |
 | Vehicle strike (not yours, or even yours in many policies) | Usually yes | Some policies exclude damage by vehicles you own or operate; check wording |
 | Fallen tree or heavy limb | Usually yes | Tree removal itself is limited; many policies pay only if it damages a covered structure |
-| Frost heave, freeze and thaw cracking | No | Treated as wear or a natural process |
-| Settling, shrinking, expansion | No | Specifically excluded |
+| Frost heave, freeze and thaw cracking | No | The HO-3 form excludes it for pavement by name |
+| Settling, shrinking, expansion | No | Also excluded for pavement by name |
 | Tree root upheaval | No | Typically excluded as gradual damage |
 | Deicing salt, chemical staining, wear | No | Maintenance issue |
 | Flood and surface water | No | Needs NFIP or private flood coverage |
@@ -65,13 +65,13 @@ The pattern is simple. Sudden, outside events are covered. Slow, ground-related,
 
 Three causes account for most driveway damage, and none of them is covered.
 
-**Freezing and settling.** Concrete cracks. It does so because soil moves, water freezes, and slabs age. Insurers consider this a maintenance cost, in the same category as repainting.
+**Freezing and settling.** Concrete cracks. It does so because soil moves, water freezes, and slabs age. Insurers consider this a maintenance cost, and the HO-3 form excludes both causes for pavement.
 
 **Earth movement.** If a hillside slides or the ground shifts, the standard policy excludes it even when the cause is dramatic. The Insurance Information Institute (III) explains that earth movement, including earthquakes and landslides, needs separate coverage.
 
 **Water.** Heavy rain that runs across your property and undermines the driveway is "surface water," which is excluded. Flooding from overflowing rivers is treated as flood. Neither is on your homeowners policy. If you're in a flood-prone area, our [Flood Insurance by State](/flood-insurance-by-state/) page shows how NFIP claims play out. And note that NFIP policies generally don't cover driveways or other outside paving either, which surprises many people. Private flood policies vary, so ask.
 
-A related trap involves ice. Weight of ice or snow is a named peril, but damage from the freeze-thaw cycle itself isn't. A claims adjuster will look at whether a heavy load crushed the structure or whether water seeped in and expanded. The second one gets denied.
+A related trap involves ice. The weight of ice or snow can be a covered cause for a shed or garage, but the HO-3 form excludes the pressure or weight of water or ice when the damaged item is pavement, a patio, or a fence. A driveway that cracks under ice won't be paid for, even after a bad storm.
 
 ## Should you even file?
 
@@ -93,7 +93,7 @@ Agents rarely volunteer this stuff. Ask these, and ask for answers in writing or
 4. Is the settlement on a replacement-cost basis for other structures, or actual cash value?
 5. Do I have an ordinance or law endorsement, in case rebuilding requires meeting new code?
 
-Number four matters a lot. Some policies pay depreciated value on other structures, which for a 25-year-old driveway can be a small fraction of the replacement price.
+Number four matters a lot. The standard HO-3 form pays actual cash value for structures that aren't buildings, and a driveway is one. That means depreciation comes off, so the payout on a 25-year-old driveway can be a small fraction of the replacement price.
 
 If you want to see how your other limits fit together, the [Coverage Calculator](/home-insurance-coverage-calculator/) helps check dwelling and liability coverage against your actual home.
 
@@ -107,6 +107,7 @@ Prevention beats claims here. Seal cracks early, keep water draining away from s
 
 ## Sources
 
+- [HO-3 special form, 2011 edition (HO 00 03 05 11)](https://www.munichre.com/content/dam/munichre/mram/content-pieces/pdfs/binding-autorities-clauses/high-value-homes/HO-00-03-05-11-Homeowners-3_Special-form.pdf): the policy wording for other structures, pavement exclusions, and how losses are settled.
 - [Insurance Information Institute (III)](https://www.iii.org/): consumer explanations of homeowners coverage, named perils, and exclusions such as earth movement and flood.
 - [Institute for Business and Home Safety (IBHS)](https://ibhs.org/): home fortification and storm damage prevention guidance.
 - [FEMA, National Flood Insurance Program](https://www.floodsmart.gov/): what NFIP flood policies cover and exclude.
