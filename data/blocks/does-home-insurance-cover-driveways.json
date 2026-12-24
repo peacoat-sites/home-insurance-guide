@@ -1,0 +1,90 @@
+{
+ "decide": {
+  "title": "Should you file a driveway claim?",
+  "intro": "Answer two questions about the damage to see what the article suggests.",
+  "start": "cause",
+  "nodes": {
+   "cause": {
+    "q": "What caused the driveway damage?",
+    "hint": "Sudden outside events differ from slow ground or age damage.",
+    "options": [
+     {
+      "label": "Fire, vandalism, vehicle, or fallen tree",
+      "next": "size"
+     },
+     {
+      "label": "Freeze, settling, roots, or age",
+      "next": "excluded"
+     },
+     {
+      "label": "Flood, surface water, or earth movement",
+      "next": "separate"
+     }
+    ]
+   },
+   "size": {
+    "q": "Is the driveway damage part of a larger covered loss?",
+    "hint": "For example, the same tree also hit the roof.",
+    "options": [
+     {
+      "label": "Yes, other covered damage too",
+      "next": "include"
+     },
+     {
+      "label": "No, the driveway is the only damage",
+      "next": "deductible"
+     }
+    ]
+   },
+   "deductible": {
+    "q": "Is the repair estimate below your deductible?",
+    "hint": "Get local bids to know the number.",
+    "options": [
+     {
+      "label": "Yes, below the deductible",
+      "next": "payself"
+     },
+     {
+      "label": "No, above the deductible",
+      "next": "fileclaim"
+     }
+    ]
+   },
+   "include": {
+    "tone": "ok",
+    "tag": "Include it",
+    "title": "Add it to the larger claim",
+    "text": "If driveway damage is part of a larger covered loss, include it. The deductible applies once.",
+    "cost": ""
+   },
+   "payself": {
+    "tone": "warn",
+    "tag": "Pay it yourself",
+    "title": "Skip the claim",
+    "text": "If it's the only damage and sits below your deductible, pay it yourself. The insurer would pay nothing and the claim could still appear in your history.",
+    "cost": ""
+   },
+   "fileclaim": {
+    "tone": "ok",
+    "tag": "Worth filing",
+    "title": "A claim may make sense",
+    "text": "A covered cause with a repair cost above your deductible can be claimed. Check your Coverage B limit and whether paving is limited or excluded.",
+    "cost": ""
+   },
+   "excluded": {
+    "tone": "stop",
+    "tag": "Not covered",
+    "title": "Likely excluded",
+    "text": "Freezing, settling, tree roots, and age are usually excluded as maintenance or gradual damage. Expect to pay for repairs yourself.",
+    "cost": ""
+   },
+   "separate": {
+    "tone": "warn",
+    "tag": "Separate coverage",
+    "title": "Needs other coverage",
+    "text": "Flood, earth movement, and surface water are not on a standard policy. They need separate coverage, and NFIP policies generally don't cover driveways.",
+    "cost": ""
+   }
+  }
+ }
+}
