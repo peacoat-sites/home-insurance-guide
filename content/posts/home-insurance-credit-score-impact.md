@@ -2,7 +2,7 @@
 title: "Your Credit Score's Hidden Impact on Home Insurance Rates"
 date: 2026-05-25T18:16:05.326947+00:00
 draft: false
-description: "Discover how your credit score affects home insurance rates. Learn why insurers use credit data, how to improve your score, and ways to lower your premium costs"
+description: "Discover how your credit score affects home insurance rates. Learn why insurers use credit data, how to improve your score, and ways to lower your premium."
 image: "/img/heroes/9210987.jpg"
 categories: ["Cost Factors"]
 tags: ["premiums", "discounts"]

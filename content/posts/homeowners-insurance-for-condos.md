@@ -2,7 +2,7 @@
 title: "Condo Insurance: What Homeowners Actually Need"
 date: 2026-06-13T11:46:35.372804+00:00
 draft: false
-description: "Protect your condo with the right homeowners insurance. Learn what HO-6 policies cover, how they differ from your HOA master policy, and how to find the best ra"
+description: "Protect your condo with the right homeowners insurance. Learn what HO-6 policies cover and how they differ from your HOA master policy."
 image: "/img/heroes/31640055.jpg"
 categories: ["Property Types"]
 tags: ["condo insurance", "policy forms", "liability"]

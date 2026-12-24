@@ -2,7 +2,7 @@
 title: "Protecting Older Homes: Insurance Options That Work"
 date: 2026-05-26T02:12:04.896081+00:00
 draft: false
-description: "Discover how homeowners insurance for older homes works, what coverage you need, and how to find affordable rates that protect your vintage or historic property"
+description: "Discover how homeowners insurance for older homes works, what coverage you need, and how to find affordable rates that protect your vintage property."
 image: "/img/heroes/8157799.jpg"
 categories: ["Coverage Basics"]
 tags: ["older homes", "building codes", "replacement cost"]

@@ -2,7 +2,7 @@
 title: "Homeowners vs. Renters Insurance: Which Do You Need?"
 date: 2026-05-21T07:39:23.227678+00:00
 draft: false
-description: "Discover the key differences between home insurance and renters insurance, what each policy covers, and which one you need to protect your property and belongin"
+description: "Home insurance and renters insurance protect different things. See what each policy covers and which one you need for your home and belongings."
 image: "/img/heroes/36729961.jpg"
 categories: ["Coverage Basics"]
 tags: ["renters insurance", "personal property"]

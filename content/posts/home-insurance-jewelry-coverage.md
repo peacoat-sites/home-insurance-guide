@@ -2,7 +2,7 @@
 title: "Does Home Insurance Cover Jewelry? What Is Really Covered"
 date: 2026-06-13T11:44:53.286643+00:00
 draft: false
-description: "Protect your valuable jewelry with home insurance coverage. Learn what's covered, policy limits, and when to add a rider for extra protection of your precious i"
+description: "Protect your valuable jewelry with home insurance coverage and learn what's covered, policy limits, and when to add a rider for extra protection."
 image: "/img/heroes/5737315.jpg"
 categories: ["Personal Property"]
 tags: ["valuables", "personal property", "coverage limits"]

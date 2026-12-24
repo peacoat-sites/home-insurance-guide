@@ -2,7 +2,7 @@
 title: "What Your Lender Really Requires in Home Insurance"
 date: 2026-06-08T13:57:23.096632+00:00
 draft: false
-description: "Discover what insurance coverage mortgage lenders require before approving your home loan, including homeowners, PMI, and flood insurance essentials for borrowe"
+description: "See what insurance mortgage lenders require before approving your home loan, including homeowners insurance and PMI."
 image: "/img/heroes/7415057.jpg"
 categories: ["Cost Factors"]
 tags: ["lender requirements", "flood insurance"]

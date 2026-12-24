@@ -2,7 +2,7 @@
 title: "What Your Personal Property Coverage Actually Protects"
 date: 2026-05-22T21:37:02.925695+00:00
 draft: false
-description: "Homeowners insurance personal property coverage protects your belongings inside and outside your home from theft, fire, and weather damage. Learn coverage limit"
+description: "Homeowners insurance personal property coverage protects your belongings inside and outside your home from theft, fire, and weather damage."
 image: "/img/heroes/7464463.jpg"
 categories: ["Coverage Basics"]
 tags: ["personal property", "coverage limits", "valuables"]
