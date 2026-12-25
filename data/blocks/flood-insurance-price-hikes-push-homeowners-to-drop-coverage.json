@@ -1,0 +1,97 @@
+{
+ "decide": {
+  "title": "Should you drop or keep your flood policy?",
+  "intro": "Answer two quick questions to see what the article advises.",
+  "start": "mortgage",
+  "nodes": {
+   "mortgage": {
+    "q": "Does your mortgage require flood insurance?",
+    "hint": "Federally backed mortgages require it in high-risk zones.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "lapse"
+     },
+     {
+      "label": "No",
+      "next": "price"
+     },
+     {
+      "label": "Not sure",
+      "next": "ask_servicer"
+     }
+    ]
+   },
+   "lapse": {
+    "q": "Are you thinking of cancelling because of the price?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "lender_placed"
+     },
+     {
+      "label": "No, I want to keep it",
+      "next": "keep_review"
+     }
+    ]
+   },
+   "price": {
+    "q": "Is the higher premium the reason you want to drop it?",
+    "hint": "Standard homeowners policies generally exclude flood damage.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "weigh"
+     },
+     {
+      "label": "No",
+      "next": "keep_review"
+     }
+    ]
+   },
+   "ask_servicer": {
+    "q": "Can you check your loan terms or ask your servicer?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "ask_servicer_out"
+     },
+     {
+      "label": "No",
+      "next": "weigh"
+     }
+    ]
+   },
+   "lender_placed": {
+    "tone": "stop",
+    "tag": "Don't just cancel",
+    "title": "Expect a lender-placed policy",
+    "text": "Dropping a required policy can bring a lender-placed policy. It is typically costlier and protects the lender more than you. Ask your servicer how it handles lapses.",
+    "cost": ""
+   },
+   "weigh": {
+    "tone": "warn",
+    "tag": "Weigh the risk",
+    "title": "Compare the premium to the loss",
+    "text": "Weigh the higher premium against the cost of rebuilding without help. Your homeowners policy likely excludes rising water, and FEMA aid is usually far smaller than a flood policy would pay. Make the choice with a professional's input.",
+    "cost": ""
+   },
+   "keep_review": {
+    "tone": "ok",
+    "tag": "Review and adjust",
+    "title": "Ask your agent about the options",
+    "text": "Ask what drove the premium change and what your limits are. Ask whether adjusting the deductible or mitigation such as elevating could lower the cost.",
+    "cost": ""
+   },
+   "ask_servicer_out": {
+    "tone": "warn",
+    "tag": "Check first",
+    "title": "Confirm the requirement before deciding",
+    "text": "Ask whether your mortgage requires this coverage and what happens if it lapses. A licensed agent or your state insurance regulator can confirm what applies to your property.",
+    "cost": ""
+   }
+  }
+ }
+}
