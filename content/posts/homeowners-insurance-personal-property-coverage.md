@@ -23,7 +23,7 @@ author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-24T16:00:00Z
 ---
 For example, suppose a pipe bursts overnight and ruins your furniture, television and gaming equipment. If your policy pays actual cash value for belongings, the payment reflects depreciation, so a five-year-old couch is not valued at what a new one costs today. Replacement cost coverage is based on the price of a comparable new item, subject to your policy's limits and deductible.
 
@@ -32,7 +32,7 @@ This gap catches many policyholders off guard, because most people never check w
 Personal property coverage is one of the most misunderstood parts of a [homeowners insurance policy](/homeowners-insurance-named-perils-vs-open-perils/). People assume it works like a shopping reimbursement. It doesn't. The difference between understanding how it actually functions and getting blindsided by a payout comes down to knowing where the limits live and what questions to ask before you file a claim.
 
 ## What Personal Property Coverage Actually Is
-Personal property coverage is Coverage C in a standard homeowners policy. It protects the stuff inside your home: furniture, clothing, electronics, appliances, jewelry, tools, and everything else you've accumulated over years. If those items are damaged or destroyed by a covered peril, your insurer pays to repair or replace them.
+Personal property coverage is Coverage C in a standard homeowners policy. It protects the stuff inside your home: furniture, clothing, electronics, [appliances](/does-home-insurance-cover-appliances/), jewelry, tools, and everything else you've accumulated over years. If those items are damaged or destroyed by a covered peril, your insurer pays to repair or replace them.
 
 The keyword there is "covered peril." Most standard policies are named-peril policies for personal property, which means they only cover losses caused by specific events listed in the contract. Fire, theft, windstorm, vandalism, and burst pipes are typically on the list. Flooding, earthquakes, and general wear and tear are not. If a flood destroys your belongings, your homeowners policy won't help. You'd need separate flood insurance, which our guide to [home insurance flood coverage](/home-insurance-flood-coverage/) covers in detail.
 

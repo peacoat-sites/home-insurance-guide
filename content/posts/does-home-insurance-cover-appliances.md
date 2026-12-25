@@ -2,7 +2,8 @@
 title: "Does Home Insurance Cover Appliances? What You Need to Know"
 date: 2026-11-21T17:00:12.151179+00:00
 draft: false
-description: "Learn what home insurance covers for appliances, common exclusions, and when you might need additional protection for your kitchen and laundry equipment."
+lastmod: 2026-12-24T16:00:00Z
+description: "Home insurance covers appliances damaged by fire, lightning or theft, not ones that wear out. See what applies to surges, leaks, breakdowns and payouts."
 image: "/img/heroes/5824883.jpg"
 categories: ["Coverage Basics"]
 tags: ["personal property", "policy forms"]
@@ -13,74 +14,124 @@ author_bio: "Home Insurance Clear Editorial Team is the single byline for every 
 slug: "does-home-insurance-cover-appliances"
 affiliate_disclosure: true
 faqs:
-  - q: "Does homeowner's insurance cover a refrigerator that just stops working?"
-    a: "No. A refrigerator that fails due to mechanical breakdown or age isn't a covered loss under a standard homeowner's policy. You'd need a home warranty or manufacturer's extended warranty for that scenario."
-  - q: "If my appliance causes a fire, does insurance cover both the appliance and the damage?"
-    a: "Generally, yes to the resulting damage (walls, floors, structure), but the appliance itself may be a separate question depending on your policy's personal property coverage and the cause of the fire. Always report both losses and let the adjuster evaluate each separately."
+  - q: "Does homeowners insurance cover a refrigerator that stops working?"
+    a: "Not if it simply wears out or breaks down. Standard policies exclude wear and tear and mechanical breakdown. A manufacturer's warranty, a home warranty or an equipment breakdown endorsement is where that kind of failure may be covered."
+  - q: "If an appliance starts a fire, does insurance cover the appliance too?"
+    a: "Fire is a covered cause of loss, so a standard policy generally responds to both the damage to the house and the belongings that burned, minus your deductible. The insurer may still question the failed part that started the fire, so keep the appliance until the adjuster has seen it."
   - q: "Does home insurance cover power surge damage to appliances?"
-    a: "Often yes, if the surge came from lightning or a utility company issue. Random internal surges from aging wiring are murkier. Check whether your policy lists 'electrical current' as a covered peril or specifically excludes it."
-  - q: "Will my claim be denied if my appliance was old?"
-    a: "Not denied outright, but an ACV policy will apply depreciation, so the payout on an older unit can be very low. The age of the appliance matters far more in dollar terms than it does in claim eligibility."
-  - q: "Is a dishwasher considered part of the dwelling or personal property?"
-    a: "Built-in dishwashers that are permanently installed are usually treated as part of the dwelling. Portable, freestanding dishwashers that roll to the sink are personal property. The distinction affects which coverage limit and deductible applies."
+    a: "It depends on the cause and the part. Lightning is a covered peril. For other surges, the standard HO-3 form excludes tubes, transistors, electronic components and circuitry that are part of appliances, which is often the part a surge destroys. Equipment breakdown coverage can fill that gap."
+  - q: "Does home insurance cover a washing machine that leaks?"
+    a: "The water damage to your floors and walls is usually covered if the discharge was sudden and accidental. The washing machine itself is not, because the standard form excludes the appliance the water escaped from. Slow leaks over weeks are commonly excluded."
+  - q: "Is a dishwasher part of the dwelling or personal property?"
+    a: "Insurers differ. Built-in appliances are generally treated as part of the dwelling, but Progressive lists dishwashers with plug-in appliances under personal property. Ask your insurer which coverage applies, because it decides which causes of damage count."
+  - q: "Will an old appliance be denied because of its age?"
+    a: "Age alone does not make a covered loss ineligible, but it can shrink the payment. Under actual cash value, depreciation is subtracted first, then your deductible. On an older appliance there may be little or nothing left to pay."
 ---
 
-Most home insurance policies do cover appliances, but only under very specific circumstances. The coverage usually isn't what you'd hope for when your refrigerator stops cooling or your dishwasher springs a leak, and understanding exactly where the line falls could save you from a nasty surprise after a claim.
+**Home insurance covers appliances when a covered event damages them, such as a fire, a lightning strike, a theft or a burst pipe. It does not cover an appliance that wears out or breaks down.** For that you need a manufacturer's warranty, a home warranty or an add-on called equipment breakdown coverage.
 
-Your homeowner's policy will generally pay for appliance damage caused by a covered peril: fire, lightning, theft, vandalism, or certain types of sudden [water damage](/does-homeowners-insurance-cover-water-damage/). What it won't cover is the vast majority of real-world appliance failures, which tend to be mechanical breakdowns, wear and tear, or manufacturer defects. Those aren't insurance events. They're maintenance problems, and insurers treat them differently.
+The details below come from the wording of the [standard HO-3 policy form](https://www.munichre.com/content/dam/munichre/mram/content-pieces/pdfs/binding-autorities-clauses/high-value-homes/HO-00-03-05-11-Homeowners-3_Special-form.pdf) that many insurers build on. Your own policy can differ, so check it before you rely on any of this.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Standard homeowner's policies cover appliances damaged by covered perils (fire, theft, lightning), not mechanical failure.</li><li>Sudden appliance-related water damage (burst hose, sudden overflow) is often covered; slow leaks are usually excluded.</li><li>Home warranty plans, not insurance, are designed to cover breakdown and mechanical failure.</li><li>Actual Cash Value (ACV) policies pay depreciated value, on a 10-year-old washer, that may be nearly nothing.</li><li>Always document appliances with a home inventory before you need to file a claim.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>The cause of the damage decides the claim, not the appliance.</li><li>If an appliance leaks suddenly, the damaged floor is usually covered but the appliance is not.</li><li>Surge damage to an appliance's circuit board is excluded in the standard form, unless a different coverage applies.</li><li>The standard form pays depreciated value for household appliances, even built-in ones.</li></ul></div>
 
-## What "covered peril" actually means for your appliances
+## When does home insurance cover appliances?
 
-Think of your policy as covering disaster, not dysfunction. If a kitchen fire destroys your stove, your policy's dwelling or [personal property coverage](/homeowners-insurance-personal-property-coverage/) applies depending on whether the appliance is built-in or freestanding. Built-in appliances (wall ovens, built-in microwaves, dishwashers that are part of the cabinetry) often fall under dwelling coverage. Freestanding appliances (refrigerators, washing machines, dryers) are typically personal property.
+Find what happened to your appliance in the first column.
 
-The distinction matters because your personal property coverage usually carries a deductible, and there's a coverage limit that applies to the total of all your belongings. If your deductible is $1,500 and a fire damages your $900 stand-alone freezer, you're not filing a claim. The math doesn't work.
-
-Covered perils under a standard HO-3 policy include fire, lightning, windstorm, hail, explosion, riot, aircraft, vehicles, smoke, vandalism, theft, falling objects, weight of ice or snow, sudden and accidental overflow of water from plumbing, and power surges from utility company problems. That last one trips people up. A lightning strike that sends a surge through your home and fries your appliances? Generally covered. A random power surge from grid issues? Usually covered. Your dryer's motor burning out after seven years? Not a covered peril. Never was.
-
-## The water damage question
-
-This is where most appliance-related claims actually happen, and it's the most confusing area of coverage. The rule of thumb: sudden and accidental water damage is usually covered. Gradual leaks are almost always excluded.
-
-**Example:** A washing machine supply hose bursts while the washer is running. Water floods the laundry room and damages the flooring and drywall. Under a standard HO-3 policy, the resulting water damage (flooring, wall, etc.) would likely be covered, though the washer itself may not be covered for the mechanical failure that caused the burst. Assumptions: the homeowner has a standard HO-3 policy with dwelling coverage, the damage was sudden and not from long-term seepage, and the insurer's adjuster confirms the cause of loss.
-
-If that same hose had been slowly dripping behind the washer for months and you hadn't noticed until you pulled it out, the resulting damage almost certainly wouldn't be covered. Gradual damage exclusions are real and enforceable.
-
-Water leak sensors placed near washing machines, dishwashers, and refrigerators with ice makers can catch slow leaks early. (The site may earn a commission on purchases made through links on this page.) A model like the [Govee Water Sensor on Amazon](https://www.amazon.com/s?k=govee+water+leak+sensor) costs under $20 and could prevent a denied claim down the road.
-
-## Actual Cash Value vs. Replacement Cost
-
-| Policy Type | How Appliance Payout is Calculated | Example: 8-Year-Old Fridge Bought at $1,200 |
+| What happened | The appliance | Other damage to your home |
 |---|---|---|
-| Actual Cash Value (ACV) | Replacement cost minus depreciation | May pay $200-$400 depending on depreciation schedule |
-| Replacement Cost Value (RCV) | Cost to buy equivalent new item today | May pay $900-$1,200+ for a comparable model |
-| Extended Replacement Cost | RCV plus a buffer (often 20-25%) | Useful for rebuilds, less relevant for appliances |
+| Kitchen fire | Usually covered | Usually covered |
+| Lightning strike | Usually covered | Usually covered |
+| Theft or vandalism | Usually covered | Usually covered |
+| Supply hose bursts suddenly | Not covered | Usually covered |
+| Slow leak over several weeks | Not covered | Commonly excluded |
+| Surge that was not caused by lightning | Electronic parts excluded | Depends on the damage |
+| Motor or compressor fails | Not covered | Depends on the damage |
+| Old age, rust or poor upkeep | Not covered | Usually excluded |
 
-Most standard policies default to ACV for personal property unless you've specifically added replacement cost coverage. The difference on a 10-year-old appliance can be dramatic. An ACV payout on an older model might not cover even a fraction of what a new comparable unit costs.
+Every covered claim is still reduced by your [deductible](/homeowners-insurance-deductible-explained/). If your deductible is $1,500 and the only loss is a $900 freezer, there is nothing to collect.
 
-If you have an HO-3 policy with ACV personal property coverage, ask your insurer what it would cost to upgrade to replacement cost. The annual premium difference is often modest, and the payout difference after a major loss is substantial.
+## Built-in and freestanding appliances fall under different coverage
 
-## What home warranties cover (and what they don't)
+A furnace or water heater is generally insured as part of the house under [dwelling coverage](/home-insurance-dwelling-coverage/). An appliance you can unplug and take with you is generally insured as [personal property](/homeowners-insurance-personal-property-coverage/). Appliances built into a detached garage or workshop can fall under other structures coverage.
 
-A home warranty plan is a service contract, not insurance. It's designed for the breakdown scenario your homeowner's policy explicitly excludes: the refrigerator compressor that fails at year six, the HVAC unit that stops working in July. Companies like American Home Shield or Choice Home Warranty sell these contracts separately, typically running a few hundred dollars per year plus a service fee per claim.
+The line is not the same everywhere. [Progressive](https://www.progressive.com/answers/does-home-insurance-cover-appliances/) puts refrigerators, ovens, microwaves and dishwashers under personal property because they plug in. [Travelers](https://travelers.com/resources/home/insuring/does-homeowners-insurance-cover-appliances) describes personal property as smaller plug-in items, such as toasters and blenders.
 
-They're worth considering, but read the exclusions carefully. Pre-existing conditions are often excluded. Coverage caps per appliance category are common. Some contracts won't cover items that weren't properly maintained. The [Insurance Information Institute (III)](https://www.iii.org/) has a useful breakdown of how home warranties differ from homeowner's insurance if you want to compare the two side by side before committing.
+It matters because an [HO-3 policy](/ho-3-policy-explained/) treats the two differently. The house is covered for any cause the policy does not exclude. Belongings are covered only for the causes the policy lists, such as fire, lightning, windstorm, theft and sudden water discharge.
 
-## Document your appliances now, not after a loss
+## Does home insurance cover a leaking dishwasher or washing machine?
 
-A home inventory is the single most practical thing you can do to protect yourself before you need to file. Record model numbers, purchase dates, serial numbers, and approximate values. Store that document somewhere that isn't your house. Apps like the [National Association of Insurance Commissioners' myHOME app](https://content.naic.org/consumer/myhome-scr.htm) let you do this on your phone with photos.
+Usually it covers what the water ruined, not the machine. The standard form lists accidental discharge or overflow from a household appliance as a covered cause. It then excludes loss to the appliance the water escaped from.
 
-Without documentation, appliance claims take longer, pay less, and get disputed more. Adjusters aren't unreasonable, but they can't pay for items they can't verify existed. A document safe (available on Amazon) is a reasonable place to store physical receipts and warranty cards. (Commission disclosure applies.)
+So if a washing machine hose bursts and soaks the laundry room, the flooring and drywall are the claim. You pay for the hose and any repair to the washer. The form can also pay to open up and replace part of the building when that is necessary to repair the appliance.
 
-Your state's insurance department is also a resource people overlook. The [NAIC's state department directory](https://www.naic.org/state_web_map.htm) lets you find your state's regulator, where you can check complaint histories for insurers, review your rights during a claim, and understand what your policy's language actually requires of both sides.
+Slow leaks are different. One insurer's [HO-3 policy filed in Oklahoma](https://www.oid.ok.gov/wp-content/uploads/2019/08/Shelter_HO-3Policy.pdf) excludes seepage that continues for 14 days or more, and says no part of that loss is covered, including the first 13 days. Look for a similar time limit in your own policy. Our guide to [water damage coverage](/does-homeowners-insurance-cover-water-damage/) explains how insurers separate sudden from gradual damage.
+
+A leak sensor beside the washer, dishwasher and water heater can catch a drip early. (The site may earn a commission on purchases made through links on this page.) One example is the [Govee Water Sensor on Amazon](https://www.amazon.com/s?k=govee+water+leak+sensor).
+
+## Does home insurance cover power surge damage to appliances?
+
+Lightning is a named peril, so surge damage from a strike is usually covered. Other surges are harder to claim.
+
+The standard form covers sudden damage from "artificially generated electrical current" to your belongings, but not to tubes, transistors, electronic components or circuitry inside appliances. Modern refrigerators, ranges and washers run on circuit boards, and that is often what a surge destroys. A claim for a fried control board can be denied even though the surge was sudden.
+
+If you suspect a surge, write down the date and time, ask your utility whether it logged an event, and have the technician state the cause in writing.
+
+### What about the food in the refrigerator?
+
+The standard form excludes losses caused by a power failure that starts away from your property. Some insurers add a small amount back. The Oklahoma policy above pays up to $500 for refrigerated food after an outside outage, with no deductible. Check whether yours has a similar line.
+
+## What pays when an appliance breaks down?
+
+| | Equipment breakdown coverage | Home warranty |
+|---|---|---|
+| What it is | An add-on to your home insurance | A separate service contract |
+| Pays for | Sudden mechanical or electrical failure, including many surges | Repairs or replacement of listed items as they wear out |
+| Does not pay for | Wear and tear, neglect, poor maintenance | Whatever the contract excludes or caps |
+| Typical price | About $25 to $50 a year | About $250 to $500 a year, plus service fees |
+
+Prices are [Policygenius estimates](https://www.policygenius.com/homeowners-insurance/does-homeowners-insurance-cover-appliances/), last updated in 2022, so treat them as a rough guide and ask for a current quote.
+
+[Equipment breakdown coverage](https://www.progressive.com/answers/equipment-breakdown-coverage/) can include kitchen appliances, washers and dryers, water heaters, and heating and cooling systems. It may also pay for food spoiled by a covered breakdown. Not every insurer offers it.
+
+A [home warranty](/home-insurance-vs-home-warranty-explained/) is not insurance. The [California Department of Insurance](https://www.insurance.ca.gov/01-consumers/105-type/Home-Protection-Contracts.cfm) says these contracts contain dozens of exclusions, and that buyers often learn about them only when a claim is denied. Read the dollar limit for each appliance before you sign.
+
+**Which one makes sense?** If your appliances are fairly new and packed with electronics, ask your insurer about equipment breakdown first, since it costs less. If they are old and likely to wear out, only a warranty is meant for that, and the exclusions decide whether it is worth the price.
+
+## How much will insurance pay for a damaged appliance?
+
+Often less than a new one costs. The standard form settles personal property and household appliances at actual cash value, whether or not the appliance is attached to the building. That means today's replacement cost minus depreciation.
+
+**Example:** A fire destroys an eight-year-old refrigerator that would cost $1,200 to replace. Assume the insurer expects it to last ten years and depreciates it evenly.
+
+| | Actual cash value | Replacement cost |
+|---|---|---|
+| Cost of a similar new one | $1,200 | $1,200 |
+| Depreciation (8 of 10 years) | -$960 | $0 |
+| Value before the deductible | $240 | $1,200 |
+
+After a serious fire, the deductible is applied once to the whole claim rather than to each item. Insurers set their own depreciation schedules, so your figure will differ. If your policy uses actual cash value, ask what [replacement cost](/replacement-cost-value-explained/) coverage for your belongings would add to the premium.
+
+## What to do when an appliance is damaged
+
+1. **Stop the damage.** Shut off the water or power. Policies expect you to protect the property from further loss.
+2. **Take photos before you move anything.** Include the model and serial number plate.
+3. **Keep the appliance and any failed part.** The adjuster may need to see what caused the damage.
+4. **Get the cause in writing.** A technician's note that says "burst supply hose" or "lightning" is what the claim turns on.
+5. **Compare the loss with your deductible.** If the repair costs less, a claim may not be worth filing.
+6. **Check for a warranty.** Under the standard form, home insurance pays only what a home warranty or service plan does not.
+
+A [home inventory](https://www.iii.org/article/how-to-create-a-home-inventory) makes all of this faster. Photograph each appliance, its serial number and the receipt, and store the copies away from your house.
 
 ## Sources
 
-- [Insurance Information Institute (III)](https://www.iii.org/): Consumer guides on homeowner's insurance coverage types, ACV vs. RCV, and home warranties
-- [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): State insurance department directory and the myHOME inventory app
-- [Insurance Services Office (ISO)](https://www.verisk.com/insurance/): The HO-3 standard policy form, which defines covered perils and exclusions used by most U.S. insurers
-- [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/): Resources on understanding home-related financial products and service contracts
+- [ISO Homeowners 3 Special Form, HO 00 03 05 11](https://www.munichre.com/content/dam/munichre/mram/content-pieces/pdfs/binding-autorities-clauses/high-value-homes/HO-00-03-05-11-Homeowners-3_Special-form.pdf): covered perils, exclusions and loss settlement wording (copy hosted by Munich Re)
+- [Shelter Insurance HO-3 policy, Oklahoma Insurance Department](https://www.oid.ok.gov/wp-content/uploads/2019/08/Shelter_HO-3Policy.pdf): 14-day seepage exclusion and refrigerated food coverage
+- [Progressive: Does homeowners insurance cover appliances?](https://www.progressive.com/answers/does-home-insurance-cover-appliances/)
+- [Progressive: Equipment breakdown coverage](https://www.progressive.com/answers/equipment-breakdown-coverage/)
+- [Travelers: Does homeowners insurance cover appliances?](https://travelers.com/resources/home/insuring/does-homeowners-insurance-cover-appliances)
+- [Policygenius: Does homeowners insurance cover appliances?](https://www.policygenius.com/homeowners-insurance/does-homeowners-insurance-cover-appliances/)
+- [California Department of Insurance: Home protection contracts](https://www.insurance.ca.gov/01-consumers/105-type/Home-Protection-Contracts.cfm)
 
 ---
 

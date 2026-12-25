@@ -10,7 +10,7 @@ slug: "home-insurance-vs-home-warranty-explained"
 affiliate_disclosure: true
 faqs:
  - q: "Does home insurance cover appliance breakdown?"
-   a: "Generally, no. Standard home insurance policies don't cover appliances that simply stop working due to age or mechanical failure. However, if an appliance is damaged by a covered peril, like a fire or a power surge in some policies, there may be coverage under personal property. Check your specific policy language and ask your agent directly."
+   a: "Generally, no. Standard home insurance policies don't cover appliances that simply stop working due to age or mechanical failure. However, if an appliance is damaged by a covered peril, like a fire or a lightning strike, there may be coverage under personal property. Check your specific policy language and ask your agent directly."
  - q: "Can I have both home insurance and a home warranty at the same time?"
    a: "Yes, and many homeowners do. They serve different purposes, so having both is reasonable if the cost makes sense for your situation. Think of insurance as your catastrophic protection and a warranty as your maintenance backup."
  - q: "What happens if my insurer and warranty company both say the damage isn't covered?"
@@ -23,7 +23,7 @@ author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-24T16:00:00Z
 ---
 **Home insurance and a home warranty cover opposite problems, and home insurance is the one you need, while a warranty is optional.** Insurance pays for sudden, accidental damage from covered perils like fire, windstorm, or theft, and it is required if you have a mortgage. A home warranty is a service contract that pays for mechanical failure from normal wear and tear on systems and appliances, with a service fee of $75 to $150 per visit.
 
@@ -68,7 +68,7 @@ Anyone considering a warranty should read the exclusions before reading the bene
 - Cosmetic components
 - Failures caused by external factors like power surges
 
-That last one matters. A power surge that kills your refrigerator might be covered by your homeowner's insurance under personal property coverage. But your home warranty company will tell you it's not their problem because it wasn't a mechanical failure. Again, wrong problem, wrong company.
+That last one matters. A lightning strike that kills your refrigerator is usually covered by homeowners insurance. Surges with other causes are harder: the standard policy form excludes an appliance's electronic parts, and a warranty may exclude surges too. See [how home insurance treats appliances](/does-home-insurance-cover-appliances/) for the details.
 
 ## Side-by-Side: What to Expect from Each
 
@@ -78,16 +78,8 @@ That last one matters. A power surge that kills your refrigerator might be cover
 | **Regulated by** | State insurance commissioners | State consumer protection agencies (varies) |
 | **Covers** | Sudden, accidental damage from covered perils | Mechanical failure from wear and tear |
 | **Does NOT cover** | Wear and tear, gradual damage, mechanical failure | Catastrophic events, structural damage, pre-existing conditions |
-| **Typical cost** | $1,200 to $2,000/year | $60/month (~$720/year) |
-| **Service call fee** | None (after deductible) | $75 to $150 per visit |
-
-| | **Home Insurance** | **Home Warranty** |
-|---|---|---|
-| **Type of product** | Insurance policy | Service contract |
-| **Regulated by** | State insurance commissioners | State consumer protection agencies (varies) |
-| **Covers** | Sudden, accidental damage from covered perils | Mechanical failure from wear and tear |
-| **Does NOT cover** | Wear and tear, gradual damage, mechanical failure | Catastrophic events, structural damage, pre-existing conditions |
-| **Typical cost** | $1,200 to $2,000/year (varies widely by location, home value) | $350 to $700/year plus service fees |
+| **Typical cost** | $1,200 to $2,000/year (varies widely by location, home value) | About $250 to $500/year for a standard plan ([Policygenius estimate](https://www.policygenius.com/homeowners-insurance/does-homeowners-insurance-cover-appliances/)) |
+| **Service call fee** | None (a deductible applies) | $75 to $150 per visit |
 | **Payout process** | Claim filed, adjuster assesses, payout issued | Service call placed, contractor dispatched, company pays contractor |
 | **Required?** | Yes, if you have a mortgage | No |
 | **Who benefits most** | Everyone who owns a home | Owners of older homes with aging systems |
@@ -116,7 +108,7 @@ A home warranty is probably not worth it if:
 
 2. **You're handy and have savings.** Many appliance repairs cost less than a year of warranty premiums when you're comfortable managing contractors directly.
 
-3. **You haven't read the contract.** If you buy a warranty without understanding the exclusions and service fee structure, you're setting yourself up for the frustration from the opening scenario.
+3. **You haven't read the contract.** If you buy a warranty without understanding the exclusions and service fee structure, you're setting yourself up for a denied claim.
 
 Before you buy, ask the warranty company three specific questions: What is the maximum payout limit for HVAC replacement? How do you define "lack of maintenance"? And can I use my own contractor in an emergency? The answers will tell you a lot.
 

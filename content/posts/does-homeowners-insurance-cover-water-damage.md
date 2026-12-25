@@ -25,7 +25,7 @@ author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2026-12-24T16:00:00Z
 ---
 **Homeowners insurance covers water damage only when it is sudden and accidental.** A standard HO-3 policy typically pays for [burst pipes](/home-insurance-frozen-pipes/), sudden appliance failures, and roof leaks caused by a covered peril such as hail or wind. It does not cover flooding from outside the home, sewer backup without an endorsement, or gradual leaks the insurer attributes to poor maintenance.
 
@@ -73,7 +73,7 @@ Here is a plain breakdown, because the marketing language on insurance websites 
 - Burst pipes caused by sudden freezing or pressure failure
 - Water damage from a roof leak caused by a covered peril (like hail or wind tearing off shingles)
 - Overflow from a toilet, bathtub, or sink that happened suddenly and accidentally
-- An appliance like a dishwasher or water heater that fails suddenly and causes interior flooding
+- An appliance like a dishwasher or water heater that fails suddenly and causes interior flooding (the damaged floor is covered, but [the appliance itself usually is not](/does-home-insurance-cover-appliances/))
 - Water used to extinguish a fire (yes, that's typically covered even though it sounds counterintuitive)
 
 **Generally not covered:**

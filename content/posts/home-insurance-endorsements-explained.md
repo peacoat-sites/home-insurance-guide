@@ -23,7 +23,7 @@ faqs:
     a: "There's no universal answer, but water backup coverage and personal property replacement cost coverage are the two that almost every homeowner should review seriously. After that, it depends on your property, assets, and risk profile."
   - q: "Will adding endorsements trigger a policy review or make me harder to insure?"
     a: "Adding endorsements doesn't typically trigger underwriting scrutiny by itself. Scheduling high-value items might prompt an appraisal requirement, but that's routine, not a red flag. If you're worried about this, ask your agent directly before making changes."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-24T16:00:00Z
 ---
 
 Most homeowners file fewer than one claim per decade. That means for years at a stretch, your policy is just a document sitting in a drawer. You're probably not thinking about it until something goes wrong. And that's exactly when you discover that the standard policy you bought didn't actually cover the thing that just happened.
@@ -56,7 +56,7 @@ Equipment breakdown is one that more people should consider. It covers the mecha
 | --- | --- | --- | --- |
 | Scheduled Personal Property | $180+ (varies by item) | Specifically appraised valuables | Base policy jewelry often $1,500-$2,500 |
 | Water Backup & Sump Overflow | $50-$200 | Sump pump failure, sewer backup | Excludes flood insurance coverage |
-| Equipment Breakdown | Under $50 | HVAC, water heater, appliance failure | Excludes standard peril damage |
+| Equipment Breakdown | Under $50 | HVAC, water heater, [appliance failure](/does-home-insurance-cover-appliances/) | Excludes standard peril damage |
 | Home Business | $30-$50+ | Home office property and liability | Business property capped at $2,500-$5,000 |
 | Identity Theft Restoration | $30-$50 | Resolution services or postage reimbursement | Varies by plan quality |
 
