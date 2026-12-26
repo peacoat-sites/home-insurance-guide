@@ -23,7 +23,7 @@ For homeowners, the stakes are personal. Standard homeowners policies generally 
 
 ## What changed in the pricing
 
-Congress created the National Flood Insurance Program in 1968, and FEMA administers it. It insures roughly 4 to 5 million policies nationwide. For decades, the federal government subsidized a large share of the cost of coverage. In October 2021, FEMA began pricing new policies to reflect each property's own flood risk under its Risk Rating 2.0 methodology.
+Congress created the National Flood Insurance Program in 1968, and FEMA administers it. It had [nearly 4.5 million policies as of August 31, 2026](https://www.everycrsreport.com/files/2026-10-05_R44593_8e270232253192a97e17d2fbbae260754117a3b3.html), according to the Congressional Research Service. For decades, the federal government subsidized a large share of the cost of coverage. In October 2021, FEMA began pricing new policies to reflect each property's own flood risk under its Risk Rating 2.0 methodology.
 
 | | Before October 2021 | After October 2021 |
 | --- | --- | --- |
@@ -66,6 +66,7 @@ The study's central lesson is that price signals alone didn't move people out of
 
 ## Sources
 
+- [Congressional Research Service, Introduction to the National Flood Insurance Program](https://www.everycrsreport.com/files/2026-10-05_R44593_8e270232253192a97e17d2fbbae260754117a3b3.html)
 - [The government's plan to cut flood insurance cost is backfiring](https://www.techlicious.com/blog/flood-insurance-subsidies-fema-cost-study/) 
 
 ---
