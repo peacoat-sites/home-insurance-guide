@@ -1,0 +1,88 @@
+{
+ "steps": {
+  "title": "Handle suspected asbestos after damage",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "1": "Order matters, and mistakes at each step can cost real money."
+  }
+ },
+ "decide": {
+  "title": "Is your asbestos situation likely covered?",
+  "intro": "Answer two questions to see where your situation tends to land.",
+  "start": "event",
+  "nodes": {
+   "event": {
+    "q": "Did a covered event like fire, wind or sudden water cause damage?",
+    "hint": "Found during an inspection or crumbling with age does not count.",
+    "options": [
+     {
+      "label": "No, it is just present or aging",
+      "next": "nocover"
+     },
+     {
+      "label": "No, I am choosing to renovate",
+      "next": "nocover"
+     },
+     {
+      "label": "Yes, a covered event hit it",
+      "next": "damaged"
+     }
+    ]
+   },
+   "damaged": {
+    "q": "Was the asbestos material itself damaged by the event?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, it was damaged",
+      "next": "direct"
+     },
+     {
+      "label": "No, but it must be removed to repair other items",
+      "next": "ordinance"
+     },
+     {
+      "label": "No, it was only discovered during repairs",
+      "next": "discovered"
+     }
+    ]
+   },
+   "nocover": {
+    "tone": "stop",
+    "tag": "Don't count on it",
+    "title": "Likely not covered",
+    "text": "Asbestos that is merely present, aging, or disturbed by a voluntary renovation is a condition of the house. Inspection finds are a price negotiation, not a claim.",
+    "cost": ""
+   },
+   "direct": {
+    "tone": "ok",
+    "tag": "Often payable",
+    "title": "Many adjusters will pay",
+    "text": "Many adjusters pay to remove asbestos materials that the covered event damaged. Check for an asbestos or pollutant sublimit or exclusion.",
+    "cost": ""
+   },
+   "ordinance": {
+    "tone": "warn",
+    "tag": "Check ordinance coverage",
+    "title": "It depends on ordinance or law coverage",
+    "text": "Whether abatement is paid turns on whether you have ordinance or law coverage. Check your declarations page and ask the adjuster in writing.",
+    "cost": ""
+   },
+   "discovered": {
+    "tone": "warn",
+    "tag": "Expect pushback",
+    "title": "Expect pushback",
+    "text": "Asbestos found during repair but not damaged is likely to be disputed. Get testing and written abatement estimates, and ask for the policy provisions the adjuster relies on.",
+    "cost": ""
+   }
+  }
+ }
+}
