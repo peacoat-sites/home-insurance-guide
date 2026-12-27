@@ -50,6 +50,8 @@ Age is the main trigger. Insurers often ask once a home passes a certain age, wi
 
 You're most likely to be asked when you're buying an [older home](/homeowners-insurance-for-older-homes/), switching carriers, or renewing with a carrier that has tightened its underwriting. Existing policyholders sometimes get a request at renewal, which catches people off guard.
 
+Florida sets some limits on roof age. Under [Florida law](http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.7011.html), an insurer can't refuse to issue or renew a homeowners policy only because of the roof's age if the roof is less than 15 years old. For an older roof, the insurer must let you get an inspection, at your expense, before requiring a new roof. If the inspection finds at least 5 years of useful life left, age alone can't be the reason for a refusal.
+
 If your home is relatively new and every major system is original and in good shape, you probably won't need one. Don't pay for it speculatively. Ask the insurer or agent first whether they require it and whether they'll accept a report from any licensed inspector or only certain ones.
 
 ## Four point vs. wind mitigation vs. full home inspection
@@ -106,6 +108,7 @@ If a claim ever comes up, our [Claim Checklist](/home-insurance-claim-checklist/
 - [Insurance Information Institute (III)](https://www.iii.org/): consumer explanations of homeowners coverage, exclusions, and underwriting.
 - [Insurance Institute for Business & Home Safety (IBHS)](https://ibhs.org/): home fortification guidance on roofs and storm resilience.
 - [National Association of Insurance Commissioners (NAIC)](https://content.naic.org/): consumer resources on homeowners insurance and state regulator contacts.
+- [Florida Statutes, section 627.7011](http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.7011.html): the state's roof age and roof inspection rules for homeowners policies.
 - [Florida Office of Insurance Regulation](https://floir.com/): state regulator information on underwriting and insurance rules in a state where four point reports are common.
 
 
