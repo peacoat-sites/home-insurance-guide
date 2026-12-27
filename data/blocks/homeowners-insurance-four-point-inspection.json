@@ -1,0 +1,96 @@
+{
+ "steps": {
+  "title": "Get a four point inspection",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Ask the insurer's requirements",
+   "Check your own systems",
+   "Hire an independent inspector",
+   "Be present with access ready",
+   "Read the report first",
+   ""
+  ],
+  "watch": {
+   "1": "An insurer's requirements change mid-process",
+   "3": "An inspector's form isn't the one the carrier wants",
+   "6": "Repairs get done but the inspector isn't rehired to document them"
+  }
+ },
+ "decide": {
+  "title": "What to do about a bad report",
+  "intro": "Answer two questions to see the next move the article suggests.",
+  "start": "first",
+  "nodes": {
+   "first": {
+    "q": "How did the insurer respond to the report?",
+    "hint": "Decline, conditions, limited coverage, or higher premium.",
+    "options": [
+     {
+      "label": "They declined",
+      "next": "declined"
+     },
+     {
+      "label": "Offered with conditions, limits, or higher premium",
+      "next": "offered"
+     }
+    ]
+   },
+   "declined": {
+    "q": "Have you tried other carriers or your state's insurer of last resort?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Not yet",
+      "next": "shop"
+     },
+     {
+      "label": "Yes, still stuck",
+      "next": "lastresort"
+     }
+    ]
+   },
+   "offered": {
+    "q": "Is the flagged item something that can be repaired?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, repair it",
+      "next": "repair"
+     },
+     {
+      "label": "Unsure, need real numbers",
+      "next": "quotes"
+     }
+    ]
+   },
+   "shop": {
+    "tone": "warn",
+    "tag": "Shop other carriers",
+    "title": "Don't treat the first answer as final",
+    "text": "Underwriting appetite for old roofs and old panels differs a lot. Ask other carriers for quotes.",
+    "cost": ""
+   },
+   "lastresort": {
+    "tone": "warn",
+    "tag": "Use as a bridge",
+    "title": "Try the insurer of last resort",
+    "text": "These programs exist because the private market sometimes won't write certain homes. They are often pricier and more limited, so treat them as temporary.",
+    "cost": ""
+   },
+   "repair": {
+    "tone": "ok",
+    "tag": "Fix and document",
+    "title": "Repair, then get it documented",
+    "text": "If something is fixed, get a written update or a re-inspection note, not just a receipt.",
+    "cost": ""
+   },
+   "quotes": {
+    "tone": "warn",
+    "tag": "Get local quotes",
+    "title": "Compare repair cost to premium difference",
+    "text": "Replacing a roof can buy broader insurability and better claim treatment. Get real local quotes before you decide.",
+    "cost": ""
+   }
+  }
+ }
+}
