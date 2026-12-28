@@ -1,0 +1,83 @@
+{
+ "steps": {
+  "title": "Prepare before a recorded statement",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Ask to schedule it tomorrow",
+   "Gather timeline, photos, policy",
+   "Ask for a copy afterward",
+   "Consider an attorney or public adjuster"
+  ],
+  "watch": {
+   "5": "On a small, clear-cut claim, a short recorded statement is usually routine. On a big or messy one, slow down."
+  }
+ },
+ "decide": {
+  "title": "Do you need outside help with your claim?",
+  "intro": "Answer two questions to see what the article suggests.",
+  "start": "dispute",
+  "nodes": {
+   "dispute": {
+    "q": "What is the insurer disputing?",
+    "hint": "Think about the denial or offer you received.",
+    "options": [
+     {
+      "label": "Coverage itself is denied, or I suspect bad faith",
+      "next": "attorney"
+     },
+     {
+      "label": "The amount of the loss",
+      "next": "size"
+     },
+     {
+      "label": "Nothing yet, the offer just seems low",
+      "next": "writing"
+     }
+    ]
+   },
+   "size": {
+    "q": "How big and complex is the loss?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Large or complex",
+      "next": "public"
+     },
+     {
+      "label": "Small",
+      "next": "small"
+     }
+    ]
+   },
+   "attorney": {
+    "tone": "stop",
+    "tag": "Call an attorney",
+    "title": "Get an attorney",
+    "text": "An attorney is the better call if coverage itself is disputed or bad faith is suspected.",
+    "cost": ""
+   },
+   "public": {
+    "tone": "warn",
+    "tag": "Consider public adjuster",
+    "title": "A public adjuster may help",
+    "text": "A public adjuster works for you, usually for a percentage of the settlement. They can help on larger or complex losses. Appraisal clauses can settle disputes about amount of loss.",
+    "cost": ""
+   },
+   "small": {
+    "tone": "ok",
+    "tag": "Handle it yourself",
+    "title": "Handle it directly",
+    "text": "A public adjuster is less worth it on small losses, where the fee eats the difference. Use line-item documentation to argue the gap.",
+    "cost": ""
+   },
+   "writing": {
+    "tone": "ok",
+    "tag": "Ask in writing",
+    "title": "Request it in writing",
+    "text": "Don't vent on the phone. Request the denial or the scope in writing, with the specific policy provisions cited. Your state's insurance department can explain the rules and take complaints.",
+    "cost": ""
+   }
+  }
+ }
+}
