@@ -94,7 +94,7 @@ A good visit is prepared, not rehearsed.
 
 The site's [claim checklist](/home-insurance-claim-checklist/) covers the sequence from first damage to settlement, if you want it laid out in order.
 
-**Example:** Suppose your estimate from a contractor is $18,000 and the insurer's estimate is $12,500 with a $2,000 deductible. The insurer's payment would be $12,500 minus $2,000, or $10,500. The gap to your contractor's number is $5,500 before the deductible, and $7,500 once you account for it ($18,000 minus $10,500). That's the number to argue with line-item documentation, not a vague sense that it's "too low." Figures are assumed for illustration only.
+**Example:** Suppose your estimate from a contractor is $18,000 and the insurer's estimate is $12,500 with a $2,000 deductible. The insurer's payment would be $12,500 minus $2,000, or $10,500. If the insurer accepted your contractor's estimate, it would pay $18,000 minus $2,000, or $16,000. So the amount in dispute is $5,500; the $2,000 deductible is yours to pay either way. Argue that $5,500 with line-item documentation, not a vague sense that the offer is "too low." Figures are assumed for illustration only.
 
 ## When the conversation turns adversarial
 
@@ -106,7 +106,7 @@ A public adjuster works for you, usually for a percentage of the settlement, and
 
 ## A word on prevention
 
-Much of what makes claims go smoothly happens before the loss: a current home inventory, dated photos, and a copy of your policy stored somewhere other than the house. A fireproof document safe and an inventory app are cheap compared to reconstructing a living room from memory (the site may earn a commission on product links). The [IBHS](https://ibhs.org/) also publishes guides on reducing damage in the first place, which keeps you out of the claims process altogether.
+Much of what makes claims go smoothly happens before the loss: a current home inventory, dated photos, and a copy of your policy stored somewhere other than the house. A fireproof document safe and an inventory app are cheap compared to reconstructing a living room from memory. The [IBHS](https://ibhs.org/) also publishes guides on reducing damage in the first place, which keeps you out of the claims process altogether.
 
 ## Sources
 
