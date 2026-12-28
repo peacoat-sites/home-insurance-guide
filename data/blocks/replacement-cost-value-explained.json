@@ -1,0 +1,85 @@
+{
+ "steps": {
+  "title": "Check which coverage you have",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Find both coverage lines",
+   "Read the Loss Settlement section",
+   "Ask about the roof",
+   "Check the rebuild estimate",
+   "Get it in writing"
+  ],
+  "watch": {}
+ },
+ "decide": {
+  "title": "What should you ask your insurer?",
+  "intro": "Answer two questions about your current policy.",
+  "start": "house",
+  "nodes": {
+   "house": {
+    "q": "How does your policy pay for the house?",
+    "hint": "Look for \"replacement cost\" or \"actual cash value\" by the dwelling limit.",
+    "options": [
+     {
+      "label": "Actual cash value",
+      "next": "quote"
+     },
+     {
+      "label": "Replacement cost",
+      "next": "things"
+     },
+     {
+      "label": "I can't tell",
+      "next": "ask"
+     }
+    ]
+   },
+   "things": {
+    "q": "How does it pay for your belongings?",
+    "hint": "This is the personal property line.",
+    "options": [
+     {
+      "label": "Actual cash value",
+      "next": "endorse"
+     },
+     {
+      "label": "Replacement cost",
+      "next": "limit"
+     },
+     {
+      "label": "I can't tell",
+      "next": "ask"
+     }
+    ]
+   },
+   "quote": {
+    "tone": "warn",
+    "tag": "Get a second price",
+    "title": "Ask for a replacement cost quote",
+    "text": "Depreciation will come out of your payment. Compare the yearly savings with what a new roof would cost you after a claim.",
+    "cost": ""
+   },
+   "endorse": {
+    "tone": "warn",
+    "tag": "Ask about an add-on",
+    "title": "Price a personal property endorsement",
+    "text": "Your house is covered at replacement cost, but older belongings would be paid at a depreciated value. Ask what it costs to upgrade them.",
+    "cost": ""
+   },
+   "limit": {
+    "tone": "ok",
+    "tag": "Check the limit",
+    "title": "Make sure the limit is high enough",
+    "text": "Both parts pay replacement cost, but only up to your limits. Compare the dwelling limit with a current rebuild estimate, and ask about inflation guard and extended replacement cost.",
+    "cost": ""
+   },
+   "ask": {
+    "tone": "warn",
+    "tag": "Ask in writing",
+    "title": "Email your agent",
+    "text": "Ask: \"Does my policy pay replacement cost or actual cash value on the dwelling, the roof and my personal property?\" Keep the reply with your policy.",
+    "cost": ""
+   }
+  }
+ }
+}
