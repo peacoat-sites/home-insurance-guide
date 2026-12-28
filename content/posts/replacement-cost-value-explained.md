@@ -34,13 +34,14 @@ Actual cash value and replacement cost are two ways an insurer can price the sam
 
 The [Texas Department of Insurance](https://www.tdi.texas.gov/tips/home-insurance-policies-replacement-cost-or-actual-cash-value.html) compares the two using a house insured for $200,000 with a 2% deductible, which is $4,000. A covered storm destroys the roof, and a new one costs $10,000.
 
-| | Replacement cost, any age | ACV, 5-year-old roof | ACV, 10-year-old roof | ACV, 20-year-old roof |
-|---|---|---|---|---|
-| Value of the loss | $10,000 | $8,500 | $7,000 | $4,000 |
-| Minus deductible | $4,000 | $4,000 | $4,000 | $4,000 |
-| **Insurer pays** | **$6,000** | **$4,500** | **$3,000** | **$0** |
+| Coverage | Loss value | Insurer pays |
+|---|---|---|
+| Replacement cost, any age | $10,000 | **$6,000** |
+| ACV, 5-year-old roof | $8,500 | **$4,500** |
+| ACV, 10-year-old roof | $7,000 | **$3,000** |
+| ACV, 20-year-old roof | $4,000 | **$0** |
 
-The deductible comes off either way. What changes is the starting number. Depreciation on your own claim will depend on the insurer's method and the item's age and condition, so ask to see how it was calculated.
+The $4,000 deductible comes off every row. What changes is the starting number. Depreciation on your own claim will depend on the insurer's method and the item's age and condition, so ask to see how it was calculated.
 
 ## How the two compare
 
