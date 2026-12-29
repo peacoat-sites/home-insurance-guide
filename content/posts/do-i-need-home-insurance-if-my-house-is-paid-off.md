@@ -6,7 +6,7 @@ description: "Learn why homeowners without mortgages still need insurance, what 
 image: "/img/heroes/g-do-i-need-home-insurance-if-my-house-is-paid-off.jpg"
 image_alt: ""
 categories: ["Life Events"]
-tags: ["condo insurance", "premiums", "coverage limits", "liability"]
+tags: ["premiums", "deductibles", "coverage limits", "liability"]
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -17,7 +17,7 @@ faqs:
   - q: "Is home insurance required if I own my house outright?"
     a: "No state law requires it. Only mortgage lenders typically do. Your HOA or a later loan, such as a home equity line, could still impose a requirement."
   - q: "What happens if I cancel and my house burns down?"
-    a: "You'd bear the full cost of rebuilding, replacing belongings, and housing yourself. Disaster aid rarely covers a full loss."
+    a: "You'd bear the full cost of rebuilding, replacing belongings, and housing yourself. Don't count on disaster aid to cover a full loss."
   - q: "Can I get liability coverage without insuring the structure?"
     a: "Sometimes, depending on the insurer and state. Ask an agent about liability-only or limited policies, and compare them with a full policy before choosing."
   - q: "Will my premium drop once the mortgage is paid?"
@@ -46,7 +46,7 @@ Self-insuring only makes sense when a loss wouldn't hurt you. Can you write a ch
 
 ### The liability piece people forget
 
-Homeowners policies also include personal [liability coverage](/home-insurance-liability-coverage/). If a guest falls on your icy steps, or your dog bites a neighbor, the policy can pay medical bills and legal defense. Without it, a lawsuit targets your assets, and a paid-off house with lots of equity is an attractive one. A claim can lead to a judgment against you. Defense costs alone can be painful, and a standard policy generally covers legal defense for covered claims.
+Homeowners policies also include personal [liability coverage](/home-insurance-liability-coverage/). If a guest falls on your icy steps, or your dog bites a neighbor, the policy can pay medical bills and [the legal costs of defending you](https://www.iii.org/article/am-i-covered). Without it, a lawsuit targets your assets, and a paid-off house with lots of equity is an attractive one. A claim can lead to a judgment against you. Defense costs alone can be painful, and a standard policy generally covers legal defense for covered claims.
 
 ### Other things the policy covers
 
@@ -91,16 +91,16 @@ If you do cancel, do it deliberately. Don't just stop paying, since a lapse can 
 
 ## A quick decision rule
 
-If a total loss would force you to sell assets, borrow, or change your retirement plans, keep full coverage. If you could absorb a total loss without real hardship, you still likely want liability protection. And if you're only trying to cut costs, shop and raise the deductible before you consider cancelling. The [Insurance Information Institute (III)](https://www.iii.org/) publishes plain-language explainers on policy types and deductibles that are worth a read before you call anyone.
+If a total loss would force you to sell assets, borrow, or change your retirement plans, keep full coverage. If you could absorb a total loss without real hardship, you still likely want liability protection. And if you're only trying to cut costs, shop and raise the deductible before you consider cancelling. The Insurance Information Institute's guide to [saving money on homeowners insurance](https://www.iii.org/article/how-to-save-money-on-your-homeowners-insurance) is worth a read before you call anyone.
 
 {{< ib "decide" />}}
 
 ## Sources
 
-- [Insurance Information Institute (III)](https://www.iii.org/): consumer guides on homeowners coverage, deductibles, and exclusions.
+- [Insurance Information Institute, Am I Covered?](https://www.iii.org/article/am-i-covered): what a standard policy pays for, including liability, and what it leaves out.
+- [Insurance Information Institute, How to save money on your homeowners insurance](https://www.iii.org/article/how-to-save-money-on-your-homeowners-insurance): deductibles, discounts and shopping around.
 - [NAIC, state insurance department directory](https://www.naic.org/state_web_map.htm): links to your state regulator for complaint and cancellation rules.
 - [FEMA, National Flood Insurance Program (FloodSmart.gov)](https://www.floodsmart.gov/): how flood coverage works and how to get a policy.
-- [NAIC, Consumer Insurance Search](https://content.naic.org/consumer.htm): consumer resources on homeowners insurance basics.
 
 
 ---
