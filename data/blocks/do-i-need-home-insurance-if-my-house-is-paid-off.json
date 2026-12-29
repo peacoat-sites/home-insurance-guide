@@ -1,0 +1,58 @@
+{
+ "decide": {
+  "title": "Should you keep your home insurance?",
+  "intro": "Answer two questions to see what the article suggests for your situation.",
+  "start": "loss",
+  "nodes": {
+   "loss": {
+    "q": "Could you absorb a total loss without real hardship?",
+    "hint": "Think of selling assets, borrowing, or changing retirement plans.",
+    "options": [
+     {
+      "label": "No, it would force me to sell, borrow or change plans",
+      "next": "full"
+     },
+     {
+      "label": "Yes, I could absorb it",
+      "next": "goal"
+     }
+    ]
+   },
+   "goal": {
+    "q": "Are you mainly trying to cut costs?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, I want to save money",
+      "next": "trim"
+     },
+     {
+      "label": "No, I'm weighing going without",
+      "next": "liability"
+     }
+    ]
+   },
+   "full": {
+    "tone": "stop",
+    "tag": "Keep full coverage",
+    "title": "Keep full coverage",
+    "text": "If a total loss would force you to sell assets, borrow, or change your retirement plans, keep full coverage.",
+    "cost": ""
+   },
+   "trim": {
+    "tone": "warn",
+    "tag": "Trim, don't cancel",
+    "title": "Shop and raise the deductible",
+    "text": "Shop around and raise the deductible before you consider cancelling. Keep the deductible at an amount you could pay from cash tomorrow.",
+    "cost": ""
+   },
+   "liability": {
+    "tone": "warn",
+    "tag": "Keep liability",
+    "title": "Still keep liability protection",
+    "text": "Even if you could absorb a total loss, you likely still want liability protection. Liability-only or a high-deductible policy usually beats nothing. Talk it through with a licensed agent or a fee-only financial planner first.",
+    "cost": ""
+   }
+  }
+ }
+}
