@@ -47,10 +47,9 @@ What surprises many people is how inexpensive this coverage often is relative to
 | Item Category | Typical Policy Sublimit | Scheduling Cost (Annual) | Example Loss Scenario |
 | --- | --- | --- | --- |
 | Jewelry | $1,500-$3,000 | $100-$200 per $10,000 value | $14,000 ring covered only to $1,500-$3,000 |
-| Electronics | $2,500 | Included in base policy | $8,400 camera paid $1,500 after deductible |
+| Electronics | $2,500 | Ask your insurer | $8,400 camera paid $1,500 after deductible |
 | Musical Instruments | Varies; often no accidental breakage | $50-$150 per $5,000-$10,000 value | $5,000-$100,000+ violin with no accidental damage coverage |
-| Fine Art | Varies | Included in base policy | Antique ceramics collection undervalued without appraisal |
-| Firearms | Varies by state | Included in base policy | Not specified in article |
+| Fine Art | Varies | Ask your insurer | Antique ceramics collection undervalued without appraisal |
 
 [Jewelry is the obvious one](/home-insurance-jewelry-coverage/). Based on common claims patterns, the items people consistently forget to schedule until they are filing a claim include fine art, antique furniture, vintage wine collections, musical instruments (especially bowed instruments, which are fragile and expensive), camera equipment, coin and stamp collections, and high-end sports equipment like custom bicycles or golf clubs.
 

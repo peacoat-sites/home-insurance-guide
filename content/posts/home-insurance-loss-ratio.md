@@ -32,7 +32,7 @@ You might be wondering what any of this has to do with your bill. The honest ans
 
 Here's the short version before we get into it: a loss ratio is the percentage of premium dollars an insurer pays out in claims. If a company collects $100 million in homeowner premiums and pays out $72 million in claims, its loss ratio is 72%. Simple math. The implications, though, are anything but simple.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>A loss ratio above ~70% typically signals an insurer is losing money on underwriting, which often leads to premium increases.</li><li>Ratios below 40% may indicate the insurer is underpricing risk OR denying too many legitimate claims.</li><li>Catastrophe years routinely push homeowner loss ratios past 100%, meaning insurers pay out more than they collect.</li><li>Your ZIP code's regional loss ratio affects your premium even if you've never filed a claim.</li><li>State insurance departments publish loss ratio data by company, you can look this up before you buy.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>A loss ratio above about 75% puts pressure on an insurer, and premium increases often follow.</li><li>Ratios below 40% may mean customers pay a lot for the risk they bring, or that many claims are denied.</li><li>Catastrophe years routinely push homeowner loss ratios past 100%, meaning insurers pay out more than they collect.</li><li>Your ZIP code's regional loss ratio affects your premium even if you've never filed a claim.</li><li>State insurance departments publish loss ratio data by company, you can look this up before you buy.</li></ul></div>
 
 ## What the Number Actually Tells You
 
