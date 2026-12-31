@@ -2,113 +2,124 @@
 title: "Home Insurance Deductible: How It Works"
 date: 2026-05-21T07:58:41.357006+00:00
 draft: false
-description: "Learn what a homeowners insurance deductible is and how choosing the right amount can lower your premium and protect your finances."
+description: "What a home insurance deductible is, how percentage deductibles for wind and hail work, what a normal amount is, and how to choose yours."
 image: "/img/heroes/8962468.jpg"
 categories: ["Coverage Basics"]
 tags: ["deductibles", "premiums", "claims"]
 slug: "homeowners-insurance-deductible-explained"
 affiliate_disclosure: true
 faqs:
- - q: "Does my deductible apply to every type of claim?"
-   a: "Not always. Liability claims, for instance, typically don't carry a deductible. If someone is injured on your property and sues, your liability coverage generally pays without you contributing a deductible. Medical payments coverage usually works the same way. Deductibles primarily apply to property damage claims under Coverage A (dwelling) and Coverage C (personal property)."
- - q: "Can I negotiate my deductible amount with my insurer?"
-   a: "You can select from the options your insurer makes available, but you generally can't name an arbitrary number. Most insurers offer tiered choices, such as $500, $1,000, $2,500, or $5,000. In some states and markets, your options for peril-specific deductibles may be more constrained, particularly in coastal areas where regulators allow percentage deductibles as a condition of insurers participating in the market at all."
- - q: "If I have a $2,500 deductible and my damage is $2,400, do I get anything?"
-   a: "No. The deductible is the threshold your claim must exceed before any payment is made. If your covered loss is less than your deductible, the insurer pays nothing. This is exactly why filing a claim for borderline amounts can hurt you: you absorb the full cost anyway, but the claim still appears in your history."
- - q: "How does my deductible interact with an ACV versus RCV settlement?"
-   a: "This is an important sequence to understand. Under a replacement cost value policy, depreciation is initially withheld. You receive the actual cash value minus your deductible, then you can claim the depreciation holdback after completing repairs. Under an actual cash value policy, you receive the depreciated value minus your deductible, with no additional payment. The combination of depreciation and a high deductible can significantly reduce your net recovery, particularly on older homes or aging systems."
- - q: "Will raising my deductible always lower my premium?"
-   a: "Generally yes, but not always proportionally. Going from a $500 to a $1,000 deductible often produces a more meaningful premium reduction than going from $2,500 to $5,000. The relationship isn't linear, and the savings vary significantly by state, insurer, and coverage amount. Always ask for the specific dollar difference before making a decision based on the assumption that a higher deductible equals meaningful savings."
+  - q: "What is a normal deductible for home insurance?"
+    a: "About $1,000 is the usual average. Most insurers offer a minimum of $500 or $1,000, and many let you choose $2,500 or $5,000 for a lower premium."
+  - q: "What does all other perils deductible mean?"
+    a: "It's the deductible for any covered loss that doesn't have its own deductible, such as fire, theft or a burst pipe. Wind, hail and hurricane damage often have separate ones. It's sometimes shortened to AOP."
+  - q: "Do I pay the deductible every time I file a claim?"
+    a: "Usually, yes. In Florida and Louisiana, the hurricane deductible applies once a season instead of once per storm."
+  - q: "What happens if the damage costs less than my deductible?"
+    a: "Your insurance pays nothing, and you pay for the repair. Get an estimate before you file a claim for minor damage."
+  - q: "Is it better to have a $500 or $1,000 deductible?"
+    a: "Compare the yearly savings with the extra $500 you'd pay on a claim. The $1,000 deductible usually makes sense if you could pay it from savings and your quote drops by a useful amount."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2026-12-31T21:50:00Z
 ---
-Picture a homeowner who files a roof claim after a hailstorm. Say she has a standard $1,000 deductible, the damage comes in at $4,200, and she expects a check for $3,200. Then a letter arrives explaining that her policy has a separate wind and hail deductible equal to 2% of her dwelling coverage, which is $380,000. That deductible is $7,600, more than the damage, so the insurer owes her nothing. Her out-of-pocket cost isn't $1,000. It's the full $4,200 repair bill. Many buyers have never heard of a percentage deductible because nobody explains it at purchase. Check your own policy for one before a storm does it for you.
+A home insurance deductible is the part of a covered loss you pay yourself. If a burst pipe causes $9,000 of damage and your deductible is $1,000, your insurer pays $8,000.
 
-That's the deductible conversation most agents skip.
+It isn't a yearly total like health insurance. In most cases it [applies every time you file a claim](https://www.iii.org/article/understanding-your-insurance-deductibles), and your policy may have a second, much larger deductible for storms.
 
-## What a Deductible Actually Is (And What It Isn't)
-Your deductible is simple in theory: it's the portion of a covered loss you pay before your insurance company pays anything. Kitchen floods from a burst pipe, repair bill $9,000, deductible $2,500? Your insurer pays $6,500.
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Most insurers set the lowest deductible at $500 or $1,000.</li><li>Wind, hail and hurricane deductibles are often a percentage of your home's insured value, not of the damage.</li><li>On a home insured for $400,000, a 2% deductible is $8,000.</li><li>If the damage costs less than your deductible, insurance pays nothing.</li></ul></div>
 
-But most people get tripped up here. The deductible isn't just a way to lower your premium by accepting more risk. It's self-insurance. You're choosing to cover a larger slice of every claim yourself. That matters because most homeowners go years, sometimes decades, without filing anything. If you raise your deductible from $1,000 to $2,500 to save $120 a year, the math needs to be honest. It takes over twelve years of premium savings just to break even if you file one claim.
+## What is a normal home insurance deductible?
 
-Also, deductibles reset with every loss. Unlike health insurance, where you hit an annual deductible and then you're covered for the rest of the year, homeowners insurance doesn't work that way. A fire in March and a windstorm in August? You pay your deductible twice.
+About $1,000. That's the average given by [insurers such as Liberty Mutual and American Family](https://insurance.com/raising-home-insurance-deductible-savings-by-state). The Insurance Information Institute says most insurers offer a minimum of [$500 or $1,000](https://www.iii.org/article/understanding-your-insurance-deductibles). You can usually choose more, and $2,500 and $5,000 are common options.
 
-## The Two Types You'll Actually Encounter: Flat vs. Percentage
+The deductible applies to damage to your property. It generally doesn't apply to liability claims, such as a guest who is hurt at your home.
 
-Most policies offer at least two flavors of deductible, and confusing them is one of the most expensive mistakes in home insurance.
+## Dollar and percentage deductibles
 
-**Flat deductibles** are straightforward: a fixed dollar amount. $500, $1,000, $2,500. That's your share of the loss. Easy to budget for.
+A dollar deductible is a fixed amount, so you always know what you'd pay.
 
-**Percentage deductibles** are calculated as a percentage of your home's insured replacement value, not the damage amount. This is the part that blindsides people. A 2% deductible sounds harmless. But on a $400,000 home, that's $8,000 out of pocket before your insurer writes a single check.
+A percentage deductible is based on how much your home is insured for. The size of the repair bill doesn't change it.
 
-These became common after Hurricane Andrew in 1992 devastated Florida and sent several insurers into insolvency. Insurers in hurricane, tornado, and hail-prone states introduced separate percentage deductibles for specific perils as a way to share catastrophic risk with policyholders. It's not inherently unfair. But it changes your financial exposure dramatically, and most buyers don't realize it until they file a claim.
+| Home insured for | 1% | 2% | 5% |
+|---|---|---|---|
+| $250,000 | $2,500 | $5,000 | $12,500 |
+| $400,000 | $4,000 | $8,000 | $20,000 |
+| $600,000 | $6,000 | $12,000 | $30,000 |
 
-Common percentage deductible ranges run from 1% to 5% of dwelling coverage. On a $350,000 insured home:
+Say hail does $6,000 of damage to a home insured for $400,000. With a 2% hail deductible, you'd owe the first $8,000, so the insurer pays nothing.
 
-| Percentage Deductible | Your Out-of-Pocket |
-|-----------------------|--------------------|
-| 1% | $3,500 |
-| 2% | $7,000 |
-| 3% | $10,500 |
-| 5% | $17,500 |
+## What does "all other perils" mean?
 
-These numbers show a real risk. If a percentage deductible is larger than the total loss, you collect nothing from a covered event. Depending on the insurer, the claim may still show up in your claim history. Before you file, get a repair estimate and compare it to your deductible in actual dollars.
+Your policy may list an "all other perils" deductible, sometimes shortened to AOP. It covers every kind of covered loss that doesn't have its own deductible, such as fire, theft or a burst pipe.
 
-## The Peril-Specific Deductible Trap
+These are the ones that often stand apart:
 
-Your policy likely has more than one deductible. Maybe three or four, each triggered by a different cause of loss.
+| Type of damage | How the deductible usually works |
+|---|---|
+| Wind and hail | Often [1% to 5%](https://www.iii.org/article/understanding-your-insurance-deductibles). Most common in the Midwest and in states such as Texas, Oklahoma, Kansas and Nebraska |
+| Hurricane | Usually a percentage. It starts when a trigger in your policy is met, such as a named storm |
+| Earthquake | A separate policy, with a deductible of 2% to 20% of the cost to replace your home |
+| Flood | A separate policy. You can pick one deductible for the building and another for your belongings |
 
-Standard "all-other-perils" deductible: applies to most covered losses like fire, theft, and water damage from internal sources.
+Florida has its own rules. Insurers there must [offer hurricane deductibles](https://www.flsenate.gov/Laws/Statutes/2025/627.701) of $500, 2%, 5% and 10%, though they can leave out the $500 choice on homes insured for $250,000 or more. In Florida and Louisiana, the hurricane deductible applies once a season instead of once per storm.
 
-Hurricane deductible: a separate percentage deductible, often 2% to 5%, triggered only when a named storm causes damage. In coastal states, this is nearly universal.
+## Find every deductible on your policy
 
-Wind and hail deductible: common in the Midwest and South, this applies to losses from windstorms or hail events, whether or not a hurricane's involved. It's the one most likely to surprise homeowners who assume their standard deductible covers roof damage.
+1. Open your [declarations page](/insurance-policy-declarations-page/). It's the summary at the front of the policy.
+2. Write down each deductible listed, not only the first one.
+3. Find your dwelling coverage, also called Coverage A.
+4. Multiply any percentage by that number. For example, 2% of $350,000 is $7,000.
+5. Check again at each renewal. If your dwelling coverage goes up, a percentage deductible goes up with it.
 
-Earthquake deductible: earthquake coverage is typically a separate policy or endorsement with deductibles of 10% to 15% of dwelling value. On a $500,000 California home, that's $50,000 to $75,000 before coverage starts.
+If the page doesn't say what a percentage is based on, ask your agent to confirm it in writing.
 
-Flood deductible: flood insurance through the National Flood Insurance Program (NFIP) or private carriers carries its own separate deductible, often with separate building and contents deductibles.
+## How much does a higher deductible save?
 
-Before you sign or renew anything, read your [declarations page](/insurance-policy-declarations-page/) line by line. It's usually three to five pages, and every deductible should appear there. If you see "windstorm or hail deductible" with a percentage symbol, stop and calculate what that means in actual dollars for your coverage amount.
+It varies a lot by state and insurer. One comparison found that going from $500 to $2,500 saved [an average of $512 a year](https://insurance.com/raising-home-insurance-deductible-savings-by-state). The savings ran from $19 a year in Hawaii to $3,813 in Florida.
 
-## How to Actually Choose the Right Deductible
+To judge your own quote, divide the extra risk by the yearly savings:
 
-There's no universal right answer, but there's a framework that beats guessing.
+- Extra risk: $2,500 minus $500 is $2,000.
+- Savings: $512 a year.
+- Break-even: about four years without a claim.
 
-**Step 1: Calculate your liquid emergency reserves.** What could you access within 30 days without debt or selling assets? That's your ceiling for any deductible you should seriously consider.
+If your quote only saves you $60 a year, the same change takes more than 33 years to pay off. Try your own numbers in our [deductible calculator](/home-insurance-deductible-calculator/).
 
-**Step 2: Add up all applicable deductibles.** If a severe windstorm hits your home and also damages a fence and detached garage, could multiple deductibles apply? Understand your worst-case out-of-pocket before committing.
+## How to choose your deductible
 
-**Step 3: Get the actual premium difference in writing.** Ask your agent for quotes at $1,000, $2,500, and $5,000 flat deductibles. Look at the annual savings, then calculate how many years of savings equal one deductible payment at each level.
+- **Start with your savings.** Pick an amount you could pay this month without borrowing.
+- **Ask for three quotes.** Compare the premium at $1,000, $2,500 and $5,000.
+- **Look at storm deductibles separately.** In hail or hurricane areas, that's often the larger bill.
+- **Check with your lender.** A mortgage company may limit how high your deductible can be.
 
-**Step 4: Look at your claims history and risk profile.** If you live in a hail corridor in [Texas](/home-insurance-in-texas/) or Kansas, your probability of filing a windstorm claim within ten years is meaningfully higher than someone in the Pacific Northwest. Regional risk is real.
+## How the deductible affects your payout
 
-**Step 5: Read the percentage deductible calculation method.** Some policies calculate the percentage based on [Coverage A (dwelling) limit](/home-insurance-dwelling-coverage/). Others use the total policy limit including personal property. Know which one applies before assuming your exposure.
+The type of coverage you have matters as much as the deductible. The Texas Department of Insurance gives the example of a [10-year-old roof that costs $10,000 to replace](https://www.tdi.texas.gov/pubs/consumer/cb025.html), with a $2,000 deductible:
 
-One practical tool that makes a difference: a complete home inventory. If you file a claim, knowing exactly what you own speeds up settlement and reduces disputes. Apps like Encircle or HomeZada let you document rooms with video and store receipts. Keeping your documentation backed up in a [fireproof document safe](https://www.amazon.com/s?k=fireproof+document+safe&tag=contentportfo-20) *(affiliate link, site may earn a commission)* ensures your policy documents, photos, and receipts survive the same event you're trying to claim.
+| Coverage | Insurer pays | You pay |
+|---|---|---|
+| Replacement cost | $8,000 | $2,000 |
+| Actual cash value, roof now worth $7,000 | $5,000 | $5,000 |
 
-## What Insurers Won't Proactively Tell You
+Actual cash value takes off money for age and wear before the deductible is subtracted.
 
-Some details that can change what you collect on a claim are easy to miss when you buy a policy.
+## Before you file a small claim
 
-**Loss settlement method matters as much as the deductible.** If your policy pays actual cash value (ACV) rather than replacement cost value (RCV), your payout is reduced by depreciation before the deductible is even subtracted. On older roofing or appliances, this combination can result in a very small check or no check at all.
+Get a repair estimate first and compare it with your deductible. If the damage is only a little higher, the check will be small, and [a claim can affect your rate later](/homeowners-insurance-after-filing-a-claim/).
 
-**Filing a claim you can't collect on still counts.** If your damage estimate comes in below or just above your deductible, think carefully before filing. Many insurers use third-party databases to track claim history. A claim with zero or minimal payout can still affect your premium at renewal or make you harder to insure. It's worth getting a contractor estimate before you call your insurer if the damage looks marginal.
+Keep photos and receipts for your belongings somewhere safe, either online or in a [fireproof document safe](https://www.amazon.com/s?k=fireproof+document+safe&tag=contentportfo-20) *(affiliate link, site may earn a commission)*. A [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor+home&tag=contentportfo-20) *(affiliate link, site may earn a commission)* near the water heater or washing machine can help you catch a leak early.
 
-**Your deductible can change at renewal without a phone call from your agent.** State-specific endorsements and policy changes can introduce or modify deductibles quietly. Read your renewal declarations page every single year. Don't just compare the premium number.
+## Sources
 
-**Ordinance or law coverage affects net recovery.** If local building codes require upgrades when you repair or rebuild, and you don't have ordinance and law coverage, those costs come out of your pocket on top of your deductible. The IBHS home fortification guides specifically address how code-compliant construction affects both resilience and insurability.
+- [Insurance Information Institute, understanding your insurance deductibles](https://www.iii.org/article/understanding-your-insurance-deductibles)
+- [Insurance.com, savings from a higher deductible by state](https://insurance.com/raising-home-insurance-deductible-savings-by-state)
+- [Florida Statutes 627.701, hurricane deductibles](https://www.flsenate.gov/Laws/Statutes/2025/627.701)
+- [Texas Department of Insurance, home insurance guide](https://www.tdi.texas.gov/pubs/consumer/cb025.html)
 
-Adding a [water leak sensor](https://www.amazon.com/s?k=water+leak+sensor+home&tag=contentportfo-20) *(affiliate link, site may earn a commission)* near water heaters, washing machines, and under sinks can catch damage before it becomes a claim. Preventing the loss entirely is always cheaper than paying a deductible.
-
-The deductible is the single number on your policy that most directly determines how much a disaster will cost you out of pocket, and it's probably the least explained concept in homeowner insurance conversations. Read your declarations page today. Calculate your percentage deductibles in actual dollars. Make sure your emergency reserves match your real exposure. If something doesn't make sense, ask your agent to explain it in writing. An independent insurance consultant or licensed public adjuster can review your policy without a financial interest in selling you anything. Getting this right before the storm hits is the only time it's easy.
-
-## Sources & References
-
-- [III, Understanding homeowners insurance deductibles](https://www.iii.org/article/understanding-your-insurance-deductibles), Explains deductible types and how they work
-- [NAIC, Homeowners Insurance Guide](https://content.naic.org/consumer/homeowners-insurance.htm), Consumer guide on policy basics and deductibles
+---
 
 *Photo: [Leeloo The First](https://www.pexels.com/@leeloothefirst) via Pexels*
 
