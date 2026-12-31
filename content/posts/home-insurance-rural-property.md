@@ -29,7 +29,7 @@ Rural homeowners pay more for less coverage than their suburban counterparts, an
 
 The good news is that the gaps are predictable. Once you know where they are, you can close most of them before you need to.
 
-<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Rural homes often face 10–25% higher premiums due to fire protection class ratings based on distance from fire stations.</li><li>Standard HO-3 policies cap "other structures" coverage at 10% of dwelling value, often far too low for farms with multiple outbuildings.</li><li>Well and septic systems are routinely excluded or severely sublimited under most standard homeowners policies.</li><li>Livestock, farm equipment, and crops require separate farm/ranch endorsements or a standalone farm policy entirely.</li><li>Replacement cost for rural homes can be hard to estimate accurately; use a [Replacement Cost Calc](/home-replacement-cost-calculator/) before you renew.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Rural homes often face 10–25% higher premiums due to fire protection class ratings based on distance from fire stations.</li><li>Standard HO-3 policies cap "other structures" coverage at 10% of dwelling value, often far too low for farms with multiple outbuildings.</li><li>Well and septic systems are routinely excluded or severely sublimited under most standard homeowners policies.</li><li>Livestock, farm equipment, and crops require separate farm/ranch endorsements or a standalone farm policy entirely.</li><li>Replacement cost for rural homes can be hard to estimate accurately; use a <a href="/home-replacement-cost-calculator/">Replacement Cost Calc</a> before you renew.</li></ul></div>
 
 ## Fire Protection Class: The Rural Premium Driver
 
