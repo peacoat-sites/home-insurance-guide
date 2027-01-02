@@ -2,6 +2,7 @@
 title: "Home Replacement Cost Calculator: Estimate Dwelling Coverage"
 hide_title: true
 date: 2026-06-10
+lastmod: 2027-01-01T23:48:35Z
 slug: "home-replacement-cost-calculator"
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
@@ -10,36 +11,34 @@ description: "Use our free home replacement cost calculator to estimate how much
 image: "/img/heroes/33405084.jpg"
 ---
 
-One of the most common, and costly, mistakes homeowners make is insuring their home for its **market value** instead of its **replacement cost**. These two numbers can differ by tens of thousands of dollars, and choosing the wrong figure as your coverage limit can leave you dangerously underinsured after a total loss.
+Insure your home for what it would cost to **rebuild**, not for its **market value**. The two numbers can be far apart, and a limit based on the wrong one can leave you short after a total loss.
 
 ## What Is Replacement Cost?
 
 Replacement cost is how much it would cost to **rebuild your home from scratch** using today's labor rates and materials, assuming the same size, quality, and features. It has nothing to do with what you paid for the home, what it would sell for on the current market, or what your county assessor has it appraised at for tax purposes.
 
-Your land is never insured under a standard homeowners policy. A fire that destroys your house does not also destroy your lot, so the land value (often 20–40% of total market value in suburban areas) is irrelevant to your dwelling coverage calculation.
+Your land is never insured under a standard homeowners policy. A fire that destroys your house does not also destroy your lot, so leave the land value out of your dwelling coverage.
 
-### Why Standard Builds Cost More Than You'd Guess
+### Why a rebuild can cost more than a new house
 
-Rebuilding a home after a disaster is consistently more expensive than building an equivalent new-construction home on a clean lot. Reasons include:
+- **Debris removal:** The wreckage has to go before construction can begin
+- **Code upgrades:** Current building codes may require better electrical, plumbing or energy systems than your home had
+- **Inflation:** An estimate from several years ago may be too low
+- **Demand after a disaster:** Labor and material prices can rise when many homes need repairs at once
 
-- **Debris removal costs:** Hauling away the wreckage before construction can begin
-- **Code upgrades:** Local building codes often require upgrades to current standards (electrical, plumbing, energy efficiency) when a home is rebuilt
-- **Inflation:** Construction costs have risen sharply in recent years; a cost estimate from five years ago is likely too low
-- **Post-disaster demand:** Labor and material prices spike after regional disasters when every homeowner on the block needs the same contractors
+Some insurers sell extended replacement cost coverage, which can pay [an extra 5% to 25% above your limit](https://www.iii.org/article/how-much-homeowners-insurance-do-i-need). Guaranteed replacement cost coverage pays the full cost of rebuilding, but fewer companies offer it.
 
-For these reasons, most insurance professionals recommend adding a **20% buffer** on top of your raw replacement cost estimate. Some insurers offer extended replacement cost or guaranteed replacement cost endorsements that automatically cover overages.
+## How to use this calculator
 
-## How to Use This Calculator
-
-Enter your home's square footage, construction quality, year built, garage type, and region. The calculator uses 2024 cost-per-square-foot benchmarks adjusted for regional labor markets and material costs, then adds structure-specific costs for garages and finished basements.
+Enter your home's square footage and a cost per square foot. Choosing a region fills in a published median for new custom homes. Replace it with a local builder's number if you have one. Add your own amounts for a garage, basement or other structures, and a margin if you want one.
 
 {{< replacement-cost >}}
 
 ## Understanding the Results
 
-**Replacement cost** is the raw estimate to rebuild your structure. **Dwelling coverage** adds a 20% buffer, this is the figure you should use as your Coverage A limit when shopping for or reviewing your homeowners policy.
+**Rebuild estimate** is square footage times cost per square foot, plus any extras. For example, 1,800 square feet at $166 is $298,800. **With your margin** adds the percentage you chose. Neither number is a quote. Compare them with the dwelling limit (Coverage A) on your policy, and ask your insurer about any large gap.
 
-**Personal property coverage** (Coverage C) is separate from dwelling coverage. It covers your belongings, furniture, electronics, clothing, appliances. Most standard policies set it at 50–70% of your dwelling coverage automatically, but you can adjust this. High-value items like jewelry, art, or collectibles may need a scheduled personal property endorsement.
+**Personal property coverage** (Coverage C) is separate. It covers your belongings, such as furniture, electronics and clothing. Most policies set it at about [50% to 70% of your dwelling coverage](https://www.iii.org/article/how-much-homeowners-insurance-do-i-need), and you can ask to change it. Jewelry, art or collectibles may need a scheduled personal property endorsement.
 
 This tool estimates rebuild cost only. To see what that coverage amount is likely to cost per year in your state, use the [home insurance premium estimator](/home-insurance-calculator/). Your actual premium will depend heavily on your location, claims history, deductible, credit score (in most states), and the specific insurer you choose.
 
@@ -47,11 +46,9 @@ This tool estimates rebuild cost only. To see what that coverage amount is likel
 
 You should revisit your dwelling coverage limit:
 
-- **Every 2–3 years** as a routine check
+- **At each renewal** as a routine check
 - **After major renovations:** A kitchen remodel or addition can significantly increase replacement cost
 - **After significant local construction cost increases**, if lumber prices or labor wages spike in your area, your existing limit may fall short
-- **When switching insurers:** Use the comparison as a negotiating point
+- **When switching insurers:** Compare the rebuild estimate each company uses
 
-For the most accurate figure, ask your insurance company to run a replacement cost estimator (tools like CoreLogic or Marshall & Swift are industry standard), or hire a licensed appraiser who specializes in insurance valuations.
-
-For more guidance, see our article on understanding homeowners insurance coverage types or get a sense of what major carriers offer before you shop.
+For the most accurate figure, ask your insurance company to run a replacement cost estimator and show you the details it used, or hire a licensed appraiser who specializes in insurance valuations.

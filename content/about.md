@@ -2,15 +2,19 @@
 title: "About Home Insurance Clear"
 hide_title: true
 date: 2026-01-01
-lastmod: 2026-12-18
+lastmod: 2027-01-01
 draft: false
-description: "What Home Insurance Clear covers, who writes it and how articles are produced."
+description: "What Home Insurance Clear covers, who runs it and how articles are produced."
 layout: "about-page"
 ---
 
 ## About Home Insurance Clear
 
 Home Insurance Clear explains homeowners insurance in plain language: what policies cover, how premiums are set, how to file a claim and how to compare insurers.
+
+## Who runs this site
+
+Home Insurance Clear is owned and run by Stephen Brenish, who is responsible for everything published here: choosing topics, the tools and data pages, the editorial process, and fixing errors readers report. Articles are not reviewed by a licensed insurance agent, so check anything that matters with your insurer or agent.
 
 ## Who writes here
 

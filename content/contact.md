@@ -2,6 +2,8 @@
 title: "Contact"
 description: "Get in touch with our editorial team. We read every message."
 hide_title: true
+date: 2026-12-09
+lastmod: 2026-12-20
 ---
 
 ## Contact Us

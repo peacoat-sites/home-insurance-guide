@@ -15,7 +15,7 @@
     <div class="dw-art-tb">
       <span class="dw-tbc"><small>Sheet</small>{{ if $isTool }}Tool{{ else if $legal }}Office{{ else }}Reference{{ end }}</span>
       {{ with .Params.author }}<span class="dw-tbc"><small>Written by</small><a href="/{{ $.Params.author_slug | default (urlize .) }}/" rel="author">{{ . }}</a></span>{{ end }}
-      <span class="dw-tbc"><small>Revised</small>{{ .Lastmod.Format "Jan 2, 2006" }}</span>
+      {{ if not .Lastmod.IsZero }}<span class="dw-tbc"><small>Revised</small>{{ .Lastmod.Format "Jan 2, 2006" }}</span>{{ end }}
     </div>
     {{ if not $ownH1 }}
     <div class="dw-art-main">
@@ -34,7 +34,7 @@
     {{- range $i, $f := . }}
     <details name="faq"{{ if eq $i 0 }} open{{ end }}>
       <summary>{{ $f.q }}</summary>
-      <p>{{ $f.a }}</p>
+      <p>{{ $f.a | markdownify }}</p>
     </details>
     {{- end }}
   </section>

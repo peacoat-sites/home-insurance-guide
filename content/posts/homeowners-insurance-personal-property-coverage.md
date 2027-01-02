@@ -109,7 +109,7 @@ If you want to understand how the claims process works from start to finish once
 
 ## Shopping for the Right Personal Property Coverage
 
-When you're comparing policies, personal property coverage rarely gets top billing. Insurers lead with price and brand, not with how they handle depreciation or whether they cap jewelry at $1,500. That's on you to ask.
+When you're comparing policies, personal property coverage rarely gets top billing. Insurers lead with price and brand, not with how they handle depreciation or whether they cap stolen jewelry at $1,500. That's on you to ask.
 
 The [Insurance Information Institute (III)](https://www.iii.org/) recommends specifically checking whether a policy offers replacement cost or actual cash value for personal property before you buy, and reviewing endorsement options for high-value items. It's solid baseline advice that too few buyers actually follow.
 

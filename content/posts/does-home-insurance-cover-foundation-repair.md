@@ -1,7 +1,7 @@
 ---
 title: "Does Home Insurance Cover Foundation Repair? When It Applies"
 date: 2026-07-16T11:24:00.543181+00:00
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2027-01-01T23:47:17Z
 draft: false
 description: "Home insurance usually won't cover foundation repair. A sudden burst pipe or fire may qualify; flood and earthquake need separate policies."
 image: "/img/heroes/30395714.jpg"
@@ -86,7 +86,7 @@ Two enormous coverage gaps live here, and they catch people completely unprepare
 
 Standard HO-3 policies exclude flood damage. Period. If your basement foundation is cracking because water is saturating the soil around it after repeated flood events, you're looking at NFIP (National Flood Insurance Program) territory, or a private flood policy. NFIP coverage for building damage tops out at $250,000 as of this year, which sounds like a lot until your foundation repair quote comes in at $180,000 and you realize the adjuster is allocating only a portion to the foundation itself.
 
-Earthquake exclusions are equally universal in standard policies. California, Oregon, Washington, and parts of the central U.S. face meaningful seismic risk, and separate earthquake insurance is the only answer. CEA (California Earthquake Authority) policies include [dwelling coverage](/home-insurance-dwelling-coverage/), but deductibles are typically 10-25% of the dwelling limit, meaning on a $600,000 home, you're absorbing $60,000 to $150,000 before the policy pays anything.
+Earthquake exclusions are equally universal in standard policies. California, Oregon, Washington, and parts of the central U.S. face meaningful seismic risk, and separate earthquake insurance is the only answer. CEA (California Earthquake Authority) policies include [dwelling coverage](/home-insurance-dwelling-coverage/), with [deductibles of 5%, 10%, 15%, 20% or 25%](https://www.earthquakeauthority.com/california-earthquake-insurance-policies/homeowners). On a home insured for $600,000, that is $30,000 to $150,000 before the policy pays for damage to the house. Homes insured for more than $1 million, and some homes built before 1980 without a verified retrofit, can only choose 15% or higher.
 
 ## What Your Policy Language Actually Says
 
@@ -122,7 +122,7 @@ For example, if a homeowner installs a leak sensor near the main supply line and
 - [Insurance Information Institute (III)](https://www.iii.org/): Homeowners insurance coverage explanations, exclusions, and HO-3 policy structure
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/): Consumer complaint data by coverage category and state regulatory guidance
 - [Federal Emergency Management Agency / NFIP](https://www.fema.gov/flood-insurance): National Flood Insurance Program coverage limits and building damage definitions
-- [California Earthquake Authority (CEA)](https://www.earthquakeauthority.com/): Earthquake policy structure, deductible ranges, and dwelling coverage limits
+- [California Earthquake Authority (CEA)](https://www.earthquakeauthority.com/california-earthquake-insurance-policies/homeowners): Earthquake policy structure, deductible ranges, and dwelling coverage limits
 
 ---
 

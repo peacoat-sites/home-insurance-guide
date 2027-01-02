@@ -23,7 +23,7 @@ faqs:
     a: "There's no universal answer, but water backup coverage and personal property replacement cost coverage are the two that almost every homeowner should review seriously. After that, it depends on your property, assets, and risk profile."
   - q: "Will adding endorsements trigger a policy review or make me harder to insure?"
     a: "Adding endorsements doesn't typically trigger underwriting scrutiny by itself. Scheduling high-value items might prompt an appraisal requirement, but that's routine, not a red flag. If you're worried about this, ask your agent directly before making changes."
-lastmod: 2026-12-24T16:00:00Z
+lastmod: 2027-01-01T23:53:16Z
 ---
 
 Most homeowners file fewer than one claim per decade. That means for years at a stretch, your policy is just a document sitting in a drawer. You're probably not thinking about it until something goes wrong. And that's exactly when you discover that the standard policy you bought didn't actually cover the thing that just happened.
@@ -42,7 +42,7 @@ The Insurance Information Institute ([III](https://www.iii.org/)) breaks down en
 
 ## The Ones That Actually Matter
 
-You'll hear a lot about scheduled [personal property](/homeowners-insurance-personal-property-coverage/) endorsements, and they deserve the attention. Your base policy covers personal property, but usually with sub-limits on categories like jewelry (often $1,500 or $2,500), firearms (often $2,500), and electronics. If you own a $7,000 engagement ring and it falls down a drain while you're washing dishes, you're going to collect maybe $1,500 and fight for the rest. A scheduled endorsement lists the item specifically, usually after an appraisal, and covers it for that appraised value.
+You'll hear a lot about scheduled [personal property](/homeowners-insurance-personal-property-coverage/) endorsements, and they deserve the attention. Your base policy covers personal property, but usually with sub-limits on categories like jewelry (often $1,500 or $2,500), firearms (often $2,500), and electronics. If a $7,000 engagement ring is stolen, a base policy may pay only $1,500 or $2,000. If it falls down a drain, the base policy [usually pays nothing](/home-insurance-jewelry-coverage/), because losing an item is not a listed cause of loss. A scheduled endorsement lists the item specifically, usually after an appraisal, covers it for that value, and usually covers loss too.
 
 The second one people consistently underestimate is water backup and sump overflow. Standard HO-3 policies exclude water damage that originates from below or from sewer backups. This is not a gray area. If your sump pump fails during a heavy storm and water floods your finished basement, the base policy likely won't touch it. Water backup endorsements typically run $50 to $200 per year depending on coverage limits. Given the frequency of claims paid under this coverage, it's worth serious consideration for anyone with a basement or finished lower level.
 
@@ -54,7 +54,7 @@ Equipment breakdown is one that more people should consider. It covers the mecha
 
 | Endorsement Type | Typical Annual Cost | Key Coverage | Common Sublimit/Limitation |
 | --- | --- | --- | --- |
-| Scheduled Personal Property | $180+ (varies by item) | Specifically appraised valuables | Base policy jewelry often $1,500-$2,500 |
+| Scheduled Personal Property | $180+ (varies by item) | Specifically appraised valuables | Base policy jewelry theft often $1,500-$2,500 |
 | Water Backup & Sump Overflow | $50-$200 | Sump pump failure, sewer backup | Excludes flood insurance coverage |
 | Equipment Breakdown | Under $50 | HVAC, water heater, [appliance failure](/does-home-insurance-cover-appliances/) | Excludes standard peril damage |
 | Home Business | $30-$50+ | Home office property and liability | Business property capped at $2,500-$5,000 |

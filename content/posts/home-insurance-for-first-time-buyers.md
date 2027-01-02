@@ -37,7 +37,7 @@ A common scenario: someone buys a policy quickly to meet closing deadlines, only
 | Loss of Use (D) | $20,000 (example) | Can be inadequate in high-cost rental markets |
 | Liability (E) | $100,000-$300,000+ | $300,000 minimum recommended; umbrella policy suggested for significant assets |
 | Medical Payments (F) | $1,000-$5,000 | Covers minor guest injuries regardless of fault |
-| High-Value Items Sub-Limit | Varies (e.g., $1,500 for jewelry) | Scheduled personal property endorsement required for full coverage |
+| High-Value Items Sub-Limit | Varies (e.g., $1,500 for stolen jewelry) | Scheduled personal property endorsement required for full coverage |
 
 Most people assume homeowner's insurance catches everything. It doesn't. You're buying a series of named coverages, each with its own conditions, limits, and exclusions. Understanding the structure before you buy matters more than anything else you'll do with this policy.
 
@@ -67,7 +67,7 @@ This is where things get real. Standard HO-3 policies have named exclusions, and
 
 **Gradual Damage:** This one trips people up most. Insurers exclude damage from gradual deterioration, slow leaks over time, or maintenance issues. If a slow leak behind your wall has been growing for two years, the resulting mold and structural damage probably isn't covered. A water leak sensor placed near appliances and plumbing can alert you early and prevent this kind of slow-burn disaster.
 
-**High-Value Items:** Jewelry, fine art, musical instruments, collectibles, and firearms often have sub-limits within your personal property coverage. A $3,000 engagement ring might only have $1,500 in coverage under the base policy. You need a scheduled personal property endorsement, sometimes called a "floater," to cover these items at full value.
+**High-Value Items:** Jewelry, fine art, musical instruments, collectibles, and firearms often have sub-limits within your personal property coverage. A $3,000 engagement ring might only have $1,500 in theft coverage under the base policy. You need a scheduled personal property endorsement, sometimes called a "floater," to cover these items at full value.
 
 ## How to Choose the Right Coverage Amount
 

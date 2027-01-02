@@ -48,7 +48,7 @@ A standard homeowners policy, technically an [HO-3](/ho-3-policy-explained/) in 
 
 **Other structures (Coverage B)** pays for detached garages, fences, sheds, and similar things on your property, typically at 10% of your dwelling limit. Home insured for $400,000? Your detached garage gets $40,000. That's often too low for a substantial structure.
 
-**Personal property (Coverage C)** covers your stuff, but here's where it gets messy. Standard policies cover personal property on a "named perils" basis, which is narrower than open perils. Plus there are sub-limits on specific categories. Jewelry, firearms, silverware, electronics, art, and cash all have caps. Jewelry might be $1,500. Cash might be $200. Most homeowners never see these numbers until they file a claim and realize it applies to them.
+**Personal property (Coverage C)** covers your stuff, but here's where it gets messy. Standard policies cover personal property on a "named perils" basis, which is narrower than open perils. Plus there are sub-limits on specific categories. Jewelry, firearms, silverware, electronics, art, and cash all have caps. Stolen jewelry might be $1,500. Cash might be $200. Most homeowners never see these numbers until they file a claim and realize it applies to them.
 
 **Loss of use (Coverage D)** pays for temporary housing, food, and other living expenses if a covered loss makes your home unlivable. It has its own limit, usually 20-30% of dwelling coverage. And it only applies when the loss itself was covered. If flooding forces you out, your standard policy won't help.
 

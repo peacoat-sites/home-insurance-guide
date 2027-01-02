@@ -1,13 +1,14 @@
 ---
 title: "Disclaimer"
 date: 2026-01-01
+lastmod: 2027-01-01
 draft: false
 description: "Disclaimer for Home Insurance Clear"
 ---
 
 ## Disclaimer
 
-*Last updated: June 15, 2026*
+*Last updated: January 1, 2027*
 
 Home Insurance Clear is an independent educational resource and is not an insurance company, agency, or licensed advisor.
 
@@ -25,4 +26,4 @@ We work to keep the information on homeinsuranceclear.com accurate and current, 
 
 ## Affiliate Disclosure
 
-Some links on this site are affiliate links. We may earn a commission, at no extra cost to you, if you make a purchase through them. This never influences our editorial content or recommendations.
+This site does not currently use affiliate links. It may earn money from display advertising, which never influences editorial content.

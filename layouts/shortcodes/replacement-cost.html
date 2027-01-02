@@ -17,85 +17,67 @@
 @media(max-width:560px){.rc-card .rv{font-size:1.4rem}}
 </style>
 <div class="rc-calc">
-  <div class="rc-calc-head">🏠 Home Replacement Cost Estimator</div>
+  <div class="rc-calc-head">Home Rebuild Cost Estimator</div>
   <div class="rc-calc-body">
     <div class="rc-grid">
-      <label class="rc-label">Home Size (sq ft)
-        <input class="rc-input" type="number" id="rc-sqft" value="1800" min="200" max="20000" oninput="rcCalc()">
+      <label class="rc-label">Home size (sq ft)
+        <input class="rc-input" type="number" id="rc-sqft" value="1800" min="1" inputmode="numeric" oninput="rcCalc()">
       </label>
-      <label class="rc-label">Construction Quality
-        <select class="rc-select" id="rc-quality" onchange="rcCalc()">
-          <option value="110">Basic</option>
-          <option value="145" selected>Standard</option>
-          <option value="195">Custom</option>
-          <option value="290">High-end</option>
+      <label class="rc-label">Region (fills in a starting cost)
+        <select class="rc-select" id="rc-region" onchange="rcRegion()">
+          <option value="166" selected>United States, all regions</option>
+          <option value="190">New England</option>
+          <option value="188">Middle Atlantic</option>
+          <option value="186">East North Central</option>
+          <option value="155">South Atlantic</option>
+          <option value="129">East South Central</option>
+          <option value="138">West South Central</option>
+          <option value="169">Mountain</option>
+          <option value="167">Pacific</option>
         </select>
       </label>
-      <label class="rc-label">Year Built
-        <select class="rc-select" id="rc-age" onchange="rcCalc()">
-          <option value="1.10">Before 1980</option>
-          <option value="1.00" selected>1980–2000</option>
-          <option value="0.98">2001–2015</option>
-          <option value="0.95">2016–present</option>
-        </select>
+      <label class="rc-label">Cost per sq ft ($), change to your local figure
+        <input class="rc-input" type="number" id="rc-cost" value="166" min="1" inputmode="decimal" oninput="rcCalc()">
       </label>
-      <label class="rc-label">State / Region
-        <select class="rc-select" id="rc-region" onchange="rcCalc()">
-          <option value="1.15">Northeast</option>
-          <option value="0.95">Southeast</option>
-          <option value="0.95" selected>Midwest</option>
-          <option value="0.90">South Central</option>
-          <option value="1.10">Mountain West</option>
-          <option value="1.25">Pacific Coast</option>
-        </select>
+      <label class="rc-label">Garage, basement, other structures ($)
+        <input class="rc-input" type="number" id="rc-extra" value="0" min="0" inputmode="numeric" oninput="rcCalc()">
       </label>
-      <label class="rc-label">Garage
-        <select class="rc-select" id="rc-garage" onchange="rcCalc()">
-          <option value="0">None</option>
-          <option value="15000">Attached 1-car</option>
-          <option value="28000" selected>Attached 2-car</option>
-          <option value="20000">Detached</option>
-        </select>
-      </label>
-      <label class="rc-label">Finished Basement
-        <select class="rc-select" id="rc-basement" onchange="rcCalc()">
-          <option value="0" selected>None</option>
-          <option value="12000">Partial</option>
-          <option value="basement_full">Full</option>
-        </select>
+      <label class="rc-label">Extra margin you choose (%)
+        <input class="rc-input" type="number" id="rc-buffer" value="0" min="0" max="100" inputmode="decimal" oninput="rcCalc()">
       </label>
     </div>
+    <div class="rc-callout" id="rc-msg" role="status" hidden></div>
     <div class="rc-results" id="rc-results">
-      <div class="rc-card"><span class="rl">Replacement Cost</span><span class="rv" id="rc-r1">—</span><span class="rs">Estimated rebuild value</span></div>
-      <div class="rc-card"><span class="rl">Dwelling Coverage</span><span class="rv" id="rc-r2">—</span><span class="rs">+20% buffer (inflation &amp; code)</span></div>
-      <div class="rc-card"><span class="rl">Personal Property</span><span class="rv" id="rc-r3">—</span><span class="rs">50–70% of dwelling</span></div>
+      <div class="rc-card"><span class="rl">Rebuild estimate</span><span class="rv" id="rc-r1"></span><span class="rs">Size &times; cost per sq ft, plus extras</span></div>
+      <div class="rc-card"><span class="rl">With your margin</span><span class="rv" id="rc-r2"></span><span class="rs" id="rc-r2s"></span></div>
+      <div class="rc-card"><span class="rl">Personal property</span><span class="rv" id="rc-r3"></span><span class="rs">50% to 70% of the amount with margin</span></div>
     </div>
-    <div class="rc-callout">
-      <b>Important:</b> Your land is <b>NOT</b> insured. Only the structure is. Never insure for market value; insure for what it would cost to <em>rebuild</em> from the ground up.
-    </div>
-    <p class="rc-note">This is a rough estimate for insurance planning purposes. Get a professional appraisal or use your insurer's replacement cost estimator for an accurate dwelling coverage figure. Local labor costs, materials, and code requirements vary significantly.</p>
+    <p class="rc-note">Starting costs are 2024 median prices per square foot for new custom homes, without the lot, from <a href="https://eyeonhousing.org/2025/10/square-foot-prices-moderate-in-2024/">the National Association of Home Builders</a>, based on Census Bureau data. They are for new houses, not rebuilds after a loss, and half of homes cost more. Use a local builder's figure or your insurer's estimate before you set a coverage limit.</p>
   </div>
 </div>
 <script>
+function rcRegion(){
+  document.getElementById('rc-cost').value=document.getElementById('rc-region').value;
+  rcCalc();
+}
 function rcCalc(){
-  var sqft=parseFloat(document.getElementById('rc-sqft').value)||0;
-  var basePerSqft=parseFloat(document.getElementById('rc-quality').value)||145;
-  var ageMult=parseFloat(document.getElementById('rc-age').value)||1.0;
-  var regionMult=parseFloat(document.getElementById('rc-region').value)||1.0;
-  var garageAdd=parseFloat(document.getElementById('rc-garage').value)||0;
-  var basementSel=document.getElementById('rc-basement').value;
-  var basementAdd=basementSel==='basement_full'?sqft*40:parseFloat(basementSel)||0;
-
-  var structureCost=sqft*basePerSqft*ageMult*regionMult;
-  var replacementCost=structureCost+garageAdd+basementAdd;
-  var dwellingCoverage=replacementCost*1.20;
-  var propertyLow=dwellingCoverage*0.50;
-  var propertyHigh=dwellingCoverage*0.70;
-
+  function num(id,blank){var v=document.getElementById(id).value.trim();return v===''?blank:Number(v);}
   function fmt(n){return '$'+Math.round(n).toLocaleString('en-US');}
-  document.getElementById('rc-r1').textContent=fmt(replacementCost);
-  document.getElementById('rc-r2').textContent=fmt(dwellingCoverage);
-  document.getElementById('rc-r3').textContent=fmt(propertyLow)+'–'+fmt(propertyHigh);
+  var sqft=num('rc-sqft',NaN),cost=num('rc-cost',NaN),extra=num('rc-extra',0),buf=num('rc-buffer',0);
+  var msg='';
+  if(!(sqft>0)) msg='Enter your home size in square feet.';
+  else if(!(cost>0)) msg='Enter a cost per square foot above zero.';
+  else if(!(extra>=0)) msg='The amount for a garage, basement or other structures cannot be negative.';
+  else if(!(buf>=0&&buf<=100)) msg='Enter a margin between 0 and 100 percent.';
+  var m=document.getElementById('rc-msg');
+  m.textContent=msg; m.hidden=!msg;
+  document.getElementById('rc-results').style.display=msg?'none':'';
+  if(msg) return;
+  var base=sqft*cost+extra, total=base*(1+buf/100);
+  document.getElementById('rc-r1').textContent=fmt(base);
+  document.getElementById('rc-r2').textContent=fmt(total);
+  document.getElementById('rc-r2s').textContent=buf?'Includes '+buf+'% extra':'No margin added';
+  document.getElementById('rc-r3').textContent=fmt(total*0.5)+' to '+fmt(total*0.7);
 }
 rcCalc();
 </script>

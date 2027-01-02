@@ -9,14 +9,14 @@ author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 image: ""
 faqs:
-  - question: "How much can I save by raising my home insurance deductible?"
-    answer: "Typical savings from raising your deductible depend on how far you increase it. Going from $500 to $1,000 typically saves 5–7% on your annual premium. Moving from $1,000 to $2,500 saves around 10–12%. From $2,500 to $5,000 saves roughly 8–10% more. On a $1,800 premium, that could mean $90–$216 in annual savings, though actual discounts vary by insurer and state."
-  - question: "What is a deductible break-even point?"
-    answer: "The break-even point is how many years it takes for your premium savings to equal the extra amount you would pay out of pocket if you filed a claim with the higher deductible. For example, if you save $150/year by raising your deductible from $1,000 to $2,500, the deductible difference is $1,500, and break-even is 10 years. If you typically go more than 10 years between claims, the higher deductible is worth it."
-  - question: "Should I ever file a small home insurance claim?"
-    answer: "Generally no. Filing a claim, even a small one, typically triggers a rate increase that can add $200–$500 per year for 3–5 years, often costing far more than the claim payout. As a practical rule, only file claims for losses that significantly exceed your deductible. Many insurance professionals suggest the threshold is roughly 2–3 times your deductible, and never under $2,000."
-  - question: "What is a percentage deductible for roofs?"
-    answer: "In hurricane, hail, and wind-prone states, many policies use a separate percentage-based deductible for roof and windstorm damage, commonly 1–2% of your dwelling coverage amount. On a $300,000 home, that means a $3,000–$6,000 deductible on wind and hail claims, regardless of your standard deductible. Always check your declarations page for named-storm or wind/hail deductibles separately from your base deductible."
+  - q: "How much can I save by raising my home insurance deductible?"
+    a: "It varies by insurer, state and home, so ask for quotes at two or three deductibles and enter them above. If you leave the new premium blank, the calculator fills in a rough guess, not a quote."
+  - q: "What is a deductible break-even point?"
+    a: "The break-even point is how many years it takes for your premium savings to equal the extra amount you would pay out of pocket if you filed a claim with the higher deductible. For example, if you save $150/year by raising your deductible from $1,000 to $2,500, the deductible difference is $1,500, and break-even is 10 years. If you typically go more than 10 years between claims, the higher deductible is worth it."
+  - q: "Should I ever file a small home insurance claim?"
+    a: "Often it is not worth it. If the repair costs only a little more than your deductible, the payment is small and a claim can raise your premium. Get a repair quote first, subtract your deductible, and ask your agent how a claim would affect your rate. Always report an injury or possible lawsuit."
+  - q: "What is a percentage deductible for roofs?"
+    a: "In hurricane, hail, and wind-prone states, many policies use a separate percentage-based deductible for roof and windstorm damage, commonly 1–2% of your dwelling coverage amount. On a $300,000 home, that means a $3,000–$6,000 deductible on wind and hail claims, regardless of your standard deductible. Always check your declarations page for named-storm or wind/hail deductibles separately from your base deductible."
 ---
 
 Your home insurance deductible, the amount you pay out of pocket before insurance kicks in, is one of the biggest levers you have on your annual premium. Raising it typically reduces your premium meaningfully, but it also increases your financial exposure when a claim happens.

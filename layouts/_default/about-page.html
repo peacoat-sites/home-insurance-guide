@@ -10,7 +10,7 @@
     <div class="dw-art-tb">
       <span class="dw-tbc"><small>Sheet</small>Office</span>
       <span class="dw-tbc"><small>Project</small>{{ .Site.Title }}</span>
-      <span class="dw-tbc"><small>Revised</small>{{ .Lastmod.Format "Jan 2, 2006" }}</span>
+      {{ if not .Lastmod.IsZero }}<span class="dw-tbc"><small>Revised</small>{{ .Lastmod.Format "Jan 2, 2006" }}</span>{{ end }}
     </div>
     <div class="dw-art-main">
       <nav class="dw-crumb" aria-label="Breadcrumb"><a href="/">Index</a></nav>

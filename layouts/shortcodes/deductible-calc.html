@@ -136,9 +136,17 @@
       pn=pc*(1-rate);
     }
 
-    if(!pc||!dc||!dn||dn<=dc||!pn){
+    var ph=document.getElementById('dc-placeholder');
+    if(!ph.dataset.start) ph.dataset.start=ph.textContent;
+    var msg='';
+    if(pc<0||pn<0||dc<0||dn<0) msg='Enter amounts above zero.';
+    else if(dc&&dn&&dn<=dc) msg='The proposed deductible must be higher than your current one.';
+    else if(!pc||!dc||!dn||!pn) msg=ph.dataset.start;
+    else if(pn>=pc) msg='The new premium is not lower than your current one, so raising the deductible would not save you money.';
+    if(msg){
+      ph.textContent=msg;
       document.getElementById('dc-results').style.display='none';
-      document.getElementById('dc-placeholder').style.display='block';
+      ph.style.display='block';
       return;
     }
 
@@ -181,7 +189,7 @@
     var costNewFreq=pn*yrs+(freqYrs>0?Math.round(yrs/freqYrs):0)*dn;
     var verdict='';
     if(freqYrs===0){
-      verdict='Since you never file claims, the <strong>higher deductible</strong> saves you <strong>'+fmt(annualSave*yrs)+'</strong> over 10 years as long as you can pay the larger deductible if something does happen.';
+      verdict='If you never file a claim, the <strong>higher deductible</strong> saves you <strong>'+fmt(annualSave*yrs)+'</strong> over 10 years as long as you can pay the larger deductible if something does happen.';
     } else if(costNewFreq<costCurFreq){
       verdict='At your claim frequency (~'+Math.round(yrs/freqYrs)+' claim'+(Math.round(yrs/freqYrs)===1?'':'s')+' per 10 years), the <strong>higher deductible</strong> saves more over 10 years, by <strong>'+fmt(costCurFreq-costNewFreq)+'</strong>.';
     } else {

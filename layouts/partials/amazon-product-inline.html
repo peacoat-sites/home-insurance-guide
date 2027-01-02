@@ -4,17 +4,9 @@
      Renders ONE tag-matched product card inline (mid-article, after 2nd H2).
      Falls back to first product if no tag matches.
 */ -}}
-{{- $pageKw := slice -}}
-{{- range .Params.tags -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
-{{- range .Params.keywords -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
-{{- $products := $.Site.Data.amazon_products.products | default slice -}}
-{{- $pick := index $products 0 -}}
-{{- range $products -}}
-  {{- $prodTags := slice -}}
-  {{- range .tags -}}{{- $prodTags = $prodTags | append (lower .) -}}{{- end -}}
-  {{- if intersect $pageKw $prodTags -}}{{- $pick = . -}}{{- break -}}{{- end -}}
-{{- end -}}
-{{- with $pick -}}
+{{- $picks := slice -}}
+{{- with .File -}}{{- with index (site.Data.amazon_picks | default dict) .ContentBaseName -}}{{- range $t := . -}}{{- range where (site.Data.amazon_products.products | default slice) "title" $t | first 1 -}}{{- $picks = $picks | append . -}}{{- end -}}{{- end -}}{{- end -}}{{- end -}}
+{{- with index $picks 0 -}}
 <div class="amazon-inline-card">
   <a href="https://www.amazon.com/dp/{{ .asin }}/?tag=contentportfo-20" target="_blank" rel="nofollow sponsored noopener" class="amazon-inline-link">
     <div class="amazon-inline-body">

@@ -25,7 +25,7 @@ author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2027-01-01T23:47:17Z
 ---
 You just watched the news coverage of a house fire three blocks away, or maybe you smelled smoke last night and it got you thinking. Or perhaps you're sitting down to renew your policy and you're staring at a declarations page that might as well be written in a foreign language. Whatever brought you here, you're asking the right question at the right time: does my homeowners insurance actually cover fire damage, and what does that really mean in practice? The answer is mostly yes, but the word "mostly" is doing a lot of heavy lifting in that sentence, and that's exactly what needs unpacking.
 
@@ -42,7 +42,7 @@ Yes. A standard homeowners policy covers fire and smoke damage, and it usually p
 
 Smoke damage is treated as part of the fire loss, even if the flames stayed in one room.
 
-Coverage has limits, though. Fire claims can be denied or reduced for intentional fires, homes left vacant for 30 to 60 consecutive days, and belongings above sublimits (jewelry is often capped at $1,500). The biggest gap is an underinsured dwelling limit: if rebuilding costs $480,000 and the limit is $350,000, the shortfall is $130,000. Policy wording varies, so check the declarations page or ask a licensed agent.
+Coverage has limits, though. Fire claims can be denied or reduced for intentional fires, homes left vacant for 30 to 60 consecutive days, and belongings that fall under a policy's special limits. The common $1,500 jewelry cap [applies to theft](/home-insurance-jewelry-coverage/), not fire, but some insurers write their own rules. The biggest gap is an underinsured dwelling limit: if rebuilding costs $480,000 and the limit is $350,000, the shortfall is $130,000. Policy wording varies, so check the declarations page or ask a licensed agent.
 
 ## What Fire Coverage Actually Includes (And What You Assume It Does)
 
@@ -52,7 +52,7 @@ Coverage has limits, though. Fire claims can be denied or reduced for intentiona
 | Other Structures (Coverage B) | Detached garage, fence, shed, gazebo | Typically 10% of dwelling limit |
 | Personal Property (Coverage C) | Furniture, clothing, electronics, artwork, owned appliances | Actual Cash Value or Replacement Cost Value |
 | Additional Living Expenses (Coverage D) | Temporary housing, meals, laundry during displacement | Secondary limit, typically a percentage of dwelling |
-| High-Value Items (Sublimits) | Jewelry, fine art, collectibles, firearms, musical instruments | Often $1,500 or less per category |
+| High-value items | Jewelry, fine art, collectibles, firearms, musical instruments | Standard jewelry and firearm caps are for theft. Check whether your policy caps fire losses too |
 
 Standard homeowners insurance does cover fire and smoke damage, and it does so across multiple parts of your policy simultaneously. Understanding which parts matter will change how you read your own coverage.
 
@@ -80,7 +80,7 @@ Among the most difficult post-fire conversations adjusters have are the ones whe
 
 **Certain secondary structures.** A fence, retaining wall, or swimming pool may be excluded or subject to separate sublimits depending on your policy language.
 
-**High-value personal property sublimits.** Most policies cap coverage for specific categories of belongings. Jewelry is often limited to $1,500 for theft and fire combined. Fine art, collectibles, musical instruments, and firearms all have common sublimits. If you have items in these categories worth more than those caps, you need a scheduled personal property endorsement.
+**High-value personal property sublimits.** Most policies cap coverage for specific categories of belongings. In the [standard HO-3 form](https://www.munichre.com/content/dam/munichre/mram/content-pieces/pdfs/binding-autorities-clauses/high-value-homes/HO-00-03-05-11-Homeowners-3_Special-form.pdf), the caps on jewelry, firearms and silverware apply to theft, so a fire loss counts toward your full personal property limit. Cash, coins and securities are capped for any cause. Insurers can write tighter limits, so read the "special limits of liability" section. For a valuable piece, a scheduled personal property endorsement sets its own limit for fire, theft and loss.
 
 **The coverage limit itself.** If it costs $480,000 to rebuild your home and your dwelling coverage limit is $350,000, you're underinsured by $130,000. This is the most common and most painful gap in home insurance coverage. Policies don't automatically update to reflect construction cost inflation. An [extended replacement cost endorsement](/home-insurance-extended-replacement-cost/), which pays a percentage above your policy limit if costs exceed it, is something every homeowner should at least ask about.
 
@@ -115,7 +115,7 @@ The best time to find a coverage gap is before a claim, not during one.
 | Review your dwelling coverage limit | Rebuilding costs rise with inflation; many homes are underinsured |
 | Check actual cash value vs. replacement cost on personal property | ACV settlements can be significantly lower after depreciation |
 | Inventory your belongings now | A post-fire inventory from memory is always incomplete |
-| Look for high-value item sublimits | Jewelry, art, firearms, collectibles often have low default caps |
+| Look for high-value item sublimits | Check which caps apply to theft only and which apply to fire |
 | Ask about extended replacement cost endorsement | Protects you if rebuild costs exceed your policy limit |
 | Install smoke detectors on every floor | May qualify for a discount; required in most states |
 | Consider a water leak sensor near appliances | Water used to fight a fire can cause secondary damage |

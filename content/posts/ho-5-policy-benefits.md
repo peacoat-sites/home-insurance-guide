@@ -21,7 +21,7 @@ faqs:
   - q: "Does HO-5 cover accidental damage to my belongings?"
     a: "Generally yes, with caveats. Accidental breakage of fragile items and losses from unknown causes fall under the open perils net, provided no exclusion applies. This is one of the clearest practical advantages over HO-3 named perils on contents."
   - q: "Do I still need scheduled endorsements with an HO-5?"
-    a: "Yes. Sub-limits on jewelry, furs, cash, silverware, and firearms are standard even in HO-5 policies. A $3,500 engagement ring is subject to a typical $1,500 jewelry sub-limit regardless of your policy form. High-value items should be separately scheduled (also called 'floated') for their appraised value."
+    a: "Yes. Sub-limits on jewelry, furs, cash, silverware, and firearms are standard even in HO-5 policies. A $3,500 engagement ring is subject to a typical $1,500 sub-limit for theft under either form. High-value items should be separately scheduled (also called 'floated') for their appraised value."
   - q: "Can I get an HO-5 on any home?"
     a: "Not always. Some insurers restrict HO-5 availability to newer homes (typically under 30-40 years old), well-maintained properties, or homes below certain replacement cost thresholds. Older homes with outdated electrical or plumbing may be limited to HO-3 or a dwelling policy. Ask your agent directly before assuming you qualify."
   - q: "What is the main difference between an HO-3 and an HO-5?"

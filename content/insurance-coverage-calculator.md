@@ -3,19 +3,20 @@ title: "Home Insurance Coverage Calculator: How Much Coverage Do You Really Need
 hide_title: true
 description: "Use our interactive home insurance coverage wizard to get personalized recommendations for dwelling, personal property, liability, and specialty coverage based on your home and risk profile."
 date: 2026-06-10
+lastmod: 2027-01-01T23:53:16Z
 slug: "home-insurance-coverage-calculator"
 categories: ["Home Insurance Basics"]
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 faqs:
-  - question: "How do I determine how much dwelling coverage I need?"
-    answer: "Base dwelling coverage on your home's replacement cost, what it would cost to rebuild from scratch, not its market value or purchase price. Replacement costs often exceed sale prices, especially after material and labor cost increases of 25–40% since 2019. A local contractor or insurance appraiser can provide an accurate estimate; our calculator above uses your estimate as the starting point."
-  - question: "What is the difference between replacement cost and actual cash value coverage?"
-    answer: "Replacement cost coverage pays what it costs to replace a damaged item with a new equivalent. Actual cash value (ACV) coverage pays replacement cost minus depreciation. For a 10-year-old roof, ACV might pay 50% of the replacement cost while you cover the rest. Replacement cost coverage costs more in premiums but avoids large out-of-pocket gaps after a claim."
-  - question: "How much liability insurance do homeowners need?"
-    answer: "Most financial advisors recommend matching your liability coverage to your net worth. Standard policies start at $100,000, but $300,000–$500,000 is more common for homeowners with moderate assets. If you have a pool, trampoline, dog, or business visitors, or if your net worth exceeds $500,000, consider an umbrella policy for an additional $1 million or more in coverage."
-  - question: "Does standard homeowners insurance cover flooding?"
-    answer: "No. Standard homeowners insurance explicitly excludes flood damage from rising water, storm surge, and overflowing waterways. If you are in a flood zone, or even in a moderate-risk area, you need a separate flood insurance policy through the National Flood Insurance Program (NFIP) or a private flood insurer. Average NFIP premiums run $700–$900 per year."
+  - q: "How do I determine how much dwelling coverage I need?"
+    a: "Base dwelling coverage on your home's replacement cost, what it would cost to rebuild from scratch, not its market value or purchase price. A local contractor or your insurer can give you an estimate, and our rebuild cost calculator gives a rough starting point."
+  - q: "What is the difference between replacement cost and actual cash value coverage?"
+    a: "Replacement cost coverage pays what it costs to replace a damaged item with a new equivalent. Actual cash value (ACV) coverage pays replacement cost minus depreciation. With an older roof, that gap can be large. Replacement cost coverage has a higher premium but leaves you with less to pay after a claim."
+  - q: "How much liability insurance do homeowners need?"
+    a: "A common starting point is enough to cover what you own, since a judgment above your limit can reach your savings and property. A pool, trampoline, dog or business visitors raise the risk. If your home policy's highest limit is not enough, ask about a separate umbrella policy."
+  - q: "Does standard homeowners insurance cover flooding?"
+    a: "No. Standard homeowners insurance explicitly excludes flood damage from rising water, storm surge, and overflowing waterways. If you are in a flood zone, or even in a moderate-risk area, you need a separate flood insurance policy through the National Flood Insurance Program (NFIP) or a private flood insurer. See flood insurance costs by state."
 image: "/img/heroes/7735621.jpg"
 image_alt: "Overhead desk view with home insurance policy, laptop, notebook, and office supplies on whitewashed wood"
 ---
@@ -26,7 +27,7 @@ This guide and the interactive wizard below walk you through every coverage type
 
 ## Why Most Homeowners Are Underinsured
 
-A 2023 CoreLogic study found that approximately 60% of U.S. homes are underinsured by an average of 20–30%. The gap has widened sharply since 2019, as construction material and labor costs rose 25–40% while many homeowners kept the same coverage limits they set years ago.
+Building costs change, so a limit you set years ago may no longer be enough to rebuild.
 
 The most common mistake is insuring a home for its **market value**, what you paid for it, rather than its **replacement cost**, which is what it would cost to rebuild it from the foundation up. In many markets, especially coastal or high-labor-cost areas, rebuild costs significantly exceed sale prices.
 
@@ -72,6 +73,6 @@ Your coverage needs change over time. Common triggers that should prompt a cover
 - Changes in net worth that affect needed liability limits
 - Moving to or from a flood zone or other high-risk area
 
-As a baseline rule: review your policy limits annually, and always after any significant change to your home or financial situation. The annual reminder on replacement cost inflation, costs up 25–40% since 2019, is not a minor footnote. A home that cost $250,000 to rebuild in 2019 may cost $325,000 to $350,000 today.
+As a baseline rule: review your policy limits annually, and always after any significant change to your home or financial situation. Ask your insurer to update the rebuild estimate at each renewal.
 
 *This article provides general educational information only and is not a substitute for advice from a licensed insurance professional. Policy terms, coverage limits, and state regulations vary widely.*

@@ -2,7 +2,7 @@
 title: "Does Home Insurance Cover Jewelry? What Is Really Covered"
 date: 2026-06-13T11:44:53.286643+00:00
 draft: false
-description: "Protect your valuable jewelry with home insurance coverage and learn what's covered, policy limits, and when to add a rider for extra protection."
+description: "Home insurance caps stolen jewelry at about $1,500 to $2,000, but that cap is for theft, not fire. See what is covered and when to schedule a piece."
 image: "/img/heroes/5737315.jpg"
 categories: ["Personal Property"]
 tags: ["valuables", "personal property", "coverage limits"]
@@ -23,22 +23,26 @@ author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Home Insurance Clear Editorial Team is the single byline for every article on Home Insurance Clear. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:47:17Z
 ---
-Most people have no idea their jewelry is barely covered by their home insurance policy. Not as a minor gap. As in, you could lose a $6,000 engagement ring in a house fire and walk away with maybe $1,500.
+**Home insurance covers jewelry, but how much it pays depends on what happened to it.** The low cap most people hear about is for theft. If a thief takes a $6,000 ring, a standard policy may pay only [$1,500](https://www.munichre.com/content/dam/munichre/mram/content-pieces/pdfs/binding-autorities-clauses/high-value-homes/HO-00-03-05-11-Homeowners-3_Special-form.pdf) or [$2,000](https://assets.alm.com/ea/96/e2eb4cdc48bab110a6e257249cea/ho-00-03-03-22-homeowners-3-special-form-1.pdf), depending on which edition of the form it uses. If a fire destroys the same ring, that theft cap does not apply. The ring counts toward your overall personal property limit, like your furniture and clothes.
 
-Here's why: standard homeowner policies include what's called "personal property" coverage, but almost all of them cap jewelry losses specifically. The standard sublimit runs $1,000 to $2,500 for theft (the exact figures vary by carrier and policy form). Fire or other "covered perils" might have a higher or different sublimit, but theft is where people get blindsided. And theft, including losing a stone out of a prong setting that's technically classified as "mysterious disappearance," is exactly how most jewelry claims come in.
+A ring that is simply lost is different again. A standard policy usually pays nothing, because losing something is not one of the causes of loss it lists.
 
-Very few policyholders ever encounter this language until they are sitting across from an adjuster, claim form in hand, and hearing it explained for the first time.
+Your insurer may use its own wording, and some policies cap jewelry for every cause of loss. Look for "special limits of liability" in your policy.
 
 ## What Your Base Policy Actually Covers
 
-| Coverage Type | Theft Sublimit | Perils Covered | Deductible | Worldwide Coverage |
-| --- | --- | --- | --- | --- |
-| Standard HO-3 Base Policy | $1,500 (typical) | Named perils only | Standard deductible applies | No |
-| Scheduled Personal Property | Full appraised value | Open perils | None | Yes |
-| Standalone Jewelry Insurance | Varies by policy | Varies by policy | Varies by policy | Often yes |
-Your standard HO-3 policy (the most common homeowner form in the U.S.) treats jewelry as personal property subject to a sublimit. The Insurance Services Office, which drafts the model policy language most carriers adapt, sets that theft sublimit at $1,500. Your carrier might be higher or lower. The point is: there's a cap, it applies per occurrence, and it almost certainly won't cover the full value of anything more than a modest piece.
+| What happened | Standard HO-3 policy | Scheduled item (floater) |
+| --- | --- | --- |
+| Stolen | Covered up to the jewelry theft cap, $1,500 or $2,000 in the standard forms | Covered up to the scheduled amount |
+| Destroyed by fire, lightning or another listed cause | Covered up to your personal property limit. The theft cap does not apply | Covered up to the scheduled amount |
+| Lost, or dropped down a drain | Usually not covered | Usually covered |
+| Flood or earthquake | Not covered | Depends on the policy |
+
+Your deductible applies to a claim under the standard policy. Many scheduled items have no deductible, but check yours.
+
+Many insurers base their policies on standard forms written by the Insurance Services Office. The 2011 form sets [$1,500 for loss by theft of jewelry, watches, furs and precious stones](https://www.munichre.com/content/dam/munichre/mram/content-pieces/pdfs/binding-autorities-clauses/high-value-homes/HO-00-03-05-11-Homeowners-3_Special-form.pdf). The 2022 form raises that to [$2,000](https://assets.alm.com/ea/96/e2eb4cdc48bab110a6e257249cea/ho-00-03-03-22-homeowners-3-special-form-1.pdf). Both limits are for all such items stolen in one loss, not for each piece. The [Insurance Information Institute](https://www.iii.org/article/special-coverage-for-jewelry-and-other-valuables) describes the same split: jewelry is covered for causes such as fire, windstorm and theft, with a low limit for theft.
 
 Beyond the sublimit, there's the question of which perils are covered. HO-3 policies cover personal property on a "named perils" basis, meaning only the specific causes listed in the policy trigger a payout. Fire, lightning, theft, vandalism, yes. But "I set it on the bathroom counter and now it's gone"? That's mysterious disappearance, and it's typically excluded entirely on a base policy.
 
@@ -48,9 +52,9 @@ The mysterious disappearance exclusion catches more people off guard than any ot
 
 The right solution for jewelry worth more than a few hundred dollars is a [scheduled personal property endorsement](/home-insurance-fine-art-coverage/) (sometimes called a "floater" or "rider"). You list each piece individually, assign a value to it, and pay a small additional premium to cover it properly.
 
-What you get in exchange is significant. Scheduled jewelry is typically covered on an "open perils" basis, meaning everything is covered unless specifically excluded. That includes mysterious disappearance. It also usually comes with no deductible, worldwide coverage (so your ring is covered in Paris, not just in your house), and coverage at the agreed or appraised value rather than whatever depreciated amount an adjuster might assign.
+What you get in exchange is significant. Scheduled jewelry is typically covered on an "open perils" basis, meaning everything is covered unless specifically excluded. That includes mysterious disappearance. It also often comes with no deductible and with coverage at the agreed or appraised value rather than whatever depreciated amount an adjuster might assign.
 
-The cost is not bad. Many carriers charge somewhere in the range of $1 to $2 per $100 of appraised value annually, though this varies meaningfully by location, the type of jewelry, and carrier. A $10,000 engagement ring might run somewhere around $100 to $200 per year to schedule properly.
+Many carriers charge somewhere in the range of $1 to $2 per $100 of appraised value annually, though this varies meaningfully by location, the type of jewelry, and carrier. A $10,000 engagement ring might run somewhere around $100 to $200 per year to schedule properly.
 
 To get a piece scheduled, you'll need an appraisal, typically from a certified gemologist. The Gemological Institute of America (GIA) maintains a directory of credentialed appraisers if you need a starting point. Keep the appraisal document somewhere fireproof, like a document safe at home.
 
@@ -88,7 +92,7 @@ Scheduled personal property typically costs $1 to $2 per $100 of appraised value
 
 ### Will my homeowner policy cover jewelry stolen outside my home?
 
-Your base HO-3 policy covers personal property theft both inside and outside your home. However, the jewelry sublimit ($1,500 is typical) still applies. A scheduled endorsement removes that sublimit and extends coverage worldwide, so your ring is protected whether it's lost at home or abroad.
+Usually, yes. The standard HO-3 form covers belongings you own [anywhere in the world](https://www.munichre.com/content/dam/munichre/mram/content-pieces/pdfs/binding-autorities-clauses/high-value-homes/HO-00-03-05-11-Homeowners-3_Special-form.pdf), and that includes theft away from home, with some exceptions. The jewelry theft cap still applies. Scheduling the piece replaces the cap with its own limit and usually covers loss as well.
 
 ### What's the difference between scheduled coverage and standalone jewelry insurance?
 
@@ -100,5 +104,8 @@ Mysterious disappearance means the piece went missing with no known cause: a rin
 
 ## Sources
 
+- [Special coverage for jewelry and other valuables](https://www.iii.org/article/special-coverage-for-jewelry-and-other-valuables), Insurance Information Institute
+- [Homeowners 3 Special Form, HO 00 03 05 11 (PDF)](https://www.munichre.com/content/dam/munichre/mram/content-pieces/pdfs/binding-autorities-clauses/high-value-homes/HO-00-03-05-11-Homeowners-3_Special-form.pdf), Insurance Services Office
+- [Homeowners 3 Special Form, HO 00 03 03 22 (PDF)](https://assets.alm.com/ea/96/e2eb4cdc48bab110a6e257249cea/ho-00-03-03-22-homeowners-3-special-form-1.pdf), Insurance Services Office
 - [National Association of Insurance Commissioners (NAIC)](https://www.naic.org/)
 - [your state's insurance department](https://www.naic.org/state_web_map.htm)

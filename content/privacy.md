@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
 date: 2026-01-01
-lastmod: 2026-12-09
+lastmod: 2026-12-22
 draft: false
 description: "Privacy Policy for Home Insurance Clear"
 ---

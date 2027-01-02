@@ -43,7 +43,7 @@ Let's walk through this properly.
 |---|---|---|---|
 | Coverage A (Dwelling) | Replacement cost of home | House structure, attached components | Must match rebuild cost, not market value |
 | Coverage B (Other Structures) | 10% of Coverage A (default) | Detached garage, shed, fence, outbuildings | Can be increased for additional premium |
-| Coverage C (Personal Property) | 50-70% of Coverage A | Furniture, appliances, clothing, electronics | Subject to sub-limits on jewelry ($1,500-$2,500), firearms ($2,500), collectibles |
+| Coverage C (Personal Property) | 50-70% of Coverage A | Furniture, appliances, clothing, electronics | Subject to sub-limits on stolen jewelry ($1,500-$2,500), firearms ($2,500), collectibles |
 | Coverage D (Loss of Use) | 20-30% of Coverage A | Hotel, rental housing, living expenses during rebuild | May be insufficient in high-cost markets; 14+ months typical rebuild time |
 | Coverage E (Liability) | Varies by policy | Bodily injury and property damage claims by third parties | Protects against lawsuit costs for injuries on your property |
 Your home's market value and its replacement cost are completely different numbers. Tens of thousands of dollars different, sometimes. Confusing them is the single most expensive mistake in home insurance.

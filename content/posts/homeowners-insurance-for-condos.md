@@ -55,7 +55,7 @@ An HO-6 policy is built specifically for condo owners. It covers your personal p
 
 **Dwelling coverage (Coverage A):** This is the part that protects your walls, floors, ceilings, and permanent fixtures from the inside. If a pipe bursts and destroys your tile floors and drywall, this pays to rebuild. The question is how much you carry. A lot of condo owners set this number too low because they're thinking about the replacement cost of their belongings, not their unit's interior buildout. If your unit is 1,100 square feet with custom finishes, rebuilding the interior can run well above $100 per square foot, sometimes much more depending on your market.
 
-**Personal property:** Standard stuff, same as any renters or homeowners policy. Furniture, electronics, clothes, kitchenware. Know your limits, especially on high-value items. Most policies cap jewelry coverage at $1,500 to $2,000 unless you add a scheduled personal property rider.
+**Personal property:** Standard stuff, same as any renters or homeowners policy. Furniture, electronics, clothes, kitchenware. Know your limits, especially on high-value items. Most policies cap stolen jewelry at $1,500 to $2,000 unless you add a scheduled personal property rider.
 
 **Liability:** This one gets overlooked. If your guest slips and falls, or your washing machine overflows and damages the unit below yours, liability coverage is what protects you. A $100,000 limit is the common default. That's often not enough. Bump it to $300,000 if you can. The premium difference is usually small.
 

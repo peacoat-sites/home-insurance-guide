@@ -2,7 +2,7 @@
 title: "Editorial Standards"
 hide_title: true
 date: 2026-01-01
-lastmod: 2026-12-18
+lastmod: 2027-01-01
 draft: false
 description: "How Home Insurance Clear articles are produced and checked, who writes them, the sources we rely on and the limits of this site."
 ---
@@ -44,4 +44,4 @@ If you find an error, please report it through the [contact page](/contact/). Re
 
 ## How the site makes money
 
-Home Insurance Clear may earn money from display advertising and from affiliate links, including Amazon links (as an Amazon Associate, the site earns from qualifying purchases). Advertisers and affiliate partners do not see or approve articles before they are published.
+Home Insurance Clear may earn money from display advertising. It does not currently use affiliate links. Advertisers do not see or approve articles before they are published.

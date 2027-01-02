@@ -18,7 +18,7 @@ faqs:
  - q: "Is renters insurance required by law?"
    a: "No state law currently requires renters insurance, but landlords increasingly include it as a lease requirement. If your lease requires it, the landlord can enforce that contractually, but they generally can't tell you which company to use. Even when it's not required, buying it is one of the smarter financial decisions a renter can make."
  - q: "What does 'scheduled personal property' mean, and do I need it?"
-   a: "Standard personal property coverage applies sublimits to categories like jewelry, firearms, art, and electronics. If you own a $5,000 engagement ring, your base policy might only cover $1,500 of it. Scheduling an item, meaning listing it separately on the policy with its own appraised value, gives you full coverage for that specific item, often without a deductible. If you have high-value items, ask your agent about scheduling them. It's usually not expensive and it closes a coverage gap that surprises a lot of people at claim time."
+   a: "Standard personal property coverage applies sublimits to categories like jewelry, firearms, art, and electronics. If a $5,000 engagement ring is stolen, your base policy might only pay $1,500. Scheduling an item, meaning listing it separately on the policy with its own appraised value, gives you full coverage for that specific item, often without a deductible. If you have high-value items, ask your agent about scheduling them. It's usually not expensive and it closes a coverage gap that surprises a lot of people at claim time."
 author: "Home Insurance Clear Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
