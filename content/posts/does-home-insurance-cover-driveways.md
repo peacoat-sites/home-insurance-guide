@@ -103,7 +103,7 @@ A cracked driveway can hurt someone. If a visitor trips on a heaved slab, that's
 
 ## Protecting the thing yourself
 
-Prevention beats claims here. Seal cracks early, keep water draining away from slabs, and trim trees whose roots run toward pavement. The Institute for Business and Home Safety (IBHS) publishes home fortification guidance at [ibhs.org](https://ibhs.org/) that covers drainage and storm preparation. And take dated photos of your driveway's condition once a year. A home inventory app, or just a folder in cloud storage, makes it far easier to show what was damaged versus what was already worn. (Some links to products on Amazon may earn the site a commission.)
+Prevention beats claims here. Seal cracks early, keep water draining away from slabs, and trim trees whose roots run toward pavement. The Institute for Business and Home Safety (IBHS) publishes home fortification guidance at [ibhs.org](https://ibhs.org/) that covers drainage and storm preparation. And take dated photos of your driveway's condition once a year. A home inventory app, or just a folder in cloud storage, makes it far easier to show what was damaged versus what was already worn.
 
 ## Sources
 

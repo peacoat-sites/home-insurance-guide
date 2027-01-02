@@ -89,7 +89,7 @@ What's actually available in 2026, if you push: some carriers offer a separate d
 
 One more thing: if your home has a net-zero energy feature or a certified passive house designation alongside LEED, mention both. Some carriers treat these as separate qualifying criteria and apply additive discounts. Solid numbers on how common that is are hard to find, because data on stacked green discounts isn't well published yet. But the question costs nothing to ask.
 
-For documentation storage, a [fireproof document safe](https://www.amazon.com/s?k=fireproof+document+safe) is worth keeping your LEED certificate and project scorecard in, along with your policy. (The site may earn a commission on that link.) A water leak sensor near mechanical rooms is also smart, and some insurers will credit it: [water leak sensors on Amazon](https://www.amazon.com/s?k=water+leak+sensor). (Commission may apply.)
+For documentation storage, a [fireproof document safe](https://www.amazon.com/s?k=fireproof+document+safe) is worth keeping your LEED certificate and project scorecard in, along with your policy. (The site may earn a commission on that link.) A water leak sensor near mechanical rooms is also smart, and some insurers will credit it: [water leak sensors on Amazon](https://www.amazon.com/s?k=water+leak+sensor).
 
 ## Sources
 
